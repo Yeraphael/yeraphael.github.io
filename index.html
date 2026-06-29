@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OxyWords 考研背词工作台</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">NETEM Vocabulary Studio</p>
+        <h1>OxyWords 考研背词工作台</h1>
+      </div>
+      <nav class="mode-tabs" aria-label="学习模式">
+        <button class="tab active" data-view="study" title="背词">背词</button>
+        <button class="tab" data-view="quiz" title="测验">测验</button>
+        <button class="tab" data-view="browse" title="词表">词表</button>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <aside class="sidebar">
+        <section class="panel visual-panel" aria-label="学习概览">
+          <img src="./assets/word-map.png" alt="彩色词卡组成的学习视觉图" />
+          <div class="goal-line">
+            <span>今日目标</span>
+            <strong id="todayGoalText">0 / 40</strong>
+          </div>
+          <div class="progress-track">
+            <span id="todayGoalBar"></span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <label class="field-label" for="searchInput">查词</label>
+          <input id="searchInput" type="search" placeholder="输入单词或中文释义" />
+
+          <label class="field-label" for="categorySelect">分类</label>
+          <select id="categorySelect">
+            <option value="all">全部分类</option>
+          </select>
+
+          <label class="field-label" for="rangeSelect">频率范围</label>
+          <select id="rangeSelect">
+            <option value="500">前 500 高频</option>
+            <option value="1000">前 1000 高频</option>
+            <option value="2000">前 2000 高频</option>
+            <option value="all">全部 5530 词</option>
+          </select>
+        </section>
+
+        <section class="panel stats-grid">
+          <div>
+            <span>已掌握</span>
+            <strong id="knownCount">0</strong>
+          </div>
+          <div>
+            <span>待复习</span>
+            <strong id="reviewCount">0</strong>
+          </div>
+          <div>
+            <span>难词</span>
+            <strong id="hardCount">0</strong>
+          </div>
+          <div>
+            <span>当前词表</span>
+            <strong id="visibleCount">0</strong>
+          </div>
+        </section>
+      </aside>
+
+      <section class="workspace">
+        <section id="studyView" class="view active">
+          <div class="study-layout">
+            <article class="word-card">
+              <div class="card-topline">
+                <span id="rankBadge">#1</span>
+                <span id="categoryBadge">分类</span>
+              </div>
+              <h2 id="wordText">loading</h2>
+              <p id="variantText" class="variant"></p>
+              <div id="phoneticList" class="phonetic-list"></div>
+              <div class="meaning-block">
+                <span>中文释义</span>
+                <strong id="meaningText">加载中...</strong>
+              </div>
+              <section class="dictionary-details" aria-label="词典详情">
+                <div class="detail-section">
+                  <div class="detail-title">
+                    <span>词性</span>
+                    <strong id="partOfSpeechText">--</strong>
+                  </div>
+                </div>
+                <div class="detail-section">
+                  <div class="detail-title">
+                    <span>英英释义</span>
+                    <strong id="definitionCount">0</strong>
+                  </div>
+                  <ol id="definitionList" class="detail-list"></ol>
+                </div>
+                <div class="detail-section">
+                  <div class="detail-title">
+                    <span>中文释义/翻译参考</span>
+                    <strong id="translationCount">0</strong>
+                  </div>
+                  <ol id="translationList" class="detail-list"></ol>
+                </div>
+                <div class="detail-section">
+                  <div class="detail-title">
+                    <span>英文例句 + 中文翻译</span>
+                    <strong id="exampleCount">0</strong>
+                  </div>
+                  <ol id="exampleList" class="detail-list"></ol>
+                </div>
+                <div class="detail-section memory-section">
+                  <div class="detail-title">
+                    <span>AI 词源记忆</span>
+                    <strong id="etymologySource">AI</strong>
+                  </div>
+                  <p id="coreMeaningEn" class="memory-en"></p>
+                  <p id="coreMeaningZh" class="memory-zh"></p>
+                  <div id="morphemeList" class="morpheme-list"></div>
+                  <p id="etymologyText" class="memory-text"></p>
+                  <p id="backgroundText" class="memory-text"></p>
+                  <p id="memoryHookText" class="memory-hook"></p>
+                  <div id="deepDiveSections" class="deep-dive-sections"></div>
+                  <p id="etymologyCaution" class="dictionary-status"></p>
+                </div>
+                <p id="dictionaryStatus" class="dictionary-status">正在读取词典数据...</p>
+              </section>
+              <p id="metaText" class="meta-text"></p>
+              <div class="card-actions">
+                <button id="speakBtn" class="icon-button" title="浏览器朗读当前单词">朗读</button>
+                <button id="audioBtn" class="icon-button" title="优先播放音频，没有音频时用浏览器朗读">播放音频</button>
+                <a id="dictionaryLink" class="link-button" target="_blank" rel="noreferrer">在线查词</a>
+                <button id="starBtn" class="icon-button" title="标记难词">难词</button>
+              </div>
+            </article>
+
+            <aside class="learning-panel">
+              <h2>学习判断</h2>
+              <div class="review-actions">
+                <button id="knownBtn" class="primary">认识</button>
+                <button id="reviewBtn">模糊</button>
+                <button id="hardBtn">不认识</button>
+              </div>
+              <div class="mini-list">
+                <div>
+                  <span>上一词</span>
+                  <button id="prevBtn">上一个</button>
+                </div>
+                <div>
+                  <span>下一词</span>
+                  <button id="nextBtn">下一个</button>
+                </div>
+              </div>
+              <p id="statusNote" class="status-note">进度会自动保存在本机浏览器。</p>
+            </aside>
+          </div>
+        </section>
+
+        <section id="quizView" class="view">
+          <article class="quiz-panel">
+            <div class="quiz-head">
+              <div>
+                <p class="eyebrow">Meaning Check</p>
+                <h2 id="quizWord">word</h2>
+              </div>
+              <strong id="quizScore">0 / 0</strong>
+            </div>
+            <div id="quizOptions" class="quiz-options"></div>
+            <p id="quizFeedback" class="status-note"></p>
+            <button id="nextQuizBtn" class="primary">下一题</button>
+          </article>
+        </section>
+
+        <section id="browseView" class="view">
+          <div class="table-head">
+            <div>
+              <p class="eyebrow">Vocabulary Table</p>
+              <h2>考研高频词表</h2>
+              <p id="tableCountText" class="table-count">正在加载词表...</p>
+            </div>
+            <button id="resetBtn">清空本机进度</button>
+          </div>
+          <div class="word-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>排名</th>
+                  <th>单词</th>
+                  <th>释义</th>
+                  <th>词频</th>
+                  <th>分类</th>
+                  <th>状态</th>
+                </tr>
+              </thead>
+              <tbody id="wordTable"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
