@@ -23,6 +23,7 @@ const state = {
 
 const el = {
   tabs: document.querySelectorAll(".tab"),
+  navItems: document.querySelectorAll(".side-nav .nav-item"),
   views: {
     study: document.querySelector("#studyView"),
     quiz: document.querySelector("#quizView"),
@@ -71,6 +72,7 @@ const el = {
   visibleCount: document.querySelector("#visibleCount"),
   goalText: document.querySelector("#todayGoalText"),
   goalBar: document.querySelector("#todayGoalBar"),
+  goalPercent: document.querySelector("#todayGoalPercent"),
   table: document.querySelector("#wordTable"),
   tableCount: document.querySelector("#tableCountText"),
   reset: document.querySelector("#resetBtn"),
@@ -79,6 +81,9 @@ const el = {
   quizScore: document.querySelector("#quizScore"),
   quizFeedback: document.querySelector("#quizFeedback"),
   nextQuiz: document.querySelector("#nextQuizBtn"),
+  quizProgressText: document.querySelector("#quizProgressText"),
+  quizAccuracy: document.querySelector("#quizAccuracy"),
+  quizRangeText: document.querySelector("#quizRangeText"),
 };
 
 function loadProgress() {
@@ -102,13 +107,8 @@ function saveProgress() {
   );
 }
 
-function getDictionaryUrl(word) {
-  const clean = word.toLowerCase().replace(/[^a-z-]/g, "");
-  return `https://www.thefreedictionary.com/${clean}`;
-}
-
 function normalizeWord(word) {
-  return word.toLowerCase().trim();
+  return String(word || "").toLowerCase().trim();
 }
 
 function escapeHtml(value) {
@@ -118,6 +118,11 @@ function escapeHtml(value) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#039;");
+}
+
+function getDictionaryUrl(word) {
+  const clean = normalizeWord(word).replace(/[^a-z-]/g, "");
+  return `https://www.thefreedictionary.com/${clean}`;
 }
 
 function getDetail(word) {
@@ -136,42 +141,31 @@ function normalizeEtymologyEntry(entry) {
 
   return {
     word,
-    source: ai.method || entry.source || "AI词源.json",
-    coreMeaningEn: ai.core_en || ai.coreMeaningEn || "",
-    coreMeaningZh: ai.core_cn || ai.coreMeaningZh || "",
-    conciseEn: ai.conciseEn || ai.core_en || ai.coreMeaningEn || "",
-    conciseZh: ai.conciseZh || ai.core_cn || ai.coreMeaningZh || "",
+    coreMeaningEn: ai.conciseEn || ai.core_en || ai.coreMeaningEn || "",
+    coreMeaningZh: ai.conciseZh || ai.core_cn || ai.coreMeaningZh || "",
     morphemes: components.map((item) => ({
       text: item.part || item.text || "",
-      role: item.role || "component",
       meaningEn: item.en || item.meaningEn || "",
       meaningZh: item.cn || item.meaningZh || "",
     })),
     etymologyZh: ai.etymology_cn || ai.etymologyZh || "",
-    etymologyEn: ai.etymology_en || ai.etymologyEn || "",
-    backgroundZh: ai.extension_cn || ai.backgroundZh || "",
+    backgroundZh: ai.extension_cn || ai.backgroundZh || ai.etymology_en || "",
     memoryHookZh: ai.memory_cn || ai.memoryHookZh || "",
     deepDive: ai.deep_dive || ai.deepDive || null,
     exampleEn: ai.example_en || "",
     exampleCn: ai.example_cn || "",
     confidence: ai.confidence || "",
-    cautionZh:
-      ai.cautionZh ||
-      "这是 AI 生成的词源/记忆辅助内容，请用于理解和背诵，重要词源可继续人工校对。",
   };
 }
 
 function normalizeEtymologyPayload(payload) {
   const sourceWords = payload.words || payload;
   const items = Array.isArray(sourceWords) ? sourceWords : Object.values(sourceWords);
-  const map = {};
-
-  items.forEach((item) => {
+  return items.reduce((map, item) => {
     const normalized = normalizeEtymologyEntry(item);
     if (normalized?.word) map[normalized.word] = normalized;
-  });
-
-  return map;
+    return map;
+  }, {});
 }
 
 function formatPhonetic(item) {
@@ -204,8 +198,7 @@ async function loadLocalEtymology() {
 function filterWords() {
   const query = el.search.value.trim().toLowerCase();
   const category = el.category.value;
-  const range = el.range.value;
-  const limit = range === "all" ? Number.POSITIVE_INFINITY : Number(range);
+  const limit = el.range.value === "all" ? Number.POSITIVE_INFINITY : Number(el.range.value);
 
   state.filtered = state.data.filter((item) => {
     const inRange = item.rank <= limit;
@@ -218,6 +211,7 @@ function filterWords() {
   });
 
   if (state.currentIndex >= state.filtered.length) state.currentIndex = 0;
+  if (state.view === "quiz") state.quiz.current = null;
   renderAll();
 }
 
@@ -235,6 +229,7 @@ function statusLabel(word) {
 
 function mark(status) {
   const word = currentWord();
+  if (!word) return;
   state.progress[word.word] = {
     status,
     rank: word.rank,
@@ -242,10 +237,10 @@ function mark(status) {
   };
   el.status.textContent =
     status === "known"
-      ? "已标记为认识，继续保持节奏。"
+      ? "已标记为认识，继续保持。"
       : status === "review"
-        ? "已加入待复习，后面再看一遍。"
-        : "已加入难词，会在统计里单独显示。";
+        ? "已加入待复习，稍后再巩固。"
+        : "已加入难词，会在统计中单独显示。";
   nextWord();
 }
 
@@ -270,14 +265,15 @@ function speakWord(retry = true) {
     el.status.textContent = "当前浏览器不支持语音朗读。";
     return;
   }
-  window.speechSynthesis.cancel();
 
+  window.speechSynthesis.cancel();
   const voices = window.speechSynthesis.getVoices();
   if (!voices.length && retry) {
-    el.status.textContent = "正在准备浏览器语音，请稍等一下。";
+    el.status.textContent = "正在准备浏览器语音，请稍等。";
     setTimeout(() => speakWord(false), 180);
     return;
   }
+
   const englishVoice =
     voices.find((voice) => voice.lang?.toLowerCase().startsWith("en-us")) ||
     voices.find((voice) => voice.lang?.toLowerCase().startsWith("en-gb")) ||
@@ -291,7 +287,7 @@ function speakWord(retry = true) {
     el.status.textContent = `正在朗读：${word}`;
   };
   utterance.onerror = () => {
-    el.status.textContent = "朗读失败：浏览器语音服务没有响应。";
+    el.status.textContent = "朗读失败，浏览器语音服务没有响应。";
   };
   utterance.onend = () => {
     el.status.textContent = "朗读完成。";
@@ -304,20 +300,21 @@ function playDictionaryAudio() {
   const detail = getDetail(word);
   const audioUrl = detail?.audio?.[0]?.url;
   if (!audioUrl) {
-    el.status.textContent = "当前词没有真人音频，改用浏览器朗读。";
+    el.status.textContent = "当前词没有真人音频，已切换为浏览器朗读。";
     speakWord();
     return;
   }
+
   const audio = new Audio(audioUrl);
   audio.onplay = () => {
     el.status.textContent = `正在播放音频：${word.word}`;
   };
   audio.onerror = () => {
-    el.status.textContent = "音频播放失败，改用浏览器朗读。";
+    el.status.textContent = "音频播放失败，已切换为浏览器朗读。";
     speakWord();
   };
   audio.play().catch(() => {
-    el.status.textContent = "音频播放被浏览器拦截，改用浏览器朗读。";
+    el.status.textContent = "音频播放被浏览器拦截，已切换为浏览器朗读。";
     speakWord();
   });
 }
@@ -330,47 +327,8 @@ function renderDetailList(node, items, renderer) {
   node.innerHTML = items.map((item) => `<li>${renderer(item)}</li>`).join("");
 }
 
-function renderEtymology(note) {
-  if (!note) {
-    el.etymologySource.textContent = "待补";
-    el.coreMeaningEn.textContent = "No memory note available yet.";
-    el.coreMeaningZh.textContent = "暂无词源记忆数据。";
-    el.morphemeList.innerHTML = "";
-    el.etymologyText.textContent = "";
-    el.backgroundText.textContent = "";
-    el.memoryHookText.textContent = "";
-    el.deepDiveSections.innerHTML = "";
-    el.etymologyCaution.textContent = "";
-    return;
-  }
-
-  el.etymologySource.textContent = "AI";
-  el.coreMeaningEn.textContent = note.conciseEn || note.coreMeaningEn || "";
-  el.coreMeaningZh.textContent = note.conciseZh || note.coreMeaningZh || "";
-  el.morphemeList.innerHTML = note.morphemes?.length
-    ? note.morphemes
-        .map(
-          (piece) =>
-            `<span><strong>${escapeHtml(piece.text)}</strong>${escapeHtml(piece.meaningZh)}<small>${escapeHtml(piece.meaningEn)}</small></span>`
-        )
-        .join("")
-    : `<span><strong>context</strong>语境记忆<small>context memory</small></span>`;
-  el.etymologyText.textContent = note.etymologyZh || "";
-  el.backgroundText.textContent = note.backgroundZh || note.etymologyEn || "";
-  el.memoryHookText.textContent = note.memoryHookZh || "";
-  el.deepDiveSections.innerHTML = renderDeepDive(note.deepDive);
-  el.etymologyCaution.textContent = [
-    note.exampleEn && note.exampleCn ? `例句：${note.exampleEn} / ${note.exampleCn}` : "",
-    note.confidence ? `可信度：${note.confidence}` : "",
-    note.cautionZh || "",
-  ]
-    .filter(Boolean)
-    .join(" ");
-}
-
 function renderDeepDive(deepDive) {
   if (!deepDive?.sections?.length) return "";
-
   return deepDive.sections
     .map((section) => {
       const items = (section.items || [])
@@ -393,15 +351,54 @@ function renderDeepDive(deepDive) {
     .join("");
 }
 
+function renderEtymology(note) {
+  if (!note) {
+    el.etymologySource.textContent = "待补";
+    el.coreMeaningEn.textContent = "No memory note available yet.";
+    el.coreMeaningZh.textContent = "暂无词源记忆数据。";
+    el.morphemeList.innerHTML = "";
+    el.etymologyText.textContent = "";
+    el.backgroundText.textContent = "";
+    el.memoryHookText.textContent = "";
+    el.deepDiveSections.innerHTML = "";
+    el.etymologyCaution.textContent = "";
+    return;
+  }
+
+  el.etymologySource.textContent = "AI";
+  el.coreMeaningEn.textContent = note.coreMeaningEn || "";
+  el.coreMeaningZh.textContent = note.coreMeaningZh || "";
+  el.morphemeList.innerHTML = note.morphemes.length
+    ? note.morphemes
+        .map(
+          (piece) =>
+            `<span><strong>${escapeHtml(piece.text)}</strong>${escapeHtml(piece.meaningZh)}<small>${escapeHtml(piece.meaningEn)}</small></span>`
+        )
+        .join("")
+    : `<span><strong>context</strong>语境记忆<small>context memory</small></span>`;
+  el.etymologyText.textContent = note.etymologyZh || "";
+  el.backgroundText.textContent = note.backgroundZh || "";
+  el.memoryHookText.textContent = note.memoryHookZh || "";
+  el.deepDiveSections.innerHTML = renderDeepDive(note.deepDive);
+  el.etymologyCaution.textContent = [
+    note.exampleEn && note.exampleCn ? `例句：${note.exampleEn} / ${note.exampleCn}` : "",
+    note.confidence ? `可信度：${note.confidence}` : "",
+    "AI 内容仅供记忆辅助，请以权威词典释义为准。",
+  ]
+    .filter(Boolean)
+    .join(" ");
+}
+
 function renderCard() {
   const word = currentWord();
   if (!word) return;
+
   const detail = getDetail(word);
   const etymology = getEtymology(word);
   el.rankBadge.textContent = `#${word.rank}`;
   el.categoryBadge.textContent = word.subcategory || word.category;
   el.word.textContent = word.word;
-  el.variant.textContent = word.variants ? `其他拼写：${word.variants}` : "";
+  el.variant.textContent = word.variants ? `variants: ${word.variants}` : "";
   el.meaning.textContent = word.meaning;
   el.partOfSpeech.textContent = detail?.partOfSpeech?.join(" / ") || "--";
   el.definitionCount.textContent = detail?.definitions?.length || 0;
@@ -411,16 +408,14 @@ function renderCard() {
     ? detail.phonetics
         .map((item) => `<span>${escapeHtml(formatPhonetic(item))}</span>`)
         .join("")
-    : `<span>音标待补充</span>`;
+    : `<span>音标待补全</span>`;
 
   renderDetailList(el.definitionList, detail?.definitions, (item) => {
     return `<p>${escapeHtml(item.text)}</p>`;
   });
-
   renderDetailList(el.translationList, detail?.translations, (item) => {
     return `<p>${escapeHtml(item)}</p>`;
   });
-
   renderDetailList(el.exampleList, detail?.examples, (item) => {
     const translation = item.translation
       ? `<p class="detail-translation">${escapeHtml(item.translation)}</p>`
@@ -429,16 +424,12 @@ function renderCard() {
   });
 
   renderEtymology(etymology);
-
-  if (detail?.source) {
-    el.dictionaryStatus.textContent = `词典数据来源：${detail.source}`;
-  } else {
-    el.dictionaryStatus.textContent =
-      "暂无本地词典详情。请重新运行开放词库生成脚本，或导入 data/word-details.json。";
-  }
+  el.dictionaryStatus.textContent = detail?.source
+    ? `词典数据来源：${detail.source}`
+    : "暂无本地词典详情。请重新生成开放词库，或导入 data/word-details.json。";
   el.meta.textContent = `词频 ${word.frequency.toLocaleString()} · ${word.category}`;
   el.dictionary.href = getDictionaryUrl(word.word);
-  el.star.textContent = state.progress[word.word]?.status === "hard" ? "已标难" : "难词";
+  el.star.textContent = state.progress[word.word]?.status === "hard" ? "已标难" : "标记难词";
 }
 
 function renderStats() {
@@ -448,28 +439,31 @@ function renderStats() {
   const hard = values.filter((item) => item.status === "hard").length;
   const today = new Date().toISOString().slice(0, 10);
   const todayDone = values.filter((item) => item.updatedAt === today).length;
+  const goalDone = Math.min(todayDone, DAILY_GOAL);
+  const percent = Math.min((todayDone / DAILY_GOAL) * 100, 100);
 
   el.knownCount.textContent = known;
   el.reviewCount.textContent = review;
   el.hardCount.textContent = hard;
   el.visibleCount.textContent = state.filtered.length;
-  el.goalText.textContent = `${Math.min(todayDone, DAILY_GOAL)} / ${DAILY_GOAL}`;
-  el.goalBar.style.width = `${Math.min((todayDone / DAILY_GOAL) * 100, 100)}%`;
+  el.goalText.textContent = `${goalDone} / ${DAILY_GOAL}`;
+  el.goalBar.style.width = `${percent}%`;
+  el.goalPercent.textContent = `${Math.round(percent)}%`;
 }
 
 function renderTable() {
-  const rows = state.filtered.map((word) => {
-    return `<tr data-word="${word.word}">
-      <td>#${word.rank}</td>
-      <td><strong>${word.word}</strong></td>
-      <td>${word.meaning}</td>
-      <td>${word.frequency.toLocaleString()}</td>
-      <td>${word.subcategory || word.category}</td>
-      <td><span class="state-pill">${statusLabel(word)}</span></td>
-    </tr>`;
-  });
-
-  el.table.innerHTML = rows.join("");
+  el.table.innerHTML = state.filtered
+    .map(
+      (word) => `<tr data-word="${escapeHtml(word.word)}">
+        <td>${word.rank}</td>
+        <td><strong>${escapeHtml(word.word)}</strong></td>
+        <td>${escapeHtml(word.meaning)}</td>
+        <td>${word.frequency.toLocaleString()}</td>
+        <td>${escapeHtml(word.subcategory || word.category)}</td>
+        <td><span class="state-pill">${statusLabel(word)}</span></td>
+      </tr>`
+    )
+    .join("");
   el.tableCount.textContent = `当前显示 ${state.filtered.length} 条词汇`;
   el.table.querySelectorAll("tr").forEach((row) => {
     row.addEventListener("click", () => {
@@ -486,7 +480,7 @@ function renderTable() {
 function sampleOptions(correct) {
   const pool = state.filtered.length > 12 ? state.filtered : state.data;
   const options = [correct];
-  while (options.length < 4) {
+  while (options.length < 4 && pool.length > options.length) {
     const pick = pool[Math.floor(Math.random() * pool.length)];
     if (!options.some((item) => item.word === pick.word)) options.push(pick);
   }
@@ -495,6 +489,7 @@ function sampleOptions(correct) {
 
 function newQuiz() {
   const pool = state.filtered.length ? state.filtered : state.data;
+  if (!pool.length) return;
   state.quiz.current = pool[Math.floor(Math.random() * pool.length)];
   state.quiz.answered = false;
   el.quizFeedback.textContent = "";
@@ -504,14 +499,19 @@ function newQuiz() {
 function renderQuiz() {
   const word = state.quiz.current;
   if (!word) return;
+
   el.quizWord.textContent = word.word;
   el.quizScore.textContent = `${state.quiz.correct} / ${state.quiz.total}`;
   el.quizOptions.innerHTML = sampleOptions(word)
-    .map((item) => `<button data-word="${item.word}">${item.meaning}</button>`)
+    .map((item, index) => {
+      const letter = String.fromCharCode(65 + index);
+      return `<button data-word="${escapeHtml(item.word)}"><span>${letter}</span>${escapeHtml(item.meaning)}</button>`;
+    })
     .join("");
   el.quizOptions.querySelectorAll("button").forEach((button) => {
     button.addEventListener("click", () => answerQuiz(button));
   });
+  renderQuizStats();
 }
 
 function answerQuiz(button) {
@@ -519,6 +519,7 @@ function answerQuiz(button) {
   state.quiz.answered = true;
   state.quiz.total += 1;
   const correct = button.dataset.word === state.quiz.current.word;
+
   if (correct) {
     state.quiz.correct += 1;
     state.progress[state.quiz.current.word] = {
@@ -526,14 +527,14 @@ function answerQuiz(button) {
       rank: state.quiz.current.rank,
       updatedAt: new Date().toISOString().slice(0, 10),
     };
-    el.quizFeedback.textContent = "答对了，这个词已标记为认识。";
+    el.quizFeedback.textContent = "答对了，这个词已标记为已掌握。";
   } else {
     state.progress[state.quiz.current.word] = {
       status: "review",
       rank: state.quiz.current.rank,
       updatedAt: new Date().toISOString().slice(0, 10),
     };
-    el.quizFeedback.textContent = `正确释义：${state.quiz.current.meaning}`;
+    el.quizFeedback.textContent = `回答错误，正确释义：${state.quiz.current.meaning}`;
   }
 
   el.quizOptions.querySelectorAll("button").forEach((option) => {
@@ -542,7 +543,17 @@ function answerQuiz(button) {
   if (!correct) button.classList.add("wrong");
   saveProgress();
   renderStats();
+  renderQuizStats();
+}
+
+function renderQuizStats() {
+  const accuracy = state.quiz.total
+    ? Math.round((state.quiz.correct / state.quiz.total) * 1000) / 10
+    : 0;
   el.quizScore.textContent = `${state.quiz.correct} / ${state.quiz.total}`;
+  el.quizProgressText.innerHTML = `${state.quiz.total}<br />已完成`;
+  el.quizAccuracy.textContent = `${accuracy}%`;
+  el.quizRangeText.textContent = state.filtered.length ? `${state.filtered.length} 词` : "全部词表";
 }
 
 function switchView(view) {
@@ -551,24 +562,37 @@ function switchView(view) {
   Object.entries(el.views).forEach(([name, node]) => {
     node.classList.toggle("active", name === view);
   });
+  el.navItems.forEach((item) => {
+    const text = item.textContent.trim();
+    item.classList.toggle(
+      "active",
+      (view === "study" && text.includes("背词")) ||
+        (view === "quiz" && text.includes("测验")) ||
+        (view === "browse" && text.includes("词表"))
+    );
+  });
   if (view === "quiz" && !state.quiz.current) newQuiz();
+  if (view === "browse") renderTable();
 }
 
 function renderAll() {
   renderCard();
   renderStats();
+  if (state.view === "quiz") renderQuizStats();
   if (state.view === "browse") renderTable();
 }
 
 function bindEvents() {
   if (window.speechSynthesis) {
-    window.speechSynthesis.onvoiceschanged = () => {
-      window.speechSynthesis.getVoices();
-    };
+    window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
     window.speechSynthesis.getVoices();
   }
-  el.tabs.forEach((tab) => {
-    tab.addEventListener("click", () => switchView(tab.dataset.view));
+  el.tabs.forEach((tab) => tab.addEventListener("click", () => switchView(tab.dataset.view)));
+  el.navItems.forEach((item) => {
+    const text = item.textContent.trim();
+    if (text.includes("背词")) item.addEventListener("click", () => switchView("study"));
+    if (text.includes("测验")) item.addEventListener("click", () => switchView("quiz"));
+    if (text.includes("词表")) item.addEventListener("click", () => switchView("browse"));
   });
   el.search.addEventListener("input", filterWords);
   el.category.addEventListener("change", filterWords);
@@ -583,11 +607,10 @@ function bindEvents() {
   el.audio.addEventListener("click", playDictionaryAudio);
   el.nextQuiz.addEventListener("click", newQuiz);
   el.reset.addEventListener("click", () => {
-    if (!confirm("确定清空本机学习进度吗？")) return;
+    if (!confirm("确定清空本机学习进度吗？词表和词典数据不会被删除。")) return;
     state.progress = {};
     saveProgress();
     renderAll();
-    renderTable();
   });
 }
 

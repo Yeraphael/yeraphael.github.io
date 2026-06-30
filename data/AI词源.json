@@ -21760,17 +21760,86 @@
       "category": "健康医疗",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "body / care / disease → 健康",
-        "core_cn": "身体、照护、疾病 → 健康",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“身体、照护、疾病”，再落到考研释义“健康”。",
-        "extension_cn": "医疗健康词常围绕身体状态、治疗与照护。",
-        "example_en": "The word \"health\" points to the idea of body / care / disease.",
-        "example_cn": "health 可先按“身体、照护、疾病”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "health = wholeness, soundness, and a condition of being well",
+        "core_cn": "health 的核心不只是‘没病’，而是完整、健全、处于良好状态。",
+        "etymology_en": "From Old English hælþ, health, wholeness, soundness, from hal whole, uninjured.",
+        "etymology_cn": "health 来自古英语 hælþ，意思是健康、健全、完整状态；它和 whole、hale 是同一条线。也就是说，health 最古老的底层不是医院意义上的病不病，而是一个人或一个系统是不是完整、没有破损、状态良好。",
+        "memory_cn": "记 health，先想 whole：身体、心智、系统都‘整整齐齐地是完整的’。",
+        "extension_cn": "health 可表示健康、卫生、整体运行状态；healthy、hale、whole 都能帮助串联记忆。",
+        "example_en": "Health originally meant not just the absence of disease, but the presence of wholeness.",
+        "example_cn": "health 最初不只是没有疾病，更是完整状态的存在。",
+        "components": [
+          {
+            "part": "hælþ",
+            "en": "health, soundness",
+            "cn": "健康、健全"
+          },
+          {
+            "part": "hal / whole",
+            "en": "whole, uninjured",
+            "cn": "完整的、未受损的"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "health = wholeness in good condition。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "health 的真正底座是 whole。一个人健康，首先是他整个人处在完整、稳当、未破裂的状态。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "physical health 是身体健康；mental health 是心理健康；the health of an economy 还可以是经济体运行是否健全。"
+            },
+            {
+              "title": "3. health 和 whole",
+              "body": "这组关系特别值得记。英语里很多‘好状态’概念，底层并不是病理，而是完整。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "health 可以作用于人、动物、组织、制度、生态，核心都不是‘好看’，而是‘健全运转’。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Health began as wholeness and sound condition, not merely the absence of illness.",
+                  "cn": "health 最初是完整和健全，不只是没有生病。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "health = whole in good shape。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/health"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/health"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/health",
+            "https://en.wiktionary.org/wiki/health"
+          ]
+        }
       }
     },
     {
@@ -21782,17 +21851,81 @@
       "category": "空间地点",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "place / direction / relation → 远的",
-        "core_cn": "位置、方向、空间关系 → 远的",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“位置、方向、空间关系”，再落到考研释义“远的”。",
-        "extension_cn": "空间词核心是位置关系，常引申为抽象关系。",
-        "example_en": "The word \"far\" points to the idea of place / direction / relation.",
-        "example_cn": "far 可先按“位置、方向、空间关系”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "far = at a great distance, physically or figuratively",
+        "core_cn": "far 的核心就是距离拉开了，不论是空间上的远，还是程度、时间、关系上的远。",
+        "etymology_en": "From Old English feorr, far, distant, from Proto-Germanic *ferra.",
+        "etymology_cn": "far 来自古英语 feorr，意思一直很稳定，就是远、遥远、隔得开。它是非常古老的日耳曼词。这个词虽然短，但语义扩展很自然：空间远，后来就能表示时间远、程度远、关系远、差距大。",
+        "memory_cn": "记 far，就想两个点拉开，越拉越远。",
+        "extension_cn": "far 可表示远、久远、很大程度上；farther、further 都和它相关。",
+        "example_en": "A word may travel far from its original concrete image.",
+        "example_cn": "一个词可能会离它最初的具体画面走得很远。",
+        "components": [
+          {
+            "part": "feorr",
+            "en": "far, distant",
+            "cn": "远的、遥远的"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "far = distance stretched out。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "far 是那种不需要花哨词根拆解的古老稳定词。最重要的是抓住‘拉开距离’的底层画面。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "far away 是很远；far better 是好得多；so far 是到目前为止。"
+            },
+            {
+              "title": "3. far 和 distant",
+              "body": "far 更基础、更口语；distant 更正式，也更容易带情感疏离感。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "far 在抽象写作里高频表示程度差距，如 far more important, far from clear。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Far begins with physical distance and easily extends to time, degree, and relation.",
+                  "cn": "far 先是空间远，再自然扩展到时间、程度和关系上的远。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "far = distance widened。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/far"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/far"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/far",
+            "https://en.wiktionary.org/wiki/far"
+          ]
+        }
       }
     },
     {
@@ -21804,17 +21937,81 @@
       "category": "人类与社会",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "people / relation / role → 年轻的",
-        "core_cn": "人、关系、角色 → 年轻的",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“人、关系、角色”，再落到考研释义“年轻的”。",
-        "extension_cn": "社会类词常围绕“人群、身份、关系”。",
-        "example_en": "The word \"young\" points to the idea of people / relation / role.",
-        "example_cn": "young 可先按“人、关系、角色”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "young = not yet grown, still in an early stage of life or development",
+        "core_cn": "young 的核心是还没长成，还处在生命或发展过程的前段。",
+        "etymology_en": "From Old English geong, young, youthful, not old, from Proto-Germanic *jungaz.",
+        "etymology_cn": "young 来自古英语 geong，意思一直就是年轻、未老、尚未成熟。它是一条非常古老的日耳曼线，和德语 jung 属于同源家族。这个词底层不是简单‘小’，而是 still growing，还在成长路上。",
+        "memory_cn": "记 young，就想树还在长、骨头还没定型、人还在往前成熟。",
+        "extension_cn": "young 可表示年轻的、幼小的、早期的；youth、younger、youngster 与它同线。",
+        "example_en": "A young language variety is not childish; it is simply at an earlier stage of development.",
+        "example_cn": "一种年轻的语言变体不等于幼稚，它只是还处在较早的发展阶段。",
+        "components": [
+          {
+            "part": "*jungaz",
+            "en": "young",
+            "cn": "年轻、未成熟"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "young = early in growth, not yet fully formed。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "young 的古义非常稳。与其乱拆，不如抓住生命发展阶段这个核心。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "young child 是年幼孩子；young nation 是年轻国家；young field 是还在发展中的学科。"
+            },
+            {
+              "title": "3. young 和 new",
+              "body": "young 偏生命或成长阶段；new 偏刚出现、刚被制造或刚开始。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "young 常用于人，也用于制度、国家、行业、学科，强调还在成形。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Young means not yet fully grown, still moving toward maturity.",
+                  "cn": "young 就是还没完全长成，仍在走向成熟。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "young = still growing。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/young"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/young"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/young",
+            "https://en.wiktionary.org/wiki/young"
+          ]
+        }
       }
     },
     {
@@ -21826,17 +22023,81 @@
       "category": "抽象概念",
       "subcategory": "数量与程度",
       "ai_etymology": {
-        "core_en": "idea / relation / quality → 大的",
-        "core_cn": "概念、关系、性质 → 大的",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“概念、关系、性质”，再落到考研释义“大的”。",
-        "extension_cn": "抽象词要抓核心关系，而不是只背中文。",
-        "example_en": "The word \"large\" points to the idea of idea / relation / quality.",
-        "example_cn": "large 可先按“概念、关系、性质”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "large = broad, abundant, generous in size or extent",
+        "core_cn": "large 的核心不是粗暴地‘大’，而是范围宽、体量大、展开得开。",
+        "etymology_en": "From Old French large, broad, wide, generous, from Latin largus abundant, copious, generous.",
+        "etymology_cn": "large 来自古法语 large，往上是拉丁 largus，意思不只大，还包括丰富、充足、宽广、慷慨。也就是说，large 最初带的不是死板尺寸，而是‘展开得开、量足、空间宽裕’的感觉。",
+        "memory_cn": "记 large，别只想尺子上的大，要想空间开阔、份量充足。",
+        "extension_cn": "large 可表示大的、大量的、广泛的；at large、largely、enlarge 都和它同线。",
+        "example_en": "A large idea is not just big in size, but broad in reach.",
+        "example_cn": "一个 large 的想法不只是体量大，也可能是影响范围广。",
+        "components": [
+          {
+            "part": "largus",
+            "en": "abundant, generous, ample",
+            "cn": "丰富、宽裕、充足"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "large = ample and wide in extent。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "large 的历史里藏着 abundance 的味道，所以它不只是‘尺寸更大’，还有‘给得开、铺得开’。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "a large room 是大房间；a large number 是大量；a large audience 是很多听众。"
+            },
+            {
+              "title": "3. large 和 big",
+              "body": "big 更日常、更口语；large 更正式，也更容易带‘数量大、范围大’。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "large 在学术与新闻写作里高频表示规模、数量、影响面，而不仅是尺寸。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Large means broad or abundant enough to spread beyond the small.",
+                  "cn": "large 是宽广或充足到超出小范围的状态。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "large = broad and ample。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/large"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/large"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/large",
+            "https://en.wiktionary.org/wiki/large"
+          ]
+        }
       }
     },
     {
@@ -21848,17 +22109,81 @@
       "category": "动作行为",
       "subcategory": "身体动作",
       "ai_etymology": {
-        "core_en": "action / change / influence → 打电话",
-        "core_cn": "行动、变化、影响 → 打电话",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“打电话”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"call\" points to the idea of action / change / influence.",
-        "example_cn": "call 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "call = to cry out, summon, name, or demand attention",
+        "core_cn": "call 的核心不是现代的‘打电话’，而是开口呼叫，让某人注意、过来、回应。",
+        "etymology_en": "From Old Norse kalla, to cry loudly, call out, from a Germanic source related to loud utterance.",
+        "etymology_cn": "call 来自古诺斯语 kalla，意思就是大声呼叫、喊出来。它最初是声音动作词，不是通信技术词。后来因为打电话也是‘呼叫某人’，所以现代意义自然扩展到电话、命名、召唤、要求。",
+        "memory_cn": "记 call，就想隔着一段距离大声喊人。",
+        "extension_cn": "call 可表示叫喊、打电话、称呼、召唤、要求；caller、recall、callback 都与它相关。",
+        "example_en": "To call someone is first to reach them by voice, whether across a room or through a phone.",
+        "example_cn": "call 一个人，最底层先是用声音去够到对方，不管是隔着房间还是隔着电话。",
+        "components": [
+          {
+            "part": "kalla",
+            "en": "to cry out loudly",
+            "cn": "大声呼喊"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "call = cry out to reach someone。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "call 的起点很有画面感：不是安静地说，而是喊、呼、把声音送出去。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "call your name 是叫你的名字；call me tomorrow 是明天给我打电话；call it a mistake 是把它称作错误。"
+            },
+            {
+              "title": "3. call 为什么能表示‘命名’",
+              "body": "因为给某物一个名字，本质上也是‘这样叫它’。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "call 常横跨呼叫、电话、称呼、判断、需求几条线，但底层都是把声音或标签投向对象。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To call is to send out a voice or label that reaches another person or thing.",
+                  "cn": "call 就是把声音或称呼送出去，够到另一个人或对象。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "call = cry out and reach。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/call"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/call"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/call",
+            "https://en.wiktionary.org/wiki/call"
+          ]
+        }
       }
     },
     {
@@ -21870,17 +22195,86 @@
       "category": "空间地点",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "place / direction / relation → 城市",
-        "core_cn": "位置、方向、空间关系 → 城市",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“位置、方向、空间关系”，再落到考研释义“城市”。",
-        "extension_cn": "空间词核心是位置关系，常引申为抽象关系。",
-        "example_en": "The word \"city\" points to the idea of place / direction / relation.",
-        "example_cn": "city 可先按“位置、方向、空间关系”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "city = a civic community, not just buildings but an organized body of citizens",
+        "core_cn": "city 的核心不只是高楼和街道，而是一个由公民组成、被治理起来的共同体。",
+        "etymology_en": "From Old French cite, from Latin civitas, citizenship, community, state, from civis citizen.",
+        "etymology_cn": "city 来自古法语 cite，往上是拉丁 civitas，意思包括公民共同体、城市、国家体。它再往里连着 civis = citizen。这个词最值得记的点是：city 的底层先是 civic community，再是城市空间。",
+        "memory_cn": "记 city，别先想楼群，先想 citizens 聚成的共同体。",
+        "extension_cn": "city 可表示城市；civic、civil、citizen、civilization 都能帮你连到这条 civ- 线。",
+        "example_en": "A city is not only a place on a map but a community of people living under shared civic order.",
+        "example_cn": "city 不只是地图上的地点，更是生活在共同公共秩序中的一群人。",
+        "components": [
+          {
+            "part": "civis",
+            "en": "citizen",
+            "cn": "公民"
+          },
+          {
+            "part": "civitas",
+            "en": "citizenship, city, community",
+            "cn": "公民共同体、城市"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "city = community of citizens in organized life。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "city 的深层意义和 citizen 是绑在一起的。它原本先是人群组织，再是物理空间。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "capital city 是首都；city life 是城市生活；city government 是城市治理。"
+            },
+            {
+              "title": "3. city 和 town",
+              "body": "city 常带更强的制度、规模、行政中心感；town 往往更小、更地方化。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "在历史、政治、社会学文本里，city 常意味着一种 civic order，而不仅是人口密集区。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "A city is first a civic body of citizens, then the urban place they inhabit.",
+                  "cn": "city 先是公民共同体，后是他们居住的城市空间。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "city = civis made into community。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/city"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/city"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/city",
+            "https://en.wiktionary.org/wiki/city"
+          ]
+        }
       }
     },
     {
@@ -21892,17 +22286,86 @@
       "category": "动作行为",
       "subcategory": "变化趋势",
       "ai_etymology": {
-        "core_en": "unwrap → unfold and grow",
-        "core_cn": "展开包裹 → 发展、成长",
-        "etymology_en": "from Old French desveloper, related to unwrapping or unfolding.",
-        "etymology_cn": "源自古法语，核心画面是“把包着的东西展开”。",
-        "memory_cn": "develop 就像胶卷显影或计划展开：原来藏着的东西慢慢出来。",
-        "extension_cn": "从“展开”引申为发展、开发、养成。",
-        "example_en": "A skill develops through practice.",
-        "example_cn": "技能通过练习逐步发展。",
+        "core_en": "develop = to unwrap, unfold, and bring something out from what was enclosed",
+        "core_cn": "develop 的核心不是抽象‘发展’，而是先有一层包着的东西被慢慢打开、展开、显出来。",
+        "etymology_en": "From Old French desveloper, to unwrap, unfurl, uncover; from des- un- plus voloper to wrap, envelop.",
+        "etymology_cn": "develop 来自古法语 desveloper，字面非常生动：des- = 打开、解开，veloper = 包裹。也就是说，develop 最初不是‘向前进步’，而是把包着的东西一层层解开，让里面的东西显现出来。后来才扩展成发展、开发、培养、冲洗照片等意思。",
+        "memory_cn": "记 develop，就想把卷起来的布慢慢展开，里面原本藏着的形态露出来。",
+        "extension_cn": "develop 可表示发展、开发、养成、冲洗、患上；development、developer、envelop 都和这条线有关。",
+        "example_en": "To develop an idea is not only to enlarge it but to unfold what was already latent inside it.",
+        "example_cn": "develop 一个想法，不只是把它变大，更是把原本潜在里面的东西展开出来。",
         "confidence": "high",
-        "method": "custom_ai_memory",
-        "components": []
+        "method": "verified_deep_ai_memory",
+        "components": [
+          {
+            "part": "des-",
+            "en": "un-, undo",
+            "cn": "解开、打开"
+          },
+          {
+            "part": "veloper",
+            "en": "to wrap",
+            "cn": "包裹"
+          }
+        ],
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "develop = unwrap and unfold into visibility。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "develop 这个词非常值得深记，因为它今天太常用，反而容易忘了它原来是‘拆开包裹’。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "develop film 是冲洗显影；develop a skill 是培养技能；develop an area 是开发地区。不同用法都保留‘让潜在东西出来’。"
+            },
+            {
+              "title": "3. develop 和 grow",
+              "body": "grow 更像自己长；develop 更像逐步展开、形成结构，常带过程设计感。"
+            },
+            {
+              "title": "4. 历史残影",
+              "body": "照片显影这个义项特别能保留 develop 的古老画面感: 原本看不见的影像被慢慢显出来。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To develop is to unwrap what is folded in and let it come into view.",
+                  "cn": "develop 就是把包在里面的东西解开，让它显露出来。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "develop = de-wrap。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/develop"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/develop"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/develop",
+            "https://en.wiktionary.org/wiki/develop"
+          ]
+        }
       }
     },
     {
@@ -21914,23 +22377,81 @@
       "category": "动作行为",
       "subcategory": "身体动作",
       "ai_etymology": {
-        "core_en": "art=skill → 开始",
-        "core_cn": "art=技艺 → 开始",
-        "etymology_en": "Memory-based analysis: art; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：art。可从这些构件联想到核心义：开始。",
-        "memory_cn": "把 start 看成“art=技艺”组合起来的意义，不要只背“开始”。",
-        "extension_cn": "核心画面是“行动、变化、影响”，在考研阅读里常落到：开始。",
-        "example_en": "The word \"start\" points to the idea of action / change / influence.",
-        "example_cn": "start 可先按“行动、变化、影响”来理解，再结合语境细化。",
+        "core_en": "start = to leap up, move suddenly, and then begin",
+        "core_cn": "start 的核心先不是平静的‘开始’，而是突然一动、一下蹿起，然后由这个动作引出开始。",
+        "etymology_en": "From Old English styrtan, to jump up, leap, gush forth; later to begin moving or beginning an action.",
+        "etymology_cn": "start 来自古英语 styrtan，最早有突然跳起、猛然一动、涌出之类的意思。也就是说，start 最初不是书面时间轴上的 begin，而是一个身体动作词：东西一下动起来，于是‘开始’了。",
+        "memory_cn": "记 start，先想静止的东西忽然动了。",
+        "extension_cn": "start 可表示开始、发动、惊起、出发；starter、startup、starting point 都与它相关。",
+        "example_en": "Many verbs of beginning come from verbs of sudden movement, and start is a classic case.",
+        "example_cn": "很多表示开始的动词都来自突然动作词，start 就是经典例子。",
         "components": [
           {
-            "part": "art",
-            "en": "skill",
-            "cn": "技艺"
+            "part": "styrtan",
+            "en": "to leap up, spring",
+            "cn": "跳起、猛然动作"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "start = sudden movement into beginning。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "start 的古义里有很强的 physical jolt。先是动起来，后是事情开始。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "start a car 是发动汽车；start work 是开始工作；start at a noise 是被声音惊得一跳。"
+            },
+            {
+              "title": "3. start 和 begin",
+              "body": "begin 更中性；start 更有启动感、动作感，有时甚至带一点突然性。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "start 在叙事里常兼有‘开始’和‘惊动’两条线，需要看上下文。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Start comes from a sudden spring into motion and only then into beginning.",
+                  "cn": "start 先是突然动起来，后来才成为‘开始’。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "start = spring into action。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/start"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/start"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/start",
+            "https://en.wiktionary.org/wiki/start"
+          ]
+        }
       }
     },
     {
@@ -21942,23 +22463,86 @@
       "category": "抽象概念",
       "subcategory": "数量与程度",
       "ai_etymology": {
-        "core_en": "-er=person / thing that does → 另一个",
-        "core_cn": "-er=做某事的人或物 → 另一个",
-        "etymology_en": "Memory-based analysis: -er; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：-er。可从这些构件联想到核心义：另一个。",
-        "memory_cn": "把 another 看成“-er=做某事的人或物”组合起来的意义，不要只背“另一个”。",
-        "extension_cn": "核心画面是“概念、关系、性质”，在考研阅读里常落到：另一个。",
-        "example_en": "The word \"another\" points to the idea of idea / relation / quality.",
-        "example_cn": "another 可先按“概念、关系、性质”来理解，再结合语境细化。",
+        "core_en": "another = an other one, one more, one different from the current one",
+        "core_cn": "another 的核心其实很透明：an + other，就是‘另一个、再一个、不同的那个’。",
+        "etymology_en": "From an other, literally one other; formed in Middle English from the indefinite article plus other.",
+        "etymology_cn": "another 不是神秘单词，它就是历史上 an other 连写缩合而成。也就是说，它最底层就是 ‘one other’：不是这个，是另一个；还不够，再来一个。",
+        "memory_cn": "记 another，直接拆回 an + other，画面立刻清楚。",
+        "extension_cn": "another 可表示另一个、再一个、不同的；one another 也和这条线相关。",
+        "example_en": "Another does not mean many; it means one more or one different.",
+        "example_cn": "another 不是很多，而是再一个，或者另一个不同的。",
         "components": [
           {
-            "part": "-er",
-            "en": "person / thing that does",
-            "cn": "做某事的人或物"
+            "part": "an",
+            "en": "one, an indefinite one",
+            "cn": "一个"
+          },
+          {
+            "part": "other",
+            "en": "other, different",
+            "cn": "别的、另外的"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "another = an other one。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "another 是很适合初学者记的透明词。它历史上就是分开的 an other。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "another book 是另一本书；another time 是改天；one after another 是一个接一个。"
+            },
+            {
+              "title": "3. another 和 other",
+              "body": "other 更像类别上的‘别的’；another 强调数量上的‘再一个’或指代上的‘另一个单体’。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "another 在论证里常表示替代方案、额外例子、进一步一步。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Another is simply one other, one more, or one different from this one.",
+                  "cn": "another 就是另一个、再一个、不同于这个的那个。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "another = an + other。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/another"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/another"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/another",
+            "https://en.wiktionary.org/wiki/another"
+          ]
+        }
       }
     },
     {
@@ -21970,17 +22554,86 @@
       "category": "空间地点",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "place / direction / relation → 中心、中央",
-        "core_cn": "位置、方向、空间关系 → 中心、中央",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“位置、方向、空间关系”，再落到考研释义“中心、中央”。",
-        "extension_cn": "空间词核心是位置关系，常引申为抽象关系。",
-        "example_en": "The word \"centre\" points to the idea of place / direction / relation.",
-        "example_cn": "centre 可先按“位置、方向、空间关系”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "centre = the middle point around which other things are arranged",
+        "core_cn": "centre 的核心不是地理上的中心点而已，而是其他东西围着它来定位、来组织的中间处。",
+        "etymology_en": "From French centre, from Latin centrum, center, middle point, from Greek kentron, sharp point, compass point, center.",
+        "etymology_cn": "centre 来自法语 centre，往上是拉丁 centrum，再往上是希腊语 kentron。kentron 最早有尖点、刺针、圆规尖端的意思。很妙的是：画圆时圆规有一个固定尖点，其他部分围着它旋转，于是这个‘尖点’就变成了‘中心’。",
+        "memory_cn": "记 centre，就想圆规扎下去的那个点，一切都绕它转。",
+        "extension_cn": "centre 可表示中心、中央、中心机构；central、concentrate、eccentric 都能帮助你扩展这条线。",
+        "example_en": "The center of an argument is the point around which all the supporting parts turn.",
+        "example_cn": "一段论证的 centre，就是所有支撑部分围着它转的那个点。",
+        "components": [
+          {
+            "part": "kentron",
+            "en": "sharp point, goad, compass point",
+            "cn": "尖点、刺针、圆规尖端"
+          },
+          {
+            "part": "centrum",
+            "en": "middle point",
+            "cn": "中心点"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "centre = the fixed point around which the rest is arranged。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "centre 的词源画面特别漂亮：不是先有‘中间’，而是先有圆规的尖点。因为画圆时所有半径都围着它，所以它成了中心。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "town centre 是市中心；centre of attention 是注意力中心；centre a discussion on... 是把讨论围绕在……上。"
+            },
+            {
+              "title": "3. centre 和 middle",
+              "body": "middle 是单纯中间位置；centre 更强调结构性的核心点、组织点。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "centre 常用于空间、机构、论证、注意力、权力结构，核心都是‘围绕它来组织’。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "A centre is the fixed point, like a compass point, around which the rest takes shape.",
+                  "cn": "centre 就像圆规扎下的定点，其他一切都围着它成形。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "centre = compass point to middle。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/centre"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/centre"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/centre",
+            "https://en.wiktionary.org/wiki/centre"
+          ]
+        }
       }
     },
     {
@@ -21992,17 +22645,86 @@
       "category": "抽象概念",
       "subcategory": "认知与抽象名词",
       "ai_etymology": {
-        "core_en": "idea / relation / quality → 想法",
-        "core_cn": "概念、关系、性质 → 想法",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“概念、关系、性质”，再落到考研释义“想法”。",
-        "extension_cn": "抽象词要抓核心关系，而不是只背中文。",
-        "example_en": "The word \"idea\" points to the idea of idea / relation / quality.",
-        "example_cn": "idea 可先按“概念、关系、性质”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "idea = a form seen by the mind, an image or concept held in thought",
+        "core_cn": "idea 的核心不是随口一想，而是心里‘看见’了一个形状、图像或概念。",
+        "etymology_en": "From Greek idea, form, pattern, notion, from idein to see.",
+        "etymology_cn": "idea 来自希腊语 idea，意思包括形状、样式、观念；它背后连着 idein = to see。这个词最值得记的是：idea 最底层和‘看见’有关。不是手里抓到，而是心智里看到了一个形式，于是形成观念。",
+        "memory_cn": "记 idea，就想脑子里忽然看见一个轮廓。",
+        "extension_cn": "idea 可表示想法、主意、观念、构想；ideal、idol、video 在更远处都和 ‘看/形象’ 这条线有关。",
+        "example_en": "An idea is often something first seen inwardly before it can be explained outwardly.",
+        "example_cn": "idea 往往是先在心里被看见，然后才能被说出来。",
+        "components": [
+          {
+            "part": "idein",
+            "en": "to see",
+            "cn": "看见"
+          },
+          {
+            "part": "idea",
+            "en": "form, concept",
+            "cn": "形式、观念"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "idea = a mental form seen inwardly。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "idea 不是空洞抽象词，它最初就和 seeing form 有关。心智不是在黑暗里乱抓，而是在内部看见某个结构。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "a good idea 是好主意；the idea of justice 是正义观念；have no idea 是脑中没有形成那个图像。"
+            },
+            {
+              "title": "3. idea 和 image",
+              "body": "image 更像具体图像；idea 更像图像升格后的概念形式。"
+            },
+            {
+              "title": "4. 历史背景",
+              "body": "西方哲学里 idea 曾长期是核心词，尤其在柏拉图传统里，和 form、essence 紧密相连。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "An idea is something the mind first sees as a form before it fully explains it.",
+                  "cn": "idea 是心智先看见一个形式，然后再慢慢解释它。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "idea = seen form in the mind。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/idea"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/idea"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/idea",
+            "https://en.wiktionary.org/wiki/idea"
+          ]
+        }
       }
     },
     {
@@ -22014,17 +22736,81 @@
       "category": "时间日期",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "basic function word → 在…期间",
-        "core_cn": "基础功能词 → 在…期间",
-        "etymology_en": "Old English / Germanic core word; very old basic vocabulary rather than Latin-style word-building.",
-        "etymology_cn": "古英语/日耳曼基础词，属于英语最底层的常用词，不太适合拆拉丁词根。",
-        "memory_cn": "这个词不要硬拆词根，重点记它在句子里承担的关系：在…期间。",
-        "extension_cn": "功能词的意义通常来自句法关系：指代、连接、方向、时间或程度。",
-        "example_en": "The word \"during\" points to the idea of time / order / sequence.",
-        "example_cn": "during 可先按“时间、顺序、阶段”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "during = throughout the time or course of something",
+        "core_cn": "during 的核心是‘在某段过程之中’，强调处在那段时间内部。",
+        "etymology_en": "From Old French durant, present participle of durer, to last, endure; related to Latin durare.",
+        "etymology_cn": "during 来自古法语 durant，本来是 durer = to last, endure 的现在分词，也就是‘持续着的时候、延续的过程中’。所以 during 的底层不是单纯时间点，而是一段正在持续的过程内部。",
+        "memory_cn": "记 during，要想‘过程正在延续，我人在里面’。",
+        "extension_cn": "during 表示在……期间；durable、endure、duration 都能帮助你联想到这条 ‘持续’ 线。",
+        "example_en": "During a long change, old and new meanings often coexist.",
+        "example_cn": "在一个漫长变化的过程中，旧义和新义常常会并存。",
+        "components": [
+          {
+            "part": "durer / durare",
+            "en": "to last, endure",
+            "cn": "持续、忍受、持久"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "during = inside a lasting stretch of time。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "during 不是凭空出现的介词，它原来就是‘持续着’那个动作过程的分词形式。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "during the meeting 是在会议进行期间；during the war 是在战争持续期间。"
+            },
+            {
+              "title": "3. during 和 in",
+              "body": "in the morning 更像普通时间框；during the morning 强调那段时间过程之内。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "during 常用来把事件放进一个 larger ongoing process，而不只是标时间标签。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "During means being inside a stretch of time while something is lasting.",
+                  "cn": "during 就是处在某件事持续着的那段时间里面。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "during = in the course of lasting。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/during"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/during"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/during",
+            "https://en.wiktionary.org/wiki/during"
+          ]
+        }
       }
     },
     {
@@ -22036,23 +22822,86 @@
       "category": "科学技术",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "-ence=state / action → 科学",
-        "core_cn": "-ence=状态、动作 → 科学",
-        "etymology_en": "Memory-based analysis: -ence; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：-ence。可从这些构件联想到核心义：科学。",
-        "memory_cn": "把 science 看成“-ence=状态、动作”组合起来的意义，不要只背“科学”。",
-        "extension_cn": "核心画面是“系统、方法、知识”，在考研阅读里常落到：科学。",
-        "example_en": "The word \"science\" points to the idea of system / method / knowledge.",
-        "example_cn": "science 可先按“系统、方法、知识”来理解，再结合语境细化。",
+        "core_en": "science = knowledge that is known, learned, and systematized",
+        "core_cn": "science 的核心不是实验室印象，而是‘被知道、被学到、被组织起来的知识’。",
+        "etymology_en": "From Old French science, from Latin scientia, knowledge, from scire to know.",
+        "etymology_cn": "science 来自拉丁 scientia = knowledge，背后动词是 scire = to know。也就是说，science 最初并不专指现代自然科学，它先是‘知识、学问、可知之物’。后来在近代才逐渐收窄到系统研究自然与世界的方法性知识。",
+        "memory_cn": "记 science，先抓 know：science 是被认识、被整理、被验证的知识。",
+        "extension_cn": "science 可表示科学、学科、系统知识；conscience、omniscient、prescient 都在更广的 sc- / sci- knowing 线上。",
+        "example_en": "Science originally meant knowledge in general before it narrowed toward modern scientific method.",
+        "example_cn": "science 最初是一般意义上的知识，后来才逐渐收窄到现代科学方法意义上的科学。",
         "components": [
           {
-            "part": "-ence",
-            "en": "state / action",
-            "cn": "状态、动作"
+            "part": "scire",
+            "en": "to know",
+            "cn": "知道、认识"
+          },
+          {
+            "part": "scientia",
+            "en": "knowledge",
+            "cn": "知识、学问"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "science = organized knowing。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "science 的底层不是仪器，而是 knowing。现代科学是它历史上的一个重要专门化阶段。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "political science、social science、data science 都保留‘系统知识’这个核心，而不只限于物理化学。"
+            },
+            {
+              "title": "3. science 和 knowledge",
+              "body": "knowledge 更宽、更日常；science 更容易带系统性、方法性和学科化。"
+            },
+            {
+              "title": "4. 历史背景",
+              "body": "中世纪和近代早期，science 常可指任何严肃学问，不必是今天狭义的实验科学。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Science began as knowledge itself and later specialized into disciplined, method-based knowledge.",
+                  "cn": "science 最初就是知识，后来才专门化为有方法约束的系统知识。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "science = scientia, knowing made systematic。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/science"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/science"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/science",
+            "https://en.wiktionary.org/wiki/science"
+          ]
+        }
       }
     },
     {
@@ -22064,17 +22913,81 @@
       "category": "动作行为",
       "subcategory": "心理活动",
       "ai_etymology": {
-        "core_en": "action / change / influence → 允许",
-        "core_cn": "行动、变化、影响 → 允许",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“允许”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"allow\" points to the idea of action / change / influence.",
-        "example_cn": "allow 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "allow = to let, approve, or grant room for something",
+        "core_cn": "allow 的核心不是冷冰冰‘允许’，而是给出空间、点头认可、让某事可以发生。",
+        "etymology_en": "From Old French alouer, to approve, praise, authorize; from Latin allaudare, to praise.",
+        "etymology_cn": "allow 来自古法语 alouer，往上可追到拉丁 allaudare，字面和 praise 有关。这个历史很有意思：最早它带的是认可、赞许、批准的意思，后来才稳定成‘允许、准许、让……有空间’。所以 allow 底层不是消极放任，而是某种被认可后的 letting happen。",
+        "memory_cn": "记 allow，就想有人点头：好，这个可以。",
+        "extension_cn": "allow 可表示允许、准许、使可能、留出；allowance 也和这条线相连。",
+        "example_en": "Good structure allows detail to appear without chaos.",
+        "example_cn": "好的结构会允许细节出现而不至于混乱。",
+        "components": [
+          {
+            "part": "alouer / allaudare",
+            "en": "to approve, praise",
+            "cn": "认可、赞许、批准"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "allow = approve enough to let happen。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "allow 的旧义里有 approval 的影子，这让它比单纯 let 多了一点制度或判断色彩。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "allow entry 是准许进入；allow for error 是给误差留空间；allow that... 是承认某点成立。"
+            },
+            {
+              "title": "3. allow 和 let",
+              "body": "let 更基础、更口语；allow 更常带规则、许可、可容纳空间。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "allow 在学术和技术文档里经常不只是‘许可’，还表示‘使成为可能、容纳得下’。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To allow is to give approval or room so that something may happen.",
+                  "cn": "allow 就是给出认可或空间，让某事得以发生。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "allow = approve and let。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/allow"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/allow"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/allow",
+            "https://en.wiktionary.org/wiki/allow"
+          ]
+        }
       }
     },
     {
@@ -22086,17 +22999,81 @@
       "category": "时间日期",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "time / order / sequence → 年龄",
-        "core_cn": "时间、顺序、阶段 → 年龄",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“时间、顺序、阶段”，再落到考研释义“年龄”。",
-        "extension_cn": "时间词核心是先后、阶段和持续。",
-        "example_en": "The word \"age\" points to the idea of time / order / sequence.",
-        "example_cn": "age 可先按“时间、顺序、阶段”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "age = a lifetime, a period of life, and later an era or measure of years",
+        "core_cn": "age 的核心不是数字本身，而是生命或历史经历的一段时期。",
+        "etymology_en": "From Old French age, lifetime, life stage, era, from Latin aetas, age, lifetime, period.",
+        "etymology_cn": "age 来自古法语 age，往上是拉丁 aetas，意思包括年龄、生命时期、世代、时代。这个词最值得记的是：age 先是阶段，再是数字。也就是说，一个人的 age 不只是 18、20、30，而是他正处在生命的哪一段。",
+        "memory_cn": "记 age，先想 stage of life，再想 years counted.",
+        "extension_cn": "age 可表示年龄、时代、变老；aged、agency 虽不直接同义，但 aetas 这条线能帮助记住时期感。",
+        "example_en": "Age is first a phase of life and only second a number attached to it.",
+        "example_cn": "age 先是生命阶段，其次才是附着在上面的数字。",
+        "components": [
+          {
+            "part": "aetas",
+            "en": "lifetime, age, era",
+            "cn": "生命时期、年龄、时代"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "age = stage of life or time。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "age 的古义本来就横跨个人生命和历史时代，这两条线一直并存。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "at the age of ten 是十岁时；the digital age 是数字时代；old age 是晚年。"
+            },
+            {
+              "title": "3. age 和 era",
+              "body": "age 既可指个人年龄，也可指长时段时代；era 通常更专指历史时期。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "age 在文学和历史里常不只是年龄，而是阶段、世代氛围、文明时期。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Age means a span or stage of life or history before it becomes a mere number.",
+                  "cn": "age 先是生命或历史的一段时期，之后才变成一个数字。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "age = stage before count。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/age"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/age"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/age",
+            "https://en.wiktionary.org/wiki/age"
+          ]
+        }
       }
     },
     {
@@ -22108,17 +23085,81 @@
       "category": "动作行为",
       "subcategory": "身体动作",
       "ai_etymology": {
-        "core_en": "action / change / influence → 离开",
-        "core_cn": "行动、变化、影响 → 离开",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“离开”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"leave\" points to the idea of action / change / influence.",
-        "example_cn": "leave 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "leave = to depart, let remain, or hand over and go away",
+        "core_cn": "leave 的核心不是单一‘离开’，而是自己走开，同时把某物留在原处、留给别人或留作结果。",
+        "etymology_en": "From Old English læfan and related forms, to allow to remain, leave behind, bequeath; connected with what remains after departure.",
+        "etymology_cn": "leave 在英语历史里很有意思，它早期就兼有‘离开’与‘留下’两面。底层逻辑其实一致：你一走开，就会有东西被留在后面。也因此 leave 能同时表示离开某地、把东西留下、留给某人、让某状态保持。",
+        "memory_cn": "记 leave，不要把‘走’和‘留’看成矛盾，要想：正因为我走了，才有东西被留下。",
+        "extension_cn": "leave 可表示离开、留下、留给、使保持；leftover、leave behind、take leave 都与这条线有关。",
+        "example_en": "To leave a place and to leave a mark are two sides of the same old idea.",
+        "example_cn": "leave 一个地方和 leave 一个痕迹，其实是同一古老概念的两面。",
+        "components": [
+          {
+            "part": "læfan",
+            "en": "to leave behind, let remain",
+            "cn": "留下、使保留"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "leave = go away and thereby leave behind。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "leave 的双重意思并不是偶然巧合。‘离开’和‘留下’本来就在一条动作线上。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "leave the room 是离开房间；leave the door open 是让门开着；leave money to someone 是把钱留给某人。"
+            },
+            {
+              "title": "3. leave 和 go",
+              "body": "go 只强调走；leave 更强调从某处退出，并产生‘剩下什么’的结果。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "leave 高频用于空间、遗产、状态结果、请假等多条线，抓住‘离去后的残留’最稳。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To leave is to go away in a way that something remains behind or is handed onward.",
+                  "cn": "leave 就是走开，同时让某物留在后面或交给别人。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "leave = depart and leave behind。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/leave"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/leave"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/leave",
+            "https://en.wiktionary.org/wiki/leave"
+          ]
+        }
       }
     },
     {
@@ -22130,17 +23171,86 @@
       "category": "抽象概念",
       "subcategory": "数量与程度",
       "ai_etymology": {
-        "core_en": "idea / relation / quality → 每个",
-        "core_cn": "概念、关系、性质 → 每个",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“概念、关系、性质”，再落到考研释义“每个”。",
-        "extension_cn": "抽象词要抓核心关系，而不是只背中文。",
-        "example_en": "The word \"every\" points to the idea of idea / relation / quality.",
-        "example_cn": "every 可先按“概念、关系、性质”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "every = each one of the whole set, without exception",
+        "core_cn": "every 的核心不是模糊‘每个’，而是把整个集合里的每一个都点到，一个不漏。",
+        "etymology_en": "From Old English æfre ælc, ever each, every each one, with a sense of continually each.",
+        "etymology_cn": "every 的历史形式和 ever + each 这类结构有关，底层意思可以理解成‘每一次都轮到的那个 each’。所以 every 的重点不是某一个点，而是整个集合被逐一覆盖，没有漏网之鱼。",
+        "memory_cn": "记 every，要想扫描一整排对象，一个一个都扫到。",
+        "extension_cn": "every 可表示每个、一切；everyday、everyone、everything 都能帮助你扩展这条全覆盖感。",
+        "example_en": "Every good explanation must reach every part of the word, not just one surface meaning.",
+        "example_cn": "一个好的解释必须触及单词的每一层，而不只是表面一个意思。",
+        "components": [
+          {
+            "part": "ever/æfre",
+            "en": "always, at each occurrence",
+            "cn": "总是、每逢"
+          },
+          {
+            "part": "each line",
+            "en": "one by one across the set",
+            "cn": "集合中的逐一对应"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "every = each across the whole set。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "every 的关键不是单个，而是全覆盖。它把 each 的逐一感扩展到整个范围。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "every student 是每个学生；every day 是每天；every time 是每次。"
+            },
+            {
+              "title": "3. every 和 each",
+              "body": "each 更强调单个个体；every 更强调整体范围中无一例外。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "every 在论证中语气很强，因为它意味着没有例外，需要特别小心使用。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Every means each one across the whole range, with none left out.",
+                  "cn": "every 就是整个范围里的每一个，一个都不落下。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "every = whole-set each。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/every"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/every"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/every",
+            "https://en.wiktionary.org/wiki/every"
+          ]
+        }
       }
     },
     {
@@ -22152,17 +23262,81 @@
       "category": "动作行为",
       "subcategory": "社交交互",
       "ai_etymology": {
-        "core_en": "action / change / influence → 说",
-        "core_cn": "行动、变化、影响 → 说",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“说”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"talk\" points to the idea of action / change / influence.",
-        "example_cn": "talk 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "talk = to speak, converse, or exchange words in a flowing way",
+        "core_cn": "talk 的核心不是正式发言，而是嘴动起来，人与人之间把话来回说开。",
+        "etymology_en": "Of uncertain origin, possibly from an imitative Germanic source related to casual speech or babble.",
+        "etymology_cn": "talk 的远源并不完全确定。Etymonline 通常把它视为较晚进入英语、可能带拟声或口语色彩的日耳曼词。最稳妥的抓法不是假造词根，而是记住：talk 从一开始就更贴近日常说话、闲谈、对谈，而不是庄重陈述。",
+        "memory_cn": "记 talk，就想人和人把话顺着气口聊开。",
+        "extension_cn": "talk 可表示谈话、交谈、讲话、谈论；talkative、small talk、talk over 都与它相关。",
+        "example_en": "Talk is speech in motion between people, not just words released into the air.",
+        "example_cn": "talk 是在人与人之间流动起来的言语，不只是把词扔到空气里。",
+        "components": [
+          {
+            "part": "uncertain colloquial origin",
+            "en": "likely expressive speech word",
+            "cn": "词源未定，但明显偏口语表达词"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "talk = conversational speech in flow。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "talk 这种词要老实处理：远源不够硬证实时，不瞎拆。它最可靠的是语体色彩和使用场景。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "talk to me 是和我说；talk about history 是谈论历史；give a talk 是作一个较口语化的演讲。"
+            },
+            {
+              "title": "3. talk 和 speak",
+              "body": "speak 更中性、更广；talk 更像互动、流动、口语化。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "talk 既可是真谈话，也可比喻 discourse，如 money talks。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Talk is speech that moves between people in conversation.",
+                  "cn": "talk 就是在对话中在人和人之间流动的言语。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "talk = flowing conversation。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/talk"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/talk"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/talk",
+            "https://en.wiktionary.org/wiki/talk"
+          ]
+        }
       }
     },
     {
@@ -22174,23 +23348,86 @@
       "category": "动作行为",
       "subcategory": "社交交互",
       "ai_etymology": {
-        "core_en": "re-=again / back → 需要、要求",
-        "core_cn": "re-=再、回 → 需要、要求",
-        "etymology_en": "Memory-based analysis: re-; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：re-。可从这些构件联想到核心义：需要、要求。",
-        "memory_cn": "把 require 看成“re-=再、回”组合起来的意义，不要只背“需要、要求”。",
-        "extension_cn": "核心画面是“行动、变化、影响”，在考研阅读里常落到：需要、要求。",
-        "example_en": "The word \"require\" points to the idea of action / change / influence.",
-        "example_cn": "require 可先按“行动、变化、影响”来理解，再结合语境细化。",
+        "core_en": "require = to seek back, demand, or call for as necessary",
+        "core_cn": "require 的核心不是简单‘需要’，而是某件事被追着要回来，被正式要求到位。",
+        "etymology_en": "From Latin requirere, to seek again, ask for, demand, need; re back + quaerere seek, ask.",
+        "etymology_cn": "require 来自拉丁 requirere：re- = back / again，quaerere = seek / ask。它最底层是‘重新去找、追着去要、索取到位’，后来就自然发展成需要、要求、规定必须具备。这个词比 need 更带制度和力度。",
+        "memory_cn": "记 require，就想清单上缺了一项，于是系统追着你把它要回来。",
+        "extension_cn": "require 可表示需要、要求、命令必须；requirement、inquire、acquire、query 都和 quaerere 这条线有关。",
+        "example_en": "Some conclusions require evidence because they cannot be accepted on intuition alone.",
+        "example_cn": "有些结论 require 证据，因为它们不能只靠直觉被接受。",
         "components": [
           {
             "part": "re-",
-            "en": "again / back",
-            "cn": "再、回"
+            "en": "back, again",
+            "cn": "回、再次"
+          },
+          {
+            "part": "quaerere",
+            "en": "to seek, ask",
+            "cn": "寻找、询问、索求"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "require = call for by seeking it as necessary。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "require 的历史里有 seek-back 的力度，所以它常比普通 want 更硬。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "this job requires patience 是这工作需要耐心；the law requires proof 是法律要求证据。"
+            },
+            {
+              "title": "3. require 和 need",
+              "body": "need 可自然产生；require 更容易带规则、条件、正式标准。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "学术和制度文本里 require 很强，经常意味着没有它就不成立、不合格、不能继续。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To require is to call for something as necessary and insist that it be there.",
+                  "cn": "require 就是把某物作为必要条件提出来，并要求它到位。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "require = seek and demand as needed。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/require"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/require"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/require",
+            "https://en.wiktionary.org/wiki/require"
+          ]
+        }
       }
     },
     {
@@ -22202,17 +23439,81 @@
       "category": "交通旅行",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "movement / route / vehicle → 车",
-        "core_cn": "移动、路线、交通工具 → 车",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“移动、路线、交通工具”，再落到考研释义“车”。",
-        "extension_cn": "交通词核心是移动、路线和目的地。",
-        "example_en": "The word \"car\" points to the idea of movement / route / vehicle.",
-        "example_cn": "car 可先按“移动、路线、交通工具”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "car = a wheeled vehicle for carrying people or things",
+        "core_cn": "car 的核心不是现代轿车外形，而是运载人或物的轮式载具。",
+        "etymology_en": "From Latin carrus or carrum, wheeled vehicle, via French forms; related to carrying by vehicle.",
+        "etymology_cn": "car 来自拉丁 carrus / carrum，意思就是有轮子的车、运输车辆。它最开始不是专指现代汽车，而是一般性的车、运输工具。后来汽车成为最常见的 car，于是这个词在现代英语里被它强势占据。",
+        "memory_cn": "记 car，不要只想小轿车，要想古代的轮车一路延伸到现代汽车。",
+        "extension_cn": "car 可表示汽车、车厢、载具；carriage、cargo、carry 在更广处都能帮助联想到运输这条线。",
+        "example_en": "The modern car kept an old transport word and filled it with a new machine.",
+        "example_cn": "现代 car 用的是一个古老运输词，只是把它装进了新机器里。",
+        "components": [
+          {
+            "part": "carrus",
+            "en": "wagon, wheeled vehicle",
+            "cn": "轮车、运输车"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "car = wheeled carrier。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "car 的古义其实很宽，不是生来就等于 automobile。它的底层是带轮运载。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "rail car 是车厢；cable car 是缆车；car 最常见当然是汽车，但词义核心更宽。"
+            },
+            {
+              "title": "3. car 和 automobile",
+              "body": "automobile 更技术化、更完整地说‘自动行驶车辆’；car 更日常，也继承了更老的运输词历史。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "在复合词里，car 常保留载具义，不局限于私人小汽车。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "A car is, at root, a wheeled thing that carries people or goods.",
+                  "cn": "car 的根本就是带轮子、能运人运物的车。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "car = wheeled carrier。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/car"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/car"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/car",
+            "https://en.wiktionary.org/wiki/car"
+          ]
+        }
       }
     },
     {
@@ -22224,23 +23525,86 @@
       "category": "抽象概念",
       "subcategory": "认知与抽象名词",
       "ai_etymology": {
-        "core_en": "-ment=result / means → 声明",
-        "core_cn": "-ment=结果、手段 → 声明",
-        "etymology_en": "Memory-based analysis: -ment; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：-ment。可从这些构件联想到核心义：声明。",
-        "memory_cn": "把 statement 看成“-ment=结果、手段”组合起来的意义，不要只背“声明”。",
-        "extension_cn": "核心画面是“概念、关系、性质”，在考研阅读里常落到：声明。",
-        "example_en": "The word \"statement\" points to the idea of idea / relation / quality.",
-        "example_cn": "statement 可先按“概念、关系、性质”来理解，再结合语境细化。",
+        "core_en": "statement = something set forth clearly in words",
+        "core_cn": "statement 的核心不是一张正式文件，而是把某件事明确地摆出来说。",
+        "etymology_en": "From state plus -ment; literally that which is stated or set forth.",
+        "etymology_cn": "statement 就是 state 加上 -ment 形成的结果名词。它背后核心不是‘国家 state’，而是动词 state = to state, to set forth, to express clearly。再往里看，state 这条线和 stand 有关，所以 statement 的底层画面是把一个意思稳稳立出来给人看。",
+        "memory_cn": "记 statement，就想把一句意思立在台面上。",
+        "extension_cn": "statement 可表示陈述、声明、报表、立场表达；understatement 与它同线。",
+        "example_en": "A statement is not just language; it is language set forth as something to stand on.",
+        "example_cn": "statement 不只是语言，而是被摆出来、可供据以判断的话。",
         "components": [
           {
+            "part": "state",
+            "en": "to set forth, express clearly",
+            "cn": "陈述、明确表达"
+          },
+          {
             "part": "-ment",
-            "en": "result / means",
-            "cn": "结果、手段"
+            "en": "result or product",
+            "cn": "行为结果、产物"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "statement = words set out clearly and firmly。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "statement 的核心不是抽象名词味，而是一个意思被正式摆出来。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "make a statement 是发表声明；bank statement 是银行账单；opening statement 是开场陈述。"
+            },
+            {
+              "title": "3. statement 和 sentence",
+              "body": "sentence 可以只是一个句子；statement 更强调它承担了明确陈述或宣告的功能。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "statement 常带正式性、立场性，意味着这些话是可以被引用、质疑、核对的。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "A statement is something put into words and set out for others to stand before.",
+                  "cn": "statement 就是被说出来并摆到人前的一段明确陈述。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "statement = stated words set forth。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/statement"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/statement"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/statement",
+            "https://en.wiktionary.org/wiki/statement"
+          ]
+        }
       }
     },
     {
@@ -22252,17 +23616,86 @@
       "category": "人类与社会",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "people / relation / role → 社会",
-        "core_cn": "人、关系、角色 → 社会",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“人、关系、角色”，再落到考研释义“社会”。",
-        "extension_cn": "社会类词常围绕“人群、身份、关系”。",
-        "example_en": "The word \"society\" points to the idea of people / relation / role.",
-        "example_cn": "society 可先按“人、关系、角色”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "society = people joined together in companionship, association, and shared order",
+        "core_cn": "society 的核心不是抽象大词，而是人彼此结伴、结合、共处后形成的整体。",
+        "etymology_en": "From Old French societe, from Latin societas, fellowship, association, alliance, from socius companion, ally.",
+        "etymology_cn": "society 来自拉丁 societas，意思是伙伴关系、联合、社群；背后是 socius = companion, ally，也就是伙伴、盟友。这个词最底层不是制度机器，而是 people together，先有人结成关系，后有社会。",
+        "memory_cn": "记 society，先想 companions 结成 network，再想宏观社会。",
+        "extension_cn": "society 可表示社会、社团、上流社会、协会；social、associate 都能帮你连到这条线。",
+        "example_en": "Society begins not with buildings or laws, but with people bound to one another.",
+        "example_cn": "society 的起点不是楼和法律，而是人与人彼此连在一起。",
+        "components": [
+          {
+            "part": "socius",
+            "en": "companion, ally",
+            "cn": "伙伴、盟友"
+          },
+          {
+            "part": "societas",
+            "en": "association, fellowship",
+            "cn": "联合、社群、伙伴关系"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "society = people joined in shared association。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "society 的底色是 companionship。它不是先有制度再有人，而是先有人际连接。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "modern society 是现代社会；a literary society 是文学社团；high society 是上流社交圈。"
+            },
+            {
+              "title": "3. society 和 community",
+              "body": "community 更偏共同生活与归属感；society 更可扩到更大规模、更复杂的组织关系。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "society 在社会科学里往往既指整体社会结构，也可指具体协会或圈层。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Society is what grows when companions and allies become a structured human whole.",
+                  "cn": "society 是伙伴与同伴关系扩展成有结构的人类整体。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "society = socius made collective。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/society"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/society"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/society",
+            "https://en.wiktionary.org/wiki/society"
+          ]
+        }
       }
     },
     {
@@ -22274,17 +23707,86 @@
       "category": "抽象概念",
       "subcategory": "性质与评价",
       "ai_etymology": {
-        "core_en": "idea / relation / quality → 短",
-        "core_cn": "概念、关系、性质 → 短",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“概念、关系、性质”，再落到考研释义“短”。",
-        "extension_cn": "抽象词要抓核心关系，而不是只背中文。",
-        "example_en": "The word \"short\" points to the idea of idea / relation / quality.",
-        "example_cn": "short 可先按“概念、关系、性质”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "short = cut off, lacking length, not extending far enough",
+        "core_cn": "short 的核心不只是‘短’，而是被截住了、没能延伸够长。",
+        "etymology_en": "From Old English sceort, short, not long, from Proto-Germanic *skurtaz; related to the idea of cut or cut off.",
+        "etymology_cn": "short 来自古英语 sceort。更早的日耳曼背景常和 cut、cut off 这一类感觉联系在一起。也就是说，short 不只是量少一点，而像是长度被截住，没再继续延下去。",
+        "memory_cn": "记 short，就想一根本来该更长的东西被截短了。",
+        "extension_cn": "short 可表示短的、简短的、不足的；shorten、shortcut、shortage 都与它同线。",
+        "example_en": "A short answer is one that stops quickly instead of extending further.",
+        "example_cn": "short answer 就是没有继续展开、很快就收住的回答。",
+        "components": [
+          {
+            "part": "sceort",
+            "en": "short, brief",
+            "cn": "短的、简短的"
+          },
+          {
+            "part": "cut-off sense",
+            "en": "not carried to full length",
+            "cn": "未被延伸到足够长度"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "short = cut or stopped before full length。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "short 最好记的不是尺子，而是‘被截住’的动作感。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "a short road 是短路程；short time 是短时间；be short of money 是钱不够。"
+            },
+            {
+              "title": "3. short 和 brief",
+              "body": "short 更基础，可说长度、时间、数量；brief 更偏时间短或表达简洁。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "short 常自然扩展到不足、欠缺、简略、唐突收尾等感觉。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Short suggests something that does not extend far because it stops or is cut off.",
+                  "cn": "short 暗示某物没能延伸很远，像是被截住了。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "short = cut short。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/short"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/short"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/short",
+            "https://en.wiktionary.org/wiki/short"
+          ]
+        }
       }
     },
     {
@@ -22296,17 +23798,81 @@
       "category": "动作行为",
       "subcategory": "使动与影响",
       "ai_etymology": {
-        "core_en": "action / change / influence → 造成",
-        "core_cn": "行动、变化、影响 → 造成",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“造成”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"cause\" points to the idea of action / change / influence.",
-        "example_cn": "cause 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "cause = that which produces, brings about, or drives an effect",
+        "core_cn": "cause 的核心不是静态‘原因’，而是把结果推出来、带出来的那个力量或事情。",
+        "etymology_en": "From Old French cause, from Latin causa, reason, motive, lawsuit, case, cause.",
+        "etymology_cn": "cause 来自拉丁 causa，意思包括原因、动机、案由、案件、事业。这个词的历史很宽：一方面是因果上的 cause，另一方面是法律和立场上的 cause。它的共同底层是：某件事背后站着的理由、驱动力或要维护的事由。",
+        "memory_cn": "记 cause，不只想 why，还要想‘什么在推动后果发生’。",
+        "extension_cn": "cause 可表示原因、事业、引起；because、causal、accuse 在更远处都和 causa 这条线相关。",
+        "example_en": "A cause is not merely before an effect in time; it is what brings that effect into being.",
+        "example_cn": "cause 不只是时间上排在结果前面，它是把结果带出来的东西。",
+        "components": [
+          {
+            "part": "causa",
+            "en": "cause, reason, case, motive",
+            "cn": "原因、理由、案由、动机"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "cause = what brings something about。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "cause 的历史一头连着因果，一头连着法律与事业，这非常值得一起记。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "cause a problem 是引起问题；the cause of disease 是病因；fight for a cause 是为某项事业而奋斗。"
+            },
+            {
+              "title": "3. cause 和 reason",
+              "body": "reason 更偏解释层面的理由；cause 更偏真正生成结果的推动因素。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "在学术写作中，cause 带因果力度；在社会语境中，a cause 常指值得支持的事业。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "A cause is the force, reason, or case that brings something else into existence or action.",
+                  "cn": "cause 是把别的东西推动出来的力量、理由或事由。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "cause = bring about。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/cause"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/cause"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/cause",
+            "https://en.wiktionary.org/wiki/cause"
+          ]
+        }
       }
     },
     {
@@ -22318,17 +23884,86 @@
       "category": "空间地点",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "basic function word → 在…下面、情绪低落",
-        "core_cn": "基础功能词 → 在…下面、情绪低落",
-        "etymology_en": "Old English / Germanic core word; very old basic vocabulary rather than Latin-style word-building.",
-        "etymology_cn": "古英语/日耳曼基础词，属于英语最底层的常用词，不太适合拆拉丁词根。",
-        "memory_cn": "这个词不要硬拆词根，重点记它在句子里承担的关系：在…下面、情绪低落。",
-        "extension_cn": "功能词的意义通常来自句法关系：指代、连接、方向、时间或程度。",
-        "example_en": "The word \"down\" points to the idea of place / direction / relation.",
-        "example_cn": "down 可先按“位置、方向、空间关系”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "down = downward, lower, reduced, or moved from a higher state",
+        "core_cn": "down 的核心不是单纯‘下面’，而是从高处往低处落、往下走、往下压。",
+        "etymology_en": "From Old English dūn, originally hill, mountain, down from the hill; later generalized to downward direction.",
+        "etymology_cn": "down 的历史很有意思：古英语 dūn 最早本身是 hill、山岗的意思。后来短语里常说 down of / down from the hill，也就是‘从山上下来’，结果 down 渐渐固定成了向下、在下方。这是一个典型的空间词语法化过程。",
+        "memory_cn": "记 down，就想从山坡上往下走。",
+        "extension_cn": "down 可表示向下、低落、减少、写下、关闭；download、downfall、downturn 都能帮你连这条线。",
+        "example_en": "Down once named the hill itself, then came to mean the movement away from its height.",
+        "example_cn": "down 先是山岗本身，后来变成从高处离开的方向。",
+        "components": [
+          {
+            "part": "dūn",
+            "en": "hill, mountain",
+            "cn": "山岗、高地"
+          },
+          {
+            "part": "downward shift",
+            "en": "movement from height",
+            "cn": "从高处向下的移动"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "down = movement or position lower than before。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "down 这个词最妙的地方，就是它原来不是方向词，而是地形词。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "sit down 是坐下；go down 是下降；down payment 是首付；feel down 是情绪低落。"
+            },
+            {
+              "title": "3. down 为什么能表示‘情绪低’",
+              "body": "空间低位很自然会引申成能量低、情绪低、数值低。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "down 横跨空间、数量、情绪、状态关闭几条线，底层都和 lower 有关。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Down grew from the image of coming down from a hill into the general sense of lower or downward.",
+                  "cn": "down 从‘从山上下来’长成了普遍的向下、较低。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "down = down from the hill。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/down"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/down"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/down",
+            "https://en.wiktionary.org/wiki/down"
+          ]
+        }
       }
     },
     {
@@ -22340,17 +23975,86 @@
       "category": "科学技术",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "skill/craft + study → technology",
-        "core_cn": "技艺 + 学问 → 技术",
-        "etymology_en": "from Greek tekhne = art, craft + -logia = study.",
-        "etymology_cn": "源自希腊语 tekhne“技艺、工艺” + -logia“研究”。",
-        "memory_cn": "technology 原本不是冷冰冰的机器，而是“关于技艺的系统知识”。",
-        "extension_cn": "所以它既可指技术，也可指工艺和方法体系。",
-        "example_en": "Technology is organized skill.",
-        "example_cn": "技术是系统化的技艺。",
+        "core_en": "technology = the systematic craft of making, using, and reasoning through tools and techniques",
+        "core_cn": "technology 的核心不是电子产品，而是有方法的技艺、工艺知识和工具运用。",
+        "etymology_en": "From Greek tekhnologia, systematic treatment of an art or craft, from tekhne art, craft + -logia study, discourse.",
+        "etymology_cn": "technology 来自希腊语 tekhnologia，背后是 tekhne = art, craft, skill，也就是技艺、手艺、工艺；再加上 -logia = 学说、系统论述。所以 technology 最初不是指手机电脑，而是‘关于技艺的方法性知识与系统说明’。",
+        "memory_cn": "记 technology，要先想 craft，再想把 craft 变成 system。",
+        "extension_cn": "technology 可表示技术、工艺、技术体系；technical、technique、architect 都能帮助联想到 tekhne 这条线。",
+        "example_en": "Technology began not as gadgets, but as structured knowledge about craft and skill.",
+        "example_cn": "technology 的起点不是小玩意儿，而是关于技艺与技能的系统知识。",
         "confidence": "high",
-        "method": "custom_ai_memory",
-        "components": []
+        "method": "verified_deep_ai_memory",
+        "components": [
+          {
+            "part": "tekhne",
+            "en": "art, craft, skill",
+            "cn": "技艺、工艺、手艺"
+          },
+          {
+            "part": "-logia",
+            "en": "study, account, discourse",
+            "cn": "学说、系统论述"
+          }
+        ],
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "technology = craft understood and organized as a system。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "technology 的底层是 tekhne，不是 silicon。先有技艺，后有现代技术工业。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "medical technology、educational technology、digital technology 都保留‘方法化技艺’核心。"
+            },
+            {
+              "title": "3. technology 和 technique",
+              "body": "technique 更像具体方法或手法；technology 更像成体系的技术知识和应用。"
+            },
+            {
+              "title": "4. 历史背景",
+              "body": "近代以前，technology 可以非常贴近工艺学、技艺学，而非今天狭义高科技消费品。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Technology is craft plus system: skill understood, organized, and applied.",
+                  "cn": "technology 就是技艺加系统：技能被理解、被组织、被应用。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "technology = tekhne + logia。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/technology"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/technology"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/technology",
+            "https://en.wiktionary.org/wiki/technology"
+          ]
+        }
       }
     },
     {
@@ -22362,17 +24066,81 @@
       "category": "动作行为",
       "subcategory": "变化趋势",
       "ai_etymology": {
-        "core_en": "action / change / influence → 成长、增长",
-        "core_cn": "行动、变化、影响 → 成长、增长",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“成长、增长”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"grow\" points to the idea of action / change / influence.",
-        "example_cn": "grow 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "grow = to increase, thrive, or come forth by natural development",
+        "core_cn": "grow 的核心不是单纯变大，而是有生命感地往外长、往上生、自然发展。",
+        "etymology_en": "From Old English growan, to grow, flourish, increase, develop, from Proto-Germanic *groan.",
+        "etymology_cn": "grow 来自古英语 growan，意思包括生长、繁茂、增加、发展。它是一条非常古老而稳定的生命词线。最底层不是机械扩大，而是 organic unfolding，像植物一样往外长出来。",
+        "memory_cn": "记 grow，就想种子破土而出。",
+        "extension_cn": "grow 可表示成长、种植、增长、逐渐变成；growth、grown、overgrow 都和它同线。",
+        "example_en": "Meanings often grow like branches rather than being added like machine parts.",
+        "example_cn": "词义常常像树枝一样生长出来，而不是像机器零件一样被硬加上去。",
+        "components": [
+          {
+            "part": "growan",
+            "en": "to grow, flourish",
+            "cn": "生长、繁茂"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "grow = develop outward by living increase。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "grow 的生命感很重要。它不是随便‘增大’，而是自内而外地长。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "grow vegetables 是种菜；grow older 是变老；grow into a role 是逐渐成长到适应某角色。"
+            },
+            {
+              "title": "3. grow 和 develop",
+              "body": "grow 更自然、更有生命感；develop 更强调展开过程与结构形成。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "grow 常既能说生物生长，也能说市场、问题、理解、影响力的自然扩张。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To grow is to come forth and become more by natural development.",
+                  "cn": "grow 就是通过自然发展往外生长、变得更多。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "grow = organic increase。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/grow"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/grow"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/grow",
+            "https://en.wiktionary.org/wiki/grow"
+          ]
+        }
       }
     },
     {
@@ -22384,33 +24152,86 @@
       "category": "动作行为",
       "subcategory": "其他动作",
       "ai_etymology": {
-        "core_en": "ten=hold; sens/sent=feel; -ence=state / action → 句子、判决",
-        "core_cn": "ten=握住、保持；sens/sent=感觉；-ence=状态、动作 → 句子、判决",
-        "etymology_en": "Memory-based analysis: ten + sens/sent + -ence; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：ten + sens/sent + -ence。可从这些构件联想到核心义：句子、判决。",
-        "memory_cn": "把 sentence 看成“ten=握住、保持；sens/sent=感觉；-ence=状态、动作”组合起来的意义，不要只背“句子、判决”。",
-        "extension_cn": "核心画面是“行动、变化、影响”，在考研阅读里常落到：句子、判决。",
-        "example_en": "The word \"sentence\" points to the idea of action / change / influence.",
-        "example_cn": "sentence 可先按“行动、变化、影响”来理解，再结合语境细化。",
+        "core_en": "sentence = a judgment put into words, later also a complete expression in language",
+        "core_cn": "sentence 的核心先不是语法句子，而是被说出来的判断、裁决。",
+        "etymology_en": "From Old French sentence, from Latin sententia, opinion, judgment, meaning, from sentire to feel, perceive, think.",
+        "etymology_cn": "sentence 来自拉丁 sententia，意思包括意见、判断、含义、格言；背后动词是 sentire = to feel, perceive, think。也就是说，sentence 最早是‘心里形成判断，然后说出来’，后来才在语法上专门化为完整句子；法律上的判决义则一直保留下来。",
+        "memory_cn": "记 sentence，要先想法官判决，再想语法句子。",
+        "extension_cn": "sentence 可表示句子、判决、宣判；sentiment、sense 在更广处也和 sentire 这条感知线有关。",
+        "example_en": "A sentence was first a pronounced judgment before it became a grammar unit.",
+        "example_cn": "sentence 最初是被宣告出来的判断，后来才变成语法单位。",
         "components": [
           {
-            "part": "ten",
-            "en": "hold",
-            "cn": "握住、保持"
+            "part": "sentire",
+            "en": "to feel, perceive, think",
+            "cn": "感觉、察觉、思考"
           },
           {
-            "part": "sens/sent",
-            "en": "feel",
-            "cn": "感觉"
-          },
-          {
-            "part": "-ence",
-            "en": "state / action",
-            "cn": "状态、动作"
+            "part": "sententia",
+            "en": "judgment, opinion, meaning",
+            "cn": "判断、意见、含义"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "sentence = judgment expressed in words。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "sentence 的历史特别漂亮：从 thought-out judgment 走到完整句子。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "write a sentence 是写一句完整的话；pass sentence 是宣判。"
+            },
+            {
+              "title": "3. sentence 为什么会变成‘句子’",
+              "body": "因为一句完整的话，本来就像一个有判断力、有完整意思的表达单位。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "在法律文本里，sentence 仍然保留强烈的裁决义；在语言学里则是基本表达单位。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "A sentence began as a spoken judgment and later became any complete unit of expression.",
+                  "cn": "sentence 先是被说出的判断，后来成为完整表达单位。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "sentence = sententia, judged expression。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/sentence"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/sentence"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/sentence",
+            "https://en.wiktionary.org/wiki/sentence"
+          ]
+        }
       }
     },
     {
@@ -22422,17 +24243,86 @@
       "category": "空间地点",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "basic function word → 没有",
-        "core_cn": "基础功能词 → 没有",
-        "etymology_en": "Old English / Germanic core word; very old basic vocabulary rather than Latin-style word-building.",
-        "etymology_cn": "古英语/日耳曼基础词，属于英语最底层的常用词，不太适合拆拉丁词根。",
-        "memory_cn": "这个词不要硬拆词根，重点记它在句子里承担的关系：没有。",
-        "extension_cn": "功能词的意义通常来自句法关系：指代、连接、方向、时间或程度。",
-        "example_en": "The word \"without\" points to the idea of place / direction / relation.",
-        "example_cn": "without 可先按“位置、方向、空间关系”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "without = on the outside of, and then lacking or not having",
+        "core_cn": "without 的核心先是‘在外面’，后来才变成‘没有、缺少’。",
+        "etymology_en": "From Old English wiþutan, literally against/outside, from with/against + out.",
+        "etymology_cn": "without 来自古英语 wiþutan，历史上本来带着 outside、on the outside 这样的空间含义。也就是说，without 最初不是逻辑否定词，而是空间词：某物在外头、不在里头。后来这很自然地引申成‘不带着、没有、缺少’。",
+        "memory_cn": "记 without，就想该在里面的东西被放在外面了。",
+        "extension_cn": "without 可表示没有、不带、缺乏、在外面；within 则可作为最好的对照词一起记。",
+        "example_en": "What is without the system lies outside its frame and therefore outside its possession.",
+        "example_cn": "某物如果在系统 without，它就在框架外，也就不被它拥有。",
+        "components": [
+          {
+            "part": "wiþutan",
+            "en": "outside, on the outer side",
+            "cn": "在外面、外侧"
+          },
+          {
+            "part": "within contrast",
+            "en": "inside versus outside",
+            "cn": "内外对照"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "without = outside, therefore not included or possessed。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "without 的空间底色很重要。‘没有’其实是从‘不在里面’长出来的。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "without water 是没有水；go without sleep 是没睡；without the walls 在古义里可真指城墙外。"
+            },
+            {
+              "title": "3. without 和 lack",
+              "body": "without 更像外部状态：处于没有某物的情形；lack 更像主动指出缺乏。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "without 既可说物质缺失，也可说条件排除，如 without permission, without doubt。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Without first meant outside, and from that came the sense of not having.",
+                  "cn": "without 先是外面，后来才变成没有。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "without = outside -> lacking。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/without"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/without"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/without",
+            "https://en.wiktionary.org/wiki/without"
+          ]
+        }
       }
     },
     {
@@ -22444,17 +24334,81 @@
       "category": "时间日期",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "time / order / sequence → 小时",
-        "core_cn": "时间、顺序、阶段 → 小时",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“时间、顺序、阶段”，再落到考研释义“小时”。",
-        "extension_cn": "时间词核心是先后、阶段和持续。",
-        "example_en": "The word \"hour\" points to the idea of time / order / sequence.",
-        "example_cn": "hour 可先按“时间、顺序、阶段”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "hour = a measured division of time, historically linked to season and timing",
+        "core_cn": "hour 的核心不是表盘数字，而是被划分出来的一段时间单位。",
+        "etymology_en": "From Old French hore, from Latin hora, from Greek hora, season, time, hour.",
+        "etymology_cn": "hour 来自拉丁 hora，再往上是希腊语 hora。很妙的是，hora 最早不只指小时，还可指季节、适当时机、时间段。也就是说，hour 的历史起点不是机械钟表，而是‘被辨认出来的一段时间 / 时机’，后来才固定成二十四分之一日。",
+        "memory_cn": "记 hour，不要只想钟表，也要想 season 和 proper time 的旧背景。",
+        "extension_cn": "hour 可表示小时、时刻、关键时段；hourly、horoscope 在更远处都能提示 hora 这条时间线。",
+        "example_en": "An hour was once less a clock-slot than a recognized portion of time.",
+        "example_cn": "hour 一开始更像被认出来的一段时间，而不是钟表上的固定格子。",
+        "components": [
+          {
+            "part": "hora",
+            "en": "time, season, hour",
+            "cn": "时间、季节、小时"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "hour = a recognized portion of time。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "hour 的深层历史提醒我们：时间单位不是一开始就机械化的。它先是被经验到的时段。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "for an hour 是一个小时；the hour has come 是时机已到。"
+            },
+            {
+              "title": "3. hour 和 time",
+              "body": "time 最宽；hour 是被细分和可计量的一段时间。"
+            },
+            {
+              "title": "4. 历史背景",
+              "body": "古代对 hora 的理解曾和季节、白昼长短、适当时机有关，后来才越来越标准化。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Hour began as a recognized stretch or season of time before becoming a fixed clock unit.",
+                  "cn": "hour 先是被认出来的一段时间，后来才成为固定钟表单位。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "hour = hora, time portion。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/hour"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/hour"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/hour",
+            "https://en.wiktionary.org/wiki/hour"
+          ]
+        }
       }
     },
     {
@@ -22466,17 +24420,81 @@
       "category": "人类与社会",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "people / relation / role → 背面、后退",
-        "core_cn": "人、关系、角色 → 背面、后退",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“人、关系、角色”，再落到考研释义“背面、后退”。",
-        "extension_cn": "社会类词常围绕“人群、身份、关系”。",
-        "example_en": "The word \"back\" points to the idea of people / relation / role.",
-        "example_cn": "back 可先按“人、关系、角色”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "back = the rear side, behind, and by extension return or support from behind",
+        "core_cn": "back 的核心不是单纯‘背’，而是后面、背后、从后面支撑或返回原处。",
+        "etymology_en": "From Old English bæc, back, rear, behind; from Proto-Germanic *bakam.",
+        "etymology_cn": "back 来自古英语 bæc，意思就是背部、后面、背后。它是一条非常古老稳定的身体空间词。这个词后来极自然地扩展出返回、支持、退后、背书等含义，因为凡是与‘在后面’有关的空间关系，都能长在 back 上。",
+        "memory_cn": "记 back，就想身体背面，再想一切‘回到后面 / 从后面支撑’的引申。",
+        "extension_cn": "back 可表示背部、后面、返回、支持；background、backward、backup 都和它同线。",
+        "example_en": "Back moves easily from body space to time, support, and return.",
+        "example_cn": "back 很自然地从身体空间扩展到时间回退、背后支持和返回原处。",
+        "components": [
+          {
+            "part": "bæc",
+            "en": "back, rear",
+            "cn": "背部、后面"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "back = behind, at the rear, or returning there。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "back 是最经典的身体空间词之一。它先是后背，后是所有‘在后面’的抽象关系。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "go back 是回去；back someone 是支持某人；back door 是后门。"
+            },
+            {
+              "title": "3. back 和 behind",
+              "body": "back 更像名词/副词/形容词多功能词；behind 更专门标位置关系。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "back 非常高频地跨空间、时间、支持、恢复几条线，靠‘后面/返回’统一最稳。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Back is first the rear side, then the place of return, support, and reversal.",
+                  "cn": "back 先是后面，后来是返回、支撑和回退之处。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "back = rear -> return/support。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/back"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/back"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/back",
+            "https://en.wiktionary.org/wiki/back"
+          ]
+        }
       }
     },
     {
@@ -22488,28 +24506,86 @@
       "category": "商业经济",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "eco-=house / environment; -ic=related to → 经济上的",
-        "core_cn": "eco-=家园、生态；-ic=与……有关的 → 经济上的",
-        "etymology_en": "Memory-based analysis: eco- + -ic; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：eco- + -ic。可从这些构件联想到核心义：经济上的。",
-        "memory_cn": "把 economic 看成“eco-=家园、生态；-ic=与……有关的”组合起来的意义，不要只背“经济上的”。",
-        "extension_cn": "核心画面是“交换、价值、经营”，在考研阅读里常落到：经济上的。",
-        "example_en": "The word \"economic\" points to the idea of exchange / value / work.",
-        "example_cn": "economic 可先按“交换、价值、经营”来理解，再结合语境细化。",
+        "core_en": "economic = relating to the management of household resources and later the broader economy",
+        "core_cn": "economic 的核心不是大而空的‘经济’，而是管理资源、安排收支、让家或社会运转起来。",
+        "etymology_en": "From French économique, from Latin oeconomicus, from Greek oikonomikos, of household management, from oikos house + nemein manage.",
+        "etymology_cn": "economic 来自希腊语 oikonomikos，背后是 oikos = house，nemein = manage, distribute。也就是说，economic 最古老的底层不是宏观市场，而是 household management：家里的资源怎么分、怎么管、怎么过日子。后来这个逻辑才扩展到国家、社会与整体经济。",
+        "memory_cn": "记 economic，要先想管家，不要先想股市。",
+        "extension_cn": "economic 可表示经济的、经济学的、合算的；economy、economics、ecology 都能帮你联想到 oikos 这条“家 / 环境”线。",
+        "example_en": "Economic thinking began with the household before it scaled up to the state.",
+        "example_cn": "economic thinking 的起点是家务管理，后来才放大到国家层面。",
         "components": [
           {
-            "part": "eco-",
-            "en": "house / environment",
-            "cn": "家园、生态"
+            "part": "oikos",
+            "en": "house, household",
+            "cn": "家、家庭"
           },
           {
-            "part": "-ic",
-            "en": "related to",
-            "cn": "与……有关的"
+            "part": "nemein",
+            "en": "to manage, distribute",
+            "cn": "管理、分配"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "economic = about managing resources in a household-like system。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "economic 的老底子是 household management，这比只背‘经济’更容易建立画面。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "economic policy 是经济政策；economic pressure 是经济压力；an economic use of time 还可表示节省、合算。"
+            },
+            {
+              "title": "3. economic 和 economical",
+              "body": "economic 更偏经济体系、经济学；economical 更偏节约、划算。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "很多抽象宏观问题，其实仍保留着‘资源如何分配和维持运转’的家庭管理底层。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Economic comes from managing the household and then scales up to the larger system.",
+                  "cn": "economic 来自管理家庭资源，后来扩展到更大的经济系统。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "economic = oikos + manage。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/economic"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/economic"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/economic",
+            "https://en.wiktionary.org/wiki/economic"
+          ]
+        }
       }
     },
     {
@@ -22521,17 +24597,81 @@
       "category": "抽象概念",
       "subcategory": "数量与程度",
       "ai_etymology": {
-        "core_en": "idea / relation / quality → 大",
-        "core_cn": "概念、关系、性质 → 大",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“概念、关系、性质”，再落到考研释义“大”。",
-        "extension_cn": "抽象词要抓核心关系，而不是只背中文。",
-        "example_en": "The word \"big\" points to the idea of idea / relation / quality.",
-        "example_cn": "big 可先按“概念、关系、性质”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "big = large in size, power, importance, or force",
+        "core_cn": "big 的核心是体量或分量超出来，不管是尺寸大、影响大，还是程度大。",
+        "etymology_en": "Of uncertain origin; in Middle English it may have first meant powerful or strong, not only large in size.",
+        "etymology_cn": "big 的远源并不完全确定。Etymonline 常提示它在中古英语早期可能先带有 strong、powerful 之类感觉，后来才稳定为大的。也就是说，big 不是单纯尺子上的大，它有时还带着分量、气势、力量感。",
+        "memory_cn": "记 big，不只想大块头，也想‘很有分量’。",
+        "extension_cn": "big 可表示大、重要、重大的；bigger、bigly、big deal 等都与它相关。",
+        "example_en": "A big issue may be big not in size but in consequence.",
+        "example_cn": "一个 big issue 的 big 可能不是尺寸，而是后果和分量。",
+        "components": [
+          {
+            "part": "uncertain origin",
+            "en": "possibly strong/powerful before simply large",
+            "cn": "词源未定，但早期可能先带强、有力之感"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "big = beyond the small in size or force。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "big 这种词也要诚实处理：远源不硬时，不瞎拆。可靠的是它历史上可能兼有 size 和 force 两层。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "a big house 是大房子；a big problem 是大问题；big news 是重大消息。"
+            },
+            {
+              "title": "3. big 和 large",
+              "body": "big 更口语、更有情绪分量；large 更正式，也更偏客观规模。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "big 常不仅是尺寸，而是影响、重要性、权力、程度的放大。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Big often means not just larger, but heavier in force or importance.",
+                  "cn": "big 常不只是更大，还意味着更有分量或更强。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "big = large with force。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/big"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/big"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/big",
+            "https://en.wiktionary.org/wiki/big"
+          ]
+        }
       }
     },
     {
@@ -22543,17 +24683,86 @@
       "category": "动作行为",
       "subcategory": "身体动作",
       "ai_etymology": {
-        "core_en": "action / change / influence → 开始",
-        "core_cn": "行动、变化、影响 → 开始",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“开始”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"begin\" points to the idea of action / change / influence.",
-        "example_cn": "begin 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "begin = to start, undertake, or come into being from an opening point",
+        "core_cn": "begin 的核心是从一个起点开出来，让某事进入发生状态。",
+        "etymology_en": "From Old English beginnan, to attempt, undertake, begin, from be- + ginnan, to open, start.",
+        "etymology_cn": "begin 来自古英语 beginnan，背后和 ginnan 这类‘张开、开启、开始’的动作有关。这个词比 start 更平稳一些，它不是一下蹿动，而是从 opening point 进入 process。你可以把它理解成：一扇门打开了，事情从这里开始。",
+        "memory_cn": "记 begin，就想门缝被打开，过程从这里进场。",
+        "extension_cn": "begin 可表示开始、着手；beginning、beginner 都和它同线。",
+        "example_en": "To begin is to cross the threshold from not yet into now underway.",
+        "example_cn": "begin 就是跨过门槛，从‘还没开始’进入‘已经在进行了’。",
+        "components": [
+          {
+            "part": "ginnan",
+            "en": "to begin, open, undertake",
+            "cn": "开始、开启、着手"
+          },
+          {
+            "part": "be-",
+            "en": "around, thoroughly, into action",
+            "cn": "使动作落实、进入状态"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "begin = enter the opening of a process。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "begin 的底层像开门入场，比 start 少一点突然性，多一点进入过程的感觉。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "begin a book 是开始读书；begin to understand 是开始理解；begin with... 是从……开始。"
+            },
+            {
+              "title": "3. begin 和 start",
+              "body": "begin 更中性、更书面；start 更有启动感和突然动作感。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "begin 常用来标记逻辑或过程起点，尤其适合有步骤、有展开的事情。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Begin is to enter the opening of an action, process, or state.",
+                  "cn": "begin 就是进入一个动作、过程或状态的开端。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "begin = open into process。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/begin"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/begin"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/begin",
+            "https://en.wiktionary.org/wiki/begin"
+          ]
+        }
       }
     },
     {
@@ -22565,17 +24774,81 @@
       "category": "动作行为",
       "subcategory": "使动与影响",
       "ai_etymology": {
-        "core_en": "action / change / influence → 带领",
-        "core_cn": "行动、变化、影响 → 带领",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“带领”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"lead\" points to the idea of action / change / influence.",
-        "example_cn": "lead 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "lead = to go before and guide others along a path or course",
+        "core_cn": "lead 的核心不是抽象领导，而是自己走在前面，把别人带过去。",
+        "etymology_en": "From Old English lædan, to guide, conduct, bring forth, carry off, from Proto-Germanic *laidijan.",
+        "etymology_cn": "lead 来自古英语 lædan，意思包括引导、带领、领过去、带出来。这个词最核心的画面非常具体：不是站后面指挥，而是 go in front and guide。也因此，lead 能既表示领导，也表示引路、导致、带来。",
+        "memory_cn": "记 lead，就想有人走在前头，后面的人跟着路线走。",
+        "extension_cn": "lead 可表示带领、导致、引路、领先；leader、leading、mislead 都与它同线。",
+        "example_en": "To lead is not merely to command, but to move first in a way others can follow.",
+        "example_cn": "lead 不只是发号施令，更是先走一步，让别人能跟上来。",
+        "components": [
+          {
+            "part": "lædan",
+            "en": "to guide, conduct, bring",
+            "cn": "引导、带领、带去"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "lead = go before and guide。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "lead 的画面性很强：前面有人，后面有人，路线被带出来。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "lead the team 是带队；lead to failure 是导致失败；lead someone home 是带某人回家。"
+            },
+            {
+              "title": "3. lead 和 guide",
+              "body": "guide 更像提供方向帮助；lead 更像真正带着往前走。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "lead 既是领导，也是因果动词，因为‘把事情带到某结果’本来就很自然。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To lead is to move ahead in a way that others or events are brought along behind you.",
+                  "cn": "lead 就是自己在前，把别人或事情一起带到后面的方向去。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "lead = guide from the front。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/lead"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/lead"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/lead",
+            "https://en.wiktionary.org/wiki/lead"
+          ]
+        }
       }
     },
     {
@@ -22587,17 +24860,86 @@
       "category": "动作行为",
       "subcategory": "身体动作",
       "ai_etymology": {
-        "core_en": "action / change / influence → 建造",
-        "core_cn": "行动、变化、影响 → 建造",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“行动、变化、影响”，再落到考研释义“建造”。",
-        "extension_cn": "动作类词重点记“做了什么、造成什么变化”。",
-        "example_en": "The word \"build\" points to the idea of action / change / influence.",
-        "example_cn": "build 可先按“行动、变化、影响”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "build = to construct by putting parts together, and by extension to develop gradually",
+        "core_cn": "build 的核心不是结果性的建筑，而是把材料一点点拼起来，逐渐成形。",
+        "etymology_en": "From Old English byldan, to construct a house, build, from bold house, dwelling.",
+        "etymology_cn": "build 来自古英语 byldan，最早和 bold / botl 这类‘房屋、住处’的词有关。也就是说，build 的起点非常具体：造屋、搭建住处。后来这个词才自然扩展成建设、培养、建立关系、建立系统。",
+        "memory_cn": "记 build，就想一块一块把房子搭起来。",
+        "extension_cn": "build 可表示建造、建立、增强、逐步形成；building、builder、buildup 都与它同线。",
+        "example_en": "You build an argument the way you build a house: piece by piece until it stands.",
+        "example_cn": "你 build 一套论证，就像 build 一栋房子：一块一块搭，直到它立住。",
+        "components": [
+          {
+            "part": "byldan",
+            "en": "to build, construct",
+            "cn": "建造、搭建"
+          },
+          {
+            "part": "bold/botl",
+            "en": "dwelling, house",
+            "cn": "住处、房屋"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "build = put parts together until something stands。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "build 最早是 very concrete 的造屋词，这让它的抽象义特别好记。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "build a bridge 是造桥；build trust 是建立信任；build up strength 是增强体力。"
+            },
+            {
+              "title": "3. build 和 make",
+              "body": "make 更宽；build 更强调过程、结构和逐步成形。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "build 高度适合抽象系统：build a theory, build a market, build a career。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To build is to assemble and raise something piece by piece until it takes stable form.",
+                  "cn": "build 就是一块一块拼装、抬起，直到某物稳定成形。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "build = house-making to structure-making。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/build"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/build"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/build",
+            "https://en.wiktionary.org/wiki/build"
+          ]
+        }
       }
     },
     {
@@ -22609,23 +24951,81 @@
       "category": "时间日期",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "-ly=in a ... way → 早期的",
-        "core_cn": "-ly=以……方式 → 早期的",
-        "etymology_en": "Memory-based analysis: -ly; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：-ly。可从这些构件联想到核心义：早期的。",
-        "memory_cn": "把 early 看成“-ly=以……方式”组合起来的意义，不要只背“早期的”。",
-        "extension_cn": "核心画面是“时间、顺序、阶段”，在考研阅读里常落到：早期的。",
-        "example_en": "The word \"early\" points to the idea of time / order / sequence.",
-        "example_cn": "early 可先按“时间、顺序、阶段”来理解，再结合语境细化。",
+        "core_en": "early = before the usual time, near the beginning",
+        "core_cn": "early 的核心不是抽象‘早’，而是比通常时间更靠前，更接近起点。",
+        "etymology_en": "From Old English ærlice, early, soon, from ær before.",
+        "etymology_cn": "early 来自古英语 ærlice，背后核心是 ær = before。也就是说，early 的本质就是 before the expected point，在某个通常节点之前。它既可以说时间早，也可以说阶段靠前。",
+        "memory_cn": "记 early，就想时间轴上的指针还没走到大家默认的位置。",
+        "extension_cn": "early 可表示早的、早期的、提早地；earlier、earliest 都与它同线。",
+        "example_en": "An early form of a word stands closer to its starting image.",
+        "example_cn": "一个词的 early form 通常更接近它最初的画面。",
         "components": [
           {
-            "part": "-ly",
-            "en": "in a ... way",
-            "cn": "以……方式"
+            "part": "ær",
+            "en": "before",
+            "cn": "在前、在……之前"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "early = before the expected or later point。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "early 的底层非常干净，就是 before。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "early morning 是清晨；early stage 是早期阶段；arrive early 是提前到达。"
+            },
+            {
+              "title": "3. early 和 soon",
+              "body": "early 偏相对时点靠前；soon 偏很快、不久之后。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "early 在历史、发展、研究语境里常意味着接近起点的版本或阶段。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Early means earlier than the expected point and closer to the beginning.",
+                  "cn": "early 就是比预期更靠前，更接近开始。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "early = before the expected point。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/early"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/early"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/early",
+            "https://en.wiktionary.org/wiki/early"
+          ]
+        }
       }
     },
     {
@@ -22637,17 +25037,81 @@
       "category": "空间地点",
       "subcategory": "",
       "ai_etymology": {
-        "core_en": "basic function word → 关闭、不在原处",
-        "core_cn": "基础功能词 → 关闭、不在原处",
-        "etymology_en": "Old English / Germanic core word; very old basic vocabulary rather than Latin-style word-building.",
-        "etymology_cn": "古英语/日耳曼基础词，属于英语最底层的常用词，不太适合拆拉丁词根。",
-        "memory_cn": "这个词不要硬拆词根，重点记它在句子里承担的关系：关闭、不在原处。",
-        "extension_cn": "功能词的意义通常来自句法关系：指代、连接、方向、时间或程度。",
-        "example_en": "The word \"off\" points to the idea of place / direction / relation.",
-        "example_cn": "off 可先按“位置、方向、空间关系”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "off = away from, detached, separated, or no longer connected",
+        "core_cn": "off 的核心不是一个固定中文义，而是从原来贴着、连着、开着的状态上脱开了。",
+        "etymology_en": "From Old English of, off, away, away from; from Proto-Germanic *af.",
+        "etymology_cn": "off 来自古英语 of / off，意思就是 away, away from。这个词最值得抓的是 separation：从某个点、面、连接关系上脱开。也因此，off 能表示离开、关闭、不在工作状态、取消、偏离。",
+        "memory_cn": "记 off，就想一块贴着的东西被掰开了。",
+        "extension_cn": "off 可表示离开、脱离、关掉、失常、打折；offer 虽拼写接近但不是同一词源线。",
+        "example_en": "When something is off, it is no longer on, attached, or in its former line of connection.",
+        "example_cn": "某物 off 了，就是它不再 on、不再连着、也不再处于原来的连接线上。",
+        "components": [
+          {
+            "part": "af / of",
+            "en": "away, away from",
+            "cn": "离开、脱离"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "off = away from contact or connection。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "off 的所有高频义几乎都能用 separation 来统一。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "take off 是脱下/起飞；turn off 是关掉；off the road 是偏离道路。"
+            },
+            {
+              "title": "3. off 和 away",
+              "body": "away 更一般地表示离开；off 更强调从某个附着点、开关状态、轨道上脱开。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "off 还常指‘不对劲’，因为某物脱离了正常线，如 something feels off。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Off means detached or away from where something was connected, on, or in line.",
+                  "cn": "off 就是从原来连接着、开着、在线上的状态脱开。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "off = detached away。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/off"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/off"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/off",
+            "https://en.wiktionary.org/wiki/off"
+          ]
+        }
       }
     },
     {
@@ -22659,23 +25123,81 @@
       "category": "动作行为",
       "subcategory": "占有与转移",
       "ai_etymology": {
-        "core_en": "pend/pens=hang / weigh / pay → 花",
-        "core_cn": "pend/pens=悬挂、称量、支付 → 花",
-        "etymology_en": "Memory-based analysis: pend/pens; the word can be remembered through its parts and core meaning.",
-        "etymology_cn": "记忆拆解：pend/pens。可从这些构件联想到核心义：花。",
-        "memory_cn": "把 spend 看成“pend/pens=悬挂、称量、支付”组合起来的意义，不要只背“花”。",
-        "extension_cn": "核心画面是“行动、变化、影响”，在考研阅读里常落到：花。",
-        "example_en": "The word \"spend\" points to the idea of action / change / influence.",
-        "example_cn": "spend 可先按“行动、变化、影响”来理解，再结合语境细化。",
+        "core_en": "spend = to use up, pour out, or let resources go in use",
+        "core_cn": "spend 的核心不是只花钱，而是把资源用出去、耗出去、放出去。",
+        "etymology_en": "From Old English spendan, to expend, spend, consume; via Latin expendere, to weigh out, pay out.",
+        "etymology_cn": "spend 来自古英语 spendan，往上和拉丁 expendere 这条线有关。expendere 原本带有 weigh out、pay out 的感觉，也就是把东西称量着放出去、付出去。所以 spend 的底层不是单纯失去，而是资源被投放到某个用途里，因而被消耗。",
+        "memory_cn": "记 spend，就想手里的一堆资源被一点点往外放。",
+        "extension_cn": "spend 可表示花钱、花时间、消耗、度过；expense、expend、expensive 都与它同线。",
+        "example_en": "To spend time is to let part of your life be used up in a chosen way.",
+        "example_cn": "spend time 就是把生命中的一段资源用在某种选择上。",
         "components": [
           {
-            "part": "pend/pens",
-            "en": "hang / weigh / pay",
-            "cn": "悬挂、称量、支付"
+            "part": "spendan / expendere",
+            "en": "to expend, pay out, weigh out",
+            "cn": "花费、付出、称量着放出"
           }
         ],
-        "confidence": "medium",
-        "method": "rule_assisted_ai_memory"
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "spend = let resources go out in use。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "spend 背后有 pay-out 和 use-up 两层，所以它不仅是付款，也是耗用。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "spend money 是花钱；spend time 是花时间；spend energy 是耗精力。"
+            },
+            {
+              "title": "3. spend 和 pay",
+              "body": "pay 偏结清义务；spend 偏把资源投入并消耗掉。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "spend 在经济、时间管理、人生叙事里都很关键，因为它总在问：你的资源流向哪里。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "To spend is to pay out or use up resources by sending them into action.",
+                  "cn": "spend 就是把资源付出去、用出去，让它在行动中消耗。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "spend = pay out and use up。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/spend"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/spend"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/spend",
+            "https://en.wiktionary.org/wiki/spend"
+          ]
+        }
       }
     },
     {
@@ -22687,17 +25209,81 @@
       "category": "抽象概念",
       "subcategory": "数量与程度",
       "ai_etymology": {
-        "core_en": "idea / relation / quality → 少、小",
-        "core_cn": "概念、关系、性质 → 少、小",
-        "etymology_en": "No stable root split is given here; use the core image and exam meaning as the memory hook.",
-        "etymology_cn": "未强行拆词根；用核心画面和考研义建立记忆。",
-        "memory_cn": "先抓核心画面“概念、关系、性质”，再落到考研释义“少、小”。",
-        "extension_cn": "抽象词要抓核心关系，而不是只背中文。",
-        "example_en": "The word \"little\" points to the idea of idea / relation / quality.",
-        "example_cn": "little 可先按“概念、关系、性质”来理解，再结合语境细化。",
-        "components": [],
-        "confidence": "low",
-        "method": "rule_assisted_ai_memory"
+        "core_en": "little = small in size, amount, or degree",
+        "core_cn": "little 的核心不是单纯小，而是量、尺寸、分量都偏少偏微。",
+        "etymology_en": "From Old English lytel, little, small, short, few; from Proto-Germanic *lutilaz.",
+        "etymology_cn": "little 来自古英语 lytel，意思包括小的、少的、短的、轻微的。它是一条非常古老稳定的日耳曼线。和 small 相比，little 更常带亲近感、微量感，甚至一点点情绪色彩。",
+        "memory_cn": "记 little，不只想尺寸小，也想‘一点点、少少的、轻轻的’。",
+        "extension_cn": "little 可表示小的、少量的、年幼的、稍微；a little、little by little 都很高频。",
+        "example_en": "Little often points not only to size but to how slight or limited something feels.",
+        "example_cn": "little 常不只指尺寸，也指某物给人的分量很轻、数量很少。",
+        "components": [
+          {
+            "part": "lytel",
+            "en": "small, little, few",
+            "cn": "小的、少的"
+          }
+        ],
+        "confidence": "high",
+        "method": "verified_deep_ai_memory",
+        "deep_dive": {
+          "sections": [
+            {
+              "title": "Core meaning / 核心义",
+              "body": "little = small or slight in size, amount, or force。"
+            },
+            {
+              "title": "1. 词源拆解",
+              "body": "little 是老词，不需要假拆。记住它横跨 size 和 amount 就够稳。"
+            },
+            {
+              "title": "2. 最好记的中文理解",
+              "body": "a little water 是一点水；little child 是小孩；little interest 是兴趣不大。"
+            },
+            {
+              "title": "3. little 和 small",
+              "body": "small 更客观；little 更常带说话者视角、亲近或轻微感。"
+            },
+            {
+              "title": "4. 阅读里的真实作用",
+              "body": "little 可以是数量少，也可以是重要性小，甚至是语气上的柔化。"
+            },
+            {
+              "title": "5. 一句话记住",
+              "items": [
+                {
+                  "en": "Little means not much in size, amount, or strength, often with a more personal tone than small.",
+                  "cn": "little 表示尺寸、数量或力量都不多，而且常比 small 更带一点说话者语气。"
+                },
+                {
+                  "head": "最核心记忆",
+                  "body": "little = small plus slightness。"
+                }
+              ]
+            },
+            {
+              "title": "交叉验证来源",
+              "body": "按 Etymonline 与 Wiktionary 核对后改写成学习解释，不是原文复制。",
+              "items": [
+                {
+                  "head": "Etymonline",
+                  "body": "https://www.etymonline.com/word/little"
+                },
+                {
+                  "head": "Wiktionary",
+                  "body": "https://en.wiktionary.org/wiki/little"
+                }
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "status": "verified",
+          "sources": [
+            "https://www.etymonline.com/word/little",
+            "https://en.wiktionary.org/wiki/little"
+          ]
+        }
       }
     },
     {
