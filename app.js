@@ -1,7 +1,9 @@
 const DATA_URL = "./data/netem-vocabulary.json";
 const DETAIL_URL = "./data/word-details.json";
-const ETYMOLOGY_URL = "./data/AI词源.json";
-const STORE_KEY = "oxywords-progress-v1";
+const ETYMOLOGY_URL = "./data/word-etymology.json";
+const PROGRESS_URL = "./api/progress";
+const AUDIO_URL = "./api/audio";
+const PROGRESS_KEY = "oxywords-app-progress-v1";
 const DAILY_GOAL = 40;
 
 const state = {
@@ -23,7 +25,6 @@ const state = {
 
 const el = {
   tabs: document.querySelectorAll(".tab"),
-  navItems: document.querySelectorAll(".side-nav .nav-item"),
   views: {
     study: document.querySelector("#studyView"),
     quiz: document.querySelector("#quizView"),
@@ -32,15 +33,16 @@ const el = {
   search: document.querySelector("#searchInput"),
   category: document.querySelector("#categorySelect"),
   range: document.querySelector("#rangeSelect"),
+  statusFilter: document.querySelector("#statusSelect"),
+  displayRule: document.querySelector("#displayRuleSelect"),
   rankBadge: document.querySelector("#rankBadge"),
   categoryBadge: document.querySelector("#categoryBadge"),
+  wordCard: document.querySelector(".word-card"),
   word: document.querySelector("#wordText"),
   variant: document.querySelector("#variantText"),
   phonetics: document.querySelector("#phoneticList"),
   meaning: document.querySelector("#meaningText"),
   partOfSpeech: document.querySelector("#partOfSpeechText"),
-  definitionCount: document.querySelector("#definitionCount"),
-  definitionList: document.querySelector("#definitionList"),
   translationCount: document.querySelector("#translationCount"),
   translationList: document.querySelector("#translationList"),
   exampleCount: document.querySelector("#exampleCount"),
@@ -53,10 +55,6 @@ const el = {
   backgroundText: document.querySelector("#backgroundText"),
   memoryHookText: document.querySelector("#memoryHookText"),
   deepDiveSections: document.querySelector("#deepDiveSections"),
-  etymologyCaution: document.querySelector("#etymologyCaution"),
-  dictionaryStatus: document.querySelector("#dictionaryStatus"),
-  meta: document.querySelector("#metaText"),
-  dictionary: document.querySelector("#dictionaryLink"),
   known: document.querySelector("#knownBtn"),
   review: document.querySelector("#reviewBtn"),
   hard: document.querySelector("#hardBtn"),
@@ -64,15 +62,10 @@ const el = {
   next: document.querySelector("#nextBtn"),
   speak: document.querySelector("#speakBtn"),
   audio: document.querySelector("#audioBtn"),
-  star: document.querySelector("#starBtn"),
   status: document.querySelector("#statusNote"),
   knownCount: document.querySelector("#knownCount"),
   reviewCount: document.querySelector("#reviewCount"),
   hardCount: document.querySelector("#hardCount"),
-  visibleCount: document.querySelector("#visibleCount"),
-  goalText: document.querySelector("#todayGoalText"),
-  goalBar: document.querySelector("#todayGoalBar"),
-  goalPercent: document.querySelector("#todayGoalPercent"),
   table: document.querySelector("#wordTable"),
   tableCount: document.querySelector("#tableCountText"),
   reset: document.querySelector("#resetBtn"),
@@ -81,30 +74,102 @@ const el = {
   quizScore: document.querySelector("#quizScore"),
   quizFeedback: document.querySelector("#quizFeedback"),
   nextQuiz: document.querySelector("#nextQuizBtn"),
-  quizProgressText: document.querySelector("#quizProgressText"),
-  quizAccuracy: document.querySelector("#quizAccuracy"),
-  quizRangeText: document.querySelector("#quizRangeText"),
 };
 
-function loadProgress() {
+async function loadProgress() {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
+    const saved = await readProgress();
     state.progress = saved.words || {};
     state.currentIndex = saved.currentIndex || 0;
-  } catch {
+  } catch (error) {
+    console.error(error);
     state.progress = {};
+    state.currentIndex = 0;
   }
 }
 
-function saveProgress() {
-  localStorage.setItem(
-    STORE_KEY,
-    JSON.stringify({
+async function saveProgress() {
+  try {
+    await writeProgress({
       words: state.progress,
       currentIndex: state.currentIndex,
-      updatedAt: new Date().toISOString(),
-    })
-  );
+    });
+  } catch (error) {
+    console.error(error);
+    el.status.textContent = "记忆保存失败，请稍后重试。";
+  }
+}
+
+async function resetProgress() {
+  try {
+    const saved = await clearProgress();
+    state.progress = saved.words || {};
+    state.currentIndex = saved.currentIndex || 0;
+    el.status.textContent = "记忆已重置。";
+    filterWords();
+    scrollToWordTop();
+  } catch (error) {
+    console.error(error);
+    el.status.textContent = "重置失败，请稍后重试。";
+  }
+}
+
+function hasPlusStorage() {
+  return Boolean(window.plus?.storage);
+}
+
+function waitForPlusReady(timeout = /Html5Plus|HBuilder|DCloud/i.test(navigator.userAgent) ? 3000 : 0) {
+  if (hasPlusStorage()) return Promise.resolve();
+  return new Promise((resolve) => {
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      document.removeEventListener("plusready", finish);
+      resolve();
+    };
+    document.addEventListener("plusready", finish, { once: true });
+    setTimeout(finish, timeout);
+  });
+}
+
+async function readProgress() {
+  await waitForPlusReady();
+  if (hasPlusStorage()) {
+    const raw = window.plus.storage.getItem(PROGRESS_KEY);
+    return raw ? JSON.parse(raw) : { words: {}, currentIndex: 0 };
+  }
+
+  const res = await fetch(PROGRESS_URL);
+  if (!res.ok) throw new Error(`Cannot load ${PROGRESS_URL}: ${res.status}`);
+  return res.json();
+}
+
+async function writeProgress(progress) {
+  await waitForPlusReady();
+  if (hasPlusStorage()) {
+    window.plus.storage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+    return;
+  }
+
+  const res = await fetch(PROGRESS_URL, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(progress),
+  });
+  if (!res.ok) throw new Error(`Cannot save ${PROGRESS_URL}: ${res.status}`);
+}
+
+async function clearProgress() {
+  await waitForPlusReady();
+  if (hasPlusStorage()) {
+    window.plus.storage.removeItem(PROGRESS_KEY);
+    return { words: {}, currentIndex: 0 };
+  }
+
+  const res = await fetch(PROGRESS_URL, { method: "DELETE" });
+  if (!res.ok) throw new Error(`Cannot reset ${PROGRESS_URL}: ${res.status}`);
+  return res.json();
 }
 
 function normalizeWord(word) {
@@ -120,17 +185,39 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-function getDictionaryUrl(word) {
-  const clean = normalizeWord(word).replace(/[^a-z-]/g, "");
-  return `https://www.thefreedictionary.com/${clean}`;
-}
-
 function getDetail(word) {
   return state.details[normalizeWord(word.word)] || null;
 }
 
 function getEtymology(word) {
   return state.etymology[normalizeWord(word.word)] || null;
+}
+
+async function loadJsonAsset(url) {
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`Cannot load ${url}: ${res.status}`);
+    return await res.json();
+  } catch (fetchError) {
+    return new Promise((resolve, reject) => {
+      const request = new XMLHttpRequest();
+      request.overrideMimeType?.("application/json");
+      request.open("GET", url, true);
+      request.onload = () => {
+        if (request.status && request.status >= 400) {
+          reject(fetchError);
+          return;
+        }
+        try {
+          resolve(JSON.parse(request.responseText));
+        } catch (parseError) {
+          reject(parseError);
+        }
+      };
+      request.onerror = () => reject(fetchError);
+      request.send();
+    });
+  }
 }
 
 function normalizeEtymologyEntry(entry) {
@@ -141,16 +228,16 @@ function normalizeEtymologyEntry(entry) {
 
   return {
     word,
-    coreMeaningEn: ai.conciseEn || ai.core_en || ai.coreMeaningEn || "",
-    coreMeaningZh: ai.conciseZh || ai.core_cn || ai.coreMeaningZh || "",
+    coreMeaningEn: ai.core_en || ai.coreMeaningEn || ai.conciseEn || "",
+    coreMeaningZh: ai.core_cn || ai.coreMeaningZh || ai.conciseZh || "",
     morphemes: components.map((item) => ({
       text: item.part || item.text || "",
       meaningEn: item.en || item.meaningEn || "",
       meaningZh: item.cn || item.meaningZh || "",
     })),
-    etymologyZh: ai.etymology_cn || ai.etymologyZh || "",
+    etymologyZh: ai.etymology_cn || ai.etymologyZh || ai.etymologyZhCn || "",
     backgroundZh: ai.extension_cn || ai.backgroundZh || ai.etymology_en || "",
-    memoryHookZh: ai.memory_cn || ai.memoryHookZh || "",
+    memoryHookZh: ai.memory_cn || ai.memoryHookZh || ai.memoryHookCn || "",
     deepDive: ai.deep_dive || ai.deepDive || null,
     exampleEn: ai.example_en || "",
     exampleCn: ai.example_cn || "",
@@ -175,22 +262,26 @@ function formatPhonetic(item) {
 
 async function loadLocalDetails() {
   try {
-    const res = await fetch(DETAIL_URL);
-    if (!res.ok) return;
-    const payload = await res.json();
-    state.details = payload.words || {};
-  } catch {
+    const payload = await loadJsonAsset(DETAIL_URL);
+    const words = payload.words || payload;
+    const items = Array.isArray(words) ? words : Object.values(words);
+    state.details = items.reduce((map, item) => {
+      const key = normalizeWord(item?.word);
+      if (key) map[key] = item;
+      return map;
+    }, {});
+  } catch (error) {
+    console.error(error);
     state.details = {};
   }
 }
 
 async function loadLocalEtymology() {
   try {
-    const res = await fetch(ETYMOLOGY_URL);
-    if (!res.ok) return;
-    const payload = await res.json();
+    const payload = await loadJsonAsset(ETYMOLOGY_URL);
     state.etymology = normalizeEtymologyPayload(payload);
-  } catch {
+  } catch (error) {
+    console.error(error);
     state.etymology = {};
   }
 }
@@ -199,20 +290,38 @@ function filterWords() {
   const query = el.search.value.trim().toLowerCase();
   const category = el.category.value;
   const limit = el.range.value === "all" ? Number.POSITIVE_INFINITY : Number(el.range.value);
+  const status = el.statusFilter.value;
+  const displayRule = el.displayRule.value;
 
   state.filtered = state.data.filter((item) => {
     const inRange = item.rank <= limit;
     const inCategory = category === "all" || item.category === category;
+    const itemStatus = state.progress[item.word]?.status || "unlearned";
+    const inStatus = status === "all" || itemStatus === status;
     const inQuery =
       !query ||
       item.word.toLowerCase().includes(query) ||
       item.meaning.toLowerCase().includes(query);
-    return inRange && inCategory && inQuery;
+    return inRange && inCategory && inStatus && inQuery;
   });
+
+  if (displayRule === "random") {
+    state.filtered = shuffleWords(state.filtered);
+    state.currentIndex = 0;
+  }
 
   if (state.currentIndex >= state.filtered.length) state.currentIndex = 0;
   if (state.view === "quiz") state.quiz.current = null;
   renderAll();
+}
+
+function shuffleWords(words) {
+  const output = [...words];
+  for (let i = output.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [output[i], output[j]] = [output[j], output[i]];
+  }
+  return output;
 }
 
 function currentWord() {
@@ -227,7 +336,7 @@ function statusLabel(word) {
   return "未学习";
 }
 
-function mark(status) {
+async function mark(status) {
   const word = currentWord();
   if (!word) return;
   state.progress[word.word] = {
@@ -241,82 +350,163 @@ function mark(status) {
       : status === "review"
         ? "已加入待复习，稍后再巩固。"
         : "已加入难词，会在统计中单独显示。";
-  nextWord();
+  await nextWord();
 }
 
-function nextWord() {
+function scrollToWordTop() {
+  requestAnimationFrame(() => {
+    el.wordCard.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+}
+
+async function nextWord() {
   if (!state.filtered.length) return;
   state.currentIndex = (state.currentIndex + 1) % state.filtered.length;
-  saveProgress();
+  await saveProgress();
   renderAll();
+  scrollToWordTop();
 }
 
-function prevWord() {
+async function prevWord() {
   if (!state.filtered.length) return;
   state.currentIndex =
     (state.currentIndex - 1 + state.filtered.length) % state.filtered.length;
-  saveProgress();
+  await saveProgress();
   renderAll();
+  scrollToWordTop();
 }
 
-function speakWord(retry = true) {
+async function ensureVoices(retry = true) {
+  if (!window.speechSynthesis) return [];
+  let voices = window.speechSynthesis.getVoices();
+  if (voices.length || !retry) return voices;
+
+  await new Promise((resolve) => {
+    const done = () => {
+      window.speechSynthesis.removeEventListener?.("voiceschanged", done);
+      resolve();
+    };
+    window.speechSynthesis.addEventListener?.("voiceschanged", done, { once: true });
+    setTimeout(done, 500);
+  });
+  return window.speechSynthesis.getVoices();
+}
+
+function getAudioUrls(detail, word) {
+  return [findAudioUrl(detail), ...getOnlineAudioUrls(word)].filter(Boolean);
+}
+
+async function playPronunciationAudio(word, detail) {
+  const urls = getAudioUrls(detail, word);
+  for (const audioUrl of urls) {
+    const played = await playAudioUrl(audioUrl, word);
+    if (played) return true;
+  }
+  return false;
+}
+
+async function speakWord({ allowAudioFallback = true } = {}) {
   const word = currentWord()?.word;
   if (!word || !window.speechSynthesis) {
     el.status.textContent = "当前浏览器不支持语音朗读。";
-    return;
+    if (allowAudioFallback) {
+      const played = await playPronunciationAudio(word, getDetail(currentWord()));
+      if (played) return true;
+    }
+    return false;
   }
 
-  window.speechSynthesis.cancel();
-  const voices = window.speechSynthesis.getVoices();
-  if (!voices.length && retry) {
-    el.status.textContent = "正在准备浏览器语音，请稍等。";
-    setTimeout(() => speakWord(false), 180);
-    return;
+  if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+    window.speechSynthesis.cancel();
+    await new Promise((resolve) => setTimeout(resolve, 80));
   }
 
+  const voices = await ensureVoices();
   const englishVoice =
     voices.find((voice) => voice.lang?.toLowerCase().startsWith("en-us")) ||
     voices.find((voice) => voice.lang?.toLowerCase().startsWith("en-gb")) ||
     voices.find((voice) => voice.lang?.toLowerCase().startsWith("en"));
 
-  const utterance = new SpeechSynthesisUtterance(word);
-  utterance.lang = "en-US";
-  utterance.rate = 0.82;
-  if (englishVoice) utterance.voice = englishVoice;
-  utterance.onstart = () => {
-    el.status.textContent = `正在朗读：${word}`;
-  };
-  utterance.onerror = () => {
-    el.status.textContent = "朗读失败，浏览器语音服务没有响应。";
-  };
-  utterance.onend = () => {
-    el.status.textContent = "朗读完成。";
-  };
-  window.speechSynthesis.speak(utterance);
+  return new Promise((resolve) => {
+    let started = false;
+    let settled = false;
+    const finish = (ok) => {
+      if (settled) return;
+      settled = true;
+      resolve(ok);
+    };
+    const utterance = new SpeechSynthesisUtterance(word);
+    utterance.lang = englishVoice?.lang || "en-US";
+    utterance.rate = 0.82;
+    if (englishVoice) utterance.voice = englishVoice;
+    utterance.onstart = () => {
+      started = true;
+      el.status.textContent = `正在朗读：${word}`;
+    };
+    utterance.onerror = async () => {
+      el.status.textContent = "浏览器朗读失败，正在切换在线音频。";
+      finish(allowAudioFallback ? await playPronunciationAudio(word, getDetail(currentWord())) : false);
+    };
+    utterance.onend = () => {
+      el.status.textContent = "朗读完成。";
+      finish(true);
+    };
+    setTimeout(async () => {
+      if (started || settled) return;
+      window.speechSynthesis.cancel();
+      el.status.textContent = "浏览器朗读未启动，正在切换在线音频。";
+      finish(allowAudioFallback ? await playPronunciationAudio(word, getDetail(currentWord())) : false);
+    }, 1200);
+    window.speechSynthesis.speak(utterance);
+  });
 }
 
-function playDictionaryAudio() {
-  const word = currentWord();
-  const detail = getDetail(word);
-  const audioUrl = detail?.audio?.[0]?.url;
-  if (!audioUrl) {
-    el.status.textContent = "当前词没有真人音频，已切换为浏览器朗读。";
-    speakWord();
-    return;
-  }
+function findAudioUrl(detail) {
+  return (
+    detail?.audio?.find((item) => item?.url)?.url ||
+    detail?.phonetics?.find((item) => item?.audio)?.audio ||
+    ""
+  );
+}
 
-  const audio = new Audio(audioUrl);
-  audio.onplay = () => {
-    el.status.textContent = `正在播放音频：${word.word}`;
-  };
-  audio.onerror = () => {
-    el.status.textContent = "音频播放失败，已切换为浏览器朗读。";
-    speakWord();
-  };
-  audio.play().catch(() => {
-    el.status.textContent = "音频播放被浏览器拦截，已切换为浏览器朗读。";
-    speakWord();
+function getOnlineAudioUrls(word) {
+  const clean = normalizeWord(word).replace(/[^a-z-]/g, "");
+  if (!clean) return [];
+  const urls = [
+    `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean)}&type=2`,
+    `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean)}&type=1`,
+  ];
+  if (location.protocol.startsWith("http") && /^(127\.0\.0\.1|localhost)$/.test(location.hostname)) {
+    urls.unshift(`${AUDIO_URL}?word=${encodeURIComponent(clean)}`);
+  }
+  return urls;
+}
+
+function playAudioUrl(url, word) {
+  return new Promise((resolve) => {
+    const audio = new Audio(url);
+    audio.preload = "auto";
+    audio.onplay = () => {
+      el.status.textContent = `正在播放音频：${word}`;
+    };
+    audio.onended = () => {
+      el.status.textContent = "音频播放完成。";
+      resolve(true);
+    };
+    audio.onerror = () => resolve(false);
+    audio.play().catch(() => resolve(false));
   });
+}
+
+async function playDictionaryAudio() {
+  const word = currentWord();
+  if (!word?.word) return;
+  const detail = getDetail(word);
+  const played = await playPronunciationAudio(word.word, detail);
+  if (played) return;
+
+  el.status.textContent = "在线音频不可用，已切换为浏览器朗读。";
+  await speakWord({ allowAudioFallback: false });
 }
 
 function renderDetailList(node, items, renderer) {
@@ -330,6 +520,7 @@ function renderDetailList(node, items, renderer) {
 function renderDeepDive(deepDive) {
   if (!deepDive?.sections?.length) return "";
   return deepDive.sections
+    .filter((section) => !/交叉验证来源/i.test(section.title || ""))
     .map((section) => {
       const items = (section.items || [])
         .map((item) => {
@@ -361,7 +552,6 @@ function renderEtymology(note) {
     el.backgroundText.textContent = "";
     el.memoryHookText.textContent = "";
     el.deepDiveSections.innerHTML = "";
-    el.etymologyCaution.textContent = "";
     return;
   }
 
@@ -380,13 +570,18 @@ function renderEtymology(note) {
   el.backgroundText.textContent = note.backgroundZh || "";
   el.memoryHookText.textContent = note.memoryHookZh || "";
   el.deepDiveSections.innerHTML = renderDeepDive(note.deepDive);
-  el.etymologyCaution.textContent = [
-    note.exampleEn && note.exampleCn ? `例句：${note.exampleEn} / ${note.exampleCn}` : "",
-    note.confidence ? `可信度：${note.confidence}` : "",
-    "AI 内容仅供记忆辅助，请以权威词典释义为准。",
-  ]
-    .filter(Boolean)
-    .join(" ");
+}
+
+function buildExampleItems(detail, etymology) {
+  const items = [];
+  if (etymology?.exampleEn || etymology?.exampleCn) {
+    items.push({
+      text: etymology.exampleEn || "",
+      translation: etymology.exampleCn || "",
+    });
+  }
+  if (detail?.examples?.length) items.push(...detail.examples);
+  return items;
 }
 
 function renderCard() {
@@ -401,22 +596,21 @@ function renderCard() {
   el.variant.textContent = word.variants ? `variants: ${word.variants}` : "";
   el.meaning.textContent = word.meaning;
   el.partOfSpeech.textContent = detail?.partOfSpeech?.join(" / ") || "--";
-  el.definitionCount.textContent = detail?.definitions?.length || 0;
   el.translationCount.textContent = detail?.translations?.length || 0;
-  el.exampleCount.textContent = detail?.examples?.length || 0;
+  const exampleItems = buildExampleItems(detail, etymology);
+  el.exampleCount.textContent = exampleItems.length;
   el.phonetics.innerHTML = detail?.phonetics?.length
     ? detail.phonetics
         .map((item) => `<span>${escapeHtml(formatPhonetic(item))}</span>`)
         .join("")
     : `<span>音标待补全</span>`;
+  el.audio.disabled = !word?.word && !window.speechSynthesis;
+  el.speak.disabled = !window.speechSynthesis;
 
-  renderDetailList(el.definitionList, detail?.definitions, (item) => {
-    return `<p>${escapeHtml(item.text)}</p>`;
-  });
   renderDetailList(el.translationList, detail?.translations, (item) => {
     return `<p>${escapeHtml(item)}</p>`;
   });
-  renderDetailList(el.exampleList, detail?.examples, (item) => {
+  renderDetailList(el.exampleList, exampleItems, (item) => {
     const translation = item.translation
       ? `<p class="detail-translation">${escapeHtml(item.translation)}</p>`
       : "";
@@ -424,12 +618,6 @@ function renderCard() {
   });
 
   renderEtymology(etymology);
-  el.dictionaryStatus.textContent = detail?.source
-    ? `词典数据来源：${detail.source}`
-    : "暂无本地词典详情。请重新生成开放词库，或导入 data/word-details.json。";
-  el.meta.textContent = `词频 ${word.frequency.toLocaleString()} · ${word.category}`;
-  el.dictionary.href = getDictionaryUrl(word.word);
-  el.star.textContent = state.progress[word.word]?.status === "hard" ? "已标难" : "标记难词";
 }
 
 function renderStats() {
@@ -445,10 +633,6 @@ function renderStats() {
   el.knownCount.textContent = known;
   el.reviewCount.textContent = review;
   el.hardCount.textContent = hard;
-  el.visibleCount.textContent = state.filtered.length;
-  el.goalText.textContent = `${goalDone} / ${DAILY_GOAL}`;
-  el.goalBar.style.width = `${percent}%`;
-  el.goalPercent.textContent = `${Math.round(percent)}%`;
 }
 
 function renderTable() {
@@ -514,7 +698,7 @@ function renderQuiz() {
   renderQuizStats();
 }
 
-function answerQuiz(button) {
+async function answerQuiz(button) {
   if (state.quiz.answered) return;
   state.quiz.answered = true;
   state.quiz.total += 1;
@@ -541,19 +725,13 @@ function answerQuiz(button) {
     if (option.dataset.word === state.quiz.current.word) option.classList.add("correct");
   });
   if (!correct) button.classList.add("wrong");
-  saveProgress();
+  await saveProgress();
   renderStats();
   renderQuizStats();
 }
 
 function renderQuizStats() {
-  const accuracy = state.quiz.total
-    ? Math.round((state.quiz.correct / state.quiz.total) * 1000) / 10
-    : 0;
   el.quizScore.textContent = `${state.quiz.correct} / ${state.quiz.total}`;
-  el.quizProgressText.innerHTML = `${state.quiz.total}<br />已完成`;
-  el.quizAccuracy.textContent = `${accuracy}%`;
-  el.quizRangeText.textContent = state.filtered.length ? `${state.filtered.length} 词` : "全部词表";
 }
 
 function switchView(view) {
@@ -561,15 +739,6 @@ function switchView(view) {
   el.tabs.forEach((tab) => tab.classList.toggle("active", tab.dataset.view === view));
   Object.entries(el.views).forEach(([name, node]) => {
     node.classList.toggle("active", name === view);
-  });
-  el.navItems.forEach((item) => {
-    const text = item.textContent.trim();
-    item.classList.toggle(
-      "active",
-      (view === "study" && text.includes("背词")) ||
-        (view === "quiz" && text.includes("测验")) ||
-        (view === "browse" && text.includes("词表"))
-    );
   });
   if (view === "quiz" && !state.quiz.current) newQuiz();
   if (view === "browse") renderTable();
@@ -588,41 +757,33 @@ function bindEvents() {
     window.speechSynthesis.getVoices();
   }
   el.tabs.forEach((tab) => tab.addEventListener("click", () => switchView(tab.dataset.view)));
-  el.navItems.forEach((item) => {
-    const text = item.textContent.trim();
-    if (text.includes("背词")) item.addEventListener("click", () => switchView("study"));
-    if (text.includes("测验")) item.addEventListener("click", () => switchView("quiz"));
-    if (text.includes("词表")) item.addEventListener("click", () => switchView("browse"));
-  });
   el.search.addEventListener("input", filterWords);
   el.category.addEventListener("change", filterWords);
   el.range.addEventListener("change", filterWords);
+  el.statusFilter.addEventListener("change", filterWords);
+  el.displayRule.addEventListener("change", filterWords);
   el.known.addEventListener("click", () => mark("known"));
   el.review.addEventListener("click", () => mark("review"));
   el.hard.addEventListener("click", () => mark("hard"));
-  el.star.addEventListener("click", () => mark("hard"));
   el.prev.addEventListener("click", prevWord);
   el.next.addEventListener("click", nextWord);
   el.speak.addEventListener("click", speakWord);
   el.audio.addEventListener("click", playDictionaryAudio);
   el.nextQuiz.addEventListener("click", newQuiz);
-  el.reset.addEventListener("click", () => {
-    if (!confirm("确定清空本机学习进度吗？词表和词典数据不会被删除。")) return;
-    state.progress = {};
-    saveProgress();
-    renderAll();
+  el.reset.addEventListener("click", async () => {
+    if (!confirm("确定重置应用记忆吗？词表和词典数据不会被删除。")) return;
+    await resetProgress();
   });
 }
 
 async function init() {
-  loadProgress();
   bindEvents();
-  const [res] = await Promise.all([
-    fetch(DATA_URL),
+  const [payload] = await Promise.all([
+    loadJsonAsset(DATA_URL),
+    loadProgress(),
     loadLocalDetails(),
     loadLocalEtymology(),
   ]);
-  const payload = await res.json();
   state.data = payload.words;
   state.categories = payload.categories;
   state.categories.forEach((category) => {

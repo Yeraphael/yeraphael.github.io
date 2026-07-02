@@ -3,19 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>OxyWords 考研背词工作台</title>
-    <link rel="stylesheet" href="./styles.css" />
+    <title>OxyWords</title>
+    <link rel="icon" type="image/png" href="./assets/logo-transparent.png" />
+    <link rel="stylesheet" href="./styles.css?v=20260703-12" />
   </head>
   <body>
     <header class="app-header">
       <div class="brand-block">
-        <img class="brand-logo" src="./assets/oxywords-logo.svg" alt="OxyWords" />
+        <img class="brand-logo" src="./assets/logo-transparent.png" alt="OxyWords" />
         <div class="brand-name">
           <h1>OxyWords</h1>
           <p class="eyebrow">NETEM Vocabulary Studio</p>
         </div>
-        <span class="header-divider" aria-hidden="true"></span>
-        <p class="app-title">OxyWords 考研背词工作台</p>
       </div>
       <nav class="mode-tabs" aria-label="学习模式">
         <button class="tab active" data-view="study" title="背词">背词</button>
@@ -25,35 +24,7 @@
     </header>
 
     <main class="app-shell">
-      <nav class="side-nav" aria-label="页面导航">
-        <div class="side-nav-main">
-          <button class="nav-item" type="button"><span class="nav-icon">⌂</span>首页</button>
-          <button class="nav-item active" type="button"><span class="nav-icon">▣</span>背词</button>
-          <button class="nav-item" type="button"><span class="nav-icon">▤</span>测验</button>
-          <button class="nav-item" type="button"><span class="nav-icon">▥</span>词表</button>
-          <button class="nav-item" type="button"><span class="nav-icon">◔</span>统计</button>
-        </div>
-        <div class="side-nav-bottom">
-          <button class="nav-item" type="button"><span class="nav-icon">⚙</span>设置</button>
-        </div>
-      </nav>
-
       <aside class="sidebar">
-        <section class="panel visual-panel" aria-label="学习概览">
-          <h2 class="panel-title">学习概览</h2>
-          <img src="./assets/word-map.png" alt="词汇学习视觉图" />
-          <div class="goal-line">
-            <span>今日目标</span>
-            <strong id="todayGoalText">0 / 40</strong>
-          </div>
-          <div class="progress-row">
-            <div class="progress-track">
-              <span id="todayGoalBar"></span>
-            </div>
-            <span class="progress-percent" id="todayGoalPercent">0%</span>
-          </div>
-        </section>
-
         <section class="panel" aria-label="搜索与筛选">
           <h2 class="panel-title">搜索与筛选</h2>
           <label class="field-label" for="searchInput">查词</label>
@@ -69,28 +40,39 @@
             <option value="500">前 500 高频</option>
             <option value="1000">前 1000 高频</option>
             <option value="2000">前 2000 高频</option>
-            <option value="all">全部 5530 词</option>
+            <option value="all" selected>全部 5530 词</option>
           </select>
-        </section>
 
-        <section class="panel stats-grid" aria-label="学习统计">
-          <h2 class="panel-title">学习统计</h2>
-          <div>
-            <span>已掌握</span>
-            <strong id="knownCount">0</strong>
+          <label class="field-label" for="statusSelect">学习状态</label>
+          <select id="statusSelect">
+            <option value="all">全部状态</option>
+            <option value="unlearned">未学习</option>
+            <option value="known">已掌握</option>
+            <option value="review">待复习</option>
+            <option value="hard">难词</option>
+          </select>
+
+          <label class="field-label" for="displayRuleSelect">显示规则</label>
+          <select id="displayRuleSelect">
+            <option value="ordered" selected>顺序</option>
+            <option value="random">乱序</option>
+          </select>
+
+          <div class="study-summary" aria-label="学习统计">
+            <div>
+              <span>已掌握</span>
+              <strong id="knownCount">0</strong>
+            </div>
+            <div>
+              <span>待复习</span>
+              <strong id="reviewCount">0</strong>
+            </div>
+            <div>
+              <span>难词</span>
+              <strong id="hardCount">0</strong>
+            </div>
           </div>
-          <div>
-            <span>待复习</span>
-            <strong id="reviewCount">0</strong>
-          </div>
-          <div>
-            <span>难词</span>
-            <strong id="hardCount">0</strong>
-          </div>
-          <div>
-            <span>当前词表</span>
-            <strong id="visibleCount">0</strong>
-          </div>
+          <button id="resetBtn" class="reset-progress" type="button">重置记忆</button>
         </section>
       </aside>
 
@@ -104,7 +86,25 @@
               </div>
               <h2 id="wordText">loading</h2>
               <p id="variantText" class="variant"></p>
-              <div id="phoneticList" class="phonetic-list"></div>
+              <div class="pronunciation-row">
+                <div id="phoneticList" class="phonetic-list"></div>
+                <div class="audio-actions" aria-label="发音操作">
+                  <button id="speakBtn" class="voice-icon-button" title="浏览器朗读当前单词" aria-label="浏览器朗读当前单词" type="button">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                      <path d="M4 9v6h4l5 4V5L8 9H4Z" />
+                      <path d="M16 8.2a5 5 0 0 1 0 7.6" />
+                      <path d="M18.8 5.5a9 9 0 0 1 0 13" />
+                    </svg>
+                  </button>
+                  <button id="audioBtn" class="voice-icon-button" title="播放词典音频" aria-label="播放词典音频" type="button">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                      <path d="M4 9v6h4l5 4V5L8 9H4Z" />
+                      <path d="M16 8.2a5 5 0 0 1 0 7.6" />
+                      <path d="M18.8 5.5a9 9 0 0 1 0 13" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
 
               <div class="meaning-block">
                 <span>中文释义</span>
@@ -118,24 +118,10 @@
                 <div>
                   <div class="detail-section">
                     <div class="detail-title">
-                      <span>英英释义</span>
-                      <strong id="definitionCount">0</strong>
-                    </div>
-                    <ol id="definitionList" class="detail-list"></ol>
-                  </div>
-                  <div class="detail-section">
-                    <div class="detail-title">
                       <span>中文释义/翻译参考</span>
                       <strong id="translationCount">0</strong>
                     </div>
                     <ol id="translationList" class="detail-list"></ol>
-                  </div>
-                  <div class="detail-section">
-                    <div class="detail-title">
-                      <span>英文例句 + 中文翻译</span>
-                      <strong id="exampleCount">0</strong>
-                    </div>
-                    <ol id="exampleList" class="detail-list"></ol>
                   </div>
                 </div>
 
@@ -151,18 +137,17 @@
                   <p id="backgroundText" class="memory-text"></p>
                   <p id="memoryHookText" class="memory-hook"></p>
                   <div id="deepDiveSections" class="deep-dive-sections"></div>
-                  <p id="etymologyCaution" class="dictionary-status"></p>
+                  <div class="memory-examples">
+                    <div class="detail-title">
+                      <span>英文例句 + 中文翻译</span>
+                      <strong id="exampleCount">0</strong>
+                    </div>
+                    <ol id="exampleList" class="detail-list"></ol>
+                  </div>
                 </div>
               </section>
 
-              <p id="dictionaryStatus" class="dictionary-status">正在读取词典数据...</p>
-              <p id="metaText" class="meta-text"></p>
-              <div class="card-actions">
-                <button id="speakBtn" class="icon-button" title="浏览器朗读当前单词">浏览器朗读</button>
-                <button id="audioBtn" class="icon-button" title="优先播放音频，没有音频时使用浏览器朗读">播放音频</button>
-                <a id="dictionaryLink" class="link-button" target="_blank" rel="noreferrer">在线查词</a>
-                <button id="starBtn" class="icon-button" title="标记难词">标记难词</button>
-              </div>
+              <p id="statusNote" class="voice-status" aria-live="polite"></p>
             </article>
 
             <aside class="learning-panel">
@@ -175,15 +160,12 @@
               </div>
               <div class="mini-list">
                 <div>
-                  <span>上一词</span>
-                  <button id="prevBtn" type="button">上一个</button>
+                  <button id="prevBtn" type="button">上一词</button>
                 </div>
                 <div>
-                  <span>下一词</span>
-                  <button id="nextBtn" type="button">下一个</button>
+                  <button id="nextBtn" type="button">下一词</button>
                 </div>
               </div>
-              <p id="statusNote" class="status-note">进度会自动保存在本机浏览器。</p>
             </aside>
           </div>
         </section>
@@ -204,18 +186,6 @@
               <button id="nextQuizBtn" class="primary" type="button">下一题</button>
             </article>
 
-            <aside class="quiz-side-panel">
-              <h2>测验进度</h2>
-              <div class="quiz-progress-ring">
-                <span id="quizProgressText">0<br />已完成</span>
-              </div>
-              <div class="quiz-meta">
-                <div><span>正确率</span><strong id="quizAccuracy">0%</strong></div>
-                <div><span>题型</span><strong>词义选择</strong></div>
-                <div><span>范围</span><strong id="quizRangeText">当前词表</strong></div>
-              </div>
-              <p class="status-note">测验结果会自动更新你的学习状态。</p>
-            </aside>
           </div>
         </section>
 
@@ -227,7 +197,6 @@
                 <h2>考研高频词表</h2>
                 <p id="tableCountText" class="table-count">正在加载词表...</p>
               </div>
-              <button id="resetBtn" type="button">清空本地进度</button>
             </div>
             <div class="word-table-wrap">
               <table>
@@ -249,6 +218,6 @@
       </section>
     </main>
 
-    <script src="./app.js"></script>
+    <script src="./app.js?v=20260703-12"></script>
   </body>
 </html>
