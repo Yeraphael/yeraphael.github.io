@@ -805,7 +805,10 @@ td strong {
 }
 
 @media (max-width: 760px) {
+  html,
   body {
+    width: 100%;
+    background: #fff;
     overflow: auto;
   }
 
@@ -816,13 +819,18 @@ td strong {
     justify-content: center;
     justify-items: center;
     gap: 18px;
-    padding: 22px 18px 26px;
+    width: 100%;
+    border-left: 0;
+    border-right: 0;
+    padding: 18px 0 18px;
     text-align: center;
+    background: #fff;
   }
 
   .brand-block {
     width: 100%;
     justify-content: center;
+    transform: translateX(-10px);
   }
 
   .brand-logo {
@@ -842,11 +850,14 @@ td strong {
   .mode-tabs {
     width: 100%;
     grid-template-columns: repeat(3, 1fr);
+    gap: 0;
     border: 1px solid var(--line);
-    border-radius: 16px;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
     padding: 6px;
     background: #fff;
-    box-shadow: var(--soft-shadow);
+    box-shadow: none;
   }
 
   .tab {
@@ -857,29 +868,39 @@ td strong {
   .app-shell {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 0;
+    width: 100%;
     height: auto;
     overflow: visible;
-    padding: 0 20px 28px;
+    padding: 0;
+    background: #fff;
   }
 
   .sidebar {
-    gap: 14px;
+    gap: 0;
+    width: 100%;
     height: auto;
     overflow: visible;
+    background: #fff;
   }
 
   .workspace {
+    width: 100%;
     height: auto;
     overflow: visible;
     padding-right: 0;
+    background: #fff;
+  }
+
+  .study-layout {
+    gap: 0;
+    width: 100%;
   }
 
   .learning-panel {
     position: static;
-    gap: 12px;
-    margin-top: -8px;
-    padding: 22px 26px 26px;
+    gap: 10px;
+    margin-top: 0;
   }
 
   .learning-panel h2,
@@ -899,7 +920,13 @@ td strong {
     row-gap: 12px;
     width: 100%;
     max-width: none;
-    padding: 24px 28px 26px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    padding: 18px 24px;
+    box-shadow: none;
   }
 
   .field-label {
@@ -924,9 +951,17 @@ td strong {
   }
 
   .word-card,
+  .learning-panel,
   .quiz-panel,
   .table-panel {
-    padding: 24px;
+    margin: 0;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    padding: 20px 24px;
+    box-shadow: none;
   }
 
   #wordText {
@@ -945,7 +980,7 @@ td strong {
 
   .review-actions {
     grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
+    gap: 8px;
   }
 
   .review-actions button {
@@ -956,7 +991,7 @@ td strong {
 
   .mini-list {
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+    gap: 8px;
   }
 
   .mini-list > div {
@@ -991,6 +1026,10 @@ td strong {
 }
 
 @media (max-width: 520px) {
+  .app-header {
+    padding-block: 14px;
+  }
+
   .review-actions {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
@@ -1007,6 +1046,13 @@ td strong {
 
   .sidebar > .panel {
     grid-template-columns: 76px minmax(0, 1fr);
-    padding-inline: 24px;
+    padding: 16px 16px;
+  }
+
+  .word-card,
+  .learning-panel,
+  .quiz-panel,
+  .table-panel {
+    padding: 18px 16px;
   }
 }

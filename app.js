@@ -4,6 +4,7 @@ const ETYMOLOGY_URL = "./data/word-etymology.json";
 const PROGRESS_URL = "./api/progress";
 const AUDIO_URL = "./api/audio";
 const PROGRESS_KEY = "oxywords-app-progress-v1";
+const LEGACY_PROGRESS_KEY = "oxywords-progress-v1";
 const DAILY_GOAL = 40;
 
 const state = {
@@ -118,6 +119,31 @@ function hasPlusStorage() {
   return Boolean(window.plus?.storage);
 }
 
+function isLocalServer() {
+  return ["localhost", "127.0.0.1", "::1"].includes(window.location.hostname);
+}
+
+function emptyProgress() {
+  return { words: {}, currentIndex: 0 };
+}
+
+function normalizeProgress(progress) {
+  return {
+    words: progress?.words && typeof progress.words === "object" ? progress.words : {},
+    currentIndex: Number.isFinite(progress?.currentIndex) ? progress.currentIndex : 0,
+  };
+}
+
+function readBrowserProgress() {
+  const raw =
+    localStorage.getItem(PROGRESS_KEY) || localStorage.getItem(LEGACY_PROGRESS_KEY);
+  return raw ? normalizeProgress(JSON.parse(raw)) : emptyProgress();
+}
+
+function writeBrowserProgress(progress) {
+  localStorage.setItem(PROGRESS_KEY, JSON.stringify(normalizeProgress(progress)));
+}
+
 function waitForPlusReady(timeout = /Html5Plus|HBuilder|DCloud/i.test(navigator.userAgent) ? 3000 : 0) {
   if (hasPlusStorage()) return Promise.resolve();
   return new Promise((resolve) => {
@@ -137,39 +163,67 @@ async function readProgress() {
   await waitForPlusReady();
   if (hasPlusStorage()) {
     const raw = window.plus.storage.getItem(PROGRESS_KEY);
-    return raw ? JSON.parse(raw) : { words: {}, currentIndex: 0 };
+    return raw ? normalizeProgress(JSON.parse(raw)) : emptyProgress();
   }
 
-  const res = await fetch(PROGRESS_URL);
-  if (!res.ok) throw new Error(`Cannot load ${PROGRESS_URL}: ${res.status}`);
-  return res.json();
+  if (!isLocalServer()) return readBrowserProgress();
+
+  try {
+    const res = await fetch(PROGRESS_URL);
+    if (!res.ok) throw new Error(`Cannot load ${PROGRESS_URL}: ${res.status}`);
+    const progress = normalizeProgress(await res.json());
+    writeBrowserProgress(progress);
+    return progress;
+  } catch (error) {
+    console.warn("Falling back to browser progress storage.", error);
+    return readBrowserProgress();
+  }
 }
 
 async function writeProgress(progress) {
+  const normalized = normalizeProgress(progress);
   await waitForPlusReady();
   if (hasPlusStorage()) {
-    window.plus.storage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+    window.plus.storage.setItem(PROGRESS_KEY, JSON.stringify(normalized));
     return;
   }
 
-  const res = await fetch(PROGRESS_URL, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify(progress),
-  });
-  if (!res.ok) throw new Error(`Cannot save ${PROGRESS_URL}: ${res.status}`);
+  writeBrowserProgress(normalized);
+
+  if (!isLocalServer()) return;
+
+  try {
+    const res = await fetch(PROGRESS_URL, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(normalized),
+    });
+    if (!res.ok) throw new Error(`Cannot save ${PROGRESS_URL}: ${res.status}`);
+  } catch (error) {
+    console.warn("Progress saved in browser storage only.", error);
+  }
 }
 
 async function clearProgress() {
   await waitForPlusReady();
   if (hasPlusStorage()) {
     window.plus.storage.removeItem(PROGRESS_KEY);
-    return { words: {}, currentIndex: 0 };
+    return emptyProgress();
   }
 
-  const res = await fetch(PROGRESS_URL, { method: "DELETE" });
-  if (!res.ok) throw new Error(`Cannot reset ${PROGRESS_URL}: ${res.status}`);
-  return res.json();
+  localStorage.removeItem(PROGRESS_KEY);
+  localStorage.removeItem(LEGACY_PROGRESS_KEY);
+
+  if (!isLocalServer()) return emptyProgress();
+
+  try {
+    const res = await fetch(PROGRESS_URL, { method: "DELETE" });
+    if (!res.ok) throw new Error(`Cannot reset ${PROGRESS_URL}: ${res.status}`);
+  } catch (error) {
+    console.warn("Browser progress reset; server progress was not available.", error);
+  }
+
+  return emptyProgress();
 }
 
 function normalizeWord(word) {
