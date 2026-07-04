@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "scan",
+    core_en: "scan = to look over carefully or systematically, often line by line",
+    core_cn: "scan 的核心是“按顺序扫视检查”：从诗行检查，到现代扫描。",
+    etymology_en: "From Latin scandere, 'to climb, mount', later used in poetry for measuring verse by stepping through its metrical feet. The sense developed into examining line by line, then sweeping with a machine.",
+    etymology_cn: "scan 的深层来自拉丁语 scandere，意思是攀登、一步步上去。后来在诗歌里 scan a line 指按音步一步步检查诗行格律，就像沿着诗行“踩格子”。现代 scan 继承了这种逐行、逐点检查的动作：眼睛快速扫读，机器逐行扫描，软件扫描文件。",
+    memory_cn: "记 scan 时想象眼睛或扫描仪的光束从左到右一行行扫过去：不是深读每个细节，而是按路径检查、寻找信息、捕捉异常。",
+    extension_cn: "scan 可指浏览、扫读、医学扫描、安检扫描、电脑病毒扫描。scanner 是扫描仪；CT scan 是 CT 扫描。",
+    example_en: "She scanned the list quickly to find her name.",
+    example_cn: "她快速扫视名单，寻找自己的名字。",
+    components: [
+      { part: "scan / scand", en: "step through; climb; examine line by line", cn: "一步步走过；攀登；逐行检查" }
+    ],
+    core: "scan = sweep through and inspect.",
+    ety: "Latin scandere = climb/step. 从诗歌逐步量韵到现代逐行扫描。",
+    mem: "光束一行行扫过去，就是 scan。",
+    cmp: "scan 强调快速或系统扫查；read 是阅读；skim 是略读抓大意；examine 是仔细检查。",
+    read: "scan 在科技和医学中常是机器扫描，在阅读技巧中常是快速查找信息。",
+    one_en: "To scan is to look over or examine something systematically, often quickly.",
+    one_cn: "scan 是按顺序扫过并检查，可以是眼睛扫读，也可以是机器扫描。",
+    hook: "scan 像一步步踩过每一行。"
+  },
+  {
+    word: "regulation",
+    core_en: "regulation = a rule that controls how something is run",
+    core_cn: "regulation 的核心是“把事情拉直、管住的规则”。",
+    etymology_en: "From regulate + -ion. Regulate comes from Latin regula 'rule, straight stick, bar', from regere 'to guide, rule, keep straight'.",
+    etymology_cn: "regulation 来自 regulate + -ion。regulate 的源头是拉丁语 regula，意思是直尺、规则、准则；更深来自 regere，表示引导、统治、使保持直。词源画面是一把尺子把弯乱的行为校正到标准线上。",
+    memory_cn: "记 regulation 时想象交通路口的红绿灯和规则：没有规则，车辆混乱；有 regulation，行为被约束到可预期轨道上。金融、环境、教育、市场都需要 regulation 来设边界。",
+    extension_cn: "regulation 可指具体规定，也可指监管过程。regulate 是管制、调节；regular 是规则的、定期的；regulator 是监管者或调节器。",
+    example_en: "New environmental regulations will limit pollution from factories.",
+    example_cn: "新的环境法规将限制工厂污染。",
+    components: [
+      { part: "reg / regere", en: "rule; guide; keep straight", cn: "统治；引导；使保持直" },
+      { part: "regula", en: "rule; straight bar", cn: "规则；直尺" },
+      { part: "-ion", en: "action/result noun suffix", cn: "名词后缀，表示行为或结果" }
+    ],
+    core: "regulation = rule-based control.",
+    ety: "Latin regula = straight rule. regulation 是用规则校正和约束行为。",
+    mem: "一把尺子把行为拉回标准线：regulation。",
+    cmp: "regulation 强调规定或监管；rule 更普通；law 是法律；policy 是政策方针。",
+    read: "government regulation 常译为政府监管，不只是单条规定。",
+    one_en: "A regulation is an official rule or control for how something should operate.",
+    one_cn: "regulation 是用来约束、调节和管理行为的正式规则。",
+    hook: "regula 是尺子，regulation 是用尺子立规矩。"
+  },
+  {
+    word: "nurse",
+    core_en: "nurse = a person who cares for the sick, or to feed and care for someone",
+    core_cn: "nurse 的核心是“喂养和照料”：从哺乳到护理病人。",
+    etymology_en: "From Old French norrice / nourrice, from Late Latin nutricia 'nurse', from Latin nutrire 'to feed, nourish'.",
+    etymology_cn: "nurse 来自古法语 nourrice，源头是拉丁语 nutrire，意思是喂养、滋养。最早的 nurse 常指乳母、照料孩子的人，核心是给生命提供营养和照顾。后来扩展为照顾病人的专业护理人员。",
+    memory_cn: "记 nurse 时想象一个人守在病床旁：喂水、换药、观察、安慰。nurse 不只是“护士”这个职业名称，动词里还有“护理、照料、培育、怀有某种情绪”的意思。",
+    extension_cn: "nursing 是护理；nursery 是托儿所或苗圃，也围绕照料成长。nurse a baby 是喂奶/照料婴儿；nurse a hope/grudge 是长期怀有希望/怨恨。",
+    example_en: "The nurse checked the patient's temperature every four hours.",
+    example_cn: "护士每四小时检查一次病人的体温。",
+    components: [
+      { part: "nurs / nour", en: "feed; nourish; care", cn: "喂养；滋养；照料" },
+      { part: "nutrire", en: "to feed", cn: "喂养；供给营养" }
+    ],
+    core: "nurse = nourish and care.",
+    ety: "Latin nutrire = feed/nourish. nurse 的底层不是医院，而是照料生命。",
+    mem: "喂养、守护、照料，就是 nurse。",
+    cmp: "nurse 是护士或护理；doctor 是医生；caregiver 是照护者；nurture 强调养育培育。",
+    read: "nurse 作动词时可表示护理，也可表示长期怀有某种情绪或想法。",
+    one_en: "A nurse cares for the sick; to nurse is to feed, care for, or nurture.",
+    one_cn: "nurse 是照料病人的人，也可表示喂养、护理和培育。",
+    hook: "nurse 和 nourish 同源，都围绕滋养照料。"
+  },
+  {
+    word: "expose",
+    core_en: "expose = to put something out into the open so it can be seen or affected",
+    core_cn: "expose 的核心是“摆到外面”：让隐藏的东西暴露出来，或让人接触某种影响。",
+    etymology_en: "From Old French exposer, from Latin exponere, from ex- 'out' + ponere 'to put, place'.",
+    etymology_cn: "expose 来自古法语 exposer，深层是拉丁语 exponere：ex- = 向外，ponere = 放置。词源画面非常清楚：把原来里面、下面、暗处的东西放到外面来。于是 expose 可以表示揭露、暴露、使接触、使遭受。",
+    memory_cn: "记 expose 时想象掀开盖子，把里面的东西放到阳光下。expose corruption 是揭露腐败；expose skin to sunlight 是让皮肤暴露在阳光下；be exposed to English 是接触英语环境。",
+    extension_cn: "exposure 是暴露、接触、曝光。exposed 可表示无遮蔽的、易受攻击的。注意 expose to 不一定负面，也可以表示接触新思想。",
+    example_en: "The report exposed serious problems in the food industry.",
+    example_cn: "这份报告揭露了食品行业中的严重问题。",
+    components: [
+      { part: "ex-", en: "out", cn: "向外；出来" },
+      { part: "pose / ponere", en: "to put; place", cn: "放置；摆放" }
+    ],
+    core: "expose = put out into view/contact.",
+    ety: "Latin exponere = put out. expose 是把东西摆到外面。",
+    mem: "掀开盖子，让里面的东西见光：expose。",
+    cmp: "expose 强调暴露/揭露；reveal 强调揭示；disclose 强调公开信息；uncover 强调揭开遮盖。",
+    read: "be exposed to 常译为“接触到/暴露于”，要看对象是语言、风险、阳光还是污染。",
+    one_en: "To expose is to put something into view or contact, often after it was hidden or protected.",
+    one_cn: "expose 是把隐藏或受保护的东西放到外面，使其可见或受影响。",
+    hook: "ex + pose：向外摆出来。"
+  },
+  {
+    word: "being",
+    core_en: "being = existence, or a living thing that exists",
+    core_cn: "being 的核心是“存在”：可以是存在这件事，也可以是一个存在着的生命。",
+    etymology_en: "From be + -ing. Be is an ancient Indo-European verb of existence; being names the state or entity of existing.",
+    etymology_cn: "being 来自 be + -ing。be 是英语中最古老、最基础的“存在/是”动词之一。being 把 be 名词化：可以表示“存在、生存、存在状态”，也可以表示“存在者、生物、生命体”。",
+    memory_cn: "记 being 时想象一句最基础的话：I am. 这就是存在。human being 不是强调职业、身份、国籍，而是“一个人类存在者”。",
+    extension_cn: "being 可指存在、生物、生命；for the time being 表示暂时；well-being 表示幸福安康。being 作现在分词还可用于被动或进行结构，如 is being built。",
+    example_en: "Every human being needs food, safety, and respect.",
+    example_cn: "每一个人都需要食物、安全和尊重。",
+    components: [
+      { part: "be", en: "exist; be", cn: "存在；是" },
+      { part: "-ing", en: "state/entity noun or participle ending", cn: "名词化或分词后缀，表示状态或正在进行" }
+    ],
+    core: "being = existing / existent thing.",
+    ety: "be 是基础存在动词；being 是存在的状态或存在者。",
+    mem: "I am，所以 I am a being。",
+    cmp: "being 强调存在者或存在状态；creature 强调生物；existence 强调存在本身；life 强调生命过程。",
+    read: "human being 是“人”；for the time being 是“暂时”；being done 是被动进行结构。",
+    one_en: "Being means existence or a living thing that exists.",
+    one_cn: "being 是存在本身，也可以是一个存在着的生命体。",
+    hook: "be 是存在，being 是存在者。"
+  },
+  {
+    word: "truth",
+    core_en: "truth = what is real, faithful, and not false",
+    core_cn: "truth 的核心是“真实可靠”：事实如此，也值得信赖。",
+    etymology_en: "From Old English treowth / triewth, meaning 'faithfulness, constancy, truth', from treowe 'faithful, true'.",
+    etymology_cn: "truth 来自古英语 treowth / triewth，早期意思包括忠诚、可靠、恒定、真实，来自 treowe（忠实的、真实的）。所以 truth 的底层不只是“事实正确”，还带有“可信、忠于事实、不欺骗”的道德色彩。",
+    memory_cn: "记 truth 时想象一根不会弯的直木桩：它可靠、稳定、不变形。说 truth，就是让语言忠于事实；seek truth，就是寻找真实可靠的情况。",
+    extension_cn: "true 是形容词；truthful 是诚实的；truthfulness 是诚实性。in truth 表示事实上；the truth is... 表示事实是……。",
+    example_en: "The truth is often more complicated than it first appears.",
+    example_cn: "真相往往比最初看起来更复杂。",
+    components: [
+      { part: "true / treowe", en: "faithful; reliable; real", cn: "忠实的；可靠的；真实的" },
+      { part: "-th", en: "state or quality noun suffix", cn: "名词后缀，表示状态或性质" }
+    ],
+    core: "truth = true-ness / faithful reality.",
+    ety: "Old English treowth = faithfulness/truth. truth 把事实和可信连在一起。",
+    mem: "语言忠于事实，就是 truth。",
+    cmp: "truth 强调真相/真实性；fact 是事实点；reality 是现实；honesty 强调诚实品质。",
+    read: "truth 在哲学、科学、新闻中可能分别指真理、事实真相、真实性。",
+    one_en: "Truth is what is real, accurate, and faithful to fact.",
+    one_cn: "truth 是真实可靠、忠于事实的东西。",
+    hook: "true + th：真实这种性质。"
+  },
+  {
+    word: "distance",
+    core_en: "distance = the space or difference between two points",
+    core_cn: "distance 的核心是“两点之间隔开的空间或差距”。",
+    etymology_en: "From Latin distantia, from distare 'to stand apart', from dis- 'apart' + stare 'to stand'.",
+    etymology_cn: "distance 来自拉丁语 distantia，源自动词 distare：dis- = 分开，stare = 站立。词源画面是两个东西分开站着，中间隔出一段空间。后来也可引申为时间距离、心理距离、社会差距、观点差异。",
+    memory_cn: "记 distance 时想象两个人站在操场两端：他们之间的那段空白就是 distance。long-distance travel 是长距离旅行；emotional distance 是情感距离；keep a distance 是保持距离。",
+    extension_cn: "distant 是遥远的、疏远的；distance learning 是远程学习；social distance 是社交距离。distance oneself from 表示使自己与某事保持距离。",
+    example_en: "The distance between the two cities is about 300 kilometers.",
+    example_cn: "这两座城市之间的距离约为 300 公里。",
+    components: [
+      { part: "dis-", en: "apart", cn: "分开" },
+      { part: "st / stare", en: "to stand", cn: "站立" },
+      { part: "-ance", en: "state noun suffix", cn: "名词后缀，表示状态" }
+    ],
+    core: "distance = standing apart.",
+    ety: "Latin distare = stand apart. distance 就是分开站造成的间隔。",
+    mem: "两点分开站，中间就是 distance。",
+    cmp: "distance 强调距离或差距；gap 强调裂缝/差距；interval 强调间隔；range 强调范围。",
+    read: "distance 可物理、时间、心理、社会抽象使用，要看搭配。",
+    one_en: "Distance is the space, time, or difference between two points or people.",
+    one_cn: "distance 是两个点、时间或人之间分开形成的间隔和差距。",
+    hook: "dis + stand：分开站，就是距离。"
+  },
+  {
+    word: "count",
+    core_en: "count = to number things one by one, or to matter",
+    core_cn: "count 的核心是“逐个计算”，再引申为“算数、重要”。",
+    etymology_en: "From Old French conter / compter, from Latin computare 'to calculate', from com- 'together' + putare 'to reckon, think, prune'.",
+    etymology_cn: "count 来自古法语 conter / compter，源头是拉丁语 computare：com- = 一起，putare = 计算、考虑，也有修剪、清理的意思。核心画面是把项目整理出来逐个计算。后来 count 还引申为“被算进去”，所以表示“重要、算数”。",
+    memory_cn: "记 count 时想象数硬币：一枚、两枚、三枚。每一枚都被算进去，才得到总数。Your opinion counts 意思是你的意见被算进去，所以重要。",
+    extension_cn: "count 可作动词“数数、认为、算作、重要”，也可作名词“计数、总数”。count on 表示依靠；countdown 是倒计时。",
+    example_en: "Every vote counts in a close election.",
+    example_cn: "在势均力敌的选举中，每一票都很重要。",
+    components: [
+      { part: "com-", en: "together", cn: "一起" },
+      { part: "put / computare", en: "reckon; calculate; think", cn: "计算；估量；思考" }
+    ],
+    core: "count = reckon items into a total.",
+    ety: "Latin computare = calculate together. count 和 compute 是亲戚。",
+    mem: "被算进总数，就 count；被算进去，也就重要。",
+    cmp: "count 强调计数或算入；calculate 强调计算；number 可作编号；matter 强调重要。",
+    read: "count on 是依靠，不是数在……上；count as 是算作。",
+    one_en: "To count is to number things, include them in a total, or matter.",
+    one_cn: "count 是逐个计算、算入总数，也因此可表示重要。",
+    hook: "算进去的东西才 count。"
+  },
+  {
+    word: "hit",
+    core_en: "hit = to strike with force, or to reach/affect suddenly",
+    core_cn: "hit 的核心是“撞上、打中”：力量接触目标。",
+    etymology_en: "From Old English hyttan or related Old Norse hitta influences, meaning 'to meet with, hit, find'. Its deeper origin is uncertain.",
+    etymology_cn: "hit 的历史来源不完全稳定，常与古英语 hyttan 或古诺尔斯语 hitta（遇到、碰上、击中、找到）联系。可靠核心是“接触到目标”：拳头打中、子弹击中、消息突然打到心里、歌曲命中大众口味。",
+    memory_cn: "记 hit 时想象球棒击中球的一瞬间：目标被打中，产生冲击。hit a target 是击中目标；a storm hit the city 是暴风袭击城市；a hit song 是大受欢迎的歌，像击中了公众。",
+    extension_cn: "hit 可作动词和名词。hit the road 是上路；hit the books 是开始用功；hit record high 是达到历史新高。",
+    example_en: "The news hit him hard.",
+    example_cn: "这个消息对他打击很大。",
+    components: [
+      { part: "hit", en: "strike; meet with; reach a target", cn: "打击；碰上；击中目标" }
+    ],
+    core: "hit = strike/reach the target.",
+    ety: "Old English/Old Norse related forms, deeper origin uncertain. 不宜硬拆。",
+    mem: "球棒打中球的瞬间，就是 hit。",
+    cmp: "hit 强调击中/冲击；strike 更正式或突然打击；beat 强调反复打；reach 强调到达。",
+    read: "hit 在新闻中常译为“袭击、影响、达到”，不总是“打”。",
+    one_en: "To hit is to strike, reach, or affect something with force.",
+    one_cn: "hit 是力量或影响打到目标上，可以是击打、袭击、达到或走红。",
+    hook: "hit 就是打中目标。"
+  },
+  {
+    word: "ticket",
+    core_en: "ticket = a small written token proving a right, notice, or record",
+    core_cn: "ticket 的核心是“一张小凭证”：证明你有权进入、乘坐、领取或被记录。",
+    etymology_en: "From Old French etiquet / estiquet, meaning 'label, note', related to etiquette. It developed into a small written slip or official note.",
+    etymology_cn: "ticket 来自古法语 etiquet / estiquet，意思是标签、小纸条、说明，和 etiquette（礼仪、规矩标签）有亲缘关系。ticket 的核心是一张小纸片/小记录，上面写着某种权利、信息或处罚。",
+    memory_cn: "记 ticket 时想象手里拿着一张小纸片：电影票让你进场，车票让你乘车，parking ticket 记录违章罚款，lottery ticket 代表中奖可能。",
+    extension_cn: "ticket 可指票、罚单、标签式凭证，也可作动词表示给罚单。ticket office 是售票处；one-way ticket 是单程票。",
+    example_en: "You need a ticket to enter the museum.",
+    example_cn: "你需要一张票才能进入博物馆。",
+    components: [
+      { part: "ticket / etiquet", en: "small label; note; token", cn: "小标签；纸条；凭证" }
+    ],
+    core: "ticket = small written proof/token.",
+    ety: "Old French etiquet = label/note. 从小标签到各种票据凭证。",
+    mem: "一张小纸片证明你能进、能坐、或被罚：ticket。",
+    cmp: "ticket 是票或罚单；pass 强调通行证；receipt 是收据；label 是标签。",
+    read: "ticket 根据语境可译为票、罚单、候选名单或解决方案入口。",
+    one_en: "A ticket is a small document or record giving a right, notice, or proof.",
+    one_cn: "ticket 是一张小凭证，可代表入场权、乘车权、记录或罚单。",
+    hook: "ticket 原是小标签，现在是小凭证。"
+  }
+]);

@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "respond",
+    core_en: "respond = to answer back or react to something",
+    core_cn: "respond 的核心是“回过去”：听到、看到、受到刺激之后给出回应。",
+    etymology_en: "From Latin respondere, from re- 'back' + spondere 'to pledge, promise, answer formally'.",
+    etymology_cn: "respond 来自拉丁语 respondere：re- = 回、向后，spondere = 承诺、保证、郑重回答。最早有一种正式回应、作出答复的感觉。现代 respond 保留了“回过去”的核心，可以是回答问题，也可以是身体、系统、市场对刺激作出反应。",
+    memory_cn: "记 respond 时想象有人向你抛来一句话或一个信号，你把答案抛回去。医生说 the patient responded to treatment，不是病人开口回答，而是身体对治疗产生了反应。",
+    extension_cn: "respond to 是高频搭配：respond to a question 回答问题；respond to criticism 回应批评；respond to treatment 对治疗有反应。response 是名词“回应、反应”。",
+    example_en: "The company responded quickly to customers' complaints.",
+    example_cn: "公司迅速回应了顾客的投诉。",
+    components: [
+      { part: "re-", en: "back", cn: "回；向后" },
+      { part: "spond", en: "pledge; answer formally", cn: "承诺；正式回答" }
+    ],
+    core: "respond = answer or react back.",
+    ety: "Latin respondere = answer back / pledge in return. spond 也在 correspond, sponsor 中留下痕迹。",
+    mem: "外界给你一个信号，你回一个动作或答案：respond。",
+    cmp: "respond 强调回应或反应；answer 更偏回答问题；react 更偏本能反应；reply 更偏口头或书面回复。",
+    read: "respond to treatment / pressure / change 常译为“对……有反应”，不一定是语言回答。",
+    one_en: "To respond is to answer or react back to a question, event, or stimulus.",
+    one_cn: "respond 是对问题、事件或刺激作出回应和反应。",
+    hook: "re + spond：把回应送回去。"
+  },
+  {
+    word: "seven",
+    core_en: "seven = the number after six and before eight",
+    core_cn: "seven 的核心就是数字 7，位于 six 和 eight 之间。",
+    etymology_en: "From Old English seofon, from Proto-Germanic *sebun, ultimately from Proto-Indo-European *septm, the ancient word for seven.",
+    etymology_cn: "seven 来自古英语 seofon，往前可追到原始日耳曼语 *sebun，再往前是原始印欧语 *septm。它是非常古老的基础数字词，和 Latin septem、Greek hepta、Sanskrit sapta 都有远亲关系。",
+    memory_cn: "记 seven 时可以把它放进文化记忆里：seven days in a week（一周七天）、seven seas（七海）、Seven Wonders（七大奇迹）。数字 7 在很多文化里常带有完整、周期、神秘的感觉。",
+    extension_cn: "seven 本身是数词；seventh 是第七；seventeen 是十七；seventy 是七十。注意 seven 和 heaven 发音相近但词源不同。",
+    example_en: "There are seven days in a week.",
+    example_cn: "一周有七天。",
+    components: [
+      { part: "seven / seofon", en: "ancient Indo-European number word", cn: "古老印欧基础数字词" }
+    ],
+    core: "seven = 7.",
+    ety: "Old English seofon < PIE *septm. 基础数字词，不要硬拆。",
+    mem: "一周七天，seven 是周期感很强的数字。",
+    cmp: "seven 是基数七；seventh 是序数第七；seventy 是七十；seventeen 是十七。",
+    read: "seven 在习语或文化表达里常有象征完整周期的味道，但普通阅读先按数字理解。",
+    one_en: "Seven is the number 7.",
+    one_cn: "seven 是数字 7，一个非常古老的基础数字词。",
+    hook: "seven days make a week。"
+  },
+  {
+    word: "gift",
+    core_en: "gift = something given freely, or a natural ability given to someone",
+    core_cn: "gift 的核心是“被给予的东西”：可以是礼物，也可以是天赋。",
+    etymology_en: "From Old Norse gift and related Germanic forms, from the root of give. It originally means 'a thing given'.",
+    etymology_cn: "gift 来自古诺尔斯语 gift 及相关日耳曼形式，和 give（给予）同根。它最原始、最清楚的意思就是“被给出来的东西”。所以 gift 既是别人给你的礼物，也可以是天生被赋予的才能。",
+    memory_cn: "记 gift 时想象一只手把盒子递给你：这是外在礼物。再想象一个人天生会唱歌、画画、理解语言，这像命运或自然“给”他的能力，所以也是 gift。",
+    extension_cn: "gifted 表示有天赋的；gift shop 是礼品店；gift of the gab 表示能说会道。gift 作动词也可表示赠送，但较正式。",
+    example_en: "She has a gift for explaining difficult ideas clearly.",
+    example_cn: "她有一种把困难观点解释清楚的天赋。",
+    components: [
+      { part: "gif / give", en: "give; something given", cn: "给予；被给予之物" },
+      { part: "-t", en: "old noun ending/result trace", cn: "古老名词结果痕迹，不需单独硬拆" }
+    ],
+    core: "gift = given thing or given ability.",
+    ety: "Germanic root of give. gift 是 give 出来的结果。",
+    mem: "别人递给你的盒子是 gift，自然递给你的能力也是 gift。",
+    cmp: "gift 强调赠与物或天赋；present 更偏礼物；talent 强调才能；ability 强调能力。",
+    read: "have a gift for... 常译为“有……天赋”，不是有某个礼物。",
+    one_en: "A gift is something given freely, including a present or a natural talent.",
+    one_cn: "gift 是被给予的东西，所以既是礼物，也是天赋。",
+    hook: "gift = what is given。"
+  },
+  {
+    word: "artist",
+    core_en: "artist = a person skilled in making art or practicing a creative craft",
+    core_cn: "artist 的核心是“掌握技艺并创造艺术的人”。",
+    etymology_en: "From art + -ist. Art comes from Latin ars / artem, meaning 'skill, craft, technique, art'.",
+    etymology_cn: "artist 来自 art + -ist。art 的源头是拉丁语 ars / artem，原意是技巧、技艺、手艺，后来发展为艺术。-ist 表示从事某活动或持某立场的人。所以 artist 不只是“画家”，而是用技艺进行艺术创造的人。",
+    memory_cn: "记 artist 时不要只想到画画的人。音乐家、雕塑家、表演艺术家、数字艺术家都可以是 artist。核心是 ars：有技巧、有表达、有创造。",
+    extension_cn: "artist 可指艺术家，也可指某领域高手，如 escape artist（逃脱高手）。artistic 是艺术的、有艺术感的；artistry 是艺术技巧。",
+    example_en: "The artist used light and shadow to create a sense of depth.",
+    example_cn: "这位艺术家用光影创造出深度感。",
+    components: [
+      { part: "art", en: "skill; craft; art", cn: "技艺；手艺；艺术" },
+      { part: "-ist", en: "person who practices or is concerned with", cn: "从事某活动或领域的人" }
+    ],
+    core: "artist = person of art/skill.",
+    ety: "Latin ars = skill/craft. artist 是把技艺转化为创造的人。",
+    mem: "art 原本是技艺，artist 是技艺的实践者。",
+    cmp: "artist 泛指艺术创作者；painter 是画家；sculptor 是雕塑家；designer 偏设计者。",
+    read: "artist 在阅读中可能指艺术家，也可能泛指某领域的高手，要看修饰语。",
+    one_en: "An artist is a person who creates art or practices a creative skill.",
+    one_cn: "artist 是用技艺进行艺术创造的人，不只限于画家。",
+    hook: "art 是技艺，artist 是有技艺的人。"
+  },
+  {
+    word: "double",
+    core_en: "double = twofold, made of two, or made twice as much",
+    core_cn: "double 的核心是“两份”：两个、双倍、加倍。",
+    etymology_en: "From Old French doble, from Latin duplus 'twofold', from duo 'two' + -plus 'fold'.",
+    etymology_cn: "double 来自古法语 doble，源头是拉丁语 duplus：duo = two（二），-plus = fold（倍、折）。所以 double 的底层不是“复杂”，而是“两倍、两层、两份”。",
+    memory_cn: "记 double 时想象一张纸对折：一层变两层；一个数量复制一次变两倍。double room 是双人间，double the price 是价格翻倍，double meaning 是双重含义。",
+    extension_cn: "double 可作形容词、动词、名词、副词。double-check 是再检查一次；double standard 是双重标准；double as 表示兼作。",
+    example_en: "The population of the town doubled in ten years.",
+    example_cn: "这个镇的人口在十年内翻了一番。",
+    components: [
+      { part: "duo / doub", en: "two", cn: "二；两个" },
+      { part: "plus / -ble", en: "fold", cn: "倍；折" }
+    ],
+    core: "double = twofold.",
+    ety: "Latin duplus = twofold. 和 dual, duet, duplicate 的 du-/duo 同根。",
+    mem: "一份复制成两份，就是 double。",
+    cmp: "double 是两倍/双的；dual 强调二元；twice 是两次；duplicate 强调复制品。",
+    read: "double as 表示“兼任/兼作”，不是数量翻倍。",
+    one_en: "Double means made of two parts or increased to twice as much.",
+    one_cn: "double 是两份、双重，或把数量变成两倍。",
+    hook: "duo 是二，double 就是 twofold。"
+  },
+  {
+    word: "novel",
+    core_en: "novel = new and unfamiliar; also a long fictional story",
+    core_cn: "novel 的核心是“新的”：新奇的事物，后来也指一种新式长篇故事。",
+    etymology_en: "From Old French novel, from Latin novellus 'new, young, fresh', diminutive of novus 'new'. The noun 'novel' developed from Italian novella, a new little story, then a prose fiction form.",
+    etymology_cn: "novel 来自古法语 novel，源头是拉丁语 novellus（新的、年轻的、新鲜的），来自 novus（新）。作为名词“长篇小说”，它经由意大利语 novella（新故事、小故事）发展而来，后来指较长的散文虚构作品。",
+    memory_cn: "记 novel 时抓住 nov = new。novel idea 是新颖想法；novel virus 是新型病毒；a novel 最初可理解为“新故事”，后来固定为长篇小说体裁。",
+    extension_cn: "novel 作形容词常见于学术和新闻，表示新颖的、前所未有的。novelty 是新奇性；innovation 也含 nov 的新意。",
+    example_en: "The researchers developed a novel method for storing energy.",
+    example_cn: "研究人员开发了一种储存能源的新方法。",
+    components: [
+      { part: "nov", en: "new", cn: "新的" },
+      { part: "-el", en: "diminutive/historical ending", cn: "历史小称或词尾痕迹" }
+    ],
+    core: "novel = new; new story.",
+    ety: "Latin novus/novellus = new. 小说义来自 novella，新故事。",
+    mem: "novel 的根是 new，新想法和新故事都在里面。",
+    cmp: "novel 作形容词是新颖的；new 更普通；original 强调原创；fiction 是小说/虚构文学总称。",
+    read: "novel 在科技文中多是形容词“新颖的”，在文学语境才多是名词“长篇小说”。",
+    one_en: "Novel means new and unusual, and as a noun a long work of fiction.",
+    one_cn: "novel 的底层是“新的”，可指新颖的，也可指长篇小说这种新故事传统。",
+    hook: "nov = new：novel idea，新想法；novel，新故事。"
+  },
+  {
+    word: "page",
+    core_en: "page = one side of a written sheet, or a young attendant in older usage",
+    core_cn: "page 的核心常用义是“书页的一面”，另有“侍童”这个不同来源/历史义。",
+    etymology_en: "The 'sheet of writing' sense comes from Latin pagina 'page, written sheet, trellis', from pangere 'to fasten, fix'. The 'young servant' sense came through French page and is historically separate or uncertain.",
+    etymology_cn: "page 的“书页”义来自拉丁语 pagina，表示书页、写字页，也曾有格架、棚架之意，深层与 pangere（固定、插入、钉住）有关，像把文字固定在一面上。另一个 page = 侍童/小随从，经法语进入英语，来源不同或不确定，和书页义不要混为一个故事。",
+    memory_cn: "记 page 时想象文字被固定在一张纸的一面上。turn the page 是翻页，也常引申为翻开人生新篇章。web page 则是数字时代的一“页”。",
+    extension_cn: "page 可指书页、网页、版面，也可作动词表示呼叫某人（传统上通过传呼系统）。page number 是页码；homepage 是主页。",
+    example_en: "Please turn to page 35 and read the first paragraph.",
+    example_cn: "请翻到第 35 页，阅读第一段。",
+    components: [
+      { part: "pagina", en: "written page; fixed sheet", cn: "写字页；固定文字的一面" },
+      { part: "pang", en: "to fasten; fix", cn: "固定；钉住" }
+    ],
+    core: "page = fixed written surface.",
+    ety: "Latin pagina = page/written sheet. 侍童 page 是另一条历史线，不要混拆。",
+    mem: "文字固定在纸的一面上，就是 page。",
+    cmp: "page 是页；sheet 是一张纸；leaf 可指书的一页纸片，两面有两页；webpage 是网页。",
+    read: "turn the page 常有“开启新阶段”的隐喻；page someone 是呼叫某人。",
+    one_en: "A page is one side of a written or digital sheet; another historical page means a young attendant.",
+    one_cn: "page 常指书页或网页的一面；侍童义是另一条历史来源。",
+    hook: "page 是文字被固定住的一面。"
+  },
+  {
+    word: "park",
+    core_en: "park = an enclosed open space; also to place a vehicle temporarily",
+    core_cn: "park 的核心有两条：围起来的开放场地，以及把车临时安放在那里。",
+    etymology_en: "From Old French parc, from Medieval Latin parricus, meaning 'enclosed space, pen, park'. The vehicle sense developed later from placing vehicles in a designated space.",
+    etymology_cn: "park 来自古法语 parc，源头是中古拉丁语 parricus，表示围起来的场地、栏圈、公园。早期 park 是被圈定、管理起来的开放空间。后来汽车时代出现后，park 发展出“把车停放在指定区域”的动词义。",
+    memory_cn: "记 park 时想象一块被边界围起来的绿地：人可以在里面休闲、动物可被圈养。停车 park 也是类似逻辑：把车放进一个划定位置，让它暂时停在那里。",
+    extension_cn: "park 可指公园、园区，也可作动词停车。parking 是停车；car park/parking lot 是停车场；theme park 是主题公园。",
+    example_en: "They parked the car near the entrance to the park.",
+    example_cn: "他们把车停在公园入口附近。",
+    components: [
+      { part: "park / parc", en: "enclosed space", cn: "围起来的场地" }
+    ],
+    core: "park = enclosed open area; place a vehicle in a set spot.",
+    ety: "Old French parc = enclosed space. 公园和停车都围绕“划定空间”。",
+    mem: "公园是圈出的空间，停车是把车放进圈出的位子。",
+    cmp: "park 是公园或停车；garden 偏花园；parking lot 是停车场；reserve 是保护区。",
+    read: "park 作动词也可抽象表示“暂时搁置”，如 park an idea for later。",
+    one_en: "A park is an enclosed open area; to park is to place a vehicle temporarily in a space.",
+    one_cn: "park 是被划定的开放空间，也可指把车临时放进指定位置。",
+    hook: "park 的底层是划出一块空间。"
+  },
+  {
+    word: "largely",
+    core_en: "largely = mostly, to a great extent",
+    core_cn: "largely 的核心是“在很大程度上”。",
+    etymology_en: "From large + -ly. Large comes from Old French large, from Latin largus 'abundant, copious, generous'.",
+    etymology_cn: "largely 来自 large + -ly。large 源自古法语 large，深层来自拉丁语 largus，意思是丰富的、大量的、慷慨的。largely 不是只表示“尺寸大地”，而是表示某种原因、范围或程度占了大部分。",
+    memory_cn: "记 largely 时想象一个饼图：某一块占了很大比例。The success was largely due to teamwork 就是成功很大程度上归因于团队合作。",
+    extension_cn: "largely 常用于解释原因、概括程度：largely because, largely due to, largely ignored。它和 mostly 接近，但 largely 更正式一点。",
+    example_en: "The project succeeded largely because of careful planning.",
+    example_cn: "这个项目成功很大程度上是因为规划细致。",
+    components: [
+      { part: "large", en: "abundant; big; generous", cn: "大量的；大的；丰富的" },
+      { part: "-ly", en: "adverb suffix", cn: "副词后缀" }
+    ],
+    core: "largely = in large part.",
+    ety: "Latin largus = abundant/generous. largely 是“占很大一部分地”。",
+    mem: "饼图里最大那一块，就是 largely。",
+    cmp: "largely 强调很大程度；mostly 强调大多数；mainly 强调主要；greatly 强调程度很强。",
+    read: "largely due to / because 是因果解释信号，表示主要归因。",
+    one_en: "Largely means mostly or to a great extent.",
+    one_cn: "largely 是在很大程度上、主要地、很大一部分地。",
+    hook: "large 的副词：占大块。"
+  },
+  {
+    word: "cent",
+    core_en: "cent = one hundredth of a basic currency unit",
+    core_cn: "cent 的核心是“百分之一”，货币里就是一元的一百分之一。",
+    etymology_en: "From Latin centum 'hundred'. A cent is one hundredth part of a dollar or similar currency unit.",
+    etymology_cn: "cent 来自拉丁语 centum，意思是“一百”。所以 cent 的核心不是某种具体硬币，而是“百分之一”。在美元等货币中，1 cent = 1/100 dollar。percent 里的 cent 也是这个“一百”。",
+    memory_cn: "记 cent 时把它和 century, percent, centimeter 放一起：cent 都和 one hundred 有关。cent 是一元分成一百份中的一份。",
+    extension_cn: "cent 主要作货币单位“分”。century 是一百年；centimeter 是一米的一百分之一；percent 是每一百中多少。",
+    example_en: "The price increased by five cents.",
+    example_cn: "价格上涨了五美分。",
+    components: [
+      { part: "cent", en: "hundred", cn: "一百" }
+    ],
+    core: "cent = one hundredth.",
+    ety: "Latin centum = hundred. cent 家族都围绕 100。",
+    mem: "一美元切成 100 份，每份就是 cent。",
+    cmp: "cent 是货币的一分；percent 是百分比；century 是世纪；penny 可指一便士或一美分硬币。",
+    read: "cent 在金融和价格文本里常指分；在词根里通常提示“一百”。",
+    one_en: "A cent is one hundredth of a dollar or similar currency unit.",
+    one_cn: "cent 是百分之一的货币单位，本质来自“一百”。",
+    hook: "cent = hundred，一美元的一百分之一。"
+  }
+]);

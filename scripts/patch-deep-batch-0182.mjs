@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "volume",
+    core_en: "volume = the amount of space something occupies; the loudness of sound; or one book in a set",
+    core_cn: "volume 的核心是“一卷起来的量/体积”，后来扩展为容积、音量、书卷。",
+    etymology_en: "From Latin volumen 'a roll, scroll, book, volume', from volvere 'to roll, turn'. A written work was once a rolled scroll, so volume became a book. The idea of a rolled or contained mass also connects with quantity, capacity, and later sound level.",
+    etymology_cn: "volume 来自拉丁语 volumen，原意是一卷、卷轴、书卷，源头 volvere 表示滚动、卷起、转动。古代书不是今天的装订册，而常是卷轴，所以一卷书就是 a volume。后来 volume 从“卷起来的一份东西”扩展为物体占据的量、容器可装的量，再到声音的大小。",
+    memory_cn: "记 volume 时，想象一张长纸被卷成 scroll：这是一卷内容，也是一团占空间的东西。书的一卷是 volume；水在瓶中占的空间是 volume；声音像空气中扩散的一团能量，大小也叫 volume。",
+    extension_cn: "常见搭配：the volume of water 水的体积；turn up the volume 调高音量；Volume One 第一卷；sales volume 销量；high-volume production 大批量生产；voluminous 大量的、卷帙浩繁的。",
+    example_en: "Please lower the volume because the baby is sleeping.",
+    example_cn: "请把音量调低，因为宝宝正在睡觉。",
+    components: [
+      { part: "volvere/vol", en: "to roll, turn", cn: "滚动、卷起、转动" },
+      { part: "volumen", en: "roll, scroll, book, volume", cn: "卷轴、书卷、量" }
+    ],
+    core: "rolled unit; amount contained or produced",
+    ety: "Latin volumen = roll or scroll, from volvere = roll",
+    mem: "卷轴卷成一卷内容，也占一团空间：volume。",
+    cmp: "volume 指体积、容量、音量或书卷；capacity 更强调容器最大可容纳量；amount 更泛指数量。",
+    read: "volume 在经济文章中常指交易量/销量，在物理或生活场景中常指体积或音量。",
+    one_en: "Volume is the amount held, sounded, or gathered as a unit.",
+    one_cn: "volume 是被卷成一份、装成一团或发出一团的量。",
+    hook: "volvere = roll"
+  },
+  {
+    word: "bar",
+    core_en: "bar = a long solid piece, a place serving drinks, or a barrier that blocks passage",
+    core_cn: "bar 的核心是“一条横着的长条”，可成为条状物、柜台、酒吧，也可成为阻挡。",
+    etymology_en: "From Old French barre 'rod, bar, barrier', probably from a Vulgar Latin or Gaulish source; deeper origin is uncertain. The central physical image is a long rigid piece set across something. From that come metal bars, a counter in a tavern, a legal bar, and the verb 'to block'.",
+    etymology_cn: "bar 来自古法语 barre，指杆、条、栅栏、障碍，更深来源不完全确定。它的底层画面是一根横放的硬长条：放在窗前是铁栏杆，放在门前是阻挡，放在酒馆顾客和酒之间就是吧台，后来吧台所在的地方也叫 bar。",
+    memory_cn: "记 bar 时，想象一根横木。它可以把路拦住，所以 bar someone from entry 是禁止进入；它可以做柜台，顾客靠着点酒，所以 bar 是酒吧；它可以是一条巧克力或金属，所以 a bar of chocolate/gold。",
+    extension_cn: "a bar of soap 一块肥皂；chocolate bar 巧克力条；bar chart 条形图；behind bars 在狱中；bar someone from doing 禁止某人做；the Bar 律师界。",
+    example_en: "A metal bar blocked the old wooden door.",
+    example_cn: "一根金属横条挡住了那扇旧木门。",
+    components: [
+      { part: "barre", en: "rod, bar, barrier", cn: "杆、条、障碍" }
+    ],
+    core: "long strip or blocking crosspiece",
+    ety: "Old French barre = rod, bar, barrier; deeper origin uncertain",
+    mem: "一根横木：能当条状物，也能挡路，也能变吧台。",
+    cmp: "bar 强调长条或阻挡；stick 是棍；counter 是柜台，不一定是酒吧；block 更泛指阻止。",
+    read: "bar 作动词常是“禁止/阻止”；behind bars 是坐牢，不是站在酒吧后面。",
+    one_en: "A bar is a rigid line that can serve, measure, or block.",
+    one_cn: "bar 是一条硬长条，能成物、成柜台，也能成障碍。",
+    hook: "barre = barrier rod"
+  },
+  {
+    word: "east",
+    core_en: "east = the direction where the sun rises",
+    core_cn: "east 的核心是“太阳升起的方向”，也就是东方。",
+    etymology_en: "An old Germanic direction word from Old English east, related to a Proto-Indo-European root for dawn or shining. The stable human reference point is sunrise: east is the side of the sky where day begins.",
+    etymology_cn: "east 是古英语 east 一类的古老日耳曼方向词，和印欧语中“黎明、发光、升起”一类概念有关。古人确定方向最自然的方式就是看太阳：太阳升起的一边就是 east，太阳落下的一边是 west。",
+    memory_cn: "记 east 时，不要先背地图，而是站在清晨的地平线上。光从一边冒出来，世界开始亮，那一边就是 east。East Asia 东亚、East Coast 东海岸，都是从这个“日出方向”扩展出来的地理定位。",
+    extension_cn: "the East 东方；East Asia 东亚；east of 在……以东；eastward 向东；eastern 东方的；the Far East 远东，历史地理称呼。",
+    example_en: "The sun rises in the east and sets in the west.",
+    example_cn: "太阳从东方升起，从西方落下。",
+    components: [
+      { part: "east", en: "old direction word linked with dawn or sunrise", cn: "与黎明、日出有关的古老方向词" }
+    ],
+    core: "sunrise direction",
+    ety: "Old English east; linked to dawn/shining roots",
+    mem: "清晨第一道光升起的方向：east。",
+    cmp: "east 是东方；eastern 是东方的；orient 也可指东方，源自太阳升起。",
+    read: "the East 可指东方国家或文化区域，具体范围要看文章语境。",
+    one_en: "East is the side of the world where the sun rises.",
+    one_cn: "east 是日出那一边。",
+    hook: "sunrise direction"
+  },
+  {
+    word: "resume",
+    core_en: "resume = to take up again after stopping; resume/CV = a summary of one's career",
+    core_cn: "resume 的核心是“重新拿起来继续”，另一个名词 résumé 是把经历概括起来的简历。",
+    etymology_en: "The verb resume comes from Latin resumere: re- 'again' + sumere 'to take'. It means to take up again. The noun résumé comes from French résumé 'summary', from résumer 'to summarize', historically related but used in English for a career summary.",
+    etymology_cn: "resume 作动词来自拉丁语 resumere：re-（再次）+ sumere（拿取），字面就是“重新拿起来”，所以是中断后继续。简历 résumé 来自法语 résumé，意思是摘要、概括，英语里特指个人经历概览。两者拼写相近，但阅读中要靠语境区分。",
+    memory_cn: "记动词 resume：你把一本书放下，过一会儿重新拿起来读。记名词 résumé：把一个人的学习、工作、技能压缩成一页摘要。一个是 take again，一个是 summary。",
+    extension_cn: "resume work 恢复工作；resume talks 恢复谈判；resume normal service 恢复正常服务；send a résumé 投简历；CV 在英式语境中常等于简历。",
+    example_en: "The meeting will resume after a short break.",
+    example_cn: "短暂休息后，会议将继续。",
+    components: [
+      { part: "re-", en: "again", cn: "再次" },
+      { part: "sumere/sume", en: "to take", cn: "拿取、采用" },
+      { part: "résumé", en: "French summary", cn: "法语中表示摘要、概括" }
+    ],
+    core: "take up again; career summary",
+    ety: "Latin resumere = take again; French résumé = summary",
+    mem: "停下的书重新拿起来是 resume；人生经历压缩成摘要是 résumé。",
+    cmp: "resume 作动词是继续；continue 更普通；restart 是重新开始，可能从头来；résumé 是简历。",
+    read: "无重音符的 resume 在英语文本中可能是动词，也可能是简历，靠句法判断：send a resume 是名词。",
+    one_en: "To resume is to take something up again.",
+    one_cn: "resume 是中断后重新拿起来继续；résumé 是经历摘要。",
+    hook: "re + sume = take again"
+  },
+  {
+    word: "adolescent",
+    core_en: "adolescent = a young person growing from childhood toward adulthood",
+    core_cn: "adolescent 的核心是“正在向成人生长的人”，即青少年。",
+    etymology_en: "From Latin adolescere 'to grow up, come to maturity', from ad- 'toward' + alescere 'to grow, be nourished'. The word focuses on the process of growing toward adulthood, not just an age number.",
+    etymology_cn: "adolescent 来自拉丁语 adolescere，意思是成长、发育成熟；结构上 ad- 是“朝向”，alescere 是“生长、被滋养而长大”。所以 adolescent 不是简单年龄标签，而是一个从 childhood 向 adulthood 过渡、生理心理都在生长的人。",
+    memory_cn: "想象一棵小树正在快速抽枝，已经不是幼苗，但还不是成熟大树。adolescent 就是这种阶段：身体、情绪、身份、判断力都在向成人方向生长，因此青春期常伴随变化和不稳定。",
+    extension_cn: "adolescent development 青少年发展；adolescent behavior 青少年行为；adolescence 青春期、青少年时期；adult 成人；teenager 更口语，通常指 13-19 岁。",
+    example_en: "Adolescents need both independence and guidance as they grow.",
+    example_cn: "青少年在成长过程中既需要独立，也需要引导。",
+    components: [
+      { part: "ad-", en: "toward", cn: "朝向" },
+      { part: "alescere", en: "to grow, be nourished", cn: "生长、被滋养而长大" },
+      { part: "-ent", en: "adjective/noun suffix", cn: "形容词/名词后缀" }
+    ],
+    core: "growing toward adulthood",
+    ety: "Latin adolescere = grow up",
+    mem: "小树正朝成熟大树快速生长：adolescent。",
+    cmp: "adolescent 更正式，强调青春期发展；teenager 更口语，强调 13-19 岁；youth 更宽泛。",
+    read: "adolescent 常出现在心理、教育、健康文章中，和 development, risk, behavior 搭配。",
+    one_en: "An adolescent is a person growing toward adulthood.",
+    one_cn: "adolescent 是正在从孩子长成成人的人。",
+    hook: "ad + alescere = grow toward"
+  },
+  {
+    word: "dance",
+    core_en: "dance = to move the body rhythmically, usually to music",
+    core_cn: "dance 的核心是“身体跟着节奏运动”，也可指跳动、摇曳。",
+    etymology_en: "From Old French dancier/danser, of uncertain deeper origin. The modern core is rhythmic bodily movement, often social, ritual, artistic, or celebratory. The word can also describe light repeated movement, as flames or light dance.",
+    etymology_cn: "dance 来自古法语 dancier/danser，更深来源不确定，不要硬拆。现代核心很稳定：身体按照节奏运动。它可以是艺术表演、社交活动、仪式行为、庆祝动作，也可以引申为火焰跳动、光点闪动，因为那些东西也像在按节奏移动。",
+    memory_cn: "记 dance 时，先听到节拍，再看到身体回应节拍。脚步、手臂、重心、旋转都被音乐牵着走。火苗在风里 dance，是因为它也像身体一样轻快地摆动。",
+    extension_cn: "dance to music 随音乐跳舞；dance floor 舞池；traditional dance 传统舞蹈；dancer 舞者；dancing flames 跳动的火焰；dance around a topic 回避话题、绕着说。",
+    example_en: "The children began to dance when the music started.",
+    example_cn: "音乐响起时，孩子们开始跳舞。",
+    components: [
+      { part: "dance/danser", en: "rhythmic movement; deeper origin uncertain", cn: "有节奏地运动；更深来源不确定" }
+    ],
+    core: "rhythmic bodily movement",
+    ety: "Old French danser/dancier; deeper origin uncertain",
+    mem: "身体听见节拍后开始回应：dance。",
+    cmp: "dance 强调有节奏的身体运动；jump 是跳起；move 更宽泛，没有节奏和表演感。",
+    read: "dance around an issue 是“绕开问题”，不是围着问题跳舞。",
+    one_en: "Dance is movement shaped by rhythm.",
+    one_cn: "dance 是身体被节奏组织起来的运动。",
+    hook: "rhythm in the body"
+  },
+  {
+    word: "hill",
+    core_en: "hill = a naturally raised area of land, lower and usually rounder than a mountain",
+    core_cn: "hill 的核心是“地面自然隆起的一块高地”，通常比 mountain 小。",
+    etymology_en: "An old Germanic word from Old English hyll 'hill'. It is not a modern compound. The stable image is a raised piece of land, often gentle enough to walk over or build around.",
+    etymology_cn: "hill 来自古英语 hyll，是古老日耳曼词，不是现代拆词。它的核心是地表自然鼓起来的一块高地。和 mountain 相比，hill 通常更低、更圆、更容易攀登，也常出现在乡村、城市边缘和地名里。",
+    memory_cn: "记 hill 时，想象平地上慢慢鼓起一个圆包，草覆盖在上面，人可以走上去看远处。它不是险峻山峰，而是温和的隆起。Capitol Hill、Beverly Hills 这类地名也来自这种高地概念。",
+    extension_cn: "climb a hill 爬小山；rolling hills 连绵丘陵；hilltop 山丘顶部；over the hill 过了巅峰、年纪大了；uphill 上坡的，也可比喻困难的。",
+    example_en: "The village sits on a hill overlooking the river.",
+    example_cn: "这个村庄坐落在一座俯瞰河流的小山上。",
+    components: [
+      { part: "hill/hyll", en: "old Germanic word for raised land", cn: "古日耳曼语中表示高地、小山的词" }
+    ],
+    core: "raised land smaller than a mountain",
+    ety: "Old English hyll = hill",
+    mem: "平地鼓起一个可爬上去的圆包：hill。",
+    cmp: "hill 比 mountain 小而缓；mountain 更高更陡；slope 强调坡面。",
+    read: "uphill battle/task 是比喻“艰难的任务”，不是字面上山战斗。",
+    one_en: "A hill is a natural rise in the land.",
+    one_cn: "hill 是地面自然隆起的小高地。",
+    hook: "raised land"
+  },
+  {
+    word: "season",
+    core_en: "season = a regular period of the year; also to add flavor or prepare something over time",
+    core_cn: "season 的核心是“适当的时节”，由此是季节，也可指调味或使成熟适用。",
+    etymology_en: "From Old French saison, from Latin satio 'sowing, planting', related to serere 'to sow'. The agricultural image is the right time for sowing and growth. From a time of year it extends to a period for activity, and to seasoning food so it becomes fit or flavorful.",
+    etymology_cn: "season 来自古法语 saison，源头可追到拉丁语 satio（播种）和 serere（播种）一族。农业社会里，时间首先按播种、生长、收获来理解：某个活动有它合适的时节。后来 season 就成了季节、活动季，也发展出“调味/处理到合适状态”的意思。",
+    memory_cn: "记 season 时，想象农民看天、看土、看节气：什么时候播种，什么时候收获。每个行动都有 proper season。给食物 season，则像给食物加入盐和香料，让它到达“适合入口”的状态。",
+    extension_cn: "four seasons 四季；rainy season 雨季；tourist season 旅游旺季；season food 给食物调味；seasoned worker 老练员工；seasonal 季节性的。",
+    example_en: "Farmers prepare the fields before the planting season begins.",
+    example_cn: "农民在播种季开始前整理田地。",
+    components: [
+      { part: "satio/serere", en: "sowing, to sow", cn: "播种、种下" },
+      { part: "saison", en: "season, proper time", cn: "季节、适当时节" }
+    ],
+    core: "proper time; recurring period; make fit by seasoning",
+    ety: "Latin satio = sowing, through Old French saison",
+    mem: "播种有时节，食物也要调到合适味道：season。",
+    cmp: "season 是季节或活动期；period 更宽泛；semester 是学期。",
+    read: "seasoned 不一定是“调味的”，也可指“经验丰富的、老练的”。",
+    one_en: "A season is the proper recurring time for growth or activity.",
+    one_cn: "season 是适合某种生长、活动或味道成熟的时节。",
+    hook: "sowing time"
+  },
+  {
+    word: "nevertheless",
+    core_en: "nevertheless = despite what has just been said; still",
+    core_cn: "nevertheless 的核心是“即使前面那样，后面仍然成立”。",
+    etymology_en: "A compound of never + the + less, historically meaning 'none the less'. It signals that the following statement remains true and is not reduced by the previous fact.",
+    etymology_cn: "nevertheless 是 never + the + less 形成的连接副词，历史上接近 none the less，意思是“丝毫不因此减少”。前面说了一个让步、困难或相反事实，后面 nevertheless 表示：尽管如此，后面的判断仍然成立。",
+    memory_cn: "想象前一句像一块重石头压在天平一边：cost 高、risk 大、evidence 少。nevertheless 出现时，意思是“这些都没有把后面的结论压垮”。它是让步转折，比 but 更正式、更书面。",
+    extension_cn: "常用于句首或句中：Nevertheless, ... 尽管如此；...; nevertheless, ... 然而仍然。近义：however, nonetheless, still。none the less 是它的历史逻辑影子。",
+    example_en: "The task was difficult; nevertheless, the team completed it on time.",
+    example_cn: "任务很困难；尽管如此，团队还是按时完成了。",
+    components: [
+      { part: "never/none", en: "not at all", cn: "完全不" },
+      { part: "the less", en: "less because of that", cn: "因此减少" }
+    ],
+    core: "still true despite that",
+    ety: "never + the + less = none the less",
+    mem: "前面的困难没有削弱后面的结论：nevertheless。",
+    cmp: "nevertheless 比 but 更正式；however 更通用；nonetheless 几乎同义。",
+    read: "看到 nevertheless，前后通常是让步转折：前面承认困难，后面给出仍然成立的结论。",
+    one_en: "Nevertheless means the next point is no less true because of the previous one.",
+    one_cn: "nevertheless 是“前面虽如此，后面仍成立”。",
+    hook: "none the less"
+  },
+  {
+    word: "congress",
+    core_en: "congress = a formal coming together of representatives for discussion, lawmaking, or decision",
+    core_cn: "congress 的核心是“代表们走到一起开会”，所以是代表大会、国会。",
+    etymology_en: "From Latin congressus 'a meeting, encounter', from congredi: con- 'together' + gradi 'to step, walk'. The literal image is people stepping together into one place. It later became a formal assembly, especially a legislature or representative conference.",
+    etymology_cn: "congress 来自拉丁语 congressus，源头 congredi：con-（一起）+ gradi（走、迈步）。词源画面是许多人从不同地方走到同一个地点会合。现代 congress 是正式代表大会，尤其可指美国国会，也可指学术、政党、国际组织的大会。",
+    memory_cn: "记 congress 时，想象各地代表拿着文件走进同一大厅：他们不是偶遇，而是为讨论、立法、决策而正式聚集。congress 的重点是 representative + formal meeting：代表性和正式会合。",
+    extension_cn: "the U.S. Congress 美国国会；party congress 党代会；international congress 国际大会；congressional 国会的；congregate 同样有“聚集”感觉但来源路线不同。",
+    example_en: "The proposal will be debated in Congress next month.",
+    example_cn: "该提案将于下个月在国会辩论。",
+    components: [
+      { part: "con-", en: "together", cn: "一起" },
+      { part: "gress/gradi", en: "to step, walk", cn: "迈步、行走" }
+    ],
+    core: "formal stepping together of representatives",
+    ety: "Latin congredi/congressus = come together, meeting",
+    mem: "各地代表迈步走进同一大厅开大会：congress。",
+    cmp: "congress 强调代表大会或国会；conference 强调会议交流；parliament 是议会制度中的议会。",
+    read: "Congress 大写时常指美国国会；a congress 小写可指各类正式大会。",
+    one_en: "A congress is representatives coming together to deliberate.",
+    one_cn: "congress 是代表们正式走到一起讨论和决策。",
+    hook: "con + gress = step together"
+  }
+]);

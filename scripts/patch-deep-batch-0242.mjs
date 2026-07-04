@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "deficit",
+    core_en: "deficit = an amount by which something falls short of what is needed or expected",
+    core_cn: "deficit 的核心不是只背“赤字”，而是“该有的数量没有达到，少了一截”。",
+    etymology_en: "deficit comes from Latin deficit, meaning it is lacking or it fails, from deficere, to fail, be wanting, or fall short. Deficere is built from de- meaning away/down and facere meaning to make or do. The practical image is something that fails to be enough.",
+    etymology_cn: "deficit 来自拉丁语 deficit，字面是“它缺少、它不足”，源自动词 deficere“失败、不足、缺乏”。de- 有 away/down“离开、下降”的感觉，facere 是“做、造成”。所以 deficit 的底层是：本该完成或填满的量没有做到位。",
+    memory_cn: "记 deficit，可以想象一个预算桶需要装满 100，但只装到 80，中间缺的 20 就是 deficit。财政里是赤字，营养里是缺口，注意力里也可以有 deficit。",
+    extension_cn: "budget deficit 是预算赤字；trade deficit 是贸易逆差；attention deficit 是注意力缺陷；deficit spending 是赤字支出。",
+    example_en: "The government tried to reduce the budget deficit without cutting essential services.",
+    example_cn: "政府试图在不削减基本服务的情况下降低预算赤字。",
+    components: [
+      { part: "de-", en: "away, down, off", cn: "离开、下降、脱离" },
+      { part: "facere", en: "to make, do", cn: "做、造成" }
+    ],
+    core: "falling short",
+    ety: "Latin deficit = it is lacking < deficere = fail, be wanting, fall short; de- + facere.",
+    mem: "deficit 是桶没装满：预算少一块，贸易少一块，能力或注意力也可能少一块。",
+    cmp: "deficit is a shortfall; debt is accumulated money owed; shortage is lack of supply; loss is negative result after subtraction.",
+    read: "财政语境里 deficit 是当期收入小于支出的缺口，不等于全部债务。",
+    one_en: "A deficit is the gap left when what exists is less than what is needed.",
+    one_cn: "deficit 是实际拥有量低于需要量时留下的缺口。",
+    hook: "该满没满，缺口就是 deficit。"
+  },
+  {
+    word: "mode",
+    core_en: "mode = a particular way, manner, form, or setting in which something exists or operates",
+    core_cn: "mode 的核心不是只背“模式”，而是“某物运作或存在的一种方式”。",
+    etymology_en: "mode comes from Latin modus, meaning measure, manner, limit, or way. The word moved from a measured manner of doing something to a style, method, state, or operating setting.",
+    etymology_cn: "mode 来自拉丁语 modus，意思包括“尺度、方式、限度、做法”。它从“有尺度的方式”引申为模式、方法、状态、机器或系统的运行设置。",
+    memory_cn: "记 mode，可以想象一台设备有不同档位：sleep mode、safe mode、manual mode。人也有 work mode、holiday mode。mode 就是同一个东西切换到不同的运行方式。",
+    extension_cn: "mode of life 是生活方式；safe mode 是安全模式；mode of production 是生产方式；in recovery mode 是处于恢复模式。",
+    example_en: "The phone switches to power-saving mode when the battery is low.",
+    example_cn: "电量低时，手机会切换到省电模式。",
+    components: [
+      { part: "modus", en: "measure, manner, way, limit", cn: "尺度、方式、方法、限度" }
+    ],
+    core: "way of operating or existing",
+    ety: "Latin modus = measure, manner, way, limit.",
+    mem: "mode 是运行档位：同一台机器、同一个人、同一套系统可以有不同方式。",
+    cmp: "mode stresses operating state/way; method is a procedure; pattern is repeated form; model is a representation or example.",
+    read: "mode 常和 of 连用：mode of communication, mode of production, mode of thinking。",
+    one_en: "A mode is the particular way something is set to work or exist.",
+    one_cn: "mode 是某物当前运作或存在的方式。",
+    hook: "modus 是方式和尺度，mode 是运行档位。"
+  },
+  {
+    word: "crude",
+    core_en: "crude = raw, unfinished, rough, or lacking refinement",
+    core_cn: "crude 的核心不是只背“粗鲁”，而是“还没有加工、提炼或修饰，所以粗糙”。",
+    etymology_en: "crude comes from Latin crudus, meaning raw, bloody, unripe, or rough. The core image is something not cooked, not ripened, not refined, and therefore rough in form or manners.",
+    etymology_cn: "crude 来自拉丁语 crudus，意思是“生的、未熟的、带血的、粗糙的”。它的核心画面是没有被煮熟、成熟、打磨、提炼，所以显得原始、粗糙、粗鲁。",
+    memory_cn: "记 crude，可以想象刚从地下抽出的 crude oil：还没有精炼；也可以想象粗糙的工具、粗鲁的玩笑、简陋的估算。共同点都是“未经加工到精细状态”。",
+    extension_cn: "crude oil 是原油；crude method 是粗糙方法；crude joke 是粗俗笑话；crude estimate 是粗略估计。",
+    example_en: "The early machine was crude, but it proved the idea could work.",
+    example_cn: "早期机器很简陋，但证明了这个想法可行。",
+    components: [
+      { part: "crudus", en: "raw, unripe, rough", cn: "生的、未熟的、粗糙的" }
+    ],
+    core: "raw and unrefined",
+    ety: "Latin crudus = raw, bloody, unripe, rough.",
+    mem: "crude 是没精加工的状态：油没炼，工具没磨，话没修饰，方法也粗。",
+    cmp: "crude stresses raw/unrefined; rude stresses impolite; rough stresses uneven or not smooth; primitive stresses early/simple stage.",
+    read: "crude 不一定是骂人，crude oil 是中性技术词；修饰人或笑话时才常负面。",
+    one_en: "Crude means still raw, rough, and not yet refined.",
+    one_cn: "crude 是还没加工成熟、打磨精细的粗糙状态。",
+    hook: "生的 crudus，还没炼成精品。"
+  },
+  {
+    word: "mechanical",
+    core_en: "mechanical = related to machines; or working like a machine without thought or feeling",
+    core_cn: "mechanical 的核心是“像机器一样运作”，可指机械本身，也可指动作僵硬无意识。",
+    etymology_en: "mechanical comes from mechanic plus -al. Mechanic goes back through Latin mechanicus to Greek mekhanikos, related to mekhane, a machine, device, or contrivance. The word first points to machinery and engineered devices, then to machine-like behavior.",
+    etymology_cn: "mechanical = mechanic + -al。mechanic 经由拉丁语 mechanicus 来自希腊语 mekhanikos，和 mekhane“机器、装置、巧妙设计”有关。所以 mechanical 先指机器和机械结构，后来引申为像机器一样重复、无感、自动化的动作。",
+    memory_cn: "记 mechanical，可以想象齿轮按固定规律转动。机器里的 mechanical 是机械的；人做事 mechanical，则像齿轮一样只重复动作，没有思考和情感。",
+    extension_cn: "mechanical engineering 是机械工程；mechanical failure 是机械故障；mechanical response 是机械式反应；mechanically 是机械地、无意识地。",
+    example_en: "His apology sounded mechanical rather than sincere.",
+    example_cn: "他的道歉听起来很机械，并不真诚。",
+    components: [
+      { part: "mekhane", en: "machine, device, contrivance", cn: "机器、装置、巧妙设计" },
+      { part: "-al", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "machine-like",
+    ety: "Greek mekhane = machine/device -> mekhanikos -> Latin mechanicus -> mechanical.",
+    mem: "mechanical 是齿轮感：机器按结构运行，人也可能像机器一样无意识重复。",
+    cmp: "mechanical relates to machines or automatic behavior; automatic acts by itself; robotic feels stiff; technical relates to specialized methods.",
+    read: "看语境区分中性技术义和负面比喻义：mechanical part vs mechanical smile。",
+    one_en: "Mechanical means belonging to machines or behaving as if driven by one.",
+    one_cn: "mechanical 是属于机器，或像机器一样运作。",
+    hook: "齿轮转动，就是 mechanical 的感觉。"
+  },
+  {
+    word: "govern",
+    core_en: "govern = to steer, rule, control, or determine how something works",
+    core_cn: "govern 的核心不是只背“统治”，而是“掌舵、控制方向、决定运行规则”。",
+    etymology_en: "govern comes through Old French governer from Latin gubernare, to steer, pilot, or govern, from Greek kybernan, to steer a ship. Political rule grew from the image of steering a vessel.",
+    etymology_cn: "govern 经由古法语 governer 来自拉丁语 gubernare“掌舵、驾驶、治理”，更早来自希腊语 kybernan“给船掌舵”。所以 govern 的原始图像很清楚：像船长掌舵一样控制方向。",
+    memory_cn: "记 govern，可以想象国家、公司、身体、语法规则都像一艘船或系统。governor/政府不是只“压人”，而是设方向、控速度、定规则，让系统按某种方式运行。",
+    extension_cn: "govern a country 是治理国家；rules govern behavior 是规则决定行为；governing body 是管理机构；government 是政府。",
+    example_en: "Clear rules govern how the data may be used.",
+    example_cn: "明确规则规定了这些数据可以如何使用。",
+    components: [
+      { part: "kybernan", en: "to steer a ship", cn: "给船掌舵" },
+      { part: "gubernare", en: "to steer, govern", cn: "掌舵、治理" }
+    ],
+    core: "steer and control",
+    ety: "Greek kybernan = steer a ship -> Latin gubernare = steer/govern -> Old French governer.",
+    mem: "govern 是掌舵：国家、规则、力量都能决定系统往哪里走。",
+    cmp: "govern means rule/control/determine; rule stresses authority; manage stresses practical handling; regulate stresses setting rules.",
+    read: "govern 在学术阅读里常作“决定、支配”：factors governing behavior。",
+    one_en: "To govern is to steer a system by rules, power, or direction.",
+    one_cn: "govern 是通过规则或权力给系统掌舵。",
+    hook: "治理国家，像给船掌舵。"
+  },
+  {
+    word: "evident",
+    core_en: "evident = clearly seen or understood; obvious from the evidence",
+    core_cn: "evident 的核心是“摆在眼前，所以清楚可见”。",
+    etymology_en: "evident comes from Latin evidens, visible, clear, or obvious, from e- meaning out and videre meaning to see. What is evident has come out into view.",
+    etymology_cn: "evident 来自拉丁语 evidens，意思是“可见的、清楚的、明显的”。e- 是 out“出来”，videre 是 see“看见”。所以 evident 的词源图像是：东西从隐藏处出来，进入视线。",
+    memory_cn: "记 evident，可以和 video、vision 的 vid“看”连起来。evident 不是猜出来的，而是证据、事实、迹象已经显出来，让人看得明白。",
+    extension_cn: "it is evident that 是很明显；be evident from 是从……可以看出；self-evident 是不证自明的；evidence 是证据。",
+    example_en: "It was evident from her smile that she was pleased.",
+    example_cn: "从她的微笑可以明显看出她很高兴。",
+    components: [
+      { part: "e-", en: "out", cn: "出来、向外" },
+      { part: "videre", en: "to see", cn: "看见" }
+    ],
+    core: "out where it can be seen",
+    ety: "Latin evidens = visible/clear; e- out + videre see.",
+    mem: "evident 是证据走到眼前：不是藏着，而是看得见。",
+    cmp: "evident is clearly shown; obvious is easily noticed; apparent can mean seeming; clear is broad.",
+    read: "evident from evidence：两个词同源，都和“看见”有关。",
+    one_en: "Evident means visible enough for the mind to see clearly.",
+    one_cn: "evident 是事实已经显出来，让人看得清楚。",
+    hook: "e 出来 + vid 看见：明显。"
+  },
+  {
+    word: "explosion",
+    core_en: "explosion = a sudden bursting out of force, sound, matter, or growth",
+    core_cn: "explosion 的核心不是只背“爆炸”，而是“内部力量突然向外冲出”。",
+    etymology_en: "explosion comes from Latin explosionem, originally a driving off by clapping or hissing, from explodere: ex- out plus plaudere, to clap. The modern explosive sense developed from the idea of a loud bursting out.",
+    etymology_cn: "explosion 来自拉丁语 explosionem，早期有“用拍手或嘘声赶走”的意思，源自动词 explodere：ex- 是 out“向外”，plaudere 是“拍手”。现代“爆炸”义来自响声和力量突然向外爆出的画面。",
+    memory_cn: "记 explosion，可以抓住 ex- out：气体、火焰、声音、人口、信息都可以突然往外扩。an explosion of anger 是怒气爆发；population explosion 是人口激增。",
+    extension_cn: "nuclear explosion 是核爆炸；gas explosion 是燃气爆炸；explosion of interest 是兴趣激增；explode 是爆炸、爆发。",
+    example_en: "The gas leak caused a powerful explosion.",
+    example_cn: "燃气泄漏引发了强烈爆炸。",
+    components: [
+      { part: "ex-", en: "out", cn: "向外" },
+      { part: "plaudere", en: "to clap", cn: "拍手" },
+      { part: "-ion", en: "act or result", cn: "行为或结果" }
+    ],
+    core: "sudden outward burst",
+    ety: "Latin explosionem < explodere = drive out by clapping/hissing; ex- out + plaudere clap.",
+    mem: "explosion 是向外爆开：火焰爆、声音爆、情绪爆、数量也能爆。",
+    cmp: "explosion is sudden bursting; eruption comes out from a surface/volcano; blast emphasizes shock wave; boom is the sound or rapid growth.",
+    read: "explosion 可用于抽象增长：information explosion, population explosion。",
+    one_en: "An explosion is force suddenly bursting outward.",
+    one_cn: "explosion 是力量突然向外爆开。",
+    hook: "ex 向外，爆出来。"
+  },
+  {
+    word: "render",
+    core_en: "render = to give back, make, provide, or cause something to become a certain state",
+    core_cn: "render 的核心不是一个中文“使得”能概括，而是“交出/给回，并让某物变成某种状态”。",
+    etymology_en: "render comes through Old French rendre from Latin reddere, to give back, return, or hand over. Reddere is re- back plus dare to give. From giving or handing over came senses like render service, render a judgment, render something useless, and render an image.",
+    etymology_cn: "render 经由古法语 rendre 来自拉丁语 reddere“归还、交出、给予”。reddere = re- back“回” + dare“给”。所以 render 的底层是把某物交出来、呈现出来、变成某种可交付状态。",
+    memory_cn: "记 render，可以想象一个过程最后“交出结果”：法院 render a decision 是作出判决；软件 render an image 是渲染出图像；事故 render him unconscious 是使他变成无意识状态。",
+    extension_cn: "render service 是提供服务；render a judgment 是作出判决；render useless 是使无用；render an image 是渲染图像；render into Chinese 是译成中文。",
+    example_en: "The heavy rain rendered the road unsafe.",
+    example_cn: "大雨使这条道路变得不安全。",
+    components: [
+      { part: "re-", en: "back", cn: "回、返回" },
+      { part: "dare", en: "to give", cn: "给" }
+    ],
+    core: "give/produce/cause to be",
+    ety: "Old French rendre < Latin reddere = give back, return; re- back + dare give.",
+    mem: "render 是过程交出结果：交服务、交判决、交图像，也能把东西变成某状态。",
+    cmp: "render can mean make/cause, provide, translate, or produce image; make is broader; provide stresses supplying; translate is one specific render sense.",
+    read: "render + object + adjective 很常见：render something impossible/useless/visible。",
+    one_en: "To render is to hand over a result or make something become a result.",
+    one_cn: "render 是交出结果，或使某物变成某种结果状态。",
+    hook: "re 回 + dare 给：交回结果。"
+  },
+  {
+    word: "layer",
+    core_en: "layer = one sheet, level, or thickness lying over or under another",
+    core_cn: "layer 的核心是“一层一层铺放出来的结构”。",
+    etymology_en: "layer is related to lay, from Old English lecgan, to place or put down. A layer is something laid down, especially one level or sheet placed over another.",
+    etymology_cn: "layer 和 lay“放置、铺放”有关，源头可追到古英语 lecgan“放下、放置”。layer 就是被铺放下来的一层，尤其是一层压在另一层上面或下面。",
+    memory_cn: "记 layer，可以想象蛋糕、岩石、衣服、软件架构：一层底，一层馅，一层奶油；地质有岩层；冬天穿 layers；系统有 data layer、application layer。",
+    extension_cn: "a layer of dust 是一层灰；rock layers 是岩层；wear layers 是分层穿衣；network layer 是网络层；layered 是分层的。",
+    example_en: "A thin layer of ice covered the road.",
+    example_cn: "路面覆盖着一层薄冰。",
+    components: [
+      { part: "lay", en: "to put or place down", cn: "放下、铺放" },
+      { part: "-er", en: "thing associated with", cn: "与……有关的东西" }
+    ],
+    core: "laid-down level",
+    ety: "layer relates to lay < Old English lecgan = put down, place.",
+    mem: "layer 是被 lay 下来的一层：蛋糕有层，岩石有层，衣服和系统也有层。",
+    cmp: "layer is one level/sheet; level is height or stage; sheet is thin flat piece; stratum is formal/geological layer.",
+    read: "layer 在科技和学术语境中很常见，表示系统或结构中的一层。",
+    one_en: "A layer is one level laid over or under another.",
+    one_cn: "layer 是铺在上下结构中的一层。",
+    hook: "lay 下去，就成一 layer。"
+  },
+  {
+    word: "melt",
+    core_en: "melt = to change from solid to liquid by heat; by extension, to soften emotionally",
+    core_cn: "melt 的核心是“硬的东西受热变软、变液、边界消失”。",
+    etymology_en: "melt comes from Old English meltan, to become liquid or dissolve, from a Germanic base. The physical process of solid becoming liquid gave rise to emotional meanings such as a heart melting.",
+    etymology_cn: "melt 来自古英语 meltan，意思是“融化、溶解、变成液体”，日耳曼语族中有相关形式。物理上是固体受热变液体；情感上是冷硬的心变软。",
+    memory_cn: "记 melt，可以想象冰块边缘慢慢失去棱角，变成水。金属会 melt，冰雪会 melt，人的 anger 或 heart 也会 melt，意思是强硬情绪软下来。",
+    extension_cn: "snow melts 是雪融化；melt butter 是融化黄油；melt away 是逐渐消失；her heart melted 是她心软了/被打动了。",
+    example_en: "The snow began to melt in the warm morning sun.",
+    example_cn: "在温暖的晨光中，雪开始融化。",
+    components: [
+      { part: "meltan", en: "to become liquid, dissolve", cn: "变成液体、溶解" }
+    ],
+    core: "solid softens into liquid",
+    ety: "Old English meltan = become liquid, dissolve; Germanic base.",
+    mem: "melt 是硬边界被热化开：冰成水，黄油变软，心也会被感动融化。",
+    cmp: "melt changes solid to liquid; dissolve mixes into liquid; thaw is frozen thing warming; soften is broader.",
+    read: "melt away 常用于雪、恐惧、压力等“慢慢消失”。",
+    one_en: "To melt is to lose solid hardness and flow.",
+    one_cn: "melt 是硬的东西受热变软、变液、流动起来。",
+    hook: "冰的棱角消失，就是 melt。"
+  }
+]);

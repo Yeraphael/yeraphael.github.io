@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "valid",
+    core_en: "valid = legally or logically acceptable because it has force, soundness, or proper support",
+    core_cn: "valid 的核心是“站得住、有力量、被规则或逻辑承认”，所以是有效的、合理的。",
+    etymology_en: "From Latin validus 'strong, effective, powerful', from valere 'to be strong, be worth, be well'. The word moved from physical strength to legal force, logical soundness, and acceptable reasons.",
+    etymology_cn: "valid 来自拉丁语 validus，意思是强壮的、有力的、有效的，深层动词是 valere（强壮、有价值、有效、健康）。所以 valid 的核心不是简单“正确”，而是一个理由、票据、证件、论证在规则或逻辑中“有力量、站得住”。valid passport 是有效护照，valid argument 是逻辑上成立的论证。",
+    memory_cn: "记 valid 时，想象一张票过闸机：系统扫描后承认它“有力”，门打开；一个论证经得起逻辑检查，也能通过。valid 就是被规则、证据或逻辑承认。",
+    extension_cn: "valid reason 正当理由；valid argument 有效论证；valid passport 有效护照；valid evidence 有效证据；validity 有效性；invalidate 使无效。",
+    example_en: "The researchers questioned whether the survey provided valid evidence.",
+    example_cn: "研究人员质疑这项调查是否提供了有效证据。",
+    components: [
+      { part: "valere", en: "to be strong, be worth, be well", cn: "强壮、有价值、有效、健康" },
+      { part: "validus", en: "strong, effective", cn: "强壮的、有效的" }
+    ],
+    core: "strong enough to stand",
+    ety: "valid < Latin validus = strong/effective, from valere = be strong or worthy. Validity is force recognized by rules or reason.",
+    mem: "票能过闸、证件能使用、理由能站住，这就是 valid。",
+    cmp: "valid 强调有效/站得住；true 强调真实；correct 强调正确；reasonable 强调合理；legal 强调合法。",
+    read: "valid 常修饰 reason, argument, evidence, passport, contract。注意 valid argument 是逻辑有效，不必然结论事实为真。",
+    one_en: "Valid means strong enough to be accepted by rules, evidence, or logic.",
+    one_cn: "valid 是在规则、证据或逻辑中站得住、有力量。",
+    hook: "valere = be strong"
+  },
+  {
+    word: "wood",
+    core_en: "wood = the hard material of trees; also a small forest or wooded area",
+    core_cn: "wood 的核心是“树形成的硬质材料”，也可指一片树林。",
+    etymology_en: "From Old English wudu 'tree, trees, forest, wood', from Proto-Germanic *widuz. The deeper origin is uncertain. Historically the word covered both the material from trees and the place full of trees.",
+    etymology_cn: "wood 来自古英语 wudu，意思可以是树、树木材料、森林，源自原始日耳曼语 *widuz，更深来源不确定。它的稳定画面是树：树干作为材料是 wood；许多树聚在一起形成 a wood / woods，就是树林。",
+    memory_cn: "记 wood 时，先想一棵树被切开后的年轮和纹理：桌子、地板、铅笔都可以由 wood 做成。再把很多树放到一起，walk in the woods 就是在林中散步。",
+    extension_cn: "wooden table 木桌；wood floor 木地板；in the woods 在树林里；woodland 林地；firewood 柴火；hardwood 硬木；wooden 木制的。",
+    example_en: "The house was built mainly of wood from nearby forests.",
+    example_cn: "这座房子主要用附近森林里的木材建成。",
+    components: [
+      { part: "wood/wudu", en: "Old English word for tree, timber, forest", cn: "古英语中树、木材、森林" }
+    ],
+    core: "tree material or tree-covered place",
+    ety: "wood < Old English wudu = tree/timber/forest; deeper origin uncertain. It names both tree material and a tree-filled place.",
+    mem: "树干变成材料叫 wood，一群树形成地方也叫 woods。",
+    cmp: "wood 是木材或树林；tree 是树；forest 是较大的森林；timber 是木材，常指建筑用材；wooden 是木制的。",
+    read: "wood 不可数时多指木材；woods 复数常指树林。out of the woods 是习语，表示脱离危险。",
+    one_en: "Wood is tree substance, and woods are places full of trees.",
+    one_cn: "wood 是树的材料，也可以是一片树木覆盖的地方。",
+    hook: "tree material"
+  },
+  {
+    word: "embrace",
+    core_en: "embrace = to hold someone in the arms; also to accept an idea, change, or opportunity warmly",
+    core_cn: "embrace 的核心是“用双臂包住”，引申为主动接受、拥抱变化。",
+    etymology_en: "From Old French embracer 'to clasp in the arms', from em- 'in, into' + brace 'two arms', from Latin bracchium 'arm'. The physical image is putting someone into the arms; the abstract sense is taking an idea into acceptance.",
+    etymology_cn: "embrace 来自古法语 embracer，意思是用手臂抱住，由 em-（进入、包进）+ brace（两臂）构成，而 brace 深层来自拉丁语 bracchium（手臂）。所以 embrace 的词源画面是把人放进双臂中。抽象里 embrace change，就是把变化接纳进自己的行动范围。",
+    memory_cn: "记 embrace 时，想象两只手臂从两边合拢，把人温暖地抱住。这个动作转到思想层面，就是不排斥，而是主动接纳：embrace technology, embrace diversity。",
+    extension_cn: "embrace change 接受变化；embrace an opportunity 抓住机会；warm embrace 热情拥抱；embrace diversity 接纳多样性；brace 支撑、支架、牙套；bracket 也有环抱固定感。",
+    example_en: "The company decided to embrace new technology rather than resist it.",
+    example_cn: "这家公司决定拥抱新技术，而不是抵制它。",
+    components: [
+      { part: "em-/en-", en: "in, into", cn: "进入、包入" },
+      { part: "bracchium/brace", en: "arm; two arms", cn: "手臂、双臂" }
+    ],
+    core: "take into the arms",
+    ety: "embrace < Old French embracer = clasp in arms, from em- in + brace arms < Latin bracchium arm.",
+    mem: "用双臂把人或想法包进来：embrace。",
+    cmp: "embrace 比 accept 更积极温暖；hug 偏身体拥抱；adopt 强调采用；welcome 强调欢迎；receive 是收到/接收。",
+    read: "embrace change/diversity/technology 是阅读高频，表示主动接纳，不是字面拥抱。",
+    one_en: "To embrace is to take someone or something into your arms or acceptance.",
+    one_cn: "embrace 是用双臂抱住，也是在态度上主动接纳。",
+    hook: "in + arms"
+  },
+  {
+    word: "lucky",
+    core_en: "lucky = having or bringing good luck by chance",
+    core_cn: "lucky 的核心是“碰巧落到好结果那边”，所以是幸运的。",
+    etymology_en: "From luck + -y. Luck entered English from Middle Dutch or related Low German lucke, meaning fortune or chance. The deeper origin is uncertain. Lucky describes a person, event, or object favored by chance rather than by plan or merit.",
+    etymology_cn: "lucky 来自 luck + -y。luck 进入英语时来自中古荷兰语或低地德语 lucke 一类词，意思是运气、机会、命运结果，更深来源不确定。lucky 的核心不是“能力强”，而是事情在偶然中落到了好的一面：抽中好签、避开事故、遇到好机会。",
+    memory_cn: "记 lucky 时，想象抛硬币或抽签，结果刚好对你有利。你可以努力，但 lucky 强调的是 chance favors you，机会站在你这边。",
+    extension_cn: "lucky chance 幸运机会；lucky number 幸运数字；lucky escape 侥幸逃脱；good luck 好运；luckily 幸运地；unlucky 不幸的。",
+    example_en: "We were lucky to find a taxi before the storm began.",
+    example_cn: "暴风雨开始前我们幸运地找到了一辆出租车。",
+    components: [
+      { part: "luck", en: "chance, fortune; deeper origin uncertain", cn: "机会、运气；更深来源不确定" },
+      { part: "-y", en: "having the quality of", cn: "具有……性质的" }
+    ],
+    core: "favored by chance",
+    ety: "lucky = luck + -y; luck likely from Dutch/Low German words for fortune/chance. It means chance turns well for you.",
+    mem: "命运的硬币落到对你有利的一面：lucky。",
+    cmp: "lucky 强调偶然好运；fortunate 较正式；happy 强调快乐；successful 强调成功，不一定靠运气；blessed 有受祝福感。",
+    read: "lucky escape 是常见搭配，表示侥幸脱险；lucky 不等于 deserved。",
+    one_en: "Lucky means chance has turned in your favor.",
+    one_cn: "lucky 是偶然结果站到了你这边。",
+    hook: "good chance"
+  },
+  {
+    word: "tiny",
+    core_en: "tiny = extremely small",
+    core_cn: "tiny 的核心是“非常小，小到几乎一点点”。",
+    etymology_en: "From tine/tiny in early modern English, probably related to a word meaning 'very small' or perhaps from tine 'a small part, prong'; the deeper origin is uncertain. The useful core is smallness felt as delicate or almost miniature.",
+    etymology_cn: "tiny 的词源不十分确定，早期英语中已有 tine / tiny 表示很小的用法，可能和“小部分、小尖叉”等意义有关，但不能硬说。最可靠的现代核心是 extremely small：小到很精细、很微型、很容易被忽略。",
+    memory_cn: "记 tiny 时，想象指尖上一粒很小的种子、婴儿的小手、屏幕上的一个小点。small 是小，tiny 更强调“小得可爱、精细或几乎看不见”。",
+    extension_cn: "tiny room 很小的房间；tiny amount 极少量；tiny village 小村庄；tiny detail 微小细节；tininess 微小；tiny house 微型住宅。",
+    example_en: "A tiny change in temperature can affect the experiment.",
+    example_cn: "温度的微小变化都可能影响实验。",
+    components: [
+      { part: "tiny", en: "early English small word; deeper origin uncertain", cn: "早期英语小词，更深来源不确定" }
+    ],
+    core: "extremely small",
+    ety: "tiny has uncertain deeper origin; keep the secure modern image: extremely small, miniature, slight.",
+    mem: "指尖上一粒种子，小到要靠近看：tiny。",
+    cmp: "tiny 比 small 更小、更强调极小；little 可小也可亲昵；minute 作形容词表示极小；miniature 强调微型模型感。",
+    read: "tiny 常修饰 amount, detail, village, room, change。阅读里 tiny change 可导致大影响。",
+    one_en: "Tiny means so small that it feels miniature or barely noticeable.",
+    one_cn: "tiny 是极小，小到像微型或几乎看不见。",
+    hook: "extremely small"
+  },
+  {
+    word: "breathe",
+    core_en: "breathe = to take air into the lungs and let it out again",
+    core_cn: "breathe 的核心是“吸入并呼出空气”，也就是呼吸。",
+    etymology_en: "From breath + verbal -e, related to Old English bræth 'odor, scent, vapor, breath'. The verb names the living action of moving air in and out of the body.",
+    etymology_cn: "breathe 来自 breath（气息、呼吸）加动词化形式，breath 深层来自古英语 bræth，早期可指气味、蒸气、呼出的气。breathe 是动作：空气进入肺，再被呼出。它也是生命存在的基本标志。",
+    memory_cn: "记 breathe 时，想象冬天你吸一口冷空气，再呼出一团白雾。breath 是那一口气，breathe 是这个吸进呼出的动作。拼写上 breathe 比 breath 多 e，发音也不同。",
+    extension_cn: "breathe deeply 深呼吸；breathe in 吸气；breathe out 呼气；breathe fresh air 呼吸新鲜空气；breath 名词；breathing 呼吸；breathless 喘不过气的。",
+    example_en: "The doctor told him to breathe slowly and relax.",
+    example_cn: "医生让他慢慢呼吸并放松。",
+    components: [
+      { part: "breath/bræth", en: "exhaled air, vapor, scent", cn: "呼出的气、蒸气、气味" },
+      { part: "-e", en: "verb form in modern spelling", cn: "现代拼写中的动词形式" }
+    ],
+    core: "move air in and out",
+    ety: "breathe is the verb from breath, from Old English bræth = exhalation/vapor. It names the living air movement.",
+    mem: "breath 是一口气，breathe 是把这口气吸进又呼出。",
+    cmp: "breathe 是动词；breath 是名词；respire 更正式/生物学；inhale 是吸入；exhale 是呼出。",
+    read: "注意拼写和发音：breath /breθ/ 名词，breathe /briːð/ 动词。",
+    one_en: "To breathe is to move life-air in and out of the lungs.",
+    one_cn: "breathe 是让生命之气进出肺部。",
+    hook: "breath -> breathe"
+  },
+  {
+    word: "prime",
+    core_en: "prime = first, earliest, main, or of the best quality",
+    core_cn: "prime 的核心是“第一位、最初、最重要或最佳状态”。",
+    etymology_en: "From Old French prime, from Latin primus 'first'. The word begins with order: first in time, rank, or importance. From first place comes main importance and best condition, as in prime time or prime quality.",
+    etymology_cn: "prime 来自古法语 prime，深层是拉丁语 primus（第一的）。它的核心是 first：时间上最初，等级上第一，重要性上首要，状态上最佳。prime minister 是首相/总理，prime time 是黄金时段，prime number 是只能被 1 和自身整除的“基础”数。",
+    memory_cn: "记 prime 时，想象领奖台第一名的位置。站在第一位的，可以是时间最早、重要性最大、质量最好或地位最高。prime 的所有义项都围绕 first / chief / best。",
+    extension_cn: "prime minister 首相/总理；prime time 黄金时段；prime example 典型例子；prime concern 首要关切；in one's prime 在鼎盛时期；prime number 质数。",
+    example_en: "Cost is a prime concern for many students choosing a university.",
+    example_cn: "费用是许多学生选择大学时的首要考虑。",
+    components: [
+      { part: "primus", en: "first", cn: "第一的" }
+    ],
+    core: "first/chief/best",
+    ety: "prime < Latin primus = first. First in order becomes chief, main, or best in quality.",
+    mem: "站在第一位：最初、首要、最佳，都是 prime。",
+    cmp: "prime 强调首要/最佳；primary 强调第一阶段或主要；main 最普通；excellent 强调优秀；initial 强调最初。",
+    read: "prime 可作形容词、名词、动词；in one's prime = 处于最佳年华，不是“在质数里”。",
+    one_en: "Prime means first in order, importance, or quality.",
+    one_cn: "prime 是第一位，因此最初、首要或最佳。",
+    hook: "primus = first"
+  },
+  {
+    word: "camp",
+    core_en: "camp = a temporary place where people live, work, train, or stay together",
+    core_cn: "camp 的核心是“临时扎在一处的共同生活地点”，所以是营地、阵营。",
+    etymology_en: "From French camp, from Italian campo, from Latin campus 'field, open ground'. Armies used open fields as temporary places to set up tents; the word then spread to camps for travel, training, refugees, politics, and groups.",
+    etymology_cn: "camp 来自法语 camp，深层经意大利语 campo 到拉丁语 campus，意思是田野、开阔地。军队常在开阔地临时扎营，所以 camp 从“野外空地”发展为营地。后来也指夏令营、训练营、难民营、政治阵营等。",
+    memory_cn: "记 camp 时，想象一片开阔 field 上搭起帐篷：人们不是永久住在那里，而是为了旅行、训练、战争或避难临时聚在一起。campus 校园也和 campus 这条“开阔地”线有关。",
+    extension_cn: "summer camp 夏令营；training camp 训练营；refugee camp 难民营；camp site 营地；political camp 政治阵营；campus 校园；campaign 原也有战场活动线。",
+    example_en: "The hikers set up camp near the lake before sunset.",
+    example_cn: "徒步者在日落前在湖边扎营。",
+    components: [
+      { part: "campus", en: "field, open ground", cn: "田野、开阔地" },
+      { part: "campo/camp", en: "field used as a temporary military site", cn: "作为临时军事地点的开阔地" }
+    ],
+    core: "temporary group place in open ground",
+    ety: "camp < Latin campus = field/open ground. Armies set up temporary living places in fields, giving the modern sense.",
+    mem: "开阔地上搭帐篷，临时聚住的一群人和地点就是 camp。",
+    cmp: "camp 是营地/阵营；campus 是校园；base 是基地；tent 是帐篷；site 是地点。",
+    read: "camp 可抽象指阵营：the conservative camp, opposing camps。set up camp = 扎营。",
+    one_en: "A camp is a temporary shared place set up on open ground or around a cause.",
+    one_cn: "camp 是在开阔地或共同目标下临时聚集的营地或阵营。",
+    hook: "campus = field"
+  },
+  {
+    word: "flower",
+    core_en: "flower = the blossom of a plant; also the finest or most developed stage",
+    core_cn: "flower 的核心是“植物开放的花”，引申为最盛、最美、最成熟的状态。",
+    etymology_en: "From Old French flour/flor, from Latin florem/flos 'flower'. It is historically related to flourish, which means to bloom or prosper. A flower is the visible bloom, often the plant's reproductive and decorative stage.",
+    etymology_cn: "flower 来自古法语 flour / flor，深层是拉丁语 flos / florem（花）。它和 flourish（繁荣、盛开）同源。flower 的核心是植物开放出来的 bloom：颜色、香味、繁殖结构一起出现。抽象里 the flower of youth 是青春最盛的时期。",
+    memory_cn: "记 flower 时，想象一株植物长期生长后终于开放，颜色和香气显出来。flower 不只是“花朵”，也是生命进入盛放阶段的图像。",
+    extension_cn: "wild flower 野花；flower garden 花园；flowering plant 开花植物；in flower 开花中；flower of youth 青春精华；flourish 繁荣、茂盛。",
+    example_en: "The plant produces small white flowers in early spring.",
+    example_cn: "这种植物在早春开出小白花。",
+    components: [
+      { part: "flos/florem", en: "flower, blossom", cn: "花、开花" }
+    ],
+    core: "visible blossom",
+    ety: "flower < Latin flos/florem = flower. The bloom image also gives flourish = bloom/prosper.",
+    mem: "植物把生命力开成颜色和香气：flower。",
+    cmp: "flower 是花；blossom 强调开花状态，常用于树花；bloom 可名词/动词，强调盛开；flourish 是繁荣发展。",
+    read: "the flower of something 可指精华或鼎盛时期，不一定是植物花。",
+    one_en: "A flower is a plant's visible bloom and a symbol of full development.",
+    one_cn: "flower 是植物盛开的可见生命，也象征最盛状态。",
+    hook: "flos = flower"
+  },
+  {
+    word: "flood",
+    core_en: "flood = a large overflow of water; also a sudden large amount of something",
+    core_cn: "flood 的核心是“水大量涌出并淹没”，引申为大量涌入。",
+    etymology_en: "From Old English flod 'a flowing of water, tide, flood', from Proto-Germanic *flōduz, related to flow. The word pictures water moving in a great mass beyond its normal bounds.",
+    etymology_cn: "flood 来自古英语 flod，意思是水流、潮水、洪水，源自原始日耳曼语 *flōduz，和 flow（流动）同源相关。核心画面是水不再乖乖待在河道里，而是大量流出、漫过边界、淹没土地。抽象里 a flood of emails / refugees / memories 都是大量涌入。",
+    memory_cn: "记 flood 时，想象暴雨后河水上涨，越过堤岸，涌进街道。正常 flow 是流，失控的大量 flow 就是 flood。",
+    extension_cn: "flash flood 山洪/暴洪；flood control 防洪；flood the market 充斥市场；a flood of information 信息洪流；be flooded with 被大量……淹没；flow 流动。",
+    example_en: "After the storm, the streets were flooded with muddy water.",
+    example_cn: "暴风雨过后，街道被泥水淹没。",
+    components: [
+      { part: "flod/flood", en: "Old English flowing water, tide, flood", cn: "古英语中水流、潮水、洪水" },
+      { part: "flow", en: "related idea of moving water", cn: "相关的流动语义" }
+    ],
+    core: "overflowing mass of flow",
+    ety: "flood < Old English flod = flowing water/tide/flood, related to flow. It is flow beyond bounds.",
+    mem: "flow 还在河道里，flood 已经越界涌出来。",
+    cmp: "flood 是洪水或大量涌入；flow 是流动；tide 是潮汐；overflow 是溢出；deluge 是大洪水/大量涌来，更强烈。",
+    read: "a flood of 后接抽象名词很常见，表示大量突然出现，如 information, complaints, memories。",
+    one_en: "A flood is flow that has swollen beyond its limits.",
+    one_cn: "flood 是水流越过边界形成洪水，也是一切大量涌入。",
+    hook: "flow beyond bounds"
+  }
+]);

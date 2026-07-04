@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "dominate",
+    core_en: "dominate = to rule over, control, or stand above others in power or influence",
+    core_cn: "dominate 的核心是“像主人一样站在上方控制”：支配、主导、占优势。",
+    etymology_en: "From Latin dominari, 'to rule, govern, be lord over', from dominus, 'lord, master of a house'.",
+    etymology_cn: "dominate 来自拉丁语 dominari，意思是统治、支配、像主人一样管理，源头 dominus 是主人、家主、领主。所以 dominate 的底层不是普通影响，而是“处在主人位置上控制局面”。一个国家 dominate a region，是在地区中占主导；一种观点 dominate discussion，是控制了讨论方向；一座高楼 dominate the skyline，是在视觉上压过其他建筑。",
+    memory_cn: "记 dominate 时想象中世纪庄园里的 lord 站在高处，下面的人、土地、规则都受他控制。dominate the market 是主导市场；dominate the game 是掌控比赛；dominant position 是支配地位；dominance 是优势和支配。",
+    extension_cn: "dominate 可指政治、市场、比赛、讨论、视觉空间中的支配。control 更普通，强调控制；rule 强调统治；dominate 强调强势压过别人、占据上风。dominant 是占优势的、支配性的；domination 是统治、支配。",
+    example_en: "A few large companies dominate the global technology market.",
+    example_cn: "少数大型公司主导着全球科技市场。",
+    components: [
+      { part: "dominus", en: "lord; master", cn: "主人；领主" },
+      { part: "-ate", en: "make or act as", cn: "使成为；作为……行动" }
+    ],
+    core: "dominate = act like the master over something.",
+    ety: "Latin dominus = lord/master；dominate 是像主人一样控制和压过。",
+    mem: "dominate 像 lord 站在高处，掌控下面的局面。",
+    cmp: "dominate 强势主导；control 控制；influence 影响；rule 统治。",
+    read: "dominate market/discussion/game/skyline 都是占据上风或压过其他对象。",
+    one_en: "To dominate is to control or tower over others with superior power, influence, or presence.",
+    one_cn: "dominate 是凭借更强力量、影响或存在感支配局面、压过其他对象。",
+    hook: "dominate 记 dominus：主人站上位。"
+  },
+  {
+    word: "pace",
+    core_en: "pace = a step, speed of movement, or rate of progress",
+    core_cn: "pace 的核心是“步子带出的速度”：步伐、节奏、进度。",
+    etymology_en: "From Old French pas, from Latin passus, 'step, pace', from pandere in the sense of stretching out the leg.",
+    etymology_cn: "pace 来自古法语 pas，更早是拉丁语 passus，意思是一步、步幅。它的核心先是脚迈出的一步，后来从“每一步多快、多大”引申为行走速度、工作节奏、社会变化速度。pace of life 是生活节奏；pace of change 是变化速度。",
+    memory_cn: "记 pace 时想象跑步时脚步一下一下落地：步子快，pace 就快；步子慢，pace 就慢。keep pace with technology 是跟上技术步伐；at a rapid pace 是以很快速度；set the pace 是领跑、定节奏。",
+    extension_cn: "pace 可作名词和动词。pace around 表示来回踱步；pace oneself 表示控制节奏。speed 偏速度数值；pace 更像有节奏的进展速度。step 是一步，pace 是步子形成的整体节奏。",
+    example_en: "Students need time to learn at their own pace.",
+    example_cn: "学生需要时间按照自己的节奏学习。",
+    components: [
+      { part: "passus", en: "step; stride", cn: "一步；步幅" },
+      { part: "pace", en: "rate of stepping or progress", cn: "步速；进展速度" }
+    ],
+    core: "pace = step-rate.",
+    ety: "Latin passus = step；从一步步走，到速度和进度。",
+    mem: "脚步落地的节奏，就是 pace。",
+    cmp: "pace 节奏/进度；speed 速度；step 步子；rate 比率。",
+    read: "keep pace with 跟上；at a fast pace 快速地；pace oneself 控制节奏。",
+    one_en: "Pace is the speed or rhythm at which steps, work, change, or progress happens.",
+    one_cn: "pace 是脚步、工作、变化或进展推进的速度和节奏。",
+    hook: "pace 从一步 passus 来：步子决定节奏。"
+  },
+  {
+    word: "element",
+    core_en: "element = a basic part from which something larger is made",
+    core_cn: "element 的核心是“构成整体的基本部分”：元素、要素、基础成分。",
+    etymology_en: "From Latin elementum, 'first principle, rudiment, basic component'. The deeper origin is uncertain.",
+    etymology_cn: "element 来自拉丁语 elementum，意思是初步知识、基本原则、基本成分。更深来源不确定，所以不要硬拆。它的核心是“不能再随便少掉的基础组成部分”：化学元素是物质基本成分，文章要素是结构基本部分，环境中的 element 是人或物所处的自然力量或领域。",
+    memory_cn: "记 element 时想象拼图里最基础的一块：少了它，整体就不完整。chemical element 是化学元素；key element 是关键要素；the elements 可指自然力量，尤其风雨寒冷；be in one's element 是如鱼得水，处在自己适合的环境里。",
+    extension_cn: "element 和 component 都可指组成部分，但 element 更基础、更原则性；component 更像机械或系统部件。elementary 是基础的；elemental 是基本的、自然力量的。考研阅读里 key/essential/basic element 很常见。",
+    example_en: "Trust is an essential element of a healthy relationship.",
+    example_cn: "信任是健康关系的一个基本要素。",
+    components: [
+      { part: "elementum", en: "basic component; first principle", cn: "基本成分；初步原则" }
+    ],
+    core: "element = basic building part.",
+    ety: "Latin elementum = basic component/rudiment；更深来源不确定。",
+    mem: "element 像拼图最基本的一块，少了整体就不完整。",
+    cmp: "element 基本要素；component 部件；factor 因素；ingredient 配料。",
+    read: "chemical element 化学元素；key element 关键要素；in one's element 如鱼得水。",
+    one_en: "An element is a basic part, principle, or substance that helps make up a whole.",
+    one_cn: "element 是构成整体的基本部分、原则或物质成分。",
+    hook: "element 是整体里的基础拼图块。"
+  },
+  {
+    word: "impose",
+    core_en: "impose = to put something on someone by authority or force",
+    core_cn: "impose 的核心是“从上往下放到别人身上”：强加、施加、征收。",
+    etymology_en: "From Latin imponere, from in- 'on, upon' + ponere 'to put, place'.",
+    etymology_cn: "impose 来自拉丁语 imponere：in- 在这里有 on/upon 的意思，ponere 是放置。词源画面是把某个东西放到别人身上，尤其不是对方主动选择，而是由权力、制度、压力加上去。impose a tax 是征税；impose rules 是强加规则；impose one's views 是把自己的观点强加给别人。",
+    memory_cn: "记 impose 时想象一只手从上方把重物压到别人肩上。政府 impose restrictions 是施加限制；teacher imposes discipline 是要求纪律；don't impose on others 是不要打扰、麻烦别人。",
+    extension_cn: "impose on/upon 可表示强加于，也可表示打扰、占用别人。pose/position 都和 ponere 放置有关。enforce 强调执行规则；impose 强调把规则、负担、观点从外部加上去。",
+    example_en: "The government imposed strict limits on industrial pollution.",
+    example_cn: "政府对工业污染施加了严格限制。",
+    components: [
+      { part: "in-/im-", en: "on; upon; into", cn: "在……上；加到……上" },
+      { part: "ponere / pose", en: "put; place", cn: "放置" }
+    ],
+    core: "impose = put upon.",
+    ety: "im + pose，把某物放到别人身上，所以是施加和强加。",
+    mem: "一只手从上面把重物压到别人肩上：impose。",
+    cmp: "impose 强加/施加；enforce 执行；apply 应用/施加；burden 负担。",
+    read: "impose a tax/rule/limit 是征收或施加；impose on sb 可指麻烦别人。",
+    one_en: "To impose is to place a rule, burden, tax, view, or demand on someone by force or authority.",
+    one_cn: "impose 是凭权力或压力把规则、负担、税、观点或要求加到别人身上。",
+    hook: "impose = put on：从上面压上去。"
+  },
+  {
+    word: "vote",
+    core_en: "vote = to express one's choice or will formally",
+    core_cn: "vote 的核心是“正式表达自己的意愿”：投票、选票、表决。",
+    etymology_en: "From Latin votum, 'a vow, wish, promise, solemn pledge', from vovere, 'to vow'. The political sense developed from expressing one's wish or choice.",
+    etymology_cn: "vote 来自拉丁语 votum，意思是誓愿、愿望、郑重承诺，源头 vovere 是发誓、许愿。政治和公共决策中的 vote，就是把个人的愿望和选择正式表达出来，让它计入集体决定。选票不是普通纸片，而是制度化的 will。",
+    memory_cn: "记 vote 时想象你把自己的愿望折成一张票放进票箱：I choose this。vote for a candidate 是投票支持候选人；vote against a proposal 是投票反对提案；a vote of confidence 是信任投票。",
+    extension_cn: "vote 可作名词和动词。voter 是选民；voting rights 是投票权；vow 和 vote 有共同的誓愿背景。elect 是选举出某人，vote 是投票动作。ballot 是选票或无记名投票制度。",
+    example_en: "Every citizen has the right to vote in a fair election.",
+    example_cn: "每位公民都有在公平选举中投票的权利。",
+    components: [
+      { part: "votum", en: "wish; vow; solemn promise", cn: "愿望；誓愿；郑重承诺" },
+      { part: "vovere", en: "vow", cn: "发誓；许愿" }
+    ],
+    core: "vote = formalized will.",
+    ety: "Latin votum = wish/vow；投票就是把意愿正式表达并计入决定。",
+    mem: "选票是被制度接住的个人愿望。",
+    cmp: "vote 投票；ballot 选票/投票方式；elect 选举产生；choose 选择。",
+    read: "vote for 支持；vote against 反对；vote on 就……表决；voting rights 投票权。",
+    one_en: "A vote is a formal expression of choice, will, or judgment in a collective decision.",
+    one_cn: "vote 是在集体决策中正式表达个人选择、意愿或判断。",
+    hook: "vote 原是 vow/wish：把愿望投进票箱。"
+  },
+  {
+    word: "yes",
+    core_en: "yes = an affirmative answer or agreement",
+    core_cn: "yes 的核心是“肯定回应”：是、同意、可以、确实如此。",
+    etymology_en: "From Old English gese/gise, an affirmative particle, related to yea. It developed as a stronger or clearer form of affirmation.",
+    etymology_cn: "yes 来自古英语 gese/gise，是表示肯定的应答词，和 yea 有历史关系。它的核心非常直接：面对问题、请求、判断时给出肯定回应。Do you agree? Yes. Can I come in? Yes. Is it true? Yes.",
+    memory_cn: "记 yes 时想象门口有人问 Can I enter? 你点头说 yes，门就打开了。yes vote 是赞成票；say yes to an offer 是接受提议；yes-man 是只会附和的人。",
+    extension_cn: "yes 是最常见肯定词。yeah 更口语，yea 更古老或正式，常用于投票赞成；affirmative 更正式。yes 可作名词，表示同意或赞成，如 a clear yes。",
+    example_en: "She said yes to the invitation after thinking for a moment.",
+    example_cn: "她想了一会儿后答应了邀请。",
+    components: [
+      { part: "gese / yes", en: "affirmative answer", cn: "肯定回答" }
+    ],
+    core: "yes = affirmative response.",
+    ety: "Old English gese/gise；核心是肯定、同意、确认。",
+    mem: "yes 是点头开门：可以、同意、是真的。",
+    cmp: "yes 肯定；no 否定；yeah 口语是；yea 正式赞成；affirmative 正式肯定。",
+    read: "say yes to 是答应；vote yes 是投赞成票；yes-man 是应声虫。",
+    one_en: "Yes is the basic word for affirmation, agreement, permission, or confirmation.",
+    one_cn: "yes 是表示肯定、同意、允许或确认的基本回答。",
+    hook: "yes 就是语言里的点头。"
+  },
+  {
+    word: "narrow",
+    core_en: "narrow = not wide, limited in space, range, or view",
+    core_cn: "narrow 的核心是“宽度被收紧”：狭窄，也可指范围小、眼界窄。",
+    etymology_en: "From Old English nearu, 'narrow, constricted, tight, oppressive'.",
+    etymology_cn: "narrow 来自古英语 nearu，意思是狭窄的、紧的、受压迫的。底层画面是空间两边向中间挤，通道变窄。后来可引申到抽象范围：narrow definition 是狭义定义，narrow view 是狭隘观点，narrow escape 是险些没逃掉。",
+    memory_cn: "记 narrow 时想象走进一条只能侧身通过的小巷：路很窄，选择也少。narrow road 是窄路；narrow gap 是窄缝；narrow down choices 是缩小选择范围；narrow-minded 是心胸狭窄。",
+    extension_cn: "narrow 可作形容词和动词。wide/broad 是反义。narrow down 表示缩小范围；narrowly 表示勉强地、差一点，如 narrowly win/escape。narrow 不只修饰物理宽度，也修饰思维和定义。",
+    example_en: "The researchers narrowed the list to ten possible causes.",
+    example_cn: "研究人员把名单缩小到十个可能原因。",
+    components: [
+      { part: "nearu", en: "narrow; tight; constricted", cn: "狭窄的；紧的；受限制的" }
+    ],
+    core: "narrow = tightly limited width.",
+    ety: "Old English nearu，空间被收紧，后来引申为范围和眼界受限。",
+    mem: "narrow 像只能侧身过的小巷。",
+    cmp: "narrow 狭窄/范围小；wide 宽；broad 宽广；limited 有限。",
+    read: "narrow down 缩小范围；narrow escape 险些逃脱；narrow-minded 心胸狭窄。",
+    one_en: "Narrow means tight in width or limited in range, choice, or understanding.",
+    one_cn: "narrow 是空间宽度小，也可指范围、选择或眼界被限制。",
+    hook: "narrow 是两边往里挤。"
+  },
+  {
+    word: "transfer",
+    core_en: "transfer = to carry or move something across from one place, person, or system to another",
+    core_cn: "transfer 的核心是“带着东西跨过去”：转移、调动、传输、转让。",
+    etymology_en: "From Latin transferre, from trans- 'across, beyond' + ferre 'to carry, bear'.",
+    etymology_cn: "transfer 来自拉丁语 transferre：trans- 是穿过、跨越，ferre 是携带、承载。词源画面就是把某物从 A 端带过界线到 B 端。钱可以 transfer，学生可以 transfer school，数据可以 transfer，权利和所有权也可以 transfer。",
+    memory_cn: "记 transfer 时想象搬运工把箱子从这辆车搬到另一辆车，中间跨过一条线。transfer money 是转账；transfer data 是传输数据；transfer ownership 是转让所有权；transfer to another department 是调到另一个部门。",
+    extension_cn: "transfer 可作动词和名词。transport 强调运输；transmit 强调信号或疾病传递；transfer 更宽，强调从一个位置、主体、系统到另一个。transferable 是可转让的；transfer student 是转学生。",
+    example_en: "You can transfer the files from your phone to your computer.",
+    example_cn: "你可以把文件从手机传到电脑上。",
+    components: [
+      { part: "trans-", en: "across; beyond", cn: "跨过；到另一边" },
+      { part: "ferre / fer", en: "carry; bear", cn: "携带；承载" }
+    ],
+    core: "transfer = carry across.",
+    ety: "trans + ferre，带着东西跨到另一边。",
+    mem: "把箱子从 A 车搬到 B 车，就是 transfer。",
+    cmp: "transfer 转移/传输；transport 运输；transmit 传播信号；move 移动。",
+    read: "transfer money/data/ownership 是转账/传输/转让；transfer to 是转到。",
+    one_en: "To transfer is to carry or move something across from one holder, place, or system to another.",
+    one_cn: "transfer 是把钱、数据、权利、人或物从一处跨到另一处。",
+    hook: "trans + fer：跨过去并带过去。"
+  },
+  {
+    word: "copy",
+    core_en: "copy = a reproduction, or to reproduce by following an original",
+    core_cn: "copy 的核心是“照着原件再做一份”：复制品、抄写、模仿。",
+    etymology_en: "From Old French copie, from Latin copia, 'abundance, plenty, supply'. The sense shifted from plenty of material to a transcript or reproduction that can be multiplied.",
+    etymology_cn: "copy 来自拉丁语 copia，原义是丰富、大量、供应充足。因为有足够材料或文本可以转写、复制，copy 逐渐发展为“一份抄本、复制品”。现代 copy 的核心是根据原件再做一份：复制文件、抄写句子、模仿风格。",
+    memory_cn: "记 copy 时想象一台复印机把一张纸变成很多份。make a copy 是复印一份；copy a file 是复制文件；copy someone's style 是模仿某人的风格；hard copy 是纸质副本。",
+    extension_cn: "copy 和 imitate 有重叠，但 copy 更强调照原样复制，imitate 更强调模仿行为或风格。duplicate 是复制成一模一样的副本；replica 是复制品。copyright 是版权，字面与复制权有关。",
+    example_en: "Please send me a copy of the report.",
+    example_cn: "请发给我一份报告副本。",
+    components: [
+      { part: "copia", en: "abundance; supply; plenty", cn: "丰富；供应；大量" },
+      { part: "copy", en: "reproduction; duplicate", cn: "复制品；副本" }
+    ],
+    core: "copy = reproduced version.",
+    ety: "Latin copia 原是大量供应；后来成为可转写、可复制的一份副本。",
+    mem: "复印机把一张变多张：copy。",
+    cmp: "copy 复制/副本；duplicate 复制成双；imitate 模仿；replica 复制品。",
+    read: "hard copy 纸质副本；copy someone's work 可指抄袭；copyright 是版权。",
+    one_en: "A copy is a reproduced version, and to copy is to make or follow another version.",
+    one_cn: "copy 是照着原件再做出来的一份，也可表示复制、抄写或模仿。",
+    hook: "copy 从 copia 的多份供应，变成一份又一份副本。"
+  },
+  {
+    word: "vary",
+    core_en: "vary = to change, differ, or make something different",
+    core_cn: "vary 的核心是“发生变化并出现差异”：变化、不同、使多样化。",
+    etymology_en: "From Latin variare, 'to change, diversify', from varius, 'varied, different, diverse'.",
+    etymology_cn: "vary 来自拉丁语 variare，意思是改变、使多样化，源头 varius 是不同的、多样的。它的核心不是一次剧烈改变，而是多个对象或状态之间出现差异：prices vary, opinions vary, conditions vary。也可以主动使某物变化，避免单调。",
+    memory_cn: "记 vary 时想象调色盘上的颜色从浅到深不断变：不是固定一个样。results vary from person to person 是结果因人而异；vary the method 是改变方法；various 是各种各样的；variety 是多样性。",
+    extension_cn: "vary 可不及物也可及物。vary from A to B 表示从 A 到 B 不等；vary with 表示随……变化；vary in size/shape/quality 表示在某方面不同。change 更宽泛；differ 强调不同；vary 强调有范围、有多样性地变化。",
+    example_en: "The effects of the medicine vary from patient to patient.",
+    example_cn: "这种药的效果因病人而异。",
+    components: [
+      { part: "varius", en: "different; diverse; varied", cn: "不同的；多样的；变化的" },
+      { part: "-y", en: "verb-forming ending in this word", cn: "动词形式的一部分" }
+    ],
+    core: "vary = become different.",
+    ety: "Latin varius = diverse/different；vary 是出现差异或使之多样。",
+    mem: "调色盘颜色不断变深变浅，就是 vary。",
+    cmp: "vary 强调范围内变化；change 改变；differ 不同；diversify 多样化。",
+    read: "vary from...to... 从……到……不等；vary with 随……变化；various 各种各样。",
+    one_en: "To vary is to change or differ across cases, times, degrees, or forms.",
+    one_cn: "vary 是在不同情况、时间、程度或形式之间变化和不同。",
+    hook: "vary 来自 various 的多样：不是一个样。"
+  }
+]);

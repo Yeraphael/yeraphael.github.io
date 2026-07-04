@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "nervous",
+    core_en: "nervous = affected by the nerves; anxious, tense, or easily disturbed",
+    core_cn: "nervous 的核心是“神经被牵动、绷紧”，所以是紧张的、焦虑的、神经系统的。",
+    etymology_en: "From nerve + -ous. Nerve comes from Latin nervus 'sinew, tendon, nerve, strength'. Earlier it referred to cords and sinews that give the body tension and force; modern nervous often means the mind-body system is tense, alert, and uneasy.",
+    etymology_cn: "nervous 来自 nerve + -ous。nerve 源于拉丁语 nervus，原指筋、腱、神经，也有力量之意。古人看到身体里像绳索一样拉紧、传力的组织；现代 nervous 就像这些“神经线”被拉得太紧：考试前、演讲前、危险前，整个人进入警觉和不安状态。",
+    memory_cn: "记 nervous 时，想象身体里有许多细线连接大脑和身体，紧张时这些线被拉紧，手心出汗、心跳加快、胃里发紧。nervous 不是简单 afraid，而是神经系统处于 tense and alert。",
+    extension_cn: "feel nervous 感到紧张；nervous system 神经系统；nervous about 对……紧张；nervous breakdown 神经崩溃；nerve courage 胆量；get on one's nerves 让某人烦躁。",
+    example_en: "She felt nervous before giving her first public speech.",
+    example_cn: "第一次公开演讲前，她感到紧张。",
+    components: [
+      { part: "nerve/nervus", en: "sinew, tendon, nerve, strength", cn: "筋、腱、神经、力量" },
+      { part: "-ous", en: "full of, characterized by", cn: "充满……的、具有……性质的" }
+    ],
+    core: "tense in the nerve system",
+    ety: "Latin nervus = sinew, nerve",
+    mem: "身体里的神经线被拉紧：nervous。",
+    cmp: "nervous 强调紧张不安；anxious 更偏焦虑担忧；tense 强调绷紧状态。",
+    read: "nervous system 是生理神经系统；nervous about 是心理紧张。",
+    one_en: "Nervous means the inner nerve strings feel tense and alert.",
+    one_cn: "nervous 是神经像线一样被拉紧后的紧张不安。",
+    hook: "nervus = nerve/sinew"
+  },
+  {
+    word: "bag",
+    core_en: "bag = a flexible container for carrying or holding things",
+    core_cn: "bag 的核心是“柔软可装东西的袋状容器”，也可引申为一袋量、包、囊括。",
+    etymology_en: "From Old Norse baggi or a related Scandinavian source meaning 'bag, pack, bundle'; deeper origin is uncertain. The stable image is a soft container or bundle used for carrying things.",
+    etymology_cn: "bag 可能来自古诺斯语 baggi 或相关斯堪的纳维亚词，表示袋子、包裹、捆包，更深来源不完全确定。核心画面很稳定：柔软材料形成一个可装东西的空间，能提、能背、能携带。",
+    memory_cn: "记 bag 时，想象一块布被缝成口袋，东西放进去，口一收就能带走。bag 不像 box 那样硬，它更柔软、可鼓起、可压扁。抽象用法 bag a prize 是“把奖装进袋子里”，即获得。",
+    extension_cn: "school bag 书包；shopping bag 购物袋；a bag of rice 一袋米；baggy 宽松肥大的；baggage 行李；bag a job/prize 获得工作/奖项。",
+    example_en: "He put the books into his bag and left the classroom.",
+    example_cn: "他把书放进包里，离开了教室。",
+    components: [
+      { part: "bag/baggi", en: "bag, pack, bundle; deeper origin uncertain", cn: "袋子、包裹、捆包；更深来源不确定" }
+    ],
+    core: "soft carrying container",
+    ety: "probably Old Norse baggi = bag or bundle",
+    mem: "布缝成能装东西的柔软空间：bag。",
+    cmp: "bag 通常柔软；box 是硬盒；pack 更强调打包或背包整体。",
+    read: "bag 作动词可指获得、捕获，不只是装进袋子。",
+    one_en: "A bag is a soft space made to carry things.",
+    one_cn: "bag 是柔软材料做成的可携带容器。",
+    hook: "soft bundle container"
+  },
+  {
+    word: "scheme",
+    core_en: "scheme = an organized plan or pattern, sometimes secret or dishonest",
+    core_cn: "scheme 的核心是“结构化安排出来的方案/图式”，有时带密谋色彩。",
+    etymology_en: "From Greek schema 'form, figure, plan, posture', through Latin and French. The original idea is shape or arrangement. In modern English a scheme can be a neutral plan or system, but often suggests a clever, hidden, or dishonest plan.",
+    etymology_cn: "scheme 来自希腊语 schema，意思是形状、形式、图式、安排。它的底层不是简单 plan，而是把多个部分按某种结构摆成一个 pattern。英式英语里 pension scheme 可中性指制度方案；但很多语境中 scheme 带“精心设计、暗中策划、可能不诚实”的味道。",
+    memory_cn: "记 scheme 时，想象桌上铺着一张复杂线路图：箭头、步骤、角色、目的都安排好了。它可以是正当项目方案，也可以是骗子的圈套。关键是 arranged structure，不是随口想法。",
+    extension_cn: "training scheme 培训计划；pension scheme 养老金计划；a scheme to cheat investors 骗投资者的阴谋；color scheme 配色方案；schema 图式、模式。",
+    example_en: "The government introduced a new scheme to support small businesses.",
+    example_cn: "政府推出了一项支持小企业的新方案。",
+    components: [
+      { part: "schema", en: "form, figure, plan, arrangement", cn: "形状、图式、计划、安排" }
+    ],
+    core: "structured plan or pattern",
+    ety: "Greek schema = form, plan, arrangement",
+    mem: "一张步骤和箭头都安排好的复杂图式：scheme。",
+    cmp: "scheme 比 plan 更强调结构和安排；plot 更偏阴谋或故事情节；program 更偏正式项目。",
+    read: "英式 scheme 可中性，美国英语更容易带负面“阴谋/骗局”味。",
+    one_en: "A scheme is a plan shaped into an organized pattern.",
+    one_cn: "scheme 是把步骤和目的组织成结构的方案，语境中可带密谋感。",
+    hook: "schema = plan/form"
+  },
+  {
+    word: "alarm",
+    core_en: "alarm = a warning signal that calls people to attention or fear",
+    core_cn: "alarm 的核心是“有危险时把人叫起来/叫去武装”，所以是警报、惊恐。",
+    etymology_en: "From Italian all'arme! 'to arms!', a call for soldiers to take weapons, from Latin arma 'arms, weapons'. The warning cry became a signal of danger, then any device or feeling that alerts people.",
+    etymology_cn: "alarm 来自意大利语 all'arme!，意思是“拿起武器！”也就是 to arms。arma 是武器。最初是遇到危险时喊士兵武装起来的呼声，后来变成任何警示危险的信号：火警、闹钟、警报器，以及内心突然升起的惊恐。",
+    memory_cn: "记 alarm 时，想象城墙上有人看到敌人，立刻大喊：To arms! 士兵从睡梦中跳起拿武器。现代 alarm clock 也是把你从睡眠中叫起来；fire alarm 是把人从安全错觉中叫醒。",
+    extension_cn: "fire alarm 火警；alarm clock 闹钟；set off the alarm 触发警报；in alarm 惊恐地；alarming 令人担忧的；false alarm 虚惊一场。",
+    example_en: "The fire alarm forced everyone to leave the building.",
+    example_cn: "火警迫使所有人离开大楼。",
+    components: [
+      { part: "all'arme", en: "to arms!", cn: "拿起武器！" },
+      { part: "arma", en: "weapons, arms", cn: "武器" }
+    ],
+    core: "danger signal calling attention",
+    ety: "Italian all'arme = to arms",
+    mem: "城墙上大喊拿起武器，所有人被危险叫醒：alarm。",
+    cmp: "alarm 强调警报或惊恐；alert 强调提醒进入警觉；warning 强调警告信息。",
+    read: "alarming trend 是“令人担忧的趋势”，不是声音警报。",
+    one_en: "An alarm is a danger call that wakes attention.",
+    one_cn: "alarm 是危险来临时把人叫醒、叫去应对的信号。",
+    hook: "all'arme = to arms"
+  },
+  {
+    word: "desert",
+    core_en: "desert = dry empty land; to desert = to abandon and leave",
+    core_cn: "desert 的核心是“被离弃而空旷”，名词是沙漠，动词是遗弃、擅离。",
+    etymology_en: "From Latin desertum 'an abandoned place, wilderness', past participle of deserere 'to abandon', from de- 'away' + serere 'to join, bind'. The noun desert is land left empty; the verb desert is to leave someone or a duty behind.",
+    etymology_cn: "desert 来自拉丁语 desertum，原意是被遗弃的地方、荒野，源头 deserere 表示离弃。de- 有离开之意，serere 有连接、结合之意。词源核心是“从连接中离开，留下空地”。沙漠像被生命和水离开的空旷之地；士兵 desert 是擅自离开职责。",
+    memory_cn: "记 desert 时，想象一个村庄被人离弃，水井干了，风沙覆盖道路，变成空旷荒地。名词 desert 是被水和人遗弃的地方；动词 desert 是你离开本该守护的人、岗位或责任。",
+    extension_cn: "Sahara Desert 撒哈拉沙漠；desert island 荒岛；desert one's family 抛弃家庭；desert the army 擅离军队；deserted 空无一人的。",
+    example_en: "Many soldiers were punished for trying to desert the army.",
+    example_cn: "许多试图擅离军队的士兵受到了惩罚。",
+    components: [
+      { part: "de-", en: "away", cn: "离开" },
+      { part: "serere/sert", en: "to join, bind in this etymological line", cn: "连接、结合" }
+    ],
+    core: "left empty or abandoned",
+    ety: "Latin deserere/desertum = abandon, abandoned place",
+    mem: "连接被切断，人和水离开后留下荒地：desert。",
+    cmp: "desert 名词重音常在前，指沙漠；desert 动词重音常在后，指遗弃；dessert 甜点多一个 s。",
+    read: "注意 desert / dessert 拼写和重音；deserted street 是空无一人的街。",
+    one_en: "Desert is emptiness left behind after abandonment.",
+    one_cn: "desert 是离弃后留下的空旷，或主动离弃责任。",
+    hook: "de + sert = leave the joining"
+  },
+  {
+    word: "beach",
+    core_en: "beach = the shore of sand or pebbles beside the sea, lake, or river",
+    core_cn: "beach 的核心是“水边由沙石堆成的岸滩”，常指海滩。",
+    etymology_en: "The origin of beach is uncertain; it appears in English with the sense of shingle or pebbles by the shore, later sandy shore. The stable modern image is the land edge where water meets sand or stones.",
+    etymology_cn: "beach 的更深词源不确定，早期英语中与岸边卵石、砾石有关，后来扩展到沙滩。现代核心画面是水和陆地交界处那片沙石地带：浪冲上来又退去，人可以行走、晒太阳、停船。",
+    memory_cn: "记 beach 时，想象海浪一遍遍把沙子和小石子推到岸边，形成一条明亮的边界。它不是任意 shore，而是更具体的可踩、可躺、可被浪拍打的沙石岸滩。",
+    extension_cn: "sandy beach 沙滩；beach resort 海滨度假地；beach volleyball 沙滩排球；beach a boat 把船拖上岸；beached whale 搁浅鲸鱼。",
+    example_en: "We walked along the beach as the sun went down.",
+    example_cn: "太阳落山时，我们沿着海滩散步。",
+    components: [
+      { part: "beach", en: "shore of sand or pebbles; origin uncertain", cn: "沙石岸滩；词源不确定" }
+    ],
+    core: "sand-or-pebble shore",
+    ety: "origin uncertain; early sense linked to pebbly shore",
+    mem: "海浪反复冲刷出的沙石边界：beach。",
+    cmp: "beach 是沙石岸滩；shore 泛指岸；coast 是海岸地区；bank 多指河岸。",
+    read: "beach 作动词可指使船搁浅或拖上岸。",
+    one_en: "A beach is the sandy or pebbly edge where water meets land.",
+    one_cn: "beach 是水与陆地相接的沙石岸滩。",
+    hook: "shore of sand/pebbles"
+  },
+  {
+    word: "usage",
+    core_en: "usage = the way something is used, especially a word, tool, custom, or resource",
+    core_cn: "usage 的核心是“使用方式/使用习惯”，尤其指词语用法、资源使用、惯例。",
+    etymology_en: "From use + -age. Use comes from Latin uti 'to use'. The suffix -age forms nouns of action, result, or collective practice. Usage is not merely use itself, but the established manner or pattern of use.",
+    etymology_cn: "usage 来自 use + -age。use 源于拉丁语 uti，表示使用；-age 常构成动作、结果或集合习惯名词。usage 的重点不是一次 use，而是一种用法、惯用方式、使用模式：word usage 是词怎么用，water usage 是水使用量，social usage 是社会习俗。",
+    memory_cn: "记 usage 时，想象一本词典不是只告诉你单词意思，还告诉你它在真实句子中怎么被使用。usage 就是“用”的路线和习惯：谁用、怎么用、何时用、是否正式。",
+    extension_cn: "English usage 英语用法；common usage 常见用法；energy usage 能源使用量；usage pattern 使用模式；user 用户；useful 有用的。",
+    example_en: "The dictionary gives examples of modern English usage.",
+    example_cn: "这本词典给出现代英语用法的例子。",
+    components: [
+      { part: "use/uti", en: "to use", cn: "使用" },
+      { part: "-age", en: "action, result, or collective practice", cn: "动作、结果或习惯集合名词后缀" }
+    ],
+    core: "pattern or manner of use",
+    ety: "use + -age; Latin uti = use",
+    mem: "单词不只是什么意思，更要看它怎么被用：usage。",
+    cmp: "usage 强调用法或使用模式；use 是使用本身；custom 是习俗，不一定强调工具/词语使用。",
+    read: "usage 可指语言用法，也可指资源消耗量，如 data usage。",
+    one_en: "Usage is the established way something is used.",
+    one_cn: "usage 是某物被使用的方式、习惯和模式。",
+    hook: "use + pattern"
+  },
+  {
+    word: "exceptional",
+    core_en: "exceptional = outside the ordinary rule, often unusually good or rare",
+    core_cn: "exceptional 的核心是“被拿出常规之外”，所以是例外的、异常优秀的。",
+    etymology_en: "From exception, from Latin excipere 'to take out, except', from ex- 'out' + capere 'to take'. Exceptional literally means taken out from the ordinary class, either because it is rare, unusual, or unusually excellent.",
+    etymology_cn: "exceptional 来自 exception，源头拉丁语 excipere：ex-（出来）+ capere（拿取）。词源画面是从普通规则、普通群体里把某个东西拿出来。它可以只是例外，也可以因为远高于常规而被拿出来赞扬：exceptional talent 异常出色的才能。",
+    memory_cn: "记 exceptional 时，想象一排普通灰色卡片中有一张被抽出来放到亮处。它不属于普通规则：可能特殊、罕见，也可能特别优秀。核心是 outside the normal set。",
+    extension_cn: "exceptional talent 卓越才能；exceptional circumstances 特殊情况；exception 例外；except 除……之外；exceptionally 极其、异常地。",
+    example_en: "She showed exceptional courage during the crisis.",
+    example_cn: "她在危机中表现出非凡的勇气。",
+    components: [
+      { part: "ex-", en: "out", cn: "出来" },
+      { part: "cept/capere", en: "to take", cn: "拿取" },
+      { part: "-al", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "taken out of the ordinary",
+    ety: "Latin excipere = take out, except",
+    mem: "从普通队列里被抽出来放到亮处：exceptional。",
+    cmp: "exceptional 可指例外或杰出；excellent 强调优秀；unusual 强调不寻常但不一定好。",
+    read: "exceptional circumstances 常是“特殊情况”，exceptional ability 常是“杰出能力”。",
+    one_en: "Exceptional means taken out of the normal class.",
+    one_cn: "exceptional 是从常规中被拿出来的特殊或卓越。",
+    hook: "ex + cept = take out"
+  },
+  {
+    word: "internal",
+    core_en: "internal = located or happening inside a body, organization, system, or mind",
+    core_cn: "internal 的核心是“在内部的”，可指身体、组织、系统、心理内部。",
+    etymology_en: "From Latin internus 'inward, internal', from inter/intra-related forms meaning 'within, among'. Internal contrasts with external: what is inside rather than outside.",
+    etymology_cn: "internal 来自拉丁语 internus，表示内部的、向内的，和 inter/intra 这一类“在内、在中间”概念相关。它的核心非常稳定：inside, not outside。internal organs 是身体内部器官；internal report 是组织内部报告；internal conflict 是内心冲突或内部冲突。",
+    memory_cn: "记 internal 时，想象一个盒子。盒子外表是 external，盒子里面的结构、线路、问题、声音是 internal。人也是一样：外在表现可能平静，internal anxiety 却在里面发生。",
+    extension_cn: "internal organs 内脏；internal affairs 内部事务；internal conflict 内部/内心冲突；internal medicine 内科；internally 在内部；external 外部的。",
+    example_en: "The company launched an internal investigation into the complaint.",
+    example_cn: "公司对这起投诉展开了内部调查。",
+    components: [
+      { part: "internus/intern", en: "inside, inward", cn: "内部、向内" },
+      { part: "-al", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "inside rather than outside",
+    ety: "Latin internus = inward, internal",
+    mem: "盒子外是 external，盒子里是 internal。",
+    cmp: "internal 强调内部；inner 更口语或空间感强；domestic 可指国内或家庭内部。",
+    read: "internal 可用于身体、组织、国家、心理、机器系统，核心都是里面。",
+    one_en: "Internal means inside the system or body.",
+    one_cn: "internal 是发生在身体、组织、系统或心理里面的。",
+    hook: "intern = inside"
+  },
+  {
+    word: "evil",
+    core_en: "evil = morally bad, harmful, wicked, or destructive",
+    core_cn: "evil 的核心是“道德上坏且会造成伤害的力量或行为”，即邪恶。",
+    etymology_en: "From Old English yfel 'bad, vicious, wicked, disease', an old Germanic word of uncertain deeper origin. It is not a modern compound. Evil is stronger than bad: it suggests moral corruption, harm, and destructive intent or force.",
+    etymology_cn: "evil 来自古英语 yfel，表示坏的、恶的、邪恶的、疾病等，是古老日耳曼词，更深来源不确定。它不是普通 bad，而是带有 moral darkness：伤害他人、腐蚀秩序、违背良知、具有破坏性。",
+    memory_cn: "记 evil 时，想象故事里不是简单犯错的人，而是明知会伤害却仍然制造痛苦、控制和毁灭的力量。bad 可以是不合格，evil 是道德层面的黑暗和伤害。",
+    extension_cn: "evil deeds 邪恶行为；the problem of evil 恶的问题；evil spirit 恶灵；lesser evil 两害相权取其轻；evil eye 恶眼/嫉妒诅咒的民俗观念。",
+    example_en: "The novel explores how ordinary people can be drawn into evil.",
+    example_cn: "这部小说探讨普通人如何被卷入邪恶之中。",
+    components: [
+      { part: "evil/yfel", en: "old Germanic word for bad, wicked, harmful; origin uncertain", cn: "古日耳曼语中表示坏、邪恶、有害的词；来源不确定" }
+    ],
+    core: "morally destructive badness",
+    ety: "Old English yfel = bad, wicked, evil",
+    mem: "不是普通不好，而是会主动伤害和腐蚀的道德黑暗：evil。",
+    cmp: "evil 比 bad 强得多，强调道德邪恶；wicked 可指邪恶，也可口语表示很棒；harmful 强调有害，不一定道德邪恶。",
+    read: "evil 可作形容词或名词，the problem of evil 是哲学/宗教中关于恶存在的问题。",
+    one_en: "Evil is badness with moral darkness and harm.",
+    one_cn: "evil 是带着道德黑暗和伤害性的坏。",
+    hook: "moral darkness"
+  }
+]);

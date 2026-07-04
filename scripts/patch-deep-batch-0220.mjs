@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "edition",
+    core_en: "edition = a particular published version of a book, newspaper, text, or media work.",
+    core_cn: "edition 的核心是“被编辑整理后推出的一版”。它强调同一作品在某次发布、修订或印刷中的版本形态。",
+    etymology_en: "edition comes from Latin editio, a publishing or bringing forth, from edere: e-/ex- meaning out and dare meaning to give. The deep image is giving something out to the public. A later edition is the same work brought out again in a revised or newly printed form.",
+    etymology_cn: "edition 来自拉丁语 editio，意思是“出版、发表、推出”，源头 edere = e-/ex- out“向外” + dare“给”。所以 edition 的词源画面是：原本在作者或出版社内部的文本，被整理、校订、印刷，然后“给出来”给公众。first edition 是第一次推出的一版；revised edition 是修订后再次推出的一版。",
+    memory_cn: "记 edition，可以想象一本书从编辑桌上被送到书店货架。它不是内容本身的抽象 idea，而是某一次正式推出的版本。新版教材、报纸晚版、软件文档版本，都有 edition 的“推出批次”感。",
+    extension_cn: "first edition 初版；revised edition 修订版；latest edition 最新版；special edition 特别版；edition of a newspaper 报纸某一版。editor/edit/editing 都在同一“整理并推出文本”的语义圈中。",
+    example_en: "The new edition adds a chapter on how digital archives changed historical research.",
+    example_cn: "新版增加了一章，讨论数字档案如何改变历史研究。",
+    components: [
+      { part: "e-/ex-", en: "out", cn: "向外、出来" },
+      { part: "dare / dit", en: "to give", cn: "给、交出" },
+      { part: "-ion", en: "action or result noun", cn: "动作或结果名词" }
+    ],
+    core: "a work given out in a particular version",
+    ety: "Latin editio from edere = give out, publish.",
+    mem: "edition = edit 后给出来的一版。",
+    cmp: "edition 强调出版版本；version 更泛，任何版本都可；copy 是一本/一份具体副本；issue 常指期刊某一期；volume 是卷。",
+    read: "阅读里 edition 常与 revised, latest, first, digital 搭配。注意它不是“编辑”动作本身，而是编辑/出版后的版本。",
+    one_en: "edition = a work brought out to the public in one version.",
+    one_cn: "edition = 被整理并向外发布的某一版。",
+    hook: "e 是向外，dit 是给；edition 是把作品给出来的一版。"
+  },
+  {
+    word: "induce",
+    core_en: "induce = to lead someone or something into an action, state, or result.",
+    core_cn: "induce 的核心是“引导进入某种状态或结果”。可以诱导、引起、促使，也可指医学上的催生/诱导。",
+    etymology_en: "induce comes from Latin inducere: in- meaning into and ducere meaning to lead. The same lead-root appears in conduct, reduce, produce, and education. The literal image is leading something into a place or condition.",
+    etymology_cn: "induce 来自拉丁语 inducere：in- 表示“进入”，ducere 表示“引导、带领”。duc 这条根还在 conduct、reduce、produce、education 等词里。induce 的词源画面是：你把某人、某种反应或某个过程带进一个新状态。因此它既可以是诱使某人做事，也可以是药物引起睡眠、实验诱发反应。",
+    memory_cn: "记 induce，可以想象有人牵着一条线，把结果引进来。induce sleep 是把人引入睡眠；induce labor 是催产，把分娩过程引发出来；induce someone to agree 是促使某人同意。",
+    extension_cn: "induce sb to do sth 诱导/促使某人做某事；induce a reaction 引起反应；induced by stress 由压力引起；induction 归纳/诱导/入职培训；inducement 诱因。",
+    example_en: "The experiment used light to induce a measurable response in the cells.",
+    example_cn: "实验用光诱导细胞产生可测量的反应。",
+    components: [
+      { part: "in-", en: "into", cn: "进入" },
+      { part: "ducere / duc", en: "to lead", cn: "引导、带领" }
+    ],
+    core: "lead into a result",
+    ety: "Latin inducere = lead into.",
+    mem: "induce = in 进入 + duce 引导：把反应引进去。",
+    cmp: "induce 强调引发/诱导；cause 更普通；persuade 强调说服人；trigger 强调触发开关式反应；stimulate 强调刺激促进。",
+    read: "阅读里 induce 常见于 science/medicine：induce sleep, induce response, stress-induced。语气比 cause 更技术、更强调诱导过程。",
+    one_en: "induce = lead something into happening or becoming.",
+    one_cn: "induce = 把人、反应或过程引入某种结果。",
+    hook: "duc 是引导；induce 就是引导进入。"
+  },
+  {
+    word: "portion",
+    core_en: "portion = a part or share of a whole, especially one divided, allotted, or served.",
+    core_cn: "portion 的核心是“从整体中分出来的一份”。可以是一部分、份额，也可以是一份食物。",
+    etymology_en: "portion comes from Old French porcion, from Latin portio, a share, part, or allotment. Its deeper origin is uncertain, though it has long carried the idea of division and assigned share. A portion is not just any piece, but a part considered as a share of a whole.",
+    etymology_cn: "portion 来自古法语 porcion，源头是拉丁语 portio“份额、部分、分得的一份”。更深来源不完全确定，不要硬拆。它的稳定核心是 allotment：一个整体被切分、分配或端出来，其中一份就是 portion。",
+    memory_cn: "记 portion，可以想象一整个蛋糕被切成几块。每个人拿到的一块是 portion。a portion of land 是一部分土地；food portion 是一份饭量；large portion 是分量大。",
+    extension_cn: "a portion of sth 一部分；portion size 份量大小；portion control 控制食物份量；small/large portion 小份/大份；proportion 也有“部分之间比例”的关系。",
+    example_en: "A large portion of the budget was spent on training new staff.",
+    example_cn: "预算中很大一部分用于培训新员工。",
+    components: [
+      { part: "portio / portion", en: "share, part, allotment; deeper origin uncertain", cn: "份额、部分、分配的一份；更深来源不确定" }
+    ],
+    core: "a share cut or allotted from a whole",
+    ety: "Latin portio = share or allotted part.",
+    mem: "portion = 从整块蛋糕里切出来的一份。",
+    cmp: "portion 强调份额；part 更泛；section 强调切分出的区域；share 强调分得的一份；proportion 强调整体中所占比例。",
+    read: "阅读中 a large portion of 常是数量判断；portion size 常见于健康饮食话题。",
+    one_en: "portion = a share of a whole set apart or served.",
+    one_cn: "portion = 从整体中分出来、分配出来的一份。",
+    hook: "portion 就是一整块里切给你的那一份。"
+  },
+  {
+    word: "classmate",
+    core_en: "classmate = a person who is in the same class as another student.",
+    core_cn: "classmate 的核心是“同一个班级里的同伴”。它由 class 和 mate 直接组合而成。",
+    etymology_en: "classmate is a transparent compound of class + mate. Class comes from Latin classis, a division or group; mate comes from Middle Low German/Old Germanic forms meaning companion or associate. A classmate is literally a companion in the same class group.",
+    etymology_cn: "classmate = class + mate。class 来自拉丁语 classis，原指“等级、分组、类别”，后来指学校班级；mate 来自日耳曼语背景，表示“同伴、伙伴”。所以 classmate 的字面画面就是：和你被分到同一个学习组/班级里的伙伴。",
+    memory_cn: "记 classmate，可以想象同一张课程表、同一间教室、同一个老师点名。friend 是朋友，不一定同班；classmate 是同班人，不一定亲密。",
+    extension_cn: "former classmate 老同学；college classmate 大学同学；classmate relationship 同学关系；mate 还出现在 roommate 室友、teammate 队友。",
+    example_en: "A classmate helped her understand the assignment she had missed.",
+    example_cn: "一位同学帮助她理解了她错过的作业要求。",
+    components: [
+      { part: "class", en: "group, school class", cn: "分组、班级" },
+      { part: "mate", en: "companion, associate", cn: "伙伴、同伴" }
+    ],
+    core: "companion in the same class",
+    ety: "class + mate: same classroom group companion.",
+    mem: "classmate = class 同班 + mate 伙伴。",
+    cmp: "classmate 是同学/同班同学；schoolmate 是校友/同校同学；roommate 是室友；teammate 是队友；friend 是朋友。",
+    read: "阅读里 classmate 通常很直白，但要注意它强调共同学习环境，不自动等于朋友。",
+    one_en: "classmate = someone who shares your class.",
+    one_cn: "classmate = 和你同在一个班级学习的人。",
+    hook: "mate 是伙伴；classmate 就是班级伙伴。"
+  },
+  {
+    word: "grand",
+    core_en: "grand = large, impressive, noble, or important in scale and effect.",
+    core_cn: "grand 的核心是“大而有气势”。它可以是宏伟、隆重、高贵，也可用于夸张或家族辈分。",
+    etymology_en: "grand comes from Old French grant/grand, from Latin grandis, large, full-grown, great. The core is size and maturity, which developed into importance, magnificence, and dignity.",
+    etymology_cn: "grand 来自古法语 grant/grand，源头是拉丁语 grandis“大的、长成的、伟大的”。核心是“大”和“成熟完整”。从体量大，引申为气派大、地位高、计划宏大、场面隆重。grandfather 里的 grand- 则表示高一辈的家族层级。",
+    memory_cn: "记 grand，可以想象一座宏伟剧院或盛大典礼：不只是 big，而是 big + impressive + dignified。grand plan 是宏大计划；grand style 是宏伟风格；a grand gesture 是大气的举动。",
+    extension_cn: "grand opening 隆重开业；grand total 总计；grandparent 祖父母/外祖父母；a grand 可口语指一千美元/英镑；grandiose 表示宏大的但可能浮夸。",
+    example_en: "The museum's grand entrance was designed to make visitors feel the importance of public culture.",
+    example_cn: "博物馆宏伟的入口旨在让参观者感受到公共文化的重要性。",
+    components: [
+      { part: "grandis / grand", en: "large, full-grown, great", cn: "大的、成熟的、伟大的" }
+    ],
+    core: "large with impressive dignity",
+    ety: "Latin grandis = large/great; grand grows into magnificent and important.",
+    mem: "grand = 大，而且有场面、有气势。",
+    cmp: "grand 比 big 更有宏伟/隆重感；great 更泛；magnificent 强调壮丽；large 强调尺寸；grandiose 常带浮夸贬义。",
+    read: "阅读里 grand theory/plan/narrative 常表示宏大体系；有时作者也可能批评其过度宏大。",
+    one_en: "grand = large in scale and impressive in effect.",
+    one_cn: "grand = 规模大、气势足、显得隆重重要。",
+    hook: "grand 来自 grandis 大；但它是有气派的大。"
+  },
+  {
+    word: "shed",
+    core_en: "shed = to let something fall off or be cast away; also a simple roofed structure for storage.",
+    core_cn: "shed 有两条主线：动词是“脱落、摆脱、流出”，名词是“棚、简易屋”。两者来源不同，要分开记。",
+    etymology_en: "shed as a verb comes from Old English sceadan, to separate or divide, related to the idea of parting or casting off. Shed as a noun meaning a small building has a separate origin, probably from shade or a word for a covered shelter. The verb's core is separation; the noun's core is shelter.",
+    etymology_cn: "shed 是多源词。动词 shed 来自古英语 sceadan“分开、分离”，所以 shed leaves 是树叶从树上分离脱落，shed tears 是眼泪流出，shed old habits 是摆脱旧习惯。名词 shed“棚屋、库房”来源不同，可能与 shade“遮蔽”或遮盖结构有关，核心是简易遮蔽空间。不要把两个义项强行合成一个词根。",
+    memory_cn: "记动词 shed，想蛇蜕皮：旧皮从身体上分离掉落。记名词 shed，想花园里放工具的小棚。一个是分离脱落，一个是遮蔽存放。",
+    extension_cn: "shed light on sth 阐明某事；shed tears 流泪；shed skin 蜕皮；shed jobs 裁员；garden shed 花园工具棚；storage shed 储物棚。",
+    example_en: "The new data shed light on why some students left the program early.",
+    example_cn: "新数据阐明了为什么一些学生提前退出该项目。",
+    components: [
+      { part: "sceadan / shed", en: "Old English verb: separate, divide, cast off", cn: "古英语动词：分开、分离、脱落" },
+      { part: "shed (noun)", en: "small shelter/building; separate origin probably tied to covering or shade", cn: "小棚/遮蔽建筑；另一路来源，可能与遮盖有关" }
+    ],
+    core: "cast off; or simple shelter",
+    ety: "Verb shed = separate/cast off; noun shed = covered shelter, separate origin.",
+    mem: "shed 叶子是脱落；shed 工具是小棚。",
+    cmp: "shed 作动词强调自然/主动脱落或摆脱；drop 更普通；discard 强调丢弃；release 强调释放；hut/cabin 是小屋，shed 更简易、常储物。",
+    read: "阅读中 shed light on 是高频搭配，意思是“揭示、阐明”，像把遮盖拿掉让光照进去。",
+    one_en: "shed = cast something off, or a simple shelter for storage.",
+    one_cn: "shed = 分离脱落；另作名词表示简易棚屋。",
+    hook: "蛇 shed skin；工具放在 shed。两个画面分开记。"
+  },
+  {
+    word: "pride",
+    core_en: "pride = a feeling of self-worth, satisfaction, or sometimes excessive self-importance.",
+    core_cn: "pride 的核心是“把价值抬高”。抬得合适是自豪，抬过头是骄傲自满。",
+    etymology_en: "pride comes from Old English pryde, related to proud. Proud came through Old French prud/prod, meaning brave or excellent, with later senses of high self-regard. Pride therefore inherits the double edge of worthy dignity and excessive elevation of the self.",
+    etymology_cn: "pride 来自古英语 pryde，与 proud 同族。proud 的历史与古法语 prud/prod“勇敢、优秀、有价值”有关，后来发展出“高度自我评价”。所以 pride 天生有两面：一种是基于努力、尊严和价值的自豪；另一种是把自己抬太高的自负。",
+    memory_cn: "记 pride，可以想象心里有一个台子。你把孩子的努力、自己的成就、群体的尊严放上去，是 healthy pride；你把自我放到别人之上，是 destructive pride。",
+    extension_cn: "take pride in sth 以某事为荣；national pride 民族自豪感；pride and prejudice 傲慢与偏见；wounded pride 受伤的自尊；pride oneself on sth 以某事自豪。",
+    example_en: "She took pride in doing careful work even when no one was watching.",
+    example_cn: "即使无人关注，她也为自己认真做事而自豪。",
+    components: [
+      { part: "pryde / proud", en: "self-worth, dignity, high self-regard", cn: "自我价值、尊严、高度自我评价" }
+    ],
+    core: "raised sense of worth",
+    ety: "Old English pride related to proud: dignity and high self-regard, positive or excessive.",
+    mem: "pride = 心里把价值举高；举得合适是自豪，过头是傲慢。",
+    cmp: "pride 可褒可贬；dignity 强调尊严；self-esteem 强调自尊；arrogance 是傲慢贬义；vanity 是虚荣。",
+    read: "阅读里 pride 的评价要看语境：take pride in craft 多褒义；pride prevents apology 多贬义。",
+    one_en: "pride = a raised sense of personal or shared worth.",
+    one_cn: "pride = 被抬高的自我或群体价值感。",
+    hook: "pride 和 proud 一样：高起来的价值感。"
+  },
+  {
+    word: "soccer",
+    core_en: "soccer = the game of association football, played by two teams mainly kicking a ball.",
+    core_cn: "soccer 的核心是“英式协会足球 association football 的昵称”。它不是美式橄榄球，而是世界多数地区说的 football。",
+    etymology_en: "soccer comes from assoc., a shortened student slang form of association in association football, plus the playful suffix -er. In late 19th-century Britain, rugby football and association football needed distinction; soccer named the association version.",
+    etymology_cn: "soccer 来自 association football 里的 association。19世纪英国学校俚语喜欢把词缩短再加 -er，association 先变成 assoc.，再变成 soccer。因为当时 rugby football 和 association football 都叫 football，需要区分；soccer 指的就是按足协规则踢的足球。",
+    memory_cn: "记 soccer，不要以为是美国人凭空造的词。它其实来自英国校园俚语：association football -> assoc -> soccer。美国保留 soccer 来区分 American football，而英国后来更多回到 football。",
+    extension_cn: "soccer player 足球运动员；soccer field 足球场；soccer ball 足球；association football 协会足球。football 在美国多指美式橄榄球，在英国和多数国家多指足球。",
+    example_en: "In the United States, soccer is named differently to avoid confusion with American football.",
+    example_cn: "在美国，soccer 这样命名是为了避免与美式橄榄球混淆。",
+    components: [
+      { part: "association", en: "from association football", cn: "来自 association football 协会足球" },
+      { part: "-er", en: "playful British student slang ending", cn: "英国学生俚语中的趣味后缀" }
+    ],
+    core: "association football",
+    ety: "association football -> assoc. -> soccer, late British slang.",
+    mem: "soccer = association football 的校园缩写，不是凭空来的。",
+    cmp: "soccer 在美国指足球；football 在英国多指足球，在美国多指美式橄榄球；rugby 是橄榄球类运动；American football 是美式橄榄球。",
+    read: "阅读里 soccer/football 的指代取决于地区。若是美国语境，soccer 是圆球足球，football 是美式橄榄球。",
+    one_en: "soccer = association football, named from assoc. + -er.",
+    one_cn: "soccer = association football 的缩略昵称。",
+    hook: "association 砍成 assoc，再加 -er，就成 soccer。"
+  },
+  {
+    word: "sympathy",
+    core_en: "sympathy = sharing or understanding another person's feelings, especially sorrow or difficulty.",
+    core_cn: "sympathy 的核心是“和别人一起感受”。它常指同情、慰问，也可表示赞同或支持。",
+    etymology_en: "sympathy comes from Greek sympatheia: syn-/sym- together and pathos feeling, suffering, or experience. Literally it is feeling with. The same pathos root appears in empathy, pathology, and pathetic.",
+    etymology_cn: "sympathy 来自希腊语 sympatheia：syn-/sym- 表示“一起”，pathos 表示“感受、痛苦、经历”。字面就是 feeling with：和别人一起感受。现代 sympathy 常指看到别人痛苦时的同情，也可指对某观点/事业的支持或赞同。",
+    memory_cn: "记 sympathy，可以想象你没有完全变成对方，但你站到旁边，心和对方的痛苦同频。I have sympathy for the victims 是对受害者同情；sympathy with an idea 是对某观点有认同。",
+    extension_cn: "express sympathy 表达慰问；sympathy for sb 对某人同情；sympathy with sth 对某观点/事业支持；sympathetic 有同情心的/支持的；sympathize 表示同情或赞同。",
+    example_en: "Public sympathy for the workers grew after the report described their unsafe conditions.",
+    example_cn: "报告描述了工人的不安全处境后，公众对他们的同情增加了。",
+    components: [
+      { part: "sym-/syn-", en: "together, with", cn: "一起、共同、同" },
+      { part: "pathos / path", en: "feeling, suffering, experience", cn: "感受、痛苦、经历" }
+    ],
+    core: "feeling with another",
+    ety: "Greek sympatheia = fellow-feeling, feeling together.",
+    mem: "sympathy = sym 一起 + path 感受：和别人一起感受痛苦。",
+    cmp: "sympathy 强调同情或支持；empathy 强调设身处地理解对方感受；pity 可能带居高临下怜悯；compassion 强调同情并想帮助。",
+    read: "阅读里 sympathy 可指情感同情，也可指政治/思想支持：sympathy with reform = 支持改革倾向。",
+    one_en: "sympathy = feeling with someone in sorrow or support.",
+    one_cn: "sympathy = 与他人的感受同频，尤其是同情其痛苦。",
+    hook: "sym 是一起，pathy 是感受；sympathy 是一起感受。"
+  },
+  {
+    word: "mechanism",
+    core_en: "mechanism = a system of parts or processes that produces an effect.",
+    core_cn: "mechanism 的核心是“零件/环节如何一起运转产生结果”。它可以是机械装置，也可以是制度、心理、生物机制。",
+    etymology_en: "mechanism comes from Greek mekhanē, machine, device, or means, through Latin and French, plus -ism. Mekhanē originally referred to a contrivance or device for doing something. Mechanism expanded from machines to any structured process that explains how effects are produced.",
+    etymology_cn: "mechanism 来自希腊语 mekhanē“机器、装置、办法、巧妙工具”，经拉丁语和法语进入英语，再加 -ism。它原本指能完成某事的机械装置或巧妙手段。现代 mechanism 从机器扩展为“产生结果的内部运作方式”：市场机制、心理机制、免疫机制、治理机制。",
+    memory_cn: "记 mechanism，可以想象打开一块表，看到齿轮如何互相带动。结果不是凭空出现的，背后有一套部件和步骤在运转。理解 mechanism 就是理解 how it works。",
+    extension_cn: "market mechanism 市场机制；defense mechanism 防御机制；causal mechanism 因果机制；mechanical 机械的；mechanic 机械师。",
+    example_en: "The study identified a mechanism by which social isolation can damage physical health.",
+    example_cn: "这项研究识别出一种机制，说明社会隔离如何损害身体健康。",
+    components: [
+      { part: "mekhanē / mechan-", en: "machine, device, means", cn: "机器、装置、方法" },
+      { part: "-ism", en: "system, process, or doctrine suffix", cn: "系统、过程或理论后缀" }
+    ],
+    core: "working system of parts",
+    ety: "Greek mekhanē = device/means; mechanism = the working arrangement that produces effects.",
+    mem: "mechanism = 打开手表看齿轮：结果背后怎么运转。",
+    cmp: "mechanism 强调运作机制；method 强调方法；system 强调整体结构；process 强调过程步骤；machine 是具体机器。",
+    read: "阅读里 mechanism 往往是解释型关键词：作者不只说相关，还要说明因果如何发生。",
+    one_en: "mechanism = the inner working process that makes something happen.",
+    one_cn: "mechanism = 让结果发生的内部运作方式。",
+    hook: "mechanism 就是问：这台看不见的机器怎么转？"
+  }
+]);

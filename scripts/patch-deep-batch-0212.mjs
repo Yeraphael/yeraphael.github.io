@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "admire",
+    core_en: "admire = to look at someone or something with respect, wonder, or warm approval.",
+    core_cn: "admire 的核心是“带着惊叹地看”。它不是普通看见，而是看到价值后产生敬佩、欣赏或羡慕。",
+    etymology_en: "admire comes from Latin admirari: ad- meaning toward and mirari meaning to wonder at, from mirus, wonderful or strange. The original image is turning one's attention toward something remarkable and being struck by it.",
+    etymology_cn: "admire 来自拉丁语 admirari：ad- 表示“朝向”，mirari 表示“惊奇、赞叹”，源头 mirus 是“奇妙的、令人惊异的”。所以 admire 的底层不是“喜欢”这么浅，而是“目光被某种优秀或奇妙吸过去，并产生赞叹”。钦佩、欣赏、羡慕都从这个“朝着奇妙之物看过去”发展出来。",
+    memory_cn: "记 admire，可以想象你站在一件伟大作品前，先是 look at，然后心里出现 wonder：怎么能做到这样？这份 wonder 如果指向人的品质，就是敬佩；指向作品的美，就是欣赏；指向别人拥有的东西，有时就是羡慕。",
+    extension_cn: "admire sb for sth = 因某事钦佩某人；admiration 是钦佩、赞赏；admirable 是令人钦佩的。secret admirer 是暗中爱慕者，但 admire 本身不一定是爱情。",
+    example_en: "Many students admired her for asking difficult questions with patience and respect.",
+    example_cn: "许多学生钦佩她，因为她能以耐心和尊重提出困难问题。",
+    components: [
+      { part: "ad-", en: "toward", cn: "朝向" },
+      { part: "mirari / mirus", en: "to wonder at; wonderful, strange", cn: "惊叹；奇妙的、令人惊异的" }
+    ],
+    core: "look toward with wonder and respect",
+    ety: "Latin admirari = wonder at; admire is respect born from seeing something remarkable.",
+    mem: "admire = ad 朝向 + mir 奇妙：朝着奇妙之处看，心里起敬。",
+    cmp: "admire 强调钦佩/欣赏；respect 强调尊重，不一定有赞叹；envy 强调想拥有别人有的东西，可能负面；appreciate 强调理解价值并感谢或欣赏。",
+    read: "阅读里 admire 的对象通常有品质、能力或成就。若语境有 desire 或 jealousy，才可能偏“羡慕”；多数时候译为“钦佩、欣赏”。",
+    one_en: "admire = look at excellence with wonder and respect.",
+    one_cn: "admire = 看到值得惊叹之处，于是心生敬佩或欣赏。",
+    hook: "mir 是奇妙；admire 就是目光朝向奇妙之处。"
+  },
+  {
+    word: "guard",
+    core_en: "guard = to watch over and protect against danger, loss, or attack.",
+    core_cn: "guard 的核心是“看守并防护”。它既是守卫的人，也可以是保护动作或防护装置。",
+    etymology_en: "guard comes through Old French garder/guarder, from a Germanic source meaning to watch, keep, or protect. It is related historically to ward, though the spellings developed through different sound paths. The core is watchful keeping.",
+    etymology_cn: "guard 经由古法语 garder/guarder 进入英语，源头是日耳曼语中“看守、保护、保持警戒”的意思。它和 ward 在历史上有亲缘关系，只是进入法语/英语后的拼写和发音路径不同。guard 的底层画面就是：有人站在那里看着，防止危险、损失或入侵。",
+    memory_cn: "记 guard，可以想象城门口的守卫。他不是只站着，而是 watch + protect：看见风险并挡住风险。security guard 是保安；guard your privacy 是保护隐私；mouth guard 是护齿。",
+    extension_cn: "on guard = 警戒中；guard against = 防范；lifeguard 救生员；bodyguard 保镖；safeguard 是保护措施。guardian 是监护人、守护者。",
+    example_en: "The rules are designed to guard children against the misuse of personal data.",
+    example_cn: "这些规则旨在保护儿童免受个人数据滥用的伤害。",
+    components: [
+      { part: "guard / ward", en: "watch, keep, protect; Germanic source through French", cn: "看守、保持、保护；经法语进入英语的日耳曼来源" }
+    ],
+    core: "watchful protection",
+    ety: "Old French guarder from Germanic watch/protect root; related historically to ward.",
+    mem: "guard = 站岗看着，并把危险挡在外面。",
+    cmp: "guard 强调看守防护；protect 更泛；defend 强调抵御攻击；watch 强调观察，不一定保护；secure 强调使安全或固定。",
+    read: "阅读里 guard 可名可动。guard against risks 是“防范风险”，不是派一个守卫去对抗抽象风险。",
+    one_en: "guard = watch over something to keep danger away.",
+    one_cn: "guard = 看守并保护，让危险进不来。",
+    hook: "guard 和 ward 是亲戚：守住、看住、护住。"
+  },
+  {
+    word: "intention",
+    core_en: "intention = a purpose or plan held in the mind and directed toward an action.",
+    core_cn: "intention 的核心是“心里拉向某个目标的方向”。它是意图、打算，不一定已经行动。",
+    etymology_en: "intention comes from Latin intentio, from intendere: in- toward and tendere, to stretch or direct. The original image is stretching the mind toward a target. That image explains intention as mental direction before action.",
+    etymology_cn: "intention 来自拉丁语 intentio，源头 intendere：in- 表示“朝向、进入”，tendere 表示“拉伸、伸向、指向”。所以 intention 的词源画面不是脑子里一个静态想法，而是心智像一根线，被拉向某个目标。你还没做，但你的方向已经朝那里去了。",
+    memory_cn: "记 intention，可以想象弓弦被拉向靶心。行动还没发出去，但方向已经确定。good intentions 是好意，intention to resign 是辞职打算，author's intention 是作者写作时想达成的目的。",
+    extension_cn: "intend to do sth = 打算做；intentional = 有意的；unintentional = 无意的；with the intention of = 怀着……目的。注意 intention 和 attention 同有 tendere 的“拉伸/指向”感，但 attention 是注意力被拉过去。",
+    example_en: "The policy had good intentions, but its effects were more complicated than expected.",
+    example_cn: "这项政策本意是好的，但实际影响比预期更复杂。",
+    components: [
+      { part: "in-", en: "toward, into", cn: "朝向、进入" },
+      { part: "tendere / tent", en: "to stretch, extend, direct", cn: "拉伸、伸向、指向" },
+      { part: "-ion", en: "action or state noun", cn: "动作或状态名词" }
+    ],
+    core: "mental direction toward a goal",
+    ety: "Latin intendere = stretch toward; intention is the mind stretched toward a purpose.",
+    mem: "intention = 心里的弓弦已经拉向目标。",
+    cmp: "intention 强调内在意图；purpose 强调目的；plan 强调具体安排；motive 强调背后动机；aim 强调目标指向。",
+    read: "阅读里 intention 常和 outcome 形成对比：good intentions may lead to bad results，说明本意和结果不同。",
+    one_en: "intention = the mind stretched toward a purpose.",
+    one_cn: "intention = 心里已经朝某个目的拉过去的方向。",
+    hook: "tend 是伸，intention 是心向目标伸出去。"
+  },
+  {
+    word: "lean",
+    core_en: "lean = to bend or rest against something; also thin, spare, or without excess.",
+    core_cn: "lean 有两条核心画面：一是“身体倾向/倚靠”，二是“少脂肪、少冗余的精瘦”。",
+    etymology_en: "lean in the bending sense comes from Old English hleonian/hlinian, to incline or rest. Lean meaning thin comes from Old English hlæne, lean or meager; the two senses are historically related or at least very close in Germanic development, but should be remembered by their separate modern images.",
+    etymology_cn: "lean 的“倾斜、倚靠”义来自古英语 hleonian/hlinian，意思是“倾斜、靠着”。“瘦的、精简的”义来自古英语 hlæne，表示“瘦、贫乏、少脂肪”。这两条历史上很近，但现代记忆最好分成两个画面：身体向一边靠，是 lean over/against；肉和冗余很少，是 lean meat/lean organization。",
+    memory_cn: "记 lean，可以想象一个人累了斜靠在墙上：lean against the wall。再想一块瘦肉：lean meat 几乎没有肥肉。管理学里的 lean production 就是把浪费和冗余削掉，像瘦肉一样精简。",
+    extension_cn: "lean on sb = 依靠某人；lean toward sth = 倾向于某观点；lean years = 贫困/不景气年份；lean startup = 精益创业；lean muscle = 瘦肌肉。",
+    example_en: "The company tried to become leaner by removing steps that did not create value.",
+    example_cn: "公司试图通过删除不创造价值的环节来变得更精简。",
+    components: [
+      { part: "hleonian / hlinian", en: "Old English: to incline or rest", cn: "古英语：倾斜、倚靠" },
+      { part: "hlæne", en: "Old English: thin, lean, meager", cn: "古英语：瘦的、贫乏的、少脂肪的" }
+    ],
+    core: "incline; or spare with little excess",
+    ety: "Old English lean has bending/resting and thin/meager strands; do not force one modern sense into the other.",
+    mem: "lean 一边是靠墙倾斜，一边是瘦肉少脂肪。",
+    cmp: "lean 倾斜/倾向；tilt 更偏物体角度；rely on 强调依赖；thin 是薄或瘦；slim 常褒义；efficient/streamlined 更强调流程精简。",
+    read: "阅读里 lean toward 常是“倾向于某观点”；lean production/organization 常是“精益、少冗余”；lean against 是物理倚靠。",
+    one_en: "lean = bend toward support, or be spare without excess.",
+    one_cn: "lean = 身体/观点倾过去；结构/身体精瘦少冗余。",
+    hook: "lean 可以是人靠墙，也可以是肉没肥。"
+  },
+  {
+    word: "generous",
+    core_en: "generous = willing to give more than is required; large-hearted or abundant.",
+    core_cn: "generous 的核心是“出身高贵般的大气，愿意给得多”。它从高贵血统引申到慷慨、宽厚、充足。",
+    etymology_en: "generous comes from Latin generosus, of noble birth, from genus, birth, race, kind. In older usage it meant noble or high-born; later the moral quality expected of nobility became liberality and open-handed giving.",
+    etymology_cn: "generous 来自拉丁语 generosus，原义是“出身高贵的、血统好的”，源头 genus 表示“出生、种类、族类”。古代社会常把 noble birth 和 noble behavior 联系起来，于是 generous 从“高贵出身”转向“行为大方、胸襟宽厚、给得多”。",
+    memory_cn: "记 generous，可以想象一个真正有贵族气度的人：不是小气算计，而是愿意分享资源、时间、赞美和机会。a generous donation 是慷慨捐赠；a generous portion 是分量很足；generous interpretation 是宽厚理解。",
+    extension_cn: "be generous with time/money/praise = 在时间/金钱/赞美上大方；generosity 是慷慨；generously 是慷慨地、充足地。注意 generous 不只用于钱。",
+    example_en: "Her generous response gave the young writer confidence to continue.",
+    example_cn: "她宽厚而慷慨的回应给了那位年轻作者继续写作的信心。",
+    components: [
+      { part: "genus / gener-", en: "birth, kind, race", cn: "出生、种类、族类" },
+      { part: "-ous", en: "full of or characterized by", cn: "充满……的、具有……特征的" }
+    ],
+    core: "noble-hearted and open-handed",
+    ety: "Latin generosus = noble-born; later noble in giving and spirit.",
+    mem: "generous 原本有 noble birth 的气质：真正高贵，所以不小气。",
+    cmp: "generous 强调给得多、心胸宽；liberal 可指大方也可指自由主义；charitable 强调慈善；kind 强调善良；abundant 强调数量充足，不一定有人的慷慨。",
+    read: "阅读中 generous 可能修饰 donation, support, interpretation, amount。修饰 amount/portion 时译为“充足的、大量的”。",
+    one_en: "generous = giving or allowing more than the minimum.",
+    one_cn: "generous = 不抠底线，给得多、心胸宽、分量足。",
+    hook: "generous 从“高贵出身”变成“高贵气度”：大方。"
+  },
+  {
+    word: "honest",
+    core_en: "honest = truthful, fair, and morally straightforward.",
+    core_cn: "honest 的核心是“值得尊重的正直”。它不只是说真话，也包括公平、不欺骗、行为端正。",
+    etymology_en: "honest comes from Old French honeste, from Latin honestus, honorable, respected, morally worthy, from honos/honor, honor. The original sense was honorable or respectable; truthfulness became central because deceit damages honor.",
+    etymology_cn: "honest 来自古法语 honeste，源头是拉丁语 honestus“可敬的、体面的、有荣誉的”，来自 honos/honor“荣誉”。所以 honest 的底层不是机械的“诚实”，而是“行为让人尊敬，不靠欺骗获得利益”。说真话只是这种荣誉感的一部分。",
+    memory_cn: "记 honest，可以想象一个人把荣誉放在利益前面。honest answer 是不骗你；honest business 是公平经营；honest mistake 是真实的无心之失，不是故意欺骗。",
+    extension_cn: "to be honest = 老实说；honestly = 真诚地/说实话；honesty = 诚实、正直。honest with sb/about sth 是常见搭配。",
+    example_en: "An honest discussion of failure can teach more than a polished success story.",
+    example_cn: "对失败的诚实讨论，可能比包装过的成功故事更有教育意义。",
+    components: [
+      { part: "honor / honest-", en: "honor, respect, moral worth", cn: "荣誉、尊敬、道德价值" },
+      { part: "-est", en: "historical adjective form, not the modern superlative", cn: "历史形容词形式，不是现代最高级" }
+    ],
+    core: "worthy of honor because truthful and fair",
+    ety: "Latin honestus from honor: honorable conduct becomes truthfulness and fairness.",
+    mem: "honest = 把 honor 保住的人，所以不撒谎、不欺骗。",
+    cmp: "honest 强调诚实正直；truthful 强调说真话；frank 强调坦率直接；sincere 强调内心真诚；fair 强调公正。",
+    read: "阅读里 honest 可修饰 mistake, account, debate, assessment，常表示“不粉饰、不欺骗、真实面对”。",
+    one_en: "honest = truthful and fair in a way that deserves respect.",
+    one_cn: "honest = 因真实、公平、不欺骗而值得尊重。",
+    hook: "honest 和 honor 同源：保住荣誉，就不能欺骗。"
+  },
+  {
+    word: "shoulder",
+    core_en: "shoulder = the part of the body where the arm joins the trunk; also to carry responsibility.",
+    core_cn: "shoulder 的核心是“肩，承重和连接之处”。从身体肩膀引申为承担责任、承载压力。",
+    etymology_en: "shoulder comes from Old English sculdor/sculdru, shoulder, from a Germanic source. Its deeper origin is uncertain. The figurative sense developed naturally from the shoulder as the place where burdens are carried.",
+    etymology_cn: "shoulder 来自古英语 sculdor/sculdru，意思就是“肩膀”，属于日耳曼来源，更深来源不确定，不要硬拆。它的引申很直观：肩膀是手臂和躯干连接处，也是扛东西的位置，所以 shoulder a burden/responsibility 就是“把责任扛到肩上”。",
+    memory_cn: "记 shoulder，先摸自己的肩：它连接手臂，也承受背包重量。一个领导 shoulder responsibility，不是肩上真的有东西，而是把压力、风险和义务扛起来。",
+    extension_cn: "shoulder to shoulder = 肩并肩；cold shoulder = 冷落；shoulder bag = 单肩包；shoulder the blame/responsibility/cost = 承担责备/责任/费用。road shoulder 是路肩。",
+    example_en: "Local communities shouldered much of the cost of rebuilding after the flood.",
+    example_cn: "洪水之后，当地社区承担了重建的大部分费用。",
+    components: [
+      { part: "sculdor / shoulder", en: "Old English word for shoulder; deeper origin uncertain", cn: "古英语肩膀；更深来源不确定" }
+    ],
+    core: "body support point for carrying burdens",
+    ety: "From body shoulder to metaphorical burden-carrying; no secure classical root split.",
+    mem: "shoulder = 身体上扛重量的地方，所以也能扛责任。",
+    cmp: "shoulder 作动词强调承担重担；bear 也表示承受，较正式；take on 强调接受任务；carry 强调携带或承载；assume responsibility 强调正式承担责任。",
+    read: "阅读中 shoulder 作动词很常见：shoulder costs, burdens, responsibility。不要只按名词“肩膀”理解。",
+    one_en: "shoulder = the body’s burden point, and by extension to bear responsibility.",
+    one_cn: "shoulder = 肩是承重处，所以也表示承担责任。",
+    hook: "肩膀能扛包，shoulder 也能扛责任。"
+  },
+  {
+    word: "inner",
+    core_en: "inner = located inside or closer to the center; belonging to the mind or private self.",
+    core_cn: "inner 的核心是“更里面的”。可以是空间内部，也可以是内心深处、核心圈层。",
+    etymology_en: "inner comes from Old English innera, comparative of in, meaning more within or further inside. It is built from the basic Germanic in-root plus a comparative form. The meaning is transparently inward or more internal.",
+    etymology_cn: "inner 来自古英语 innera，是 in 的比较级形式，意思是“更在里面的、更内部的”。它不是复杂词根词，核心就是 in 往里推进一层。外层是 outer，里层是 inner；公共表面之外是 inner life，组织核心圈是 inner circle。",
+    memory_cn: "记 inner，可以想象洋葱剥开：outer layer 是外层，inner layer 是更里面的一层。人的 inner world 是别人不一定看得见的内心世界。",
+    extension_cn: "inner city 常指城市中心老城区；inner circle 核心圈；inner voice 内心声音；inner peace 内心平静；inner strength 内在力量。",
+    example_en: "The novel focuses less on public events than on the hero's inner life.",
+    example_cn: "这部小说关注的不是公共事件，而是主人公的内心生活。",
+    components: [
+      { part: "in", en: "inside, within", cn: "在里面、内部" },
+      { part: "-er", en: "comparative: more so", cn: "比较级：更……" }
+    ],
+    core: "more inside",
+    ety: "Old English innera = more within, comparative of in.",
+    mem: "inner = in 再往里一层。",
+    cmp: "inner 强调内部/内心；internal 更正式，常指系统内部；inside 更普通；central 强调中心位置；private 强调不公开。",
+    read: "阅读里 inner 常把讨论从外部行为转向心理、价值或核心机制：inner life, inner logic, inner conflict。",
+    one_en: "inner = further inside, physically or mentally.",
+    one_cn: "inner = 空间或心理上更里面的。",
+    hook: "in + er：比 in 还往里，就是 inner。"
+  },
+  {
+    word: "resist",
+    core_en: "resist = to stand against pressure, force, influence, or temptation.",
+    core_cn: "resist 的核心是“站住不让它推过去”。可以抵抗力量、影响、诱惑、疾病或变化。",
+    etymology_en: "resist comes from Latin resistere: re- meaning back or against and sistere, to take a stand, from stare, to stand. The literal image is standing back against something that pushes toward you.",
+    etymology_cn: "resist 来自拉丁语 resistere：re- 表示“向回、反对”，sistere 表示“使站立、站住”，源头 stare 是“站”。所以 resist 的词源画面是：有力量向你推来，你把脚站稳，顶回去，不让它通过。",
+    memory_cn: "记 resist，可以想象风很大，你站在原地不退。resist pressure 是顶住压力；resist temptation 是面对诱惑站住；water-resistant 是水来了也不轻易渗进去。",
+    extension_cn: "resistance 是抵抗、阻力；resistant 是有抵抗力的；irresistible 是无法抗拒的。resist doing sth 表示忍住不做，如 resist laughing 忍住不笑。",
+    example_en: "Good institutions can resist short-term pressure and protect long-term public interests.",
+    example_cn: "好的制度能够抵抗短期压力，保护长期公共利益。",
+    components: [
+      { part: "re-", en: "back, against", cn: "向回、反对" },
+      { part: "sistere / sist", en: "to stand, cause to stand", cn: "站立、使站住" },
+      { part: "stare / st-", en: "to stand", cn: "站" }
+    ],
+    core: "stand against",
+    ety: "Latin resistere = stand back against.",
+    mem: "resist = re + sist：反向站住，不被推走。",
+    cmp: "resist 强调抵抗压力或诱惑；oppose 强调观点/立场反对；withstand 强调承受住外力；reject 强调拒绝接受；defy 强调公然反抗。",
+    read: "考研阅读里 resist 可抽象化：resist change, resist temptation, resist pressure。抓住“站住不被带走”。",
+    one_en: "resist = stand against a force trying to move or change you.",
+    one_cn: "resist = 面对推动、诱惑或压力时站住不让步。",
+    hook: "sist 是站，resist 是反向站住。"
+  },
+  {
+    word: "sky",
+    core_en: "sky = the open space above the earth, seen as the region of clouds, weather, sun, moon, and stars.",
+    core_cn: "sky 的核心是“头顶上方展开的天空”。它是人眼看到的上方空间，不等同于宇宙整体。",
+    etymology_en: "sky comes from Old Norse sky, meaning cloud. In Old English the usual word for sky was heofon, heaven. Under Norse influence, sky shifted from cloud to the whole visible upper region. The deeper origin is Germanic and not securely useful to split.",
+    etymology_cn: "sky 来自古诺尔斯语 sky，原义是“云”。古英语里更常用 heofon/heaven 表示天空。受北欧语影响，sky 从“云”扩展为“云所在的整个上方可见空间”。所以 sky 的历史很有画面：人先看到天上的云，再把云所在的整片上空都叫 sky。",
+    memory_cn: "记 sky，可以想象古人抬头看到云层。最初是 cloud，后来云所在的穹顶、日月星辰出现的空间，都成了 sky。blue sky 是蓝天，night sky 是夜空，skyline 是天际线。",
+    extension_cn: "skyrocket 表示猛涨，像火箭冲天；skyscraper 是摩天大楼，像刮到天空；the sky is the limit 表示没有上限；under the open sky 表示露天。",
+    example_en: "The city lights made it difficult to see stars in the night sky.",
+    example_cn: "城市灯光使人很难在夜空中看到星星。",
+    components: [
+      { part: "Old Norse sky", en: "cloud; later the visible upper air", cn: "古诺尔斯语：云；后来扩展为可见上空" }
+    ],
+    core: "the visible upper space above earth",
+    ety: "Old Norse sky = cloud; English extended it to the whole visible heavens.",
+    mem: "sky 原先像“云”，后来变成云所在的整片天空。",
+    cmp: "sky 是可见天空；heaven 可指天空也可指天堂/神圣领域；space 是外太空；atmosphere 是大气层；air 是空气。",
+    read: "阅读中 sky 可进入环境、城市灯光、航空、气象和比喻表达。注意 skyrocket 是“急剧上升”。",
+    one_en: "sky = the visible open region above the earth.",
+    one_cn: "sky = 地球上方人眼可见的开阔天空。",
+    hook: "sky 原来是云，后来扩展成云所在的整个天。"
+  }
+]);

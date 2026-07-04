@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "ear",
+    core_en: "ear = the organ for hearing; also the grain-bearing part of certain plants",
+    core_cn: "ear 的核心有两条：听声音的耳朵，以及谷物顶端像“穗”的部分。",
+    etymology_en: "ear meaning the hearing organ comes from Old English eare, from a very old Germanic and Indo-European word for ear. Ear meaning a head of grain comes from Old English ear, related to grain or spike words; the two meanings are historically separate.",
+    etymology_cn: "ear 表示“耳朵”来自古英语 eare，是非常古老的日耳曼/印欧词，指听觉器官。ear 表示“麦穗、玉米穗”来自另一条古英语 ear，与谷物穗状部分有关；两条意义历史上不同，不要硬合并。",
+    memory_cn: "记 ear，先想身体两侧收声音的器官：listen with your ears。再单独记 an ear of corn，是一根玉米穗，不是玉米的耳朵，只是英语里同形。学习时把“听觉耳朵”和“谷物穗”分成两张卡。",
+    extension_cn: "listen by ear 是凭听觉；have an ear for music 是有音乐听感；an ear of corn 是一穗玉米；earphone 是耳机；earliest 的 ear 与此无关。",
+    example_en: "She has a good ear for languages and can imitate accents easily.",
+    example_cn: "她对语言很有听感，能轻松模仿口音。",
+    components: [
+      { part: "eare", en: "hearing organ", cn: "听觉器官、耳朵" },
+      { part: "ear (grain)", en: "head or spike of grain; separate line", cn: "谷物穗；另一词源线" }
+    ],
+    core: "hearing organ / grain head",
+    ety: "Old English eare = ear for hearing; grain ear is a separate Old English line.",
+    mem: "ear 一边收声音，一边在谷物里表示“穗”，两条线分开记。",
+    cmp: "ear is hearing organ; hearing is the sense; listen is the action; grain ear is a plant head, not anatomy.",
+    read: "have an ear for... 表示对声音、语言、音乐有敏感度。",
+    one_en: "Ear is the organ that receives sound, and separately a grain head.",
+    one_cn: "ear 是收声音的耳朵，也可另指谷物的穗。",
+    hook: "一只耳朵听声音，一穗玉米叫 ear。"
+  },
+  {
+    word: "session",
+    core_en: "session = a period of sitting together for work, study, court, or activity",
+    core_cn: "session 的核心不是普通“会议”，而是“一段坐下来进行某项活动的时间”。",
+    etymology_en: "session comes from Latin sessio, a sitting, from sedere, to sit. A formal sitting of a court, parliament, class, or group became a session, and later any bounded period of activity.",
+    etymology_cn: "session 来自拉丁语 sessio“坐、就座、开会”，源自动词 sedere“坐”。最早的画面是人们坐下来议事、审案、上课；后来扩展为任何一段有边界的活动时间。",
+    memory_cn: "记 session，可以想象一群人坐下开始：court session 是庭审开庭，class session 是一节课，training session 是训练时段，login session 是一次登录期间。",
+    extension_cn: "study session 是学习时段；training session 是训练课；session of parliament 是议会会期；session timeout 是会话超时。",
+    example_en: "The morning session focused on vocabulary and reading skills.",
+    example_cn: "上午这一节集中在词汇和阅读技巧上。",
+    components: [
+      { part: "sedere", en: "to sit", cn: "坐" },
+      { part: "-ion", en: "act or state", cn: "行为或状态" }
+    ],
+    core: "sitting period of activity",
+    ety: "Latin sessio = a sitting < sedere = sit.",
+    mem: "session 是坐下来办事的一段时间：开会、上课、训练、登录都可以有 session。",
+    cmp: "session is a bounded activity period; meeting is people gathering; class is instructional; term/semester is longer academic period.",
+    read: "session 在技术里是“会话”，本质也是一段持续连接时间。",
+    one_en: "A session is a bounded sitting or period of activity.",
+    one_cn: "session 是坐下来进行某事的一段时段。",
+    hook: "sedere 坐下，session 开始。"
+  },
+  {
+    word: "fond",
+    core_en: "fond = having warm affection or liking for someone or something",
+    core_cn: "fond 的核心是“带着温柔情感地喜欢”，不是冷冰冰的 preference。",
+    etymology_en: "fond comes from Middle English fond, originally meaning foolish or foolishly affectionate. Its deeper origin is uncertain, probably related to a verb meaning to be foolish or dote. Over time, the meaning softened from foolishly doting to warmly affectionate.",
+    etymology_cn: "fond 来自中古英语 fond，早期有“愚蠢的、痴迷的、过分宠爱的”意思。更深来源不完全确定，可能和“犯傻、溺爱”有关。后来语气变温和，从“傻傻地爱”变成“喜欢、深情的”。",
+    memory_cn: "记 fond，可以想象一个人看着童年旧物微笑：不是强烈欲望，而是带温度的喜欢。be fond of someone/something 是对其有好感、喜欢、舍不得。",
+    extension_cn: "be fond of 是喜欢；fond memories 是美好回忆；fondness 是喜爱；a fond parent 是慈爱的父母，有时也可能宠溺。",
+    example_en: "She is fond of old letters because they remind her of home.",
+    example_cn: "她喜欢旧信，因为它们让她想起家。",
+    components: [
+      { part: "fond", en: "formerly foolish/doting; later affectionate", cn: "早期愚痴/溺爱；后来深情喜欢" }
+    ],
+    core: "warm liking",
+    ety: "Middle English fond = foolish/doting; deeper origin uncertain; later affectionate.",
+    mem: "fond 是带一点温柔和念旧的喜欢：像看旧照片时心里变软。",
+    cmp: "fond is warm affectionate liking; like is broad; love is stronger; prefer is more comparative and less emotional.",
+    read: "be fond of 是固定搭配，fond memories 指温暖美好的回忆。",
+    one_en: "Fond means liking with warmth, affection, and sometimes a little softness.",
+    one_cn: "fond 是带着温情和柔软感的喜欢。",
+    hook: "喜欢到有点傻傻温柔。"
+  },
+  {
+    word: "musician",
+    core_en: "musician = a person skilled in making, performing, or composing music",
+    core_cn: "musician 的核心是“从事音乐技艺的人”。",
+    etymology_en: "musician comes from music plus -ian. Music goes through Latin musica and Greek mousike, the art of the Muses, from Mousa, Muse. A musician is one devoted to the art originally imagined under the Muses' protection.",
+    etymology_cn: "musician = music + -ian。music 经由拉丁语 musica 来自希腊语 mousike，意思是“缪斯女神的艺术”，源于 Mousa“缪斯”。musician 就是从事这种音乐艺术的人。",
+    memory_cn: "记 musician，可以联想到 Muse 缪斯：古希腊人把音乐、诗歌、艺术灵感看作缪斯掌管的领域。musician 不只是会唱歌的人，也可以是演奏者、作曲者、职业音乐人。",
+    extension_cn: "classical musician 是古典音乐家；jazz musician 是爵士音乐家；professional musician 是职业音乐人；musical 是音乐的/音乐剧。",
+    example_en: "The musician practiced the violin for hours every day.",
+    example_cn: "这位音乐家每天练习小提琴好几个小时。",
+    components: [
+      { part: "Mousa/Muse", en: "Muse, goddess of arts", cn: "缪斯，艺术女神" },
+      { part: "-ian", en: "person connected with a field", cn: "从事某领域的人" }
+    ],
+    core: "person of music art",
+    ety: "music < Latin musica < Greek mousike = art of the Muses; musician = music + -ian.",
+    mem: "musician 是缪斯艺术的实践者：演奏、创作、表演音乐。",
+    cmp: "musician is broad; singer uses voice; composer writes music; instrumentalist plays an instrument.",
+    read: "musician 不一定是 famous，也不一定只会一种角色。",
+    one_en: "A musician is a person who practices the art of music.",
+    one_cn: "musician 是从事音乐创作或表演的人。",
+    hook: "Muse 的艺术，music；做音乐的人，musician。"
+  },
+  {
+    word: "narrative",
+    core_en: "narrative = a story or the way events are told and connected",
+    core_cn: "narrative 的核心不是只背“叙述”，而是“把事件串成一个有意义的故事”。",
+    etymology_en: "narrative comes from Latin narrativus, from narrare, to tell or relate, which is linked to gnarus, knowing. The ancient idea is telling what one knows, arranging events into an account.",
+    etymology_cn: "narrative 来自拉丁语 narrativus，源自动词 narrare“讲述、叙说”，并和 gnarus“知道的、熟悉的”有关。底层是把知道的事情讲出来，并组织成一条故事线。",
+    memory_cn: "记 narrative，可以想象散乱事件像珠子，叙述者用线把它们串起来。新闻有 narrative，小说有 narrative，政治也有 narrative：重点不是单个事实，而是事实被怎样连成故事。",
+    extension_cn: "personal narrative 是个人叙事；historical narrative 是历史叙事；narrative structure 是叙事结构；narrator 是叙述者。",
+    example_en: "The documentary offers a powerful narrative of survival.",
+    example_cn: "这部纪录片呈现了一个有力的生存叙事。",
+    components: [
+      { part: "narrare", en: "to tell, relate", cn: "讲述、叙说" },
+      { part: "gnarus", en: "knowing, acquainted", cn: "知道的、熟悉的" }
+    ],
+    core: "events told as story",
+    ety: "Latin narrativus < narrare = tell/relate, linked to gnarus = knowing.",
+    mem: "narrative 是把知道的事件串成故事线：事实如何被讲述，意义就如何形成。",
+    cmp: "narrative is story/account; story is broad; plot is event structure; description may not connect events.",
+    read: "现代阅读里 narrative 常指“叙事框架”，不只是文学故事。",
+    one_en: "A narrative is knowledge arranged as a story of connected events.",
+    one_cn: "narrative 是把已知事件连接成有意义的故事。",
+    hook: "知道的事，被讲成线。"
+  },
+  {
+    word: "classic",
+    core_en: "classic = of lasting recognized value; or belonging to ancient Greek and Roman tradition",
+    core_cn: "classic 的核心是“被最高等级认可、经得住时间的典范”。",
+    etymology_en: "classic comes from Latin classicus, originally belonging to the highest class of Roman citizens, from classis, class or division. Later it described authors and works judged first-class, especially Greek and Roman models.",
+    etymology_cn: "classic 来自拉丁语 classicus，最初指“属于罗马最高等级公民的”，源于 classis“等级、类别”。后来它用来形容被认为是一流的作者和作品，尤其是古希腊罗马典范。",
+    memory_cn: "记 classic，可以想象作品经过许多年仍被反复阅读、演奏、模仿：它不是一时流行，而是进入“最高等级”。classic novel 是经典小说，classic design 是经典设计。",
+    extension_cn: "classic literature 是经典文学；classic example 是典型例子；classical music 是古典音乐；classic mistake 是典型错误。",
+    example_en: "The film became a classic because later directors kept learning from it.",
+    example_cn: "这部电影成了经典，因为后来的导演不断向它学习。",
+    components: [
+      { part: "classis", en: "class, rank, division", cn: "等级、类别、划分" },
+      { part: "-ic", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "first-class lasting model",
+    ety: "Latin classicus = of the highest class < classis = class/rank.",
+    mem: "classic 是被时间筛出来的一流典范：不是热闹一阵，而是长期有价值。",
+    cmp: "classic is lasting model; classical often relates to ancient/classical tradition or style; typical means representative; popular means widely liked now.",
+    read: "classic example 可以译为“典型例子”，不一定是“经典例子”。",
+    one_en: "Classic means first-class enough to become a lasting model.",
+    one_cn: "classic 是达到一流并经得住时间的典范。",
+    hook: "class 最高等级，classic 成经典。"
+  },
+  {
+    word: "dislike",
+    core_en: "dislike = to not like; a feeling of aversion or lack of fondness",
+    core_cn: "dislike 的核心是“喜欢被否定”，也就是不喜欢、反感。",
+    etymology_en: "dislike is formed from dis- meaning not, opposite, or apart, plus like. Like comes from Old English lician, to please. Dislike therefore literally means not to be pleased by something.",
+    etymology_cn: "dislike = dis- + like。dis- 表示否定、相反或分离，like 来自古英语 lician“使人愉快、喜欢”。所以 dislike 的字面核心是：某物不能让你产生喜欢，甚至让你反感。",
+    memory_cn: "记 dislike 很直接：like 前面加 dis-，喜欢被反转。它通常比 hate 弱，比 don't like 稍正式，可以作动词也可以作名词。",
+    extension_cn: "dislike doing something 是不喜欢做某事；a strong dislike 是强烈反感；personal dislike 是个人不喜欢；dislike of noise 是对噪音的反感。",
+    example_en: "He dislikes being interrupted while he is reading.",
+    example_cn: "他不喜欢读书时被打断。",
+    components: [
+      { part: "dis-", en: "not, opposite", cn: "不、相反" },
+      { part: "like", en: "to please, be pleasing", cn: "喜欢、使愉快" }
+    ],
+    core: "not like",
+    ety: "dis- + like; like < Old English lician = please.",
+    mem: "dislike 就是 like 被 dis- 反转：不喜欢，但未必到 hate。",
+    cmp: "dislike is not liking; hate is stronger; aversion is stronger/formal; preference is liking one thing more.",
+    read: "dislike 后接名词或 -ing：dislike noise, dislike waiting。",
+    one_en: "Dislike is the negative side of liking.",
+    one_cn: "dislike 是喜欢的否定面。",
+    hook: "dis + like：不喜欢。"
+  },
+  {
+    word: "semester",
+    core_en: "semester = half of an academic year or a six-month period",
+    core_cn: "semester 的核心是“六个月/半学年这一段”。",
+    etymology_en: "semester comes from German Semester, from Latin semestris, of six months, built from sex meaning six and mensis meaning month. It became an academic term because many school years are divided into two half-year periods.",
+    etymology_cn: "semester 经由德语 Semester 来自拉丁语 semestris“六个月的”。它由 sex“六”和 mensis“月”构成。后来学校把一年分成两个半学年，于是 semester 成为“学期”。",
+    memory_cn: "记 semester，可以直接记 sex + mensis：六个月。虽然现实学期不一定正好六个月，但词源上是“半年的一段”，所以常对应大学的上/下学期。",
+    extension_cn: "fall semester 是秋季学期；spring semester 是春季学期；semester break 是学期假期；mid-semester 是学期中期。",
+    example_en: "She took four courses during the fall semester.",
+    example_cn: "她在秋季学期修了四门课。",
+    components: [
+      { part: "sex", en: "six", cn: "六" },
+      { part: "mensis", en: "month", cn: "月" }
+    ],
+    core: "six-month academic period",
+    ety: "German Semester < Latin semestris = of six months; sex six + mensis month.",
+    mem: "semester 是 six months 的学术版本：一年切成两个学期。",
+    cmp: "semester is half-year term; term is broader; quarter divides academic year into four; year is whole academic cycle.",
+    read: "美式大学常用 semester；quarter system 则是一年分更多段。",
+    one_en: "A semester is a half-year academic period, historically six months.",
+    one_cn: "semester 是源自六个月概念的半学年学期。",
+    hook: "six months -> semester。"
+  },
+  {
+    word: "province",
+    core_en: "province = an administrative region; also one's proper field or area of responsibility",
+    core_cn: "province 的核心是“被划归管理的一片区域或职责范围”。",
+    etymology_en: "province comes from Latin provincia, a territory under Roman administration outside Italy. The deeper origin is debated; it may relate to a sphere of official duty rather than a simple conquer-root. The useful core is assigned administrative territory.",
+    etymology_cn: "province 来自拉丁语 provincia，指罗马在意大利以外管辖的行政区域。更深来源有争议，不要硬拆成某个确定词根；可靠核心是“被分派给官员管理的一片辖区”。",
+    memory_cn: "记 province，可以想象帝国地图被分成若干块，每块由官员治理。现代 province 是省；抽象用法 one's province 是某人的职责范围或专业领域。",
+    extension_cn: "a Canadian province 是加拿大省份；provincial 是省级的/地方的；within my province 是在我的职责范围内；outside his province 是超出他的领域。",
+    example_en: "Education policy is partly the responsibility of each province.",
+    example_cn: "教育政策部分属于各省的职责。",
+    components: [
+      { part: "provincia", en: "assigned administrative territory", cn: "被分派管理的行政辖区" }
+    ],
+    core: "administered region/field",
+    ety: "Latin provincia = administrative territory under Roman authority; deeper origin debated.",
+    mem: "province 是地图上分给人治理的一块；职责也可以像地图一样有边界。",
+    cmp: "province is administrative region; state can be sovereign or federal unit; region is broader; territory stresses controlled area.",
+    read: "province 可抽象指“范围/领域”：That is not my province.",
+    one_en: "A province is an assigned area of rule, place, or responsibility.",
+    one_cn: "province 是被划归管理的地区或职责领域。",
+    hook: "罗马地图上分派管理的一块。"
+  },
+  {
+    word: "column",
+    core_en: "column = an upright pillar; or a vertical arrangement of words, numbers, or text",
+    core_cn: "column 的核心是“竖直支撑或竖排的一列”。",
+    etymology_en: "column comes from Latin columna, a pillar. From the physical upright pillar came vertical arrangements in writing, tables, newspapers, and architecture.",
+    etymology_cn: "column 来自拉丁语 columna，意思是“柱子”。建筑里的柱子是竖直支撑物；后来表格、文字、报纸中竖着排的一列，也借用了 column 这个垂直形象。",
+    memory_cn: "记 column，可以想象希腊神庙前的一根柱子：竖直、成列、支撑。Excel 表格的 column 是竖列；newspaper column 是报纸专栏，因为文字排成竖栏。",
+    extension_cn: "stone column 是石柱；table column 是表格列；newspaper column 是报纸专栏；columnist 是专栏作家；column of smoke 是烟柱。",
+    example_en: "Write the totals in the final column of the table.",
+    example_cn: "把总数写在表格最后一列。",
+    components: [
+      { part: "columna", en: "pillar, upright support", cn: "柱子、竖直支撑物" }
+    ],
+    core: "upright pillar / vertical list",
+    ety: "Latin columna = pillar.",
+    mem: "column 是柱子的竖直感：建筑柱、表格列、报纸栏、烟柱都竖起来。",
+    cmp: "column is vertical; row is horizontal; pillar is physical support; column in journalism is a recurring opinion/article space.",
+    read: "column 在数据、建筑、报纸中都高频，核心都是竖直或专栏位置。",
+    one_en: "A column is a vertical pillar or a vertical line of arranged items.",
+    one_cn: "column 是竖直的柱，或竖着排成的一列。",
+    hook: "柱子竖着站，表格竖着列。"
+  }
+]);

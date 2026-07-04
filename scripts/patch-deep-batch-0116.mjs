@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "door",
+    core_en: "door = a movable barrier that opens or closes an entrance",
+    core_cn: "door 的核心是“控制进出的可开合入口”。",
+    etymology_en: "From Old English duru / dor, meaning 'door, gate', a native Germanic word related to words for doorway and entrance.",
+    etymology_cn: "door 来自古英语 duru / dor，意思就是门、入口，是英语本族日耳曼词。它的核心不是“木板”本身，而是一个控制边界的装置：打开时允许进入，关闭时隔开内外。",
+    memory_cn: "记 door 时想象房间和外界之间有一条边界。door 一开，空间连通；door 一关，空间分隔。所以 open the door 可以是真开门，也可以抽象为“打开机会”。",
+    extension_cn: "door 常引申为机会、途径、入口：open doors for someone 是为某人打开机会；behind closed doors 是闭门地、私下地；doorway 更强调门口这个空间。",
+    example_en: "Education can open the door to better opportunities.",
+    example_cn: "教育可以打开通向更好机会的大门。",
+    components: [
+      { part: "door", en: "native Germanic word for entrance barrier", cn: "英语本族词，表示入口处的门或屏障" }
+    ],
+    core: "door = controllable entrance.",
+    ety: "Old English duru/dor = door/gate. 不要硬拆，它是基础空间词。",
+    mem: "门是内外之间的开关。",
+    cmp: "door 是门本身；gate 多指院门、城门、大门；entrance 强调入口；doorway 强调门口空间。",
+    read: "open the door to 在阅读中常表示“为……创造可能性”。",
+    one_en: "A door is a movable barrier that controls entry into a place.",
+    one_cn: "door 是控制内外进出的可开合入口。",
+    hook: "门一开，机会也可能打开。"
+  },
+  {
+    word: "hot",
+    core_en: "hot = having high heat, strong intensity, or fresh urgency",
+    core_cn: "hot 的核心是“热度高”，再引申为强烈、紧迫、热门。",
+    etymology_en: "From Old English hat, meaning 'hot, burning, fervent', a native Germanic word.",
+    etymology_cn: "hot 来自古英语 hat，意思是热的、燃烧的、炽烈的，是英语本族日耳曼词。它的底层画面是温度高、能量强，因此可从物理温度扩展到情绪、争论、新闻、市场的“热”。",
+    memory_cn: "记 hot 时先想火炉：热量高、靠近会有强烈感觉。hot debate 是激烈辩论，hot issue 是热点问题，hot news 是新鲜热门新闻，hot temper 是火爆脾气。",
+    extension_cn: "hot 还可表示辣、性感、走红、棘手、刚刚发生。hot potato 表示烫手山芋，即难处理的敏感问题。",
+    example_en: "Climate change has become a hot topic in public debate.",
+    example_cn: "气候变化已经成为公共讨论中的热点话题。",
+    components: [
+      { part: "hot", en: "native Germanic root for heat and intensity", cn: "英语本族词，表示热和强烈" }
+    ],
+    core: "hot = high heat or high intensity.",
+    ety: "Old English hat = hot/burning/fervent. 从物理热到抽象强度。",
+    mem: "热到发烫，事情也会变得 hot。",
+    cmp: "hot 强调热或热门；warm 是温暖；heated 强调争论激烈；popular 强调受欢迎。",
+    read: "hot topic/issue 常译为“热点话题/问题”，不是温度高。",
+    one_en: "Hot means physically heated or intense, urgent, and widely discussed.",
+    one_cn: "hot 是热度高，也可以是强度高、讨论热、刚发生。",
+    hook: "温度高是 hot，关注度高也是 hot。"
+  },
+  {
+    word: "personality",
+    core_en: "personality = the distinctive personal pattern of character and behavior",
+    core_cn: "personality 的核心是“一个人稳定而独特的性格面貌”。",
+    etymology_en: "From personal + -ity. Person comes from Latin persona, originally 'mask, character, role', later 'person'.",
+    etymology_cn: "personality 来自 personal + -ity，而 person 的深层来自拉丁语 persona，原指戏剧面具、角色，后来发展为“人”。personality 的词源画面是一个人在世界面前呈现出的角色、面貌和行为模式，后来专指人格、性格特征。",
+    memory_cn: "记 personality 时想象古罗马戏剧演员戴的面具：面具不是简单假装，而是让观众识别角色。现代 personality 就是一个人长期表现出的独特模式：外向、谨慎、幽默、固执、可靠等。",
+    extension_cn: "personality 可指人格、性格，也可指名人/公众人物，如 a TV personality。personality traits 是人格特质；personality test 是人格测试。",
+    example_en: "Her warm personality makes people feel comfortable around her.",
+    example_cn: "她温暖的性格让身边的人感到舒服。",
+    components: [
+      { part: "person", en: "person; role; character", cn: "人；角色；人物面貌" },
+      { part: "-ality / -ity", en: "quality or state", cn: "名词后缀，表示性质或状态" }
+    ],
+    core: "personality = personal character pattern.",
+    ety: "Latin persona = mask/role/person. personality 是一个人稳定呈现出的角色性格。",
+    mem: "别人识别你的那张长期性格面孔，就是 personality。",
+    cmp: "personality 强调整体性格；character 可强调品格道德；temperament 偏气质；identity 偏身份认同。",
+    read: "阅读中 personality 可能是心理学人格，也可能是媒体名人，要看搭配。",
+    one_en: "Personality is the distinctive set of traits that shapes how a person acts and feels.",
+    one_cn: "personality 是一个人长期稳定、能被别人感受到的性格模式。",
+    hook: "persona 是角色面具，personality 是你的性格面貌。"
+  },
+  {
+    word: "eventually",
+    core_en: "eventually = in the end, after a process or sequence of events",
+    core_cn: "eventually 的核心是“经过一连串事情之后，最后发生”。",
+    etymology_en: "From eventual + -ly. Eventual comes from event, from Latin eventus 'outcome, result', from evenire 'to come out, happen', from e- 'out' + venire 'to come'.",
+    etymology_cn: "eventually 来自 eventual + -ly。event 的源头是拉丁语 eventus（结果、发生的事），来自动词 evenire：e- = 出来，venire = 来。词源画面是事情一步步发展，最后“走出来一个结果”。eventually 就是这个结果最终出现。",
+    memory_cn: "记 eventually 时想象一条故事线：中间有等待、曲折、变化，最后结果浮出来。Eventually, he succeeded 不是马上成功，而是经历过程后最终成功。",
+    extension_cn: "eventually 强调最终结果，常带时间过程；finally 也可表示终于，但更常带说话人等待后的语气；ultimately 更正式，偏最终结论或根本层面。",
+    example_en: "After years of research, the scientists eventually found a solution.",
+    example_cn: "经过多年研究，科学家最终找到了一个解决方案。",
+    components: [
+      { part: "e-/ex-", en: "out", cn: "出来" },
+      { part: "ven", en: "to come", cn: "来" },
+      { part: "-ly", en: "adverb suffix", cn: "副词后缀" }
+    ],
+    core: "eventually = as the final outcome comes out.",
+    ety: "event < Latin evenire = come out/happen. eventually 是事件发展后结果出来。",
+    mem: "故事走到最后，结果出来：eventually。",
+    cmp: "eventually 强调经过过程后的最终；finally 强调终于；ultimately 更正式，偏最终本质；at last 情绪更强。",
+    read: "eventually 通常提示时间推进和结果收束，常译为“最终、后来终于”。",
+    one_en: "Eventually means finally, after a process or a period of time.",
+    one_cn: "eventually 是事情发展一段时间后，结果最终出现。",
+    hook: "event 的结果最后 come out，就是 eventually。"
+  },
+  {
+    word: "manufacture",
+    core_en: "manufacture = to make by hand or process, especially on a large scale",
+    core_cn: "manufacture 的核心是“用手/工序做出来”，现代多指工业制造，也可指捏造。",
+    etymology_en: "From Latin manu factus 'made by hand', from manus 'hand' + facere 'to make, do'. Through French manufacture it came to mean production by labor and later industry.",
+    etymology_cn: "manufacture 来自拉丁语 manu factus，字面就是“用手做成的”：manus = 手，facere = 做、制造。后来经法语进入英语，先指手工制作，再扩展为工厂化、规模化制造。抽象用法“捏造”则是把假的东西人为做出来。",
+    memory_cn: "记 manufacture 时把 manu 和 manual 放一起：都是“手”。早期 manufacture 是手工制品，现代是工业生产线上的制造。manufacture evidence 是“制造证据”，也就是人为捏造。",
+    extension_cn: "manufacturer 是制造商；manufacturing 是制造业。manufacture 不等于 invent：invent 是发明，manufacture 是把东西实际生产出来。",
+    example_en: "The company manufactures medical equipment for hospitals.",
+    example_cn: "这家公司为医院制造医疗设备。",
+    components: [
+      { part: "manu", en: "hand", cn: "手" },
+      { part: "fact / facture", en: "to make; making", cn: "做；制造" }
+    ],
+    core: "manufacture = make by hand/process.",
+    ety: "Latin manus + facere = made by hand. 从手工到工业制造，再到人为捏造。",
+    mem: "manu 是手，fact 是做：用手和工序做出来。",
+    cmp: "manufacture 强调制造生产；produce 更泛；make 最普通；fabricate 可指制造也可指捏造。",
+    read: "manufacture evidence/consent/problem 常是负面抽象义“人为制造、捏造”。",
+    one_en: "To manufacture is to make goods by labor or industrial process, or to fabricate something false.",
+    one_cn: "manufacture 是通过手工或工序制造，也可表示人为捏造。",
+    hook: "manu 手 + fact 做：制造。"
+  },
+  {
+    word: "ocean",
+    core_en: "ocean = the vast body of salt water surrounding the land",
+    core_cn: "ocean 的核心是“环绕陆地的巨大咸水体”。",
+    etymology_en: "From Greek Okeanos, the great river or sea believed to encircle the earth, through Latin Oceanus and Old French occean.",
+    etymology_cn: "ocean 来自希腊语 Okeanos，古希腊人想象它是环绕世界的大河或大海，后经拉丁语 Oceanus 和古法语进入英语。它的核心画面不是一个小海湾，而是巨大、连通、包围陆地的世界性水体。",
+    memory_cn: "记 ocean 时想象地图上大片蓝色把大陆包围起来。sea 可以是较小的海域，而 ocean 是太平洋、大西洋那种巨大的海洋系统。",
+    extension_cn: "ocean 也可比喻“大量”，如 an ocean of data，表示像海一样多。oceanic 表示海洋的、巨大的。",
+    example_en: "Plastic waste in the ocean has become a global environmental problem.",
+    example_cn: "海洋中的塑料垃圾已经成为全球环境问题。",
+    components: [
+      { part: "Oceanus / Okeanos", en: "mythic world-encircling sea", cn: "古希腊神话中环绕世界的大洋" }
+    ],
+    core: "ocean = vast world-scale sea.",
+    ety: "Greek Okeanos = encircling world sea. ocean 自带巨大、环绕、连通的画面。",
+    mem: "地图上的大片蓝色包围大陆，就是 ocean。",
+    cmp: "ocean 是大洋；sea 通常较小或半封闭；bay 是海湾；lake 是湖。",
+    read: "an ocean of... 是比喻，表示大量，不是字面海洋。",
+    one_en: "An ocean is a huge connected body of salt water covering much of the earth.",
+    one_cn: "ocean 是覆盖地球大片区域、环绕陆地的巨大咸水体。",
+    hook: "Okeanos 是环绕世界的大水。"
+  },
+  {
+    word: "north",
+    core_en: "north = the direction toward the earth's northern pole",
+    core_cn: "north 的核心是“指向北极的方向”。",
+    etymology_en: "From Old English north, a native Germanic direction word. Its deeper Indo-European origin is uncertain, but it has long marked the northern direction.",
+    etymology_cn: "north 来自古英语 north，是英语本族日耳曼方向词。更深层印欧来源并不完全确定，所以不要硬拆。它长期表示朝向北方、北极、地图上方的方向。",
+    memory_cn: "记 north 时想象指南针的 N：磁针指向北方，人类用它确定地图方向、航海路线和地理位置。north 不只是“上面”，而是地球坐标中的北向。",
+    extension_cn: "north 可作名词、形容词、副词。the North 可指某国北部地区，也可能有历史政治含义，如美国历史中的北方。northern 是北方的。",
+    example_en: "The village lies north of the river.",
+    example_cn: "这个村庄位于河的北面。",
+    components: [
+      { part: "north", en: "native Germanic direction word", cn: "英语本族方向词，表示北方" }
+    ],
+    core: "north = toward the northern pole.",
+    ety: "Old English north = north. 深层来源不宜硬拆，按基础方向词记。",
+    mem: "指南针上的 N，就是 north。",
+    cmp: "north 是名词/副词/形容词方向；northern 更常作形容词；northward 表示向北；the North 可指北方地区。",
+    read: "north of 可表示地理上的北边，也可在口语中表示“超过某数值”，如 north of $1 million。",
+    one_en: "North is the direction toward the northern part of the earth.",
+    one_cn: "north 是指南针 N 所指、朝向北极的方向。",
+    hook: "N on the compass = north。"
+  },
+  {
+    word: "chemical",
+    core_en: "chemical = relating to substances and their reactions",
+    core_cn: "chemical 的核心是“关于物质组成、变化和反应的”。",
+    etymology_en: "From chemistry + -al. Chemistry comes from earlier alchemy, through Arabic al-kimiya and Greek/late antique khēmeia, whose deeper origin is debated.",
+    etymology_cn: "chemical 来自 chemistry + -al。chemistry 的前身与 alchemy（炼金术）有关，经阿拉伯语 al-kimiya 进入欧洲语言，更深源头有争议，可能与古代炼金、金属变化、埃及名称等传统有关。可靠记法是：chemical 继承了炼金术中“研究物质如何变化”的核心。",
+    memory_cn: "记 chemical 时想象炼金术士在炉火前混合金属和药剂，观察物质变化。现代 chemical 不再是神秘炼金，而是科学地研究分子、物质、反应。",
+    extension_cn: "chemical 可作形容词“化学的”，也可作名词“化学品”。chemical reaction 是化学反应；chemical industry 是化工产业。",
+    example_en: "Plants use chemical energy from sunlight to produce food.",
+    example_cn: "植物利用来自阳光的化学能来制造养分。",
+    components: [
+      { part: "chem", en: "chemistry; substance transformation tradition", cn: "化学；物质变化传统" },
+      { part: "-ical", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "chemical = about substances and reactions.",
+    ety: "chemistry 源头与 alchemy 有关，深层有争议；不要编造确定拆法。",
+    mem: "从炼金术到现代实验室，chemical 都围绕物质变化。",
+    cmp: "chemical 强调化学物质或反应；physical 强调物理性质；biological 强调生命过程；synthetic 强调人工合成。",
+    read: "chemical 作名词时常译为“化学品”，不只是形容词。",
+    one_en: "Chemical means related to substances, their composition, and reactions.",
+    one_cn: "chemical 是关于物质组成、性质和反应的，也可指化学品。",
+    hook: "chemical 的老背景是炼金术，现代核心是物质反应。"
+  },
+  {
+    word: "afford",
+    core_en: "afford = to have enough resources to bear a cost or offer something",
+    core_cn: "afford 的核心是“拿得出、承受得起”。",
+    etymology_en: "From Old English geforthian / forthian, 'to further, accomplish, provide', related to forth 'forward'. The modern sense developed toward being able to provide or bear the cost.",
+    etymology_cn: "afford 的历史比较曲折，来自古英语中与 forth（向前）相关的 forthian / geforthian，意思有推进、完成、提供。后来发展成“能够提供、拿得出”，再到现代常见的“负担得起、承担得起”。不要硬拆成 af + ford（浅滩），不是那个 ford。",
+    memory_cn: "记 afford 时想象你要把一件事往前推进，但需要钱、时间、精力作为支撑。如果你资源够，事情推得动，你 can afford it；资源不够，就 cannot afford it。",
+    extension_cn: "afford 常用于钱，也可用于时间、风险、损失：cannot afford to wait 是等不起；cannot afford mistakes 是承受不起错误。afford 也可表示“提供”，如 afford an opportunity。",
+    example_en: "Many families cannot afford to buy a house in the city.",
+    example_cn: "许多家庭负担不起在城市买房的费用。",
+    components: [
+      { part: "forth", en: "forward; onward in historical root", cn: "向前；推进" },
+      { part: "afford", en: "developed sense: provide or bear cost", cn: "演变义：提供、负担得起" }
+    ],
+    core: "afford = have enough to carry the cost forward.",
+    ety: "与 forth 的“推进”有关，现代义是资源足以支撑。不要和 ford（浅滩）混拆。",
+    mem: "钱、时间、风险扛得住，事情才推得动：afford。",
+    cmp: "afford 强调负担得起；pay 强调付款动作；bear 强调承受；provide 强调提供。",
+    read: "cannot afford to do 常译为“承受不起做某事/不能冒险做某事”。",
+    one_en: "To afford is to have enough money, time, or capacity to bear something.",
+    one_cn: "afford 是资源足够，能拿得出、扛得住、承受得起。",
+    hook: "能把成本扛着往前走，就是 afford。"
+  },
+  {
+    word: "sugar",
+    core_en: "sugar = a sweet crystalline substance used for energy and sweetness",
+    core_cn: "sugar 的核心是“甜的结晶物质”。",
+    etymology_en: "From Old French sucre, from Medieval Latin succarum, from Arabic sukkar, from Persian shakar, ultimately from Sanskrit sharkara 'grit, gravel, sugar'.",
+    etymology_cn: "sugar 的词源路线很有历史感：英语经古法语 sucre、中古拉丁语 succarum，来自阿拉伯语 sukkar、波斯语 shakar，最终可追到梵语 sharkara，原意有砂砾、小颗粒，也指糖。糖作为商品沿着印度、波斯、阿拉伯、欧洲的贸易路线传播，词也跟着传播。",
+    memory_cn: "记 sugar 时想象一粒粒白色晶体像细砂。它的远源 sharkara 本来就有“砂砾、小颗粒”的感觉；后来这种甜的晶体通过贸易进入欧洲餐桌。",
+    extension_cn: "sugar 可指蔗糖，也可泛指糖类。blood sugar 是血糖；sugary 表示含糖多或甜腻；sugarcoat 表示裹糖衣，引申为粉饰坏消息。",
+    example_en: "Too much sugar in the diet can harm long-term health.",
+    example_cn: "饮食中过多的糖会损害长期健康。",
+    components: [
+      { part: "sugar / sukkar / shakar", en: "sweet crystal, historically from trade routes", cn: "甜的晶体，沿贸易路线传播的词" },
+      { part: "sharkara", en: "grit; gravel; sugar in Sanskrit", cn: "梵语中表示砂砾、小颗粒、糖" }
+    ],
+    core: "sugar = sweet grains/crystals.",
+    ety: "Sanskrit sharkara -> Persian shakar -> Arabic sukkar -> French sucre -> English sugar. 词源和糖贸易史紧密相关。",
+    mem: "糖像甜的细砂，从印度一路传到欧洲。",
+    cmp: "sugar 是糖；sweetener 是甜味剂；glucose 是葡萄糖；carbohydrate 是碳水化合物。",
+    read: "sugar 可具体指食糖，也可在健康文本中泛指糖摄入或血糖。",
+    one_en: "Sugar is a sweet crystalline substance, historically named through Asian and Middle Eastern trade routes.",
+    one_cn: "sugar 是甜的晶体颗粒，这个词也记录了糖从亚洲传到欧洲的历史路线。",
+    hook: "sugar 像 sweet sand，词从 Sanskrit 一路旅行到 English。"
+  }
+]);

@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "accomplish",
+    core_en: "accomplish = to complete a task, goal, or plan successfully",
+    core_cn: "accomplish 的核心不是“做了一下”，而是“把目标做完整、做成”。",
+    etymology_en: "From Old French acomplir/accomplir 'to fulfill, complete', from a- 'to' + complir 'to fill up, complete', from Latin complere 'to fill up, fulfill', from com- 'together, completely' + plere 'to fill'. The deep image is filling something until it is complete.",
+    etymology_cn: "accomplish 来自古法语 accomplir，意思是完成、实现，深层来自拉丁语 complere：com-（完全、一起）+ plere（填满）。词源画面是一件事像容器一样，步骤、努力、结果一点点填进去，直到被填满，目标才算完成。所以 accomplish 比 do 更强调结果达成。",
+    memory_cn: "记 accomplish 时，想象一个任务进度条从 0% 慢慢填到 100%。只开始不叫 accomplish，做到最后、填满目标、交付结果，才是 accomplish。",
+    extension_cn: "accomplish a goal 实现目标；accomplish a task 完成任务；accomplished artist 有造诣的艺术家；accomplishment 成就；mission accomplished 任务完成。常用于目标、计划、任务、事业。",
+    example_en: "The team accomplished its goal despite limited time and resources.",
+    example_cn: "尽管时间和资源有限，这个团队还是实现了目标。",
+    components: [
+      { part: "com-", en: "completely, together", cn: "完全、一起" },
+      { part: "plere/complere", en: "to fill; to fill up, complete", cn: "填满；完成" },
+      { part: "a-", en: "toward, to", cn: "朝向、到达" }
+    ],
+    core: "fill a task to completion",
+    ety: "accomplish < Old French accomplir < Latin complere = fill up/complete, from com- completely + plere fill.",
+    mem: "任务像杯子，努力一点点倒进去，倒满才叫 accomplish。",
+    cmp: "accomplish 强调成功完成目标；complete 强调做完；achieve 强调达到成就或目标；finish 更普通；perform 只强调执行动作。",
+    read: "阅读中 accomplish 常和 goal, task, mission, purpose 搭配，重点看是否有结果达成。",
+    one_en: "To accomplish is to fill a goal all the way to completion.",
+    one_cn: "accomplish 是把目标从开始做到完整实现。",
+    hook: "completely fill"
+  },
+  {
+    word: "ruin",
+    core_en: "ruin = serious destruction, collapse, or the remains left after collapse",
+    core_cn: "ruin 的核心是“倒塌后的毁坏状态”，可指毁灭，也可指废墟。",
+    etymology_en: "From Old French ruine, from Latin ruina 'a collapse, falling down, destruction', from ruere 'to rush, fall, collapse'. The word begins with the motion of falling down and becomes the state or remains after destruction.",
+    etymology_cn: "ruin 来自古法语 ruine，深层是拉丁语 ruina，意思是倒塌、崩落、毁坏，来自动词 ruere（冲下、倒下、崩塌）。所以 ruin 的核心不是普通“坏了”，而是结构性地垮掉：建筑倒塌成废墟，事业被毁，名誉崩塌，生活陷入破败。",
+    memory_cn: "记 ruin 时，想象一座曾经完整的宫殿，现在只剩断墙和石柱。ruin 既可以是这个毁坏过程，也可以是毁坏后的 ruins 废墟。抽象里，一个错误也可能 ruin a career。",
+    extension_cn: "ancient ruins 古代遗迹；ruin one's reputation 毁掉名誉；financial ruin 财务崩溃；in ruins 成为废墟、破败不堪；ruinous 毁灭性的；bring to ruin 使毁灭。",
+    example_en: "One careless decision can ruin years of trust.",
+    example_cn: "一个草率的决定可能毁掉多年建立的信任。",
+    components: [
+      { part: "ruere", en: "to fall, collapse, rush down", cn: "倒下、崩塌、冲下" },
+      { part: "ruina", en: "collapse, destruction", cn: "倒塌、毁坏" }
+    ],
+    core: "collapse into destruction",
+    ety: "ruin < Latin ruina = collapse/destruction, from ruere = fall down. The image is something falling out of wholeness.",
+    mem: "完整宫殿倒塌，只剩断壁残垣：ruin。",
+    cmp: "ruin 强调毁坏到严重破败；destroy 强调摧毁动作；damage 可轻可重；wreck 常指撞毁或彻底弄坏；collapse 强调倒塌。",
+    read: "ruins 复数常指遗迹/废墟；ruin 作动词常接 reputation, career, plan, economy。",
+    one_en: "Ruin is what happens when something falls from wholeness into destruction.",
+    one_cn: "ruin 是完整之物崩塌后的毁坏和废墟。",
+    hook: "ruere = fall down"
+  },
+  {
+    word: "entertain",
+    core_en: "entertain = to keep people's attention pleasantly; also to consider an idea",
+    core_cn: "entertain 的核心是“把人或想法留在心里/场中”，所以是娱乐、招待，也可表示考虑某个想法。",
+    etymology_en: "From Old French entretenir 'to hold together, maintain, support', from entre- 'among, between' + tenir 'to hold', from Latin tenere 'to hold'. The social meaning developed from maintaining guests in one's company; the mental meaning is holding an idea in the mind.",
+    etymology_cn: "entertain 来自古法语 entretenir，意思是维持、支撑、保持在一起，由 entre-（在……之间）+ tenir（握住、保持）构成，tenir 来自拉丁语 tenere（握住）。所以 entertain 的底层不是“搞笑”，而是把人留住、照顾住、让注意力保持在场中。招待客人是 entertain guests；让观众愉快地保持注意力是娱乐；把某个想法留在脑中是 entertain an idea。",
+    memory_cn: "记 entertain 时，想象主人把客人留在家里：给食物、聊天、音乐，让客人不无聊、不离场。娱乐也是把观众的注意力 hold 住；考虑一个想法也是把它暂时 hold 在 mind 里。",
+    extension_cn: "entertain guests 招待客人；entertain the audience 娱乐观众；entertain an idea 考虑一个想法；entertainment 娱乐；entertaining 有趣的、娱乐性的；tenure/tenant 也有 tenere 的“持有”线索。",
+    example_en: "The speaker used stories to entertain the audience while explaining complex ideas.",
+    example_cn: "演讲者用故事吸引观众，同时解释复杂概念。",
+    components: [
+      { part: "entre-", en: "among, between", cn: "在……之间" },
+      { part: "tenir/tenere", en: "to hold, keep", cn: "握住、保持" }
+    ],
+    core: "hold attention/company",
+    ety: "entertain < Old French entretenir = hold together/maintain, from entre- between + tenere hold.",
+    mem: "把客人、观众或想法留住并维持在场：entertain。",
+    cmp: "entertain 强调招待或娱乐以保持注意；amuse 强调逗乐；host 强调作为主人接待；consider 是考虑；please 是使高兴。",
+    read: "entertain an idea/proposal/doubt = 考虑/容纳某想法，不是“娱乐一个想法”。",
+    one_en: "To entertain is to hold people, attention, or an idea in a pleasant or active space.",
+    one_cn: "entertain 是把客人、注意力或想法留住。",
+    hook: "tenere = hold"
+  },
+  {
+    word: "hall",
+    core_en: "hall = a large room, building, or passage used for gathering or moving through",
+    core_cn: "hall 的核心是“供人聚集或通行的大空间”，所以是大厅、礼堂、走廊。",
+    etymology_en: "From Old English heall 'large residence, hall', from Proto-Germanic *hallō. It originally referred to a large covered space in which a household, lord, or community gathered, ate, and held public life.",
+    etymology_cn: "hall 来自古英语 heall，意思是大屋、大厅，源自原始日耳曼语 *hallō。早期 hall 是领主、家庭或共同体聚集、吃饭、议事的有顶大空间。后来扩展为学校礼堂、音乐厅、办公楼大厅、走廊等。",
+    memory_cn: "记 hall 时，想象中世纪长厅：长桌、火炉、人群、宴会、议事都在一个大空间里发生。现代的 concert hall、city hall、entrance hall 都保留这种“公共大空间”感。",
+    extension_cn: "city hall 市政厅；concert hall 音乐厅；entrance hall 门厅；lecture hall 阶梯教室/讲堂；hallway 走廊；hall of fame 名人堂。",
+    example_en: "Students gathered in the main hall for the opening ceremony.",
+    example_cn: "学生们聚集在主大厅参加开幕式。",
+    components: [
+      { part: "heall", en: "Old English large residence or hall", cn: "古英语中的大屋、大厅" }
+    ],
+    core: "large shared interior space",
+    ety: "hall < Old English heall = large residence/hall. It is a covered gathering space.",
+    mem: "一个能让许多人聚集、通行、举行活动的大室内空间：hall。",
+    cmp: "hall 可指大厅、礼堂或走廊；room 是房间；auditorium 更偏礼堂观众厅；corridor 更明确是走廊；lobby 是门厅/大厅。",
+    read: "city hall 是市政厅，不只是城市大厅；hall of fame 是名人堂。",
+    one_en: "A hall is a large shared space for gathering or passage.",
+    one_cn: "hall 是供人聚集或通行的较大室内空间。",
+    hook: "large gathering space"
+  },
+  {
+    word: "regret",
+    core_en: "regret = sadness or disappointment about something done, lost, or not done",
+    core_cn: "regret 的核心是“回头看时感到遗憾或后悔”。",
+    etymology_en: "From Old French regreter 'to lament, bewail', probably from re- 'again, back' + a Germanic root related to weeping or greeting/lamenting. The exact deeper source is debated, but the stable meaning is looking back with sorrow.",
+    etymology_cn: "regret 来自古法语 regreter，意思是哀悼、悲叹。它很可能由 re-（回、再次）加上一条日耳曼语中与哭泣、哀叹有关的词源线构成，但更深来源有争议。最稳的记忆是：事情已经发生或错过，人回头看，心里产生 sorrow，这就是 regret。",
+    memory_cn: "记 regret 时，想象一个人站在已经关上的门前，回头想“如果当时……就好了”。regret 可以是轻微遗憾，也可以是深刻后悔。I regret to say 常用于礼貌引出坏消息。",
+    extension_cn: "feel regret 感到后悔；regret doing sth 后悔做过某事；regret to inform you 遗憾地通知你；deep regret 深切遗憾；regrettable 令人遗憾的；no regrets 无怨无悔。",
+    example_en: "He regretted leaving school before finishing his degree.",
+    example_cn: "他后悔没完成学位就离开了学校。",
+    components: [
+      { part: "re-", en: "back, again", cn: "回、再次" },
+      { part: "regreter", en: "to lament, bewail", cn: "哀叹、悲叹" }
+    ],
+    core: "sorrow when looking back",
+    ety: "regret < Old French regreter = lament/bewail; deeper origin debated. Remember backward-looking sorrow.",
+    mem: "门已关上，回头想着如果当初怎样就好了：regret。",
+    cmp: "regret 强调遗憾/后悔；remorse 更强，带道德愧疚；sorrow 是悲伤；repent 是悔改；disappointment 是失望。",
+    read: "regret doing = 后悔做过；regret to do = 遗憾地要做/说，二者含义不同。",
+    one_en: "Regret is sorrow that looks backward.",
+    one_cn: "regret 是回头看已经发生或错过的事时产生的遗憾。",
+    hook: "backward sorrow"
+  },
+  {
+    word: "furniture",
+    core_en: "furniture = movable objects such as chairs, tables, and beds that equip a room",
+    core_cn: "furniture 的核心是“用来装备房间的可移动物件”，也就是家具。",
+    etymology_en: "From furnish + -ure. Furnish comes from Old French furnir 'to provide, supply, equip', from a Germanic source meaning to perform or provide. Furniture originally meant equipment or supplies, then specifically the movable equipment of a room.",
+    etymology_cn: "furniture 来自 furnish + -ure。furnish 源自古法语 furnir，意思是供应、配备、装备，深层有日耳曼语来源。furniture 最初可泛指装备、物资，后来专门指房间里用来装备生活空间的可移动物件：桌子、椅子、床、柜子等。",
+    memory_cn: "记 furniture 时，想象一个空房间：没有床、桌、椅时只是空壳；把这些 movable equipment 放进去，房间才变成可生活、可工作的空间。furniture 是不可数名词，不能说 furnitures。",
+    extension_cn: "office furniture 办公家具；wooden furniture 木制家具；a piece of furniture 一件家具；furnish a room 布置房间；furnished apartment 带家具公寓；furnishing 家具陈设。",
+    example_en: "The apartment is small, but it comes with basic furniture.",
+    example_cn: "这套公寓很小，但配有基本家具。",
+    components: [
+      { part: "furnish/furnir", en: "to supply, provide, equip", cn: "供应、提供、配备" },
+      { part: "-ure", en: "result or collective noun suffix", cn: "结果或集合名词后缀" }
+    ],
+    core: "movable room equipment",
+    ety: "furniture < furnish < Old French furnir = provide/equip. It is the equipment that furnishes a room.",
+    mem: "空房间被桌椅床柜装备起来，这些装备就是 furniture。",
+    cmp: "furniture 是家具总称，不可数；equipment 是设备；appliance 是电器；fixture 是固定装置；furnishing 可指家具陈设。",
+    read: "a piece/item of furniture 是正确计数方式；furnished apartment 表示带家具。",
+    one_en: "Furniture is movable equipment that makes a room usable.",
+    one_cn: "furniture 是装备房间、让空间可用的可移动家具。",
+    hook: "furnish = equip"
+  },
+  {
+    word: "ride",
+    core_en: "ride = to travel on or in something that carries you, especially a horse, bicycle, or vehicle",
+    core_cn: "ride 的核心是“被某个载体承载着移动”，所以是骑、乘坐。",
+    etymology_en: "From Old English ridan 'to sit or be carried on horseback, move forward', from Proto-Germanic *ridaną. The original image is horseback movement; later it extends to bicycles, vehicles, waves, and even depending on a situation.",
+    etymology_cn: "ride 来自古英语 ridan，意思是骑马、乘坐、向前移动，源自原始日耳曼语 *ridaną。最初的典型画面是人坐在马上由马带着走；后来扩展到骑自行车、坐车、乘浪、搭顺风车，甚至 ride on something 表示取决于某事。",
+    memory_cn: "记 ride 时，想象人不是自己脚走，而是坐在马、自行车、车、浪或机会这个“载体”上移动。ride 的核心是 carried movement。",
+    extension_cn: "ride a bike 骑自行车；ride a horse 骑马；bus ride 公交车程；give sb a ride 载某人一程；ride on 取决于；ride out a storm 安然渡过风暴。",
+    example_en: "She learned to ride a bike when she was six.",
+    example_cn: "她六岁时学会了骑自行车。",
+    components: [
+      { part: "ridan", en: "to ride, move on horseback", cn: "骑马、乘坐前进" }
+    ],
+    core: "be carried in motion",
+    ety: "ride < Old English ridan = move on horseback. The horse image expands to any carried travel.",
+    mem: "坐在某个载体上被带着前进：ride。",
+    cmp: "ride 强调骑/乘并由载体移动；drive 是驾驶；travel 是旅行；take 可泛指乘坐交通工具；mount 是上马/安装。",
+    read: "give someone a ride = 载某人；a rough ride 可比喻艰难经历；ride on = 取决于。",
+    one_en: "To ride is to move while being carried by something.",
+    one_cn: "ride 是坐在某个载体上被带着移动。",
+    hook: "carried movement"
+  },
+  {
+    word: "terrible",
+    core_en: "terrible = very bad, unpleasant, or causing fear",
+    core_cn: "terrible 的核心原本是“让人害怕得发抖”，现代常表示很糟、可怕。",
+    etymology_en: "From Old French terrible, from Latin terribilis 'frightful', from terrere 'to frighten'. The word began with fear and terror, then weakened in everyday speech to mean very bad or unpleasant.",
+    etymology_cn: "terrible 来自古法语 terrible，深层是拉丁语 terribilis（令人恐惧的），来自动词 terrere（使害怕、惊吓）。它和 terror 恐怖同源。原本 terrible 很强，是真让人恐惧；现代口语里常弱化成“很糟糕、很差、非常不愉快”。",
+    memory_cn: "记 terrible 时，先想 terror：让人害怕的东西。然后记住现代使用会变轻：terrible weather 不一定恐怖，只是天气很糟；terrible mistake 是严重错误。",
+    extension_cn: "terrible accident 可怕事故；terrible weather 糟糕天气；feel terrible 感觉很难受；terribly adv. 非常、糟糕地；terror 恐怖；terrify 使恐惧。",
+    example_en: "The food was terrible, but the service was friendly.",
+    example_cn: "食物很糟糕，但服务很友好。",
+    components: [
+      { part: "terrere", en: "to frighten", cn: "使害怕、惊吓" },
+      { part: "-ible", en: "capable of, causing", cn: "能……的、导致……的" }
+    ],
+    core: "fearful -> very bad",
+    ety: "terrible < Latin terribilis = frightful, from terrere = frighten. Fear sense weakened into very bad.",
+    mem: "从 terror 的可怕，弱化成 everyday 的“太糟了”：terrible。",
+    cmp: "terrible 可指可怕或很糟；horrible 类似但常更恶心/可怕；awful 口语很糟；bad 更普通；terrifying 专指令人恐惧。",
+    read: "terrible 在现代阅读中常是强烈负面评价，不一定真的“恐怖”。",
+    one_en: "Terrible starts as fear-causing and often means extremely bad.",
+    one_cn: "terrible 原是令人恐惧，现代常表示非常糟糕。",
+    hook: "terrere = frighten"
+  },
+  {
+    word: "coast",
+    core_en: "coast = the land along the edge of the sea; also to move easily without much power",
+    core_cn: "coast 的核心是“海陆交界的边缘地带”，动词可表示沿岸航行或不费力滑行。",
+    etymology_en: "From Old French coste 'rib, side, slope, coast', from Latin costa 'rib, side'. The body image is a side or edge, like ribs along the side of the body. The land sense is the side edge of land by the sea.",
+    etymology_cn: "coast 来自古法语 coste，意思是肋骨、侧边、斜坡、海岸，深层是拉丁语 costa（肋骨、侧边）。词源画面很形象：肋骨在身体侧边，海岸在陆地侧边。于是 coast 是陆地靠海的边缘。动词 coast 沿岸航行，后来又有车不加力滑行、轻松前进的意思。",
+    memory_cn: "记 coast 时，想象陆地像一个身体，海岸线就是身体的侧边肋骨。车下坡不踩油门也能滑，就是 coast：沿着坡势轻松滑行。",
+    extension_cn: "east coast 东海岸；coastal city 沿海城市；coastline 海岸线；coast along 轻松前进/敷衍维持；coast to victory 轻松取胜；roller coaster 过山车。",
+    example_en: "Many major cities are located along the coast.",
+    example_cn: "许多主要城市位于沿海地区。",
+    components: [
+      { part: "costa", en: "rib, side", cn: "肋骨、侧边" }
+    ],
+    core: "side edge of land by sea",
+    ety: "coast < Latin costa = rib/side. The coast is the side edge of land along the sea.",
+    mem: "陆地的侧边贴着海，就像身体侧边的肋骨：coast。",
+    cmp: "coast 是海岸地区；shore 是水边岸；beach 是沙滩/海滩；coastline 是海岸线；coastal 是沿海的。",
+    read: "coast 作动词可表示不费力滑行或轻松获胜，coast along 有时带“敷衍维持”意味。",
+    one_en: "The coast is the sea-side edge of land.",
+    one_cn: "coast 是陆地靠海的侧边。",
+    hook: "costa = rib/side"
+  },
+  {
+    word: "camera",
+    core_en: "camera = a device that captures images; originally a chamber or room",
+    core_cn: "camera 的核心历史是“暗室”，现代是“捕捉图像的相机”。",
+    etymology_en: "From Latin camera 'vaulted room, chamber', from Greek kamara 'vault, arched cover'. The photographic term comes from camera obscura, literally 'dark chamber', an optical device that projected an outside image into a dark room or box.",
+    etymology_cn: "camera 来自拉丁语 camera，意思是拱顶房间、室、暗室，深层来自希腊语 kamara（拱顶、拱形覆盖物）。现代“照相机”的意思来自 camera obscura，字面是“暗室”：光通过小孔进入黑暗房间或盒子，在里面投出外界影像。后来这个暗箱发展成照相机。",
+    memory_cn: "记 camera 时，不要只想手机镜头，先想一个黑暗小房间：外面的光从小孔进来，在墙上倒映出图像。camera 本来是 chamber，照相机就是把暗室缩小成手里的盒子。",
+    extension_cn: "digital camera 数码相机；camera lens 相机镜头；camera obscura 暗箱；camera crew 摄制组；on camera 在镜头前；chamber 房间、议院，与 camera 的“室”义相近。",
+    example_en: "The first cameras grew out of the old idea of the camera obscura.",
+    example_cn: "早期照相机源自暗箱这一古老观念。",
+    components: [
+      { part: "kamara", en: "vault, arched cover", cn: "拱顶、拱形覆盖物" },
+      { part: "camera", en: "chamber, vaulted room", cn: "房间、拱顶室" },
+      { part: "obscura", en: "dark", cn: "黑暗的" }
+    ],
+    core: "dark chamber capturing image",
+    ety: "camera < Latin camera = chamber; photographic camera comes from camera obscura = dark chamber projecting an image.",
+    mem: "把一个能投影的暗室缩小成盒子，就是 camera。",
+    cmp: "camera 是相机/摄像机；lens 是镜头；photo 是照片；recorder 是记录设备；camcorder 是摄像机。",
+    read: "camera-ready, on camera, camera crew 都围绕镜头和拍摄；词源里的 chamber 帮你记 camera obscura。",
+    one_en: "A camera is a dark chamber turned into an image-capturing device.",
+    one_cn: "camera 本是暗室，后来变成捕捉影像的相机。",
+    hook: "camera obscura = dark chamber"
+  }
+]);

@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "blue",
+    core_en: "blue = the color of clear sky and deep water, also a mood of sadness",
+    core_cn: "blue 的核心是“天空和深水的蓝”：颜色义最稳定，也可引申为忧郁、保守、色情等语境义。",
+    etymology_en: "From Old French bleu, probably from a Germanic source related to blue or pale shining color. The deeper origin is not fully certain, but the color sense is ancient and stable.",
+    etymology_cn: "blue 经古法语 bleu 进入英语，通常认为来自日耳曼语源，和蓝色、苍白发亮的颜色有关，更深来源并不完全确定。它最稳定的核心是颜色：晴空、深海、蓝宝石、牛仔布。后来 blue 因冷色和低沉情绪关联，引申为忧郁；在政治语境中可指蓝色阵营；在 blue movie 等表达中又可指色情，这些都要看搭配。",
+    memory_cn: "记 blue 时先看最直观画面：抬头是蓝天，低头是深水。feel blue 是心情低落；blue-collar workers 是蓝领工人，来自工作服颜色；out of the blue 是突然发生，像从空旷蓝天里掉下来。",
+    extension_cn: "blue 可作名词、形容词和动词。blue 与 sadness 的联系在英语文化里很强，blues 是布鲁斯音乐，带忧伤情绪。blueprint 是蓝图；blue blood 是贵族血统；once in a blue moon 是极少发生。",
+    example_en: "After several days of rain, the blue sky finally returned.",
+    example_cn: "连续几天降雨后，蓝天终于回来了。",
+    components: [
+      { part: "bleu / blue", en: "blue color", cn: "蓝色" }
+    ],
+    core: "blue = sky-water color / sad mood.",
+    ety: "Old French bleu，可能来自日耳曼语源；深层不完全确定，核心是蓝色。",
+    mem: "blue 先是天空和深海的颜色，再因冷色调引出忧郁。",
+    cmp: "blue 蓝色/忧郁；sad 悲伤；pale 苍白；navy 深蓝。",
+    read: "feel blue 是忧郁；blue-collar 是蓝领；out of the blue 是突然。",
+    one_en: "Blue is the color of sky and water, and in idiom it often carries sadness or surprise.",
+    one_cn: "blue 是天空深水的蓝，也常在习语中表示忧郁或突然。",
+    hook: "blue 先看蓝天，再记心情低落的蓝。"
+  },
+  {
+    word: "blame",
+    core_en: "blame = to hold someone responsible for a fault or wrong",
+    core_cn: "blame 的核心是“把错误责任归到某人身上”：责备、归咎。",
+    etymology_en: "From Old French blasmer, from Late Latin blasphemare in the sense 'to reproach, speak ill of', from Greek blasphemein, 'speak evil of'.",
+    etymology_cn: "blame 来自古法语 blasmer，更早与晚期拉丁语 blasphemare 有关，原有责难、说坏话、亵渎的意味，深层可追到希腊语 blasphemein（说坏话、诋毁）。现代 blame 的核心不是普通批评，而是指出“这个错该由谁负责”。",
+    memory_cn: "记 blame 时想象事故发生后，大家在问：责任在谁？blame the driver 是责怪司机；blame the failure on poor planning 是把失败归咎于计划不周；take the blame 是承担责任。",
+    extension_cn: "blame 可作动词和名词。blame sb for sth 是因某事责怪某人；blame sth on sb/sth 是把某事归咎于某人/某物。criticize 是批评，不一定归责；accuse 更正式，指控；fault 可指过错。",
+    example_en: "It is unfair to blame one person for the whole problem.",
+    example_cn: "把整个问题归咎于一个人是不公平的。",
+    components: [
+      { part: "blasmer", en: "reproach; criticize", cn: "责难；批评" },
+      { part: "blasphemein", en: "speak evil of", cn: "说坏话；诋毁" }
+    ],
+    core: "blame = assign fault.",
+    ety: "从责难、说坏话到现代的归责：指出错误责任在谁。",
+    mem: "事故后大家找责任归属，这个动作就是 blame。",
+    cmp: "blame 归责；criticize 批评；accuse 指控；fault 过错。",
+    read: "blame sb for sth；blame sth on sb；take the blame 承担责任。",
+    one_en: "To blame is to say someone or something is responsible for a fault or wrong.",
+    one_cn: "blame 是把错误、失败或责任归到某人某事身上。",
+    hook: "blame 问的是：这个错算谁的？"
+  },
+  {
+    word: "proper",
+    core_en: "proper = right for its own place, purpose, rule, or nature",
+    core_cn: "proper 的核心是“合乎其本分和位置”：正确的、适当的、正式的。",
+    etymology_en: "From Old French propre, from Latin proprius, 'one's own, particular, characteristic'. Proper originally meant belonging to oneself or one's own nature, then suitable and correct.",
+    etymology_cn: "proper 来自拉丁语 proprius，意思是自己的、特有的、专属的。词源核心是“属于它自己的本位”。一个 proper tool 是适合这个任务的工具；proper behavior 是符合场合和规则的行为；proper name 是专有名词。它不是抽象地好，而是“放在自己的位置上就对”。",
+    memory_cn: "记 proper 时想象每个东西都有自己的格子：钥匙放对锁，礼服穿对场合，词用对语境。proper way 是正确方法；proper respect 是应有尊重；proper English 是规范英语。",
+    extension_cn: "proper 可表示适当的、正确的、真正的、正式的。property 也来自 proprius，表示属于某人或某物的东西。appropriate 强调适合场合；correct 强调无错误；proper 同时有本分、规范、合适的感觉。",
+    example_en: "You need proper training before using this machine.",
+    example_cn: "使用这台机器前需要适当培训。",
+    components: [
+      { part: "proprius", en: "one's own; particular; characteristic", cn: "自己的；特有的；本身的" }
+    ],
+    core: "proper = fitting one's own place.",
+    ety: "Latin proprius = one's own；proper 是合乎自身位置、规则和用途。",
+    mem: "东西放回自己的正确格子，就是 proper。",
+    cmp: "proper 适当/规范；correct 正确无误；appropriate 适合场合；formal 正式。",
+    read: "proper training/way/respect 都是达到应有规范；proper noun 是专有名词。",
+    one_en: "Proper means correct or suitable because it fits its own purpose, place, or rule.",
+    one_cn: "proper 是合乎自身用途、场合、规则和本分的适当正确。",
+    hook: "proper 来自 proprius：属于它自己的位置才对。"
+  },
+  {
+    word: "invest",
+    core_en: "invest = to put resources into something as if clothing it with value or power",
+    core_cn: "invest 的核心是“把资源投进去”：投资金、时间、精力，也可赋予权力或意义。",
+    etymology_en: "From Latin investire, from in- 'in, into' + vestire 'to clothe', from vestis 'clothing'. The financial sense developed from putting money into something; older senses included clothing someone with office or authority.",
+    etymology_cn: "invest 来自拉丁语 investire：in- 是进入、加到里面，vestire 是给……穿衣，来自 vestis（衣服）。早期 invest 可指给某人穿上象征职位的衣服，也就是授予权力。后来发展出把钱、时间、精力“穿”到某个项目上，让它获得价值和能力，这就是投资。",
+    memory_cn: "记 invest 时想象你给一个项目披上一件资源外衣：钱、时间、技术、信任都放进去。invest money in a company 是投资公司；invest time in study 是投入时间学习；be invested with authority 是被授予权力。",
+    extension_cn: "investment 是投资；investor 是投资者；vest, vested interest 都和衣服/赋予权利有关。invest in 后接投入对象；invest with 可表示赋予某人权力或品质。spend 是花掉，invest 强调期待未来回报。",
+    example_en: "The city plans to invest more money in public transport.",
+    example_cn: "这座城市计划向公共交通投入更多资金。",
+    components: [
+      { part: "in-", en: "into; upon", cn: "进入；加在……上" },
+      { part: "vestire / vest", en: "clothe", cn: "穿衣；覆盖" },
+      { part: "vestis", en: "clothing", cn: "衣服" }
+    ],
+    core: "invest = put resources into.",
+    ety: "in + vestire，给对象穿上资源和权力的衣服。",
+    mem: "把钱和时间披到项目身上，期待它长出回报。",
+    cmp: "invest 投入期待回报；spend 花费；devote 投入奉献；fund 提供资金。",
+    read: "invest in education/company；invest time/effort；be invested with authority 是被授权。",
+    one_en: "To invest is to put money, time, effort, or authority into something for future value.",
+    one_cn: "invest 是把金钱、时间、精力或权力投到某物中，期待产生价值。",
+    hook: "invest 原像给项目穿上资源外衣。"
+  },
+  {
+    word: "tough",
+    core_en: "tough = strong, hard to break, or difficult to deal with",
+    core_cn: "tough 的核心是“硬而不易破”：材料坚韧，人坚强，事情艰难。",
+    etymology_en: "From Old English toh, 'strong, firm, tough, tenacious'.",
+    etymology_cn: "tough 来自古英语 toh，表示强壮、坚固、坚韧、不容易拉断。它的底层不是简单“困难”，而是“硬、韧、抗压”。肉 tough 是嚼不动；人 tough 是能扛；问题 tough 是难处理、很棘手。",
+    memory_cn: "记 tough 时想象一根很难扯断的皮带：拉也不断，咬也费劲。tough job 是艰难工作；tough decision 是艰难决定；tough guy 是硬汉；tough policy 是强硬政策。",
+    extension_cn: "tough 可形容材料、食物、人、政策、局面。hard 更普通；difficult 强调困难；strong 强调力量；tough 强调韧性和承压。toughness 是坚韧；get tough on crime 是严厉打击犯罪。",
+    example_en: "Starting a business can be tough in the first few years.",
+    example_cn: "创业最初几年可能很艰难。",
+    components: [
+      { part: "toh", en: "strong; firm; tenacious", cn: "强壮的；坚固的；坚韧的" }
+    ],
+    core: "tough = hard to break.",
+    ety: "Old English toh，强韧、不易断裂，后来扩展到困难和强硬。",
+    mem: "tough 像一根扯不断的皮带：硬、韧、难对付。",
+    cmp: "tough 坚韧/艰难；difficult 困难；hard 硬/难；strong 强壮。",
+    read: "tough decision/job 是艰难；tough policy 是强硬；tough meat 是肉老。",
+    one_en: "Tough means strong and hard to break, or difficult enough to test strength.",
+    one_cn: "tough 是坚韧难破，也指需要你抗压处理的艰难。",
+    hook: "tough 是拉不断、嚼不动、扛得住。"
+  },
+  {
+    word: "star",
+    core_en: "star = a bright celestial body, or someone who shines publicly",
+    core_cn: "star 的核心是“发光的点”：天空中的恒星，也可指在人群中闪耀的人。",
+    etymology_en: "From Old English steorra, from Germanic roots ultimately related to Proto-Indo-European words for star.",
+    etymology_cn: "star 来自古英语 steorra，是非常古老的星体词。最初就是夜空中发光的天体，尤其恒星。因为星星在人们头顶明亮、可辨、被仰望，star 很自然地引申为明星、主角、优秀者：film star 是影星，star student 是明星学生。",
+    memory_cn: "记 star 时想象夜空中最亮的点，大家都会抬头看它。a shooting star 是流星；movie star 是电影明星；star performer 是表现突出的人；five-star hotel 是五星级酒店。",
+    extension_cn: "star 可作名词、动词和形容词。star in a movie 是主演；starring 表示由……主演。planet 是行星，本身不发光；star 是恒星或星状符号。asterisk 是星号，和希腊语星词相关。",
+    example_en: "The young scientist became a star in her field.",
+    example_cn: "这位年轻科学家成了她所在领域的明星人物。",
+    components: [
+      { part: "steorra / star", en: "star; bright celestial body", cn: "星；发光天体" }
+    ],
+    core: "star = shining point.",
+    ety: "Old English steorra；核心是夜空中发光、被仰望的天体。",
+    mem: "star 是夜空亮点，也是在公众视野里发光的人。",
+    cmp: "star 恒星/明星；planet 行星；celebrity 名人；asterisk 星号。",
+    read: "star in 是主演；star performer 是突出者；five-star 是五星级。",
+    one_en: "A star is a shining body in the sky or a person who shines in public attention.",
+    one_cn: "star 是天上发光的星，也是在群体中闪耀的明星或优秀者。",
+    hook: "star 就是会让人抬头看的光点。"
+  },
+  {
+    word: "actual",
+    core_en: "actual = real in action or fact, not merely possible or supposed",
+    core_cn: "actual 的核心是“真实发生在行动里的”：实际的、真实的，而不是想象或名义上的。",
+    etymology_en: "From Late Latin actualis, from actus 'a doing, act', from agere 'to do, drive'.",
+    etymology_cn: "actual 来自 Late Latin actualis，源头是 actus（行为、行动），再往前是 agere（做、驱动）。它的词源核心是“已经进入实际行动和事实层面”。所以 actual cost 是实际成本，不是估计成本；actual events 是真实发生的事件，不是假设或传闻。",
+    memory_cn: "记 actual 时想象计划表和现实账单对比：计划说花 100，actual cost 是 150。actual meaning 是真实含义；actual results 是实际结果；in actual fact 是事实上。",
+    extension_cn: "actual 和 real 接近，但 actual 常用来纠正预期、名义、估计与现实之间的差距。actually 表示实际上、其实；actuality 是现实。current 是当前的，不等于 actual；practical 是实际可行的。",
+    example_en: "The actual cost was much higher than the estimate.",
+    example_cn: "实际成本比估算高得多。",
+    components: [
+      { part: "agere / act", en: "do; act", cn: "做；行动" },
+      { part: "-ual", en: "related to", cn: "与……有关的" }
+    ],
+    core: "actual = real-in-action.",
+    ety: "actus = doing/action；actual 是进入事实行动层面的真实。",
+    mem: "预算是纸上的，账单才是 actual。",
+    cmp: "actual 实际真实；real 真实；current 当前；practical 实用可行。",
+    read: "actual cost/result/event 常对比 estimated/expected/possible。",
+    one_en: "Actual means real as a fact or action, not merely expected, imagined, or named.",
+    one_cn: "actual 是事实和行动层面的真实实际，而不是预期、想象或名义。",
+    hook: "actual 来自 act：真正发生了才 actual。"
+  },
+  {
+    word: "grammar",
+    core_en: "grammar = the system of rules by which a language is structured",
+    core_cn: "grammar 的核心是“语言的结构规则”：词形、句法、搭配和表达秩序。",
+    etymology_en: "From Old French gramaire, from Latin grammatica, from Greek grammatike tekhne, 'art of letters', from gramma, 'letter', from graphein, 'to write'.",
+    etymology_cn: "grammar 来自希腊语 grammatike tekhne，字面是“字母/文字的技艺”，源头 gramma 是字母、文字，来自 graphein（书写）。古代 grammar 不只是今天狭义语法，还包括读写、文学、语言教育。现代 grammar 主要指语言如何组织：词怎么变形，句子怎么组合，意义怎么靠结构表达。",
+    memory_cn: "记 grammar 时想象语言像建筑，单词是砖，grammar 是让砖能搭成房子的结构规则。grammar rules 是语法规则；bad grammar 是语法错误；generative grammar 是生成语法。",
+    extension_cn: "grammar 与 vocabulary 不同：vocabulary 是词汇材料，grammar 是组合规则。grammatical 是合语法的；ungrammatical 是不合语法的。考研写作中 grammar accuracy 指语法准确性。",
+    example_en: "Reading widely can improve both vocabulary and grammar.",
+    example_cn: "广泛阅读可以同时提高词汇和语法。",
+    components: [
+      { part: "graphein", en: "write", cn: "书写" },
+      { part: "gramma", en: "letter; written mark", cn: "字母；文字记号" },
+      { part: "grammatike tekhne", en: "art of letters", cn: "文字的技艺" }
+    ],
+    core: "grammar = language structure rules.",
+    ety: "从文字书写的技艺到语言结构规则。",
+    mem: "词汇是砖，grammar 是把砖搭成句子的规则。",
+    cmp: "grammar 语法；vocabulary 词汇；syntax 句法；usage 用法。",
+    read: "grammar rules/errors/accuracy 都指语言结构规则；grammatical 是合语法的。",
+    one_en: "Grammar is the rule system that organizes words into meaningful language.",
+    one_cn: "grammar 是把词组织成有意义语言的结构规则系统。",
+    hook: "grammar 原是文字技艺，现在是句子建筑规则。"
+  },
+  {
+    word: "peace",
+    core_en: "peace = a state of no war, no violence, or inner calm",
+    core_cn: "peace 的核心是“冲突被平息后的安宁”：和平、平静、安心。",
+    etymology_en: "From Old French pais, from Latin pax, pacis, 'peace, agreement, treaty'.",
+    etymology_cn: "peace 来自拉丁语 pax/pacis，意思是和平、协议、和约。它的底层不只是“没有声音”，而是冲突、战争、敌意被协议或秩序平息之后的稳定状态。国家之间有 peace，社区里有 peace，内心也可以有 peace。",
+    memory_cn: "记 peace 时想象双方放下武器，签下协议，战场安静下来。peace treaty 是和平条约；world peace 是世界和平；inner peace 是内心平静；keep the peace 是维持秩序。",
+    extension_cn: "pacific, pacify, peaceful 都和 pax 有关。peaceful 是和平的、安宁的；pacify 是平息、安抚。peace 和 quiet 不同：quiet 是安静，peace 是没有冲突的安宁。",
+    example_en: "Education can help build peace between different communities.",
+    example_cn: "教育可以帮助不同群体之间建立和平。",
+    components: [
+      { part: "pax / pac", en: "peace; agreement; treaty", cn: "和平；协议；条约" }
+    ],
+    core: "peace = settled calm.",
+    ety: "Latin pax = peace/agreement；和平是冲突被条约或秩序平息。",
+    mem: "武器放下，协议签好，战场安静：peace。",
+    cmp: "peace 和平/安宁；quiet 安静；harmony 和谐；truce 停战。",
+    read: "peace treaty 和平条约；inner peace 内心平静；keep the peace 维持治安。",
+    one_en: "Peace is calm and safety after conflict, violence, or disturbance is absent or settled.",
+    one_cn: "peace 是战争、冲突和扰动被平息后的和平与安宁。",
+    hook: "peace 来自 pax：签下和约，冲突平息。"
+  },
+  {
+    word: "otherwise",
+    core_en: "otherwise = in another way, or if not, then something different will happen",
+    core_cn: "otherwise 的核心是“走另一种情况”：否则、另外、以别的方式。",
+    etymology_en: "A compound of other + wise. Wise here means 'way, manner', from Old English wise, 'way, manner, custom'.",
+    etymology_cn: "otherwise 由 other + wise 组成。这里的 wise 不是“聪明的”，而是古英语 wise（方式、样子、习惯），和 likewise 里的 -wise 一样。所以 otherwise 字面是“以另一种方式/在另一种情况下”。它可表示否则，也可表示除此以外、在其他方面。",
+    memory_cn: "记 otherwise 时想象路口有两条路：你必须现在走这条，不然就会走向另一种结果。Hurry up; otherwise we'll be late = 快点，否则会迟到。The rent is high, but otherwise the apartment is good = 租金高，但除此以外公寓不错。",
+    extension_cn: "otherwise 常连接条件和后果，表示“否则”。也可作“在其他方面”，常和 but 搭配。otherwise than 表示以不同于……的方式，较正式。不要把 wise 误解成智慧。",
+    example_en: "You should save your work now; otherwise, you may lose it.",
+    example_cn: "你现在应该保存工作，否则可能会丢失。",
+    components: [
+      { part: "other", en: "different; alternative", cn: "其他的；不同的" },
+      { part: "wise", en: "way; manner", cn: "方式；样子" }
+    ],
+    core: "otherwise = in another way/if not.",
+    ety: "other + wise，另一种方式或另一种情况。",
+    mem: "路口不走这条，就会进入 otherwise 的另一种结果。",
+    cmp: "otherwise 否则/其他方面；or else 否则；alternatively 或者；likewise 同样地。",
+    read: "otherwise 可译否则，也可译除此以外；but otherwise 是但其他方面。",
+    one_en: "Otherwise means in a different way, or if not, then a different result follows.",
+    one_cn: "otherwise 是以另一种方式，或如果不这样就会出现另一种后果。",
+    hook: "other + wise：另一种走法，否则就是另一种结果。"
+  }
+]);

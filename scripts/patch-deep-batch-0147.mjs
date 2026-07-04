@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "steal",
+    core_en: "steal = to take something secretly and wrongfully",
+    core_cn: "steal 的核心是“偷偷拿走不属于自己的东西”：偷、窃取。",
+    etymology_en: "From Old English stelan, 'to steal, take by theft', from a Germanic verb for secret or unlawful taking.",
+    etymology_cn: "steal 来自古英语 stelan，意思就是偷、以盗窃方式拿走。它的历史核心很稳定：不是公开交换，不是借用，而是避开主人、规则或法律，把不属于自己的东西拿走。steal 的动作重点有两个：secretly 偷偷地，wrongfully 不正当地。",
+    memory_cn: "记 steal 时想象一只手从桌边悄悄伸过去，把别人的钱包拿走。steal money 是偷钱；steal data 是窃取数据；steal an idea 是剽窃创意；steal a glance 是偷偷看一眼，这里是引申义，不一定违法。",
+    extension_cn: "steal 可用于物品、信息、机会、注意力和时间。rob 强调抢劫某人或地点，常有暴力；burgle/burglarize 是入室盗窃；cheat 是欺骗作弊；plagiarize 是剽窃文字或思想。steal 也可有正面口语义，如 steal the show 抢尽风头。",
+    example_en: "Hackers tried to steal personal information from the database.",
+    example_cn: "黑客试图从数据库中窃取个人信息。",
+    components: [
+      { part: "stelan / steal", en: "take by theft", cn: "以盗窃方式拿走" }
+    ],
+    core: "steal = secretly take what is not yours.",
+    ety: "古英语 stelan 核心就是偷；重点是秘密、不正当地拿走。",
+    mem: "一只手悄悄伸过去，把不属于自己的东西拿走：steal。",
+    cmp: "steal 偷拿；rob 抢劫；burgle 入室盗窃；plagiarize 剽窃。",
+    read: "steal data/ideas/time/attention 常见于科技、学术和新闻语境，不只指偷实物。",
+    one_en: "To steal is to take something secretly and unlawfully from someone else.",
+    one_cn: "steal 是秘密且不正当地拿走别人的东西、信息或成果。",
+    hook: "steal 的画面是偷偷拿走。"
+  },
+  {
+    word: "evolution",
+    core_en: "evolution = gradual unfolding and development over time",
+    core_cn: "evolution 的核心是“慢慢展开出来的变化”：进化、演变、发展。",
+    etymology_en: "From Latin evolutio, from evolvere 'to unroll, unfold', from e- 'out' + volvere 'to roll'. The biological sense developed later for the gradual development of species.",
+    etymology_cn: "evolution 来自拉丁语 evolutio，源头 evolvere：e- 是向外，volvere 是滚动、卷动。词源画面是一卷纸被慢慢展开，里面的内容逐步显现。后来这个“展开、发展”的概念被用于生物学，表示物种在长期时间中逐渐变化、适应、分化，也可用于制度、技术、观念的演变。",
+    memory_cn: "记 evolution 时想象一卷历史长卷慢慢展开：从简单到复杂，从旧形态到新形态。biological evolution 是生物进化；cultural evolution 是文化演化；the evolution of technology 是技术演变。",
+    extension_cn: "evolution 强调长期渐变，不一定是突然革命。revolution 是快速、剧烈、翻转式变革；development 是发展总称；adaptation 是适应；mutation 是突变。Darwinian evolution 常和 natural selection 自然选择相关。",
+    example_en: "The evolution of language reflects changes in society and culture.",
+    example_cn: "语言的演变反映了社会和文化的变化。",
+    components: [
+      { part: "e-", en: "out", cn: "向外" },
+      { part: "volvere / volu", en: "roll; turn", cn: "滚动；转动；卷动" },
+      { part: "-tion", en: "action or process", cn: "行为或过程" }
+    ],
+    core: "evolution = unrolling development.",
+    ety: "e + volvere，把卷着的东西向外展开；抽象成长期演变。",
+    mem: "生命和技术像长卷一样慢慢展开：evolution。",
+    cmp: "evolution 渐进演变；revolution 剧烈革命；development 发展；adaptation 适应。",
+    read: "阅读里 evolution 常指生物进化，也常指制度、技术、观念的长期变化。",
+    one_en: "Evolution is the gradual unfolding and development of forms, ideas, or species over time.",
+    one_cn: "evolution 是事物随时间逐步展开、变化和发展的过程。",
+    hook: "evolution = e + volve：把卷轴展开，变化显现。"
+  },
+  {
+    word: "corporation",
+    core_en: "corporation = a legally formed body treated as one entity",
+    core_cn: "corporation 的核心是“被法律组成的一个身体”：公司、法人团体。",
+    etymology_en: "From Latin corporatio, from corporare 'to form into a body', from corpus 'body'.",
+    etymology_cn: "corporation 来自拉丁语 corporatio，源头 corporare 是组成一个身体，corpus 是身体。它的词源核心不是简单的“公司”，而是许多人、资产、权利和责任被法律组织成一个“法人身体”。这个身体可以签合同、拥有财产、承担责任，像一个法律上的人一样行动。",
+    memory_cn: "记 corporation 时想象很多股东、员工、资产和制度被装进一个巨大的法律身体里。multinational corporation 是跨国公司；corporate law 是公司法；corporate responsibility 是企业责任。",
+    extension_cn: "corporation 常指依法注册、具有独立法人地位的公司。company 更日常更宽；firm 常指专业服务公司或商业机构；enterprise 强调事业体或企业活动；corporate 是公司的、法人组织的。incorporate 也是把某物纳入一个身体或正式组成公司。",
+    example_en: "The corporation must report its financial results to shareholders.",
+    example_cn: "这家公司必须向股东报告财务结果。",
+    components: [
+      { part: "corpus / corpor-", en: "body", cn: "身体；整体" },
+      { part: "-ation", en: "action or result", cn: "行为或结果" }
+    ],
+    core: "corporation = legal body.",
+    ety: "corpus 是身体；corporation 是被组成的法律身体。",
+    mem: "把人、钱、资产和责任合成一个法人身体：corporation。",
+    cmp: "corporation 法人公司；company 公司泛称；firm 商号/事务所；enterprise 企业事业体。",
+    read: "corporation 在经济和法律阅读中强调法人地位、股东、责任和治理结构。",
+    one_en: "A corporation is a legal body formed to act as a single organization.",
+    one_cn: "corporation 是由法律组成、能像单一主体一样行动的法人组织。",
+    hook: "corporation 来自 corpus：公司是一个法律身体。"
+  },
+  {
+    word: "homework",
+    core_en: "homework = work assigned to be done at home or outside class",
+    core_cn: "homework 的核心是“带回家完成的学习任务”：家庭作业，也可指事前准备。",
+    etymology_en: "A transparent compound of home + work. It first means school work done at home, then preparation done before a task.",
+    etymology_cn: "homework 是 home + work，结构非常透明：不是在课堂或工作现场完成，而是带到 home 这个私人空间继续做的 work。现代最常见是学生作业，但 do your homework 也常引申为“事前做功课、查资料、做好准备”。",
+    memory_cn: "记 homework 时想象学生把书包背回家，晚饭后在桌前继续完成老师布置的任务。math homework 是数学作业；homework assignment 是家庭作业任务；do one's homework before investing 是投资前做功课。",
+    extension_cn: "homework 通常不可数。assignment 是布置的任务，更正式；task 是任务；preparation 是准备。do homework 是做作业，do one's homework 可引申为调查研究。homework 里的 home 不一定真的指家，也可指课堂之外的准备工作。",
+    example_en: "Good investors do their homework before buying a stock.",
+    example_cn: "优秀投资者在买股票前会做好功课。",
+    components: [
+      { part: "home", en: "one's house; outside school or office", cn: "家；课堂或办公场所以外" },
+      { part: "work", en: "task; effort", cn: "工作；任务；努力" }
+    ],
+    core: "homework = work taken home.",
+    ety: "home + work，把课堂任务带回家完成。",
+    mem: "书包背回家，晚饭后继续写：homework。",
+    cmp: "homework 家庭作业/功课；assignment 布置任务；task 任务；preparation 准备。",
+    read: "do one's homework 在阅读中常是“做好调查准备”，不一定真写作业。",
+    one_en: "Homework is work assigned for home, and by extension careful preparation before action.",
+    one_cn: "homework 是带回家完成的任务，也可指行动前的调查准备。",
+    hook: "home + work：带回家的 work。"
+  },
+  {
+    word: "sight",
+    core_en: "sight = the act, power, or thing seen by the eyes",
+    core_cn: "sight 的核心是“眼睛看见”：视力、视野、景象。",
+    etymology_en: "From Old English sihþ, gesihþ 'sight, vision, something seen', related to see.",
+    etymology_cn: "sight 来自古英语 sihþ/gesihþ，和 see 同源。它可以指看的能力，也就是视力；可以指看见这个动作或范围，也就是视野；也可以指被看见的东西，也就是景象。核心始终围绕 eyes seeing。",
+    memory_cn: "记 sight 时想象眼睛前方出现一幅画面。lose sight of 是看不见、忽略；at first sight 是第一眼；a beautiful sight 是美丽景象；within sight 是在视野内；sightseeing 是观光。",
+    extension_cn: "sight 和 view 都可指景色，但 sight 更强调被眼睛看见的对象或视觉能力；view 强调视角、景观或观点；vision 可指视力，也可指远见；scene 是场景。out of sight 可指看不见，也可口语表示很棒或价格极高。",
+    example_en: "The mountains came into sight as the clouds cleared.",
+    example_cn: "云散开后，群山映入眼帘。",
+    components: [
+      { part: "see / sight", en: "visual perception", cn: "视觉；看见" }
+    ],
+    core: "sight = seeing or what is seen.",
+    ety: "古英语 sight 与 see 同源；既是看的能力，也是看见的景象。",
+    mem: "眼睛前出现画面：sight。",
+    cmp: "sight 视力/景象；view 视角/景观/观点；vision 视力/远见；scene 场景。",
+    read: "lose sight of 常引申为忽视目标；at first sight 是第一眼；within sight 是可见或即将到来。",
+    one_en: "Sight is the power of seeing, the range of seeing, or something seen.",
+    one_cn: "sight 是看见的能力、范围，或眼前出现的景象。",
+    hook: "sight 和 see 同源：眼睛看见的一切。"
+  },
+  {
+    word: "athlete",
+    core_en: "athlete = a trained competitor in physical contests",
+    core_cn: "athlete 的核心是“为比赛而训练的人”：运动员、竞技者。",
+    etymology_en: "From Greek athlētēs 'contestant in the games', from athlein 'to contend for a prize', from athlon 'prize, contest'.",
+    etymology_cn: "athlete 来自希腊语 athlētēs，意思是参加比赛的人，源头 athlein 是为奖品竞争，athlon 是奖品、竞赛。古希腊体育竞技和奖赏制度背景很强：athlete 不是单纯“爱运动的人”，而是经过训练、在规则中竞争、争取成绩或奖项的人。",
+    memory_cn: "记 athlete 时想象古希腊运动会：选手在赛场上奔跑、摔跤、投掷，为荣誉和奖品竞争。professional athlete 是职业运动员；student athlete 是学生运动员；athletic ability 是运动能力。",
+    extension_cn: "athlete 强调竞技训练者。sportsman/sportsperson 更泛指运动人士；player 常指某项球类或游戏的选手；runner/swimmer 是具体项目运动员。athletic 可指运动的，也可指身材健壮的。",
+    example_en: "The athlete trained for years before winning an Olympic medal.",
+    example_cn: "这名运动员训练多年后赢得了奥运奖牌。",
+    components: [
+      { part: "athlon", en: "prize; contest", cn: "奖品；竞赛" },
+      { part: "athlētēs", en: "contestant", cn: "参赛者；竞技者" }
+    ],
+    core: "athlete = trained contestant.",
+    ety: "Greek athlon 是竞赛和奖品；athlete 是为竞赛奖赏而训练的人。",
+    mem: "古希腊赛场上为荣誉和奖品竞争的人：athlete。",
+    cmp: "athlete 竞技运动员；player 选手/球员；sportsperson 运动人士；contestant 参赛者。",
+    read: "athlete 常和 training, performance, competition, injury, Olympic 等语境相连。",
+    one_en: "An athlete is a person trained to compete in sports or physical contests.",
+    one_cn: "athlete 是经过训练、参加体育或身体竞技比赛的人。",
+    hook: "athlete 来自 Greek contest：为比赛而训练。"
+  },
+  {
+    word: "outcome",
+    core_en: "outcome = what comes out of a process or event",
+    core_cn: "outcome 的核心是“事情走出来的结果”：结果、后果、产出。",
+    etymology_en: "A compound of out + come, modeled on the idea of something coming out from a process.",
+    etymology_cn: "outcome 是 out + come：从一件事、一个过程、一次决定中 come out 出来的东西。它强调结果不是凭空出现，而是从前面的行动、条件、制度或实验中走出来的最终状态。医学、教育、政策和商业中 outcome 很高频。",
+    memory_cn: "记 outcome 时想象把问题放进一个过程机器，最后出口出来一个结果。learning outcomes 是学习成果；health outcomes 是健康结果；expected outcome 是预期结果；negative outcome 是不良结果。",
+    extension_cn: "outcome 比 result 更常用于过程、项目、政策、治疗之后的结果，语气更正式。consequence 常强调后果，尤其负面；effect 强调影响；output 强调产出物或数据。outcome 不等于 income，income 是收入。",
+    example_en: "The outcome of the experiment surprised the research team.",
+    example_cn: "实验结果让研究团队感到惊讶。",
+    components: [
+      { part: "out", en: "from inside to outside", cn: "从里面到外面" },
+      { part: "come", en: "move or arrive", cn: "来；出现；到达" }
+    ],
+    core: "outcome = result that comes out.",
+    ety: "out + come，从过程里走出来的东西就是结果。",
+    mem: "过程机器的出口吐出一个结果：outcome。",
+    cmp: "outcome 过程结果；result 结果泛称；consequence 后果；effect 影响；output 产出。",
+    read: "health/learning/policy outcomes 都强调某过程实施后的实际结果。",
+    one_en: "An outcome is the result that comes out of an action, process, or event.",
+    one_cn: "outcome 是从行动、过程或事件中产生出来的结果。",
+    hook: "out + come：从事情里出来的结果。"
+  },
+  {
+    word: "surface",
+    core_en: "surface = the outer or upper face of something",
+    core_cn: "surface 的核心是“最外面那一层脸”：表面、外层，也可指浮出水面。",
+    etymology_en: "From French surface, from sur- 'over, above' + face 'face', ultimately from Latin super 'above' and facies 'face, appearance'.",
+    etymology_cn: "surface 来自法语 surface，由 sur-（在上、超过）+ face（脸、面）构成，深层对应拉丁语 super 上方和 facies 面貌。词源画面非常清楚：一个东西朝外、朝上的那张“脸”。所以 surface 是物体表面，也可指问题表层；动词 surface 表示从水下或隐藏处浮现出来。",
+    memory_cn: "记 surface 时想象水面像湖的脸，石头从下面浮到这张脸上。the surface of the water 是水面；surface temperature 是表面温度；on the surface 是表面上；problems surfaced 是问题浮现。",
+    extension_cn: "surface 强调外层或可见层。face 是脸或面；top 是顶部；exterior 是外部；appearance 是外观。beneath the surface 表示表面之下，常用于说隐藏问题或更深层原因。",
+    example_en: "On the surface, the plan seemed simple, but many risks were hidden.",
+    example_cn: "表面上看，这个计划很简单，但隐藏着许多风险。",
+    components: [
+      { part: "sur- / super", en: "over; above", cn: "在上；超过" },
+      { part: "face / facies", en: "face; appearance", cn: "脸；面貌；外观" }
+    ],
+    core: "surface = upper face.",
+    ety: "sur + face，在上面的那张脸，就是表面。",
+    mem: "水面是湖的脸，东西浮出来就是到 surface。",
+    cmp: "surface 表面；top 顶部；exterior 外部；appearance 外观；depth 深层。",
+    read: "on the surface 表面上；beneath the surface 表面之下；surface as a verb 是浮现。",
+    one_en: "A surface is the outer or upper face of something, visible before deeper layers.",
+    one_cn: "surface 是物体最外或最上面的那层面，也可指问题的表层。",
+    hook: "surface = sur + face：上面的脸。"
+  },
+  {
+    word: "apart",
+    core_en: "apart = separated into or kept as different parts",
+    core_cn: "apart 的核心是“分成不同部分”：分开、相隔、区别开。",
+    etymology_en: "From Old French a part, literally 'to one side, separately', from Latin ad 'to' + partem 'part, side'.",
+    etymology_cn: "apart 来自古法语 a part，字面是到一边、作为一部分分开，源头是拉丁语 ad 到 + partem 部分、边。词源画面是把一个整体中的某一部分放到旁边，于是产生空间上的分离、关系上的距离、概念上的区别。",
+    memory_cn: "记 apart 时想象拼图里一块被拿出来放在旁边。live apart 是分开住；stand apart 是分开站或显得与众不同；tell A and B apart 是区分 A 和 B；fall apart 是散架、崩溃。",
+    extension_cn: "apart 常作副词或形容补语。separate 更直接作形容词/动词；aside 是到一边；away 强调离开；apart 强调部分之间有距离或区别。apart from 既可表示除……之外，也可表示除了/撇开。",
+    example_en: "The twins look so similar that few people can tell them apart.",
+    example_cn: "这对双胞胎长得太像，很少有人能把他们区分开。",
+    components: [
+      { part: "a / ad", en: "to", cn: "到；向" },
+      { part: "partem / part", en: "part; side", cn: "部分；一边" }
+    ],
+    core: "apart = into separate parts.",
+    ety: "a part 原本就是放到一边、作为分开的部分。",
+    mem: "拼图拿出一块放旁边：apart。",
+    cmp: "apart 分开/相隔；separate 分离的；aside 到旁边；away 离开。",
+    read: "tell apart 是区分；fall apart 是崩溃；apart from 是除……之外或撇开。",
+    one_en: "Apart means separated by distance, difference, or division into parts.",
+    one_cn: "apart 是在空间、关系或概念上被分成不同部分。",
+    hook: "apart = a part：变成单独一部分。"
+  },
+  {
+    word: "pleasure",
+    core_en: "pleasure = a feeling or source of enjoyment and satisfaction",
+    core_cn: "pleasure 的核心是“让人喜欢、满足的感受”：愉快、乐事、快乐来源。",
+    etymology_en: "From Old French plaisir 'to please, pleasure', from Latin placere 'to please, be acceptable'.",
+    etymology_cn: "pleasure 来自古法语 plaisir，往上到拉丁语 placere，意思是使人愉快、令人满意、被接受。词源核心不是狂喜，而是 something pleases you：某事让你的心觉得舒服、满意、喜欢。于是 pleasure 可以指愉快感，也可以指带来愉快的事情。",
+    memory_cn: "记 pleasure 时想象喝到一杯刚好的茶，心里觉得“这让我舒服”。reading for pleasure 是为乐趣而阅读；with pleasure 是很乐意；It's a pleasure 是这是我的荣幸；take pleasure in 是从……中得到快乐。",
+    extension_cn: "pleasure 偏愉悦和满足；happiness 更宽泛，指幸福快乐状态；joy 更强烈、更明亮；fun 更口语，强调好玩。please 是动词，使高兴；pleasant 是令人愉快的。考研中 pleasure 常和 work, reading, consumption, pain 对比。",
+    example_en: "She takes great pleasure in helping young writers improve.",
+    example_cn: "她从帮助年轻作者进步中获得很大快乐。",
+    components: [
+      { part: "placere / pleas-", en: "please; be acceptable", cn: "使愉快；令人满意；被接受" },
+      { part: "-ure", en: "state or result", cn: "状态或结果" }
+    ],
+    core: "pleasure = state of being pleased.",
+    ety: "placere 是使人满意、愉快；pleasure 是被取悦后的愉悦状态或乐事。",
+    mem: "某件事让心里说“舒服、喜欢”，就是 pleasure。",
+    cmp: "pleasure 愉悦满足；happiness 幸福快乐；joy 强烈喜悦；fun 好玩。",
+    read: "take pleasure in, with pleasure, reading for pleasure 都强调自愿的愉快感。",
+    one_en: "Pleasure is the enjoyment or satisfaction that comes when something pleases you.",
+    one_cn: "pleasure 是某事使你满意、喜欢时产生的愉快感或乐事。",
+    hook: "pleasure 和 please 同源：让心觉得满意。"
+  }
+]);

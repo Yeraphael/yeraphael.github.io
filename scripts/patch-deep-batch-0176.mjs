@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "fruit",
+    core_en: "fruit = the edible product or useful result produced after growth",
+    core_cn: "fruit 的核心是“生长之后结出来的东西”，可以是水果，也可以是成果。",
+    etymology_en: "From Latin fructus 'enjoyment, produce, fruit, profit', from frui 'to enjoy, use'. The word first points to what a plant produces and humans can enjoy or use; from there it extends naturally to the results of effort.",
+    etymology_cn: "fruit 来自拉丁语 fructus，意思包括享用、产物、果实、收益，源头 frui 表示享用、使用。它的底层画面不是超市里的“水果”两个字，而是植物经过生长后结出可被享用的产物。后来这个图像转到抽象领域：努力、学习、政策、牺牲也会“结果”。",
+    memory_cn: "记 fruit 时，想象一棵树从播种、发芽、开花，到最后结出苹果。苹果是植物的 fruit；你长期训练后取得成绩，那也是 the fruit of your work。核心是：前面有生长和投入，后面有可以收获的产物。",
+    extension_cn: "常见搭配：fresh fruit 新鲜水果；bear fruit 取得成果；the fruits of labor 劳动成果；fruitful 富有成效的；fruitless 无结果的。阅读中 fruit 常从具体水果引申为“成果、收益”。",
+    example_en: "Years of research finally began to bear fruit.",
+    example_cn: "多年的研究终于开始取得成果。",
+    components: [
+      { part: "fructus", en: "fruit, produce, enjoyment, profit", cn: "果实、产物、享用、收益" },
+      { part: "frui", en: "to enjoy or use", cn: "享用、使用" }
+    ],
+    core: "edible produce; result of growth or effort",
+    ety: "Latin fructus = fruit, produce, profit",
+    mem: "一棵树终于结出可收获的东西：fruit。",
+    cmp: "fruit 指果实或成果；result 更中性，只表示结果，不一定带“生长后收获”的画面。",
+    read: "bear fruit 是高频引申，不是“生水果”，而是“努力开始产生结果”。",
+    one_en: "Fruit is what growth finally produces.",
+    one_cn: "fruit 是生长和努力最后结出来的东西。",
+    hook: "fructus = produce/profit"
+  },
+  {
+    word: "scene",
+    core_en: "scene = the visible setting where action happens, or one unit of action in a play, film, or event",
+    core_cn: "scene 的核心是“事情发生时可被看见的舞台/场面”。",
+    etymology_en: "From Greek skene 'tent, stage building', through Latin scena and French scene. In Greek theatre the skene was the structure behind the acting area; the word expanded from stage setting to any place, view, or episode where action is seen.",
+    etymology_cn: "scene 源自希腊语 skene，原指帐篷、舞台后台建筑，经拉丁语和法语进入英语。古希腊戏剧里，演员在舞台前表演，背后的 skene 构成可见背景。于是 scene 从“舞台布景”扩展为电影/戏剧的一幕，再扩展为现实中的现场、景象、场面。",
+    memory_cn: "记 scene 时，脑子里放一个舞台：灯亮，背景布景搭好，演员进入，观众看到一个完整场面。这就是 scene。事故现场 crime scene、电影场景 film scene、山谷景色 beautiful scene，本质都是“眼前展开的一幕”。",
+    extension_cn: "常见搭配：crime scene 犯罪现场；opening scene 开场一幕；behind the scenes 幕后；make a scene 当众大吵大闹；scenery 风景/舞台布景，scenic 风景优美的。",
+    example_en: "The opening scene shows a quiet village before the storm arrives.",
+    example_cn: "开场一幕展现了暴风雨来临前安静的村庄。",
+    components: [
+      { part: "skene/scena", en: "tent, stage building, stage scene", cn: "帐篷、舞台建筑、舞台场景" }
+    ],
+    core: "visible setting or episode of action",
+    ety: "Greek skene = tent or stage building",
+    mem: "灯亮后观众眼前看到的一幕：scene。",
+    cmp: "scene 强调事件发生的场面；view 强调观看到的景观；setting 强调背景环境。",
+    read: "behind the scenes 是“在幕后”，常用于解释公众看不见的操作、政治或制作过程。",
+    one_en: "A scene is the visible stage of an action.",
+    one_cn: "scene 是事情在你眼前展开的一幕。",
+    hook: "Greek stage tent"
+  },
+  {
+    word: "hide",
+    core_en: "hide = to put out of sight or keep from being known",
+    core_cn: "hide 的核心是“让某物离开视线或认知范围”。",
+    etymology_en: "As a verb, hide is an old Germanic word, from Old English hydan 'to conceal'. It is not a modern compound. A separate noun hide can mean animal skin, from another old Germanic line; context decides the meaning.",
+    etymology_cn: "hide 作“隐藏”是古英语 hydan，意思是 conceal，把东西藏起来，不是现代拆词。另一个名词 hide 可指兽皮，来源不同但拼写相同。考研中最常见的是动词：把事实、情绪、人或物放到别人看不见、想不到、知道不了的位置。",
+    memory_cn: "想象你把一封信塞进地板下面。眼睛看不到，别人也不知道，这就是 hide。后来它可以隐藏数据 hide information，隐藏情绪 hide feelings，隐藏身份 hide identity，本质都是“从视线/认知中拿走”。",
+    extension_cn: "hide something from someone 向某人隐瞒；hide behind 躲在……后面，也可指用借口掩饰；hidden 隐藏的；hide-and-seek 捉迷藏；hideout 藏身处。",
+    example_en: "He tried to hide his disappointment, but his voice gave him away.",
+    example_cn: "他试图掩饰失望，但声音出卖了他。",
+    components: [
+      { part: "hide/hydan", en: "old Germanic verb meaning conceal", cn: "古日耳曼/古英语中表示隐藏的动词" }
+    ],
+    core: "conceal from sight or knowledge",
+    ety: "Old English hydan = conceal",
+    mem: "把信塞到地板下，让别人看不见也不知道：hide。",
+    cmp: "hide 强调藏起来；cover 强调盖住表面；conceal 更正式，常指刻意隐瞒。",
+    read: "hide from 可指物理躲避，也可指隐瞒事实；注意 hide behind excuses 是抽象用法。",
+    one_en: "To hide is to keep something out of sight or knowledge.",
+    one_cn: "hide 是让东西从视线或认知里消失。",
+    hook: "conceal"
+  },
+  {
+    word: "export",
+    core_en: "export = to carry goods, data, or influence out of one country or system",
+    core_cn: "export 的核心是“把东西从一个边界里面带出去”。",
+    etymology_en: "From Latin exportare: ex- 'out' + portare 'to carry'. The literal meaning is 'carry out'. It first referred to carrying goods out of a place; modern use also covers exporting files, data, culture, or ideas.",
+    etymology_cn: "export 来自拉丁语 exportare：ex-（向外）+ portare（携带、运输）。所以 export 的画面非常清楚：把货物从港口、国家、系统、软件里带出去。出口商品是从国家带出去；导出文件是从软件内部带出去。",
+    memory_cn: "想象一个箱子从仓库被搬上船，船驶出港口。ex 是 out，port 是 carry，export 就是 carry out。现代电脑里点 Export，本质也是把内部数据搬出去，变成外部文件。",
+    extension_cn: "export goods 出口商品；export data/files 导出数据/文件；export-oriented economy 外向型经济；exporter 出口商；export controls 出口管制。",
+    example_en: "The software allows users to export reports as PDF files.",
+    example_cn: "这个软件允许用户把报告导出为 PDF 文件。",
+    components: [
+      { part: "ex-", en: "out", cn: "向外" },
+      { part: "portare/port", en: "to carry", cn: "携带、运输" }
+    ],
+    core: "carry out across a boundary",
+    ety: "Latin exportare = carry out",
+    mem: "箱子被搬出港口：export。",
+    cmp: "export 是向外输出；import 是向内输入/进口。",
+    read: "阅读中 export 不只指贸易，也常指 software export、cultural export、export of jobs 等抽象输出。",
+    one_en: "Export means carry something out of a system or country.",
+    one_cn: "export 是把东西从内部边界带出去。",
+    hook: "ex + port = carry out"
+  },
+  {
+    word: "exhibition",
+    core_en: "exhibition = a public showing; the act of holding something out for people to see",
+    core_cn: "exhibition 的核心是“把东西拿出来给公众看”。",
+    etymology_en: "From Latin exhibere 'to hold out, present, display', from ex- 'out' + habere 'to hold'. Exhibition is the noun for a public display, especially of art, products, documents, or abilities.",
+    etymology_cn: "exhibition 来自拉丁语 exhibere，意思是拿出来、呈现、展示；结构上是 ex-（出来）+ habere（持有、拿着）。所以 exhibition 不是简单“展览会”，而是把原来被收藏、保存、拥有的东西拿到公众面前，让人观看、评估、体验。",
+    memory_cn: "想象博物馆工作人员把藏在库房里的画作搬出来，挂在灯光下，观众排队来看。exhibition 的动作就是：hold out to be seen，把东西从私藏状态变成公开可见状态。",
+    extension_cn: "art exhibition 艺术展；trade exhibition 贸易展；exhibition hall 展厅；exhibit 可作动词“展出”或名词“展品”；on exhibition 展出中。也可指能力或情绪的表现：an exhibition of courage.",
+    example_en: "The museum is preparing an exhibition of ancient Chinese paintings.",
+    example_cn: "博物馆正在筹备一场中国古代绘画展。",
+    components: [
+      { part: "ex-", en: "out", cn: "出来" },
+      { part: "hibit/habere", en: "to hold", cn: "持有、拿着" },
+      { part: "-ion", en: "noun suffix", cn: "名词后缀" }
+    ],
+    core: "public display",
+    ety: "Latin exhibere = hold out, display",
+    mem: "把库房里的东西拿出来给大家看：exhibition。",
+    cmp: "exhibition 强调整体展览活动；exhibit 可指单件展品或展出动作。",
+    read: "阅读中 exhibition 可指艺术、贸易、科技展，也可抽象指某种品质的展示。",
+    one_en: "An exhibition is something held out for public view.",
+    one_cn: "exhibition 是把东西拿出来公开展示。",
+    hook: "ex + hibit = hold out"
+  },
+  {
+    word: "length",
+    core_en: "length = the measure of how long something extends from end to end",
+    core_cn: "length 的核心是“从一端延伸到另一端的长短”。",
+    etymology_en: "From Old English lengthu, from long plus the noun-forming suffix -th. It is an old Germanic formation meaning the quality or measure of being long.",
+    etymology_cn: "length 来自古英语 lengthu，本质上是 long（长）+ 抽象名词后缀 -th，表示“长这个性质/度量”。它可以量物体从头到尾的距离，也可以量文章、电影、时间段的延伸长度。",
+    memory_cn: "想象你拿尺子从绳子一端量到另一端：这条线从起点延伸到终点的程度就是 length。再把尺子换成时间轴，一部电影有多长，也是 length；一篇文章字数多长，也是 length。",
+    extension_cn: "at length 详细地/最终；full-length 全长的；lengthy 冗长的；go to great lengths 不遗余力；the length of a river 河流长度。",
+    example_en: "The length of the article makes it difficult to read in one sitting.",
+    example_cn: "这篇文章的篇幅使人很难一次读完。",
+    components: [
+      { part: "long", en: "long", cn: "长的" },
+      { part: "-th", en: "noun suffix forming a state or measure", cn: "构成状态或度量名词的后缀" }
+    ],
+    core: "measure of longness from end to end",
+    ety: "Old English lengthu = longness",
+    mem: "尺子从一端量到另一端：length。",
+    cmp: "length 是长度；width 是宽度；height 是高度；depth 是深度。",
+    read: "at length 不是“在长度上”，常表示“详细地”或“经过很久以后”。",
+    one_en: "Length is how far something runs from end to end.",
+    one_cn: "length 是一件东西从头到尾延伸了多长。",
+    hook: "long + -th"
+  },
+  {
+    word: "cultivate",
+    core_en: "cultivate = to prepare and care for growth, in soil, skills, relationships, or qualities",
+    core_cn: "cultivate 的核心是“为了生长而耕作、照料、培养”。",
+    etymology_en: "From Medieval Latin cultivare 'to till, cultivate', from Latin cultus 'care, cultivation, worship', from colere 'to till, inhabit, care for, worship'. The agricultural idea of tending land extends to developing minds, habits, relationships, and taste.",
+    etymology_cn: "cultivate 来自拉丁语 colere 一族，原意包括耕作、居住、照料、敬奉。农业里的 cultivate 是翻土、除草、浇水，让植物能长；抽象领域里就是长期照料某种能力、习惯、关系或品质，让它慢慢成熟。",
+    memory_cn: "记 cultivate 时，先看一块田：农夫不是今天种明天收，而是松土、播种、浇水、除草、等待。培养阅读能力、培养友谊、培养耐心也是同一件事：给成长创造条件，持续照料。",
+    extension_cn: "cultivate land 耕地；cultivate a habit 培养习惯；cultivate friendship 培养友谊；cultivated 有教养的、经过培养的；culture 文化也来自同一照料/耕作词族。",
+    example_en: "Good teachers cultivate curiosity rather than simply deliver facts.",
+    example_cn: "好老师培养好奇心，而不只是传递事实。",
+    components: [
+      { part: "colere/cult", en: "to till, care for, inhabit, worship", cn: "耕作、照料、居住、敬奉" },
+      { part: "-ate", en: "verb-forming suffix", cn: "动词后缀" }
+    ],
+    core: "care for growth",
+    ety: "Latin colere/cultus = till and care for",
+    mem: "像照料田地一样照料能力和关系：cultivate。",
+    cmp: "cultivate 强调长期培养和照料；develop 更宽泛，强调发展过程或形成结果。",
+    read: "阅读里 cultivate 常接抽象名词：skills, taste, habits, relationships, virtues。",
+    one_en: "To cultivate is to care for something so it can grow.",
+    one_cn: "cultivate 是像耕田一样长期照料成长。",
+    hook: "cult = care/till"
+  },
+  {
+    word: "border",
+    core_en: "border = the line or area at the edge where one thing meets another",
+    core_cn: "border 的核心是“两个区域相接处的边缘/边界带”。",
+    etymology_en: "From Old French bordure 'edge, border', from bord 'edge, side, plank'. The word suggests not only a thin line but also the band or zone along an edge.",
+    etymology_cn: "border 来自古法语 bordure，意思是边缘、边框，和 bord（边、侧、木板边）有关。它可以是国家边界线，也可以是花坛边、页面边框、衣服边饰。核心是两个区域交界处那条边或边缘地带。",
+    memory_cn: "想象地图上两种颜色相接的地方，有一条线，也可能有一片检查站、围栏、边境城市组成的区域。这就是 border。它不一定只是数学线，也可以是沿着边的一圈带状区域。",
+    extension_cn: "national border 国界；border control 边境管制；border town 边境城镇；borderline 边界线/临界的；border on 接近于、近似于，如 border on chaos 接近混乱。",
+    example_en: "The town lies near the border between France and Germany.",
+    example_cn: "这座小镇位于法国和德国边境附近。",
+    components: [
+      { part: "bord/bordure", en: "edge, side, border", cn: "边、侧、边框" }
+    ],
+    core: "edge line or edge zone",
+    ety: "Old French bordure = edge, border",
+    mem: "地图上两种颜色相接的一条边界带：border。",
+    cmp: "border 常指国家、区域、图案边界；boundary 更抽象正式，强调界限；edge 强调物体最外缘或刀口。",
+    read: "border on 是重要短语，意思是“近乎、接近于”，不是物理边境。",
+    one_en: "A border is the edge where two areas meet.",
+    one_cn: "border 是两个区域相接的边缘地带。",
+    hook: "bord = edge"
+  },
+  {
+    word: "edge",
+    core_en: "edge = the outer limit or sharp side of something; an advantage at the margin",
+    core_cn: "edge 的核心是“最外缘/锋利边”，也可引申为一点优势或紧张感。",
+    etymology_en: "An old Germanic word from Old English ecg 'edge, blade'. The concrete image is a sharp cutting side or boundary. From physical edge it extends to the brink of a situation and to a competitive advantage.",
+    etymology_cn: "edge 来自古英语 ecg，指边缘、刀刃，是古老日耳曼词，不是现代拆词。它的核心画面是刀的锋口或桌子的最外边。因为边缘是最接近外部、危险或变化的位置，所以 edge 又能表示临界状态、紧张感、优势。",
+    memory_cn: "想象你站在悬崖边 edge：再往前一步就掉下去。再想象刀刃 edge：锋利、能切开。最后想象比赛里你只领先一点点：你在边缘上占了一点优势，have an edge。",
+    extension_cn: "the edge of the table 桌边；knife edge 刀刃；on the edge of disaster 濒临灾难；have an edge over 比……有优势；edgy 紧张的、前卫的。",
+    example_en: "Her experience gave her an edge over the other candidates.",
+    example_cn: "她的经验让她比其他候选人更有优势。",
+    components: [
+      { part: "edge/ecg", en: "old Germanic word for blade or edge", cn: "古日耳曼语中表示刀刃、边缘的词" }
+    ],
+    core: "outer or sharp margin",
+    ety: "Old English ecg = edge, blade",
+    mem: "悬崖边、刀刃边、比赛领先一点边：都是 edge。",
+    cmp: "edge 强调最外缘或锋利边；border 强调区域交界；margin 强调页边、余地或差额。",
+    read: "have an edge 是“有优势”；on edge 是“紧张不安”；不要机械译成“在边上”。",
+    one_en: "An edge is the sharp or outer margin of something.",
+    one_cn: "edge 是最外的边，也是锋利或临界的位置。",
+    hook: "blade edge"
+  },
+  {
+    word: "recycle",
+    core_en: "recycle = to send something through a cycle again so it can be used again",
+    core_cn: "recycle 的核心是“让东西重新进入循环，再次被使用”。",
+    etymology_en: "A modern formation from re- 'again' + cycle, from Greek kyklos 'circle, wheel'. Recycle literally means to put back into a cycle. It first became common in waste and materials contexts, then extended to ideas, jokes, stories, and data.",
+    etymology_cn: "recycle 是现代构词：re-（再次）+ cycle（循环、圈），cycle 源自希腊语 kyklos（圆、轮）。所以 recycle 的底层画面是：原本要被丢掉的东西没有直线走向终点，而是被送回圆圈，再加工、再使用。",
+    memory_cn: "想象一个塑料瓶本来要进垃圾场，但它被放进回收箱，进入清洗、粉碎、再造的圆形流程，最后变成新产品。recycle 就是让东西从“废弃终点”回到“使用循环”。",
+    extension_cn: "recycle paper/plastic 回收纸张/塑料；recycling bin 回收箱；recycled materials 再生材料；也可说 recycle old ideas/jokes，表示重复使用旧想法或旧笑话。",
+    example_en: "The city encourages residents to recycle paper, glass, and plastic.",
+    example_cn: "这座城市鼓励居民回收纸张、玻璃和塑料。",
+    components: [
+      { part: "re-", en: "again", cn: "再次、重新" },
+      { part: "cycle/kyklos", en: "circle, wheel, cycle", cn: "圆、轮、循环" }
+    ],
+    core: "use again by returning to a cycle",
+    ety: "re- + cycle; Greek kyklos = circle",
+    mem: "把废弃物送回圆圈，再变成有用物：recycle。",
+    cmp: "recycle 强调回收再利用；reuse 强调直接再次使用，不一定经过加工循环。",
+    read: "阅读中 recycle 可用于环保，也可讽刺文章、观点、笑话被反复拿来用。",
+    one_en: "To recycle is to put something back into use through a cycle.",
+    one_cn: "recycle 是把东西送回循环，让它再次有用。",
+    hook: "re + cycle = again in the circle"
+  }
+]);

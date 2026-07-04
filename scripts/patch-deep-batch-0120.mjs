@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "budget",
+    core_en: "budget = a planned bag of money for spending",
+    core_cn: "budget 的核心是“把钱装进一个计划袋里”：先估算收入和支出，再安排怎么花。",
+    etymology_en: "From Old French bougette, a small leather bag, from bouge 'leather bag'. The financial sense developed from the bag or wallet holding documents and money plans.",
+    etymology_cn: "budget 来自古法语 bougette，意思是“小皮袋”，来自 bouge（皮袋）。过去装钱、账目、文件的袋子和财政计划联系在一起，后来 budget 就从“装钱的袋子”发展为“预算、收支计划”。所以它不是抽象地“钱”，而是“被计划、被分配的钱”。",
+    memory_cn: "记 budget 时想象你有一个小钱袋：里面的钱有限，你要决定房租、饮食、学习、旅行各放多少。国家 budget 也是一样，把有限资源按计划分配到国防、教育、医疗等项目。",
+    extension_cn: "budget 可作名词“预算”，也可作动词“做预算、安排开支”。budget constraint 是预算约束；on a budget 表示预算有限；budget airline 是廉价航空。",
+    example_en: "The school has a limited budget for new computers.",
+    example_cn: "学校用于购买新电脑的预算有限。",
+    components: [
+      { part: "bougette", en: "small bag", cn: "小袋子，尤其是装钱或文件的袋子" },
+      { part: "budget", en: "planned spending amount", cn: "计划好的开支额度" }
+    ],
+    core: "budget = money bag turned spending plan.",
+    ety: "Old French bougette = little bag. 从钱袋到财政计划。",
+    mem: "钱袋有限，所以必须先计划怎么花：budget。",
+    cmp: "budget 强调计划好的收支额度；cost 是成本；expense 是支出；fund 是资金来源或基金。",
+    read: "on a budget 常译为“预算有限地”；budget cuts 是削减预算。",
+    one_en: "A budget is a plan for how money will be received and spent.",
+    one_cn: "budget 是把有限的钱按计划装进不同用途里的预算。",
+    hook: "budget 原来是小钱袋，后来变成钱袋里的花钱计划。"
+  },
+  {
+    word: "smart",
+    core_en: "smart = quick, sharp, and effective in mind or appearance",
+    core_cn: "smart 的核心是“尖利敏捷”：脑子快、反应快，也可指整洁漂亮。",
+    etymology_en: "From Old English smeart, originally 'painful, stinging, sharp'. The sense moved from sharp pain to sharp wit and brisk style.",
+    etymology_cn: "smart 来自古英语 smeart，早期意思是刺痛的、疼的、尖锐的。一个东西“刺一下”会让人立刻有反应，所以 smart 从“尖锐刺痛”引申为“敏捷、机灵、聪明”。再后来也表示外观利落、时髦，因为看起来干净有精神。",
+    memory_cn: "记 smart 时不要只背“聪明”。想象针尖轻轻刺一下，你立刻反应过来：这种 sharp and quick 的感觉就是 smart。smart student 是反应快的学生；smart suit 是利落时髦的西装；smart device 是能自动响应的智能设备。",
+    extension_cn: "smart 可表示聪明、机灵、整洁时髦、智能化，也可作动词表示刺痛：My eyes smarted from the smoke. smart money 指精明资金或行家资金。",
+    example_en: "She made a smart decision under pressure.",
+    example_cn: "她在压力下做出了一个聪明而敏捷的决定。",
+    components: [
+      { part: "smart / smeart", en: "sharp; stinging; quick", cn: "尖锐的；刺痛的；敏捷的" }
+    ],
+    core: "smart = sharp and quick.",
+    ety: "Old English smeart = stinging/sharp. 从刺痛的 sharp 到头脑的 sharp。",
+    mem: "针尖一刺，马上反应：smart。",
+    cmp: "smart 强调机灵敏捷；intelligent 强调智力；clever 可褒可贬，偏会想办法；wise 强调智慧判断。",
+    read: "smart 在科技文中常译为“智能的”，在穿着中可译为“利落时髦的”。",
+    one_en: "Smart means quick and sharp in mind, action, or style.",
+    one_cn: "smart 是尖利、敏捷、反应快，所以可表示聪明、智能或利落。",
+    hook: "smart 原本像针刺一样 sharp。"
+  },
+  {
+    word: "manner",
+    core_en: "manner = a way of doing something, or socially expected behavior",
+    core_cn: "manner 的核心是“做事的方式”，在人际中就是礼貌举止。",
+    etymology_en: "From Old French maniere, from Latin manuarius 'of the hand', from manus 'hand'. The sense developed from handling or way of doing to style and behavior.",
+    etymology_cn: "manner 来自古法语 maniere，深层和拉丁语 manus（手）有关，原本有“用手处理的方式”的感觉。后来从“怎么处理、怎么做”发展为一般的“方式、方法”，再到社交中的“举止、礼貌”。",
+    memory_cn: "记 manner 时想象手怎么做事：拿杯子轻还是重，说话温和还是粗鲁，这些都是 manner。table manners 是餐桌礼仪，因为它是吃饭时的行为方式。",
+    extension_cn: "manner 可指方式，也可指礼貌/礼仪，常用复数 manners。in this manner = 用这种方式；good manners = 有礼貌；manner of speaking = 说话方式。",
+    example_en: "The teacher explained the problem in a clear and patient manner.",
+    example_cn: "老师用清楚而耐心的方式解释了这个问题。",
+    components: [
+      { part: "manu / man", en: "hand", cn: "手" },
+      { part: "manner", en: "way of handling or doing", cn: "处理或做事的方式" }
+    ],
+    core: "manner = way of handling/doing.",
+    ety: "Latin manus = hand. manner 从“手的处理方式”到“行为方式”。",
+    mem: "手怎么做事，人怎么待人，都是 manner。",
+    cmp: "manner 强调方式或举止；method 偏系统方法；way 最普通；manners 复数常指礼貌。",
+    read: "in a ... manner 常是正式表达，表示“以……方式”。",
+    one_en: "Manner is the way something is done or the way a person behaves.",
+    one_cn: "manner 是做事方式，也可以是社交中的举止礼貌。",
+    hook: "manner 原来和 hand 有关：怎么下手，就是方式。"
+  },
+  {
+    word: "explore",
+    core_en: "explore = to search through an unknown area or question carefully",
+    core_cn: "explore 的核心是“进入未知处，仔细搜寻”。",
+    etymology_en: "From Latin explorare, 'to investigate, search out', traditionally connected with ex- 'out' + plorare 'to cry out', though the deeper development is debated.",
+    etymology_cn: "explore 来自拉丁语 explorare，意思是调查、搜寻、查明。传统解释常把它与 ex-（向外）+ plorare（呼喊）联系起来，好像侦察者通过呼喊或声响探测外部情况；但深层演变有争议。可靠核心是“主动去未知处查探”。",
+    memory_cn: "记 explore 时想象探险者进入地图空白区：不是随便看看，而是一边走一边观察、记录、发现。explore a forest 是探索森林，explore an idea 是深入探讨一个想法。",
+    extension_cn: "explore 可用于地理、科学、思想、可能性。exploration 是探索；explorer 是探险者。考研阅读中常见 explore the relationship between...，表示探究关系。",
+    example_en: "The study explores how social media affects young people's sleep.",
+    example_cn: "这项研究探究社交媒体如何影响年轻人的睡眠。",
+    components: [
+      { part: "ex-", en: "out", cn: "向外；出去" },
+      { part: "plor / explorare", en: "search out; investigate", cn: "搜寻；调查；探明" }
+    ],
+    core: "explore = search out the unknown.",
+    ety: "Latin explorare = investigate/search out. 传统 ex + plorare 解释可作记忆，但不要过度确定。",
+    mem: "走进地图空白处，一步步查探：explore。",
+    cmp: "explore 强调探索未知；investigate 强调查明事实；search 强调寻找；examine 强调仔细检查。",
+    read: "explore an issue/relationship/possibility 常译为“探讨、探究”，不是地理探险。",
+    one_en: "To explore is to investigate an unknown place, idea, or possibility.",
+    one_cn: "explore 是走进未知，仔细寻找、观察和探明。",
+    hook: "explore 是把未知区域搜出来。"
+  },
+  {
+    word: "estimate",
+    core_en: "estimate = to judge an approximate value",
+    core_cn: "estimate 的核心是“给出大致价值判断”。",
+    etymology_en: "From Latin aestimare, meaning 'to value, appraise, estimate'.",
+    etymology_cn: "estimate 来自拉丁语 aestimare，意思是估价、评价、判断价值。它的核心不是“随便猜”，而是在信息不完全时，根据证据给出一个大致数值、成本、时间或重要性判断。",
+    memory_cn: "记 estimate 时想象评估师看一栋房子：他不能精确知道未来价格，但可以根据面积、位置、市场给出估值。estimate time, cost, number, risk 都是类似的“有依据地大致判断”。",
+    extension_cn: "estimate 可作动词和名词。estimation 是估计、评价；underestimate 是低估；overestimate 是高估。注意 estimate 比 guess 更有依据。",
+    example_en: "Experts estimate that the project will cost about two million dollars.",
+    example_cn: "专家估计该项目将花费约二百万美元。",
+    components: [
+      { part: "estim / aestim", en: "value; appraise; judge worth", cn: "估价；评价；判断价值" },
+      { part: "-ate", en: "verb-forming ending", cn: "动词后缀" }
+    ],
+    core: "estimate = appraise approximately.",
+    ety: "Latin aestimare = value/appraise. estimate 是基于判断的估算。",
+    mem: "像估价师一样给出大致数值：estimate。",
+    cmp: "estimate 强调有依据估算；guess 更随意；calculate 强调计算；evaluate 强调评价。",
+    read: "estimate that / estimate the cost/number/time 是常见结构，表示估计。",
+    one_en: "To estimate is to make an approximate judgment about value, size, cost, or time.",
+    one_cn: "estimate 是根据证据给出大致的价值、数量、成本或时间判断。",
+    hook: "estimate 不是乱猜，是估价式判断。"
+  },
+  {
+    word: "whatever",
+    core_en: "whatever = any thing that, no matter what",
+    core_cn: "whatever 的核心是“无论是哪一个东西”。",
+    etymology_en: "From what + ever. Ever intensifies the open-ended meaning of what, creating a sense of any possible thing.",
+    etymology_cn: "whatever 是 what + ever。what 表示“什么”，ever 把范围打开成“任何时候、任何可能”。合在一起就是“不管是什么、无论哪一个、任何……都”。",
+    memory_cn: "记 whatever 时想象一个空格：无论你往里面填 A、B、C，规则都成立。Whatever happens, stay calm = 不管发生什么，都保持冷静。",
+    extension_cn: "whatever 可作限定词、代词、连接词，也可在口语中表示“随便吧、无所谓”，语气可能不耐烦。whatever reason = 无论什么原因。",
+    example_en: "Whatever you decide, I will support you.",
+    example_cn: "无论你决定什么，我都会支持你。",
+    components: [
+      { part: "what", en: "which thing; what thing", cn: "什么；哪一个东西" },
+      { part: "ever", en: "at any time; any possible", cn: "任何时候；任何可能" }
+    ],
+    core: "whatever = any what.",
+    ety: "what + ever 结构透明，ever 扩大选择范围。",
+    mem: "空格里填什么都行：whatever。",
+    cmp: "whatever 指无论什么；whichever 指无论哪一个；whenever 指无论何时；wherever 指无论哪里。",
+    read: "whatever 引导让步从句时，后面主句通常给出不变结果。",
+    one_en: "Whatever means any thing that, no matter what it is.",
+    one_cn: "whatever 是不管是什么、无论哪一个，都成立。",
+    hook: "what + ever：什么都行。"
+  },
+  {
+    word: "crop",
+    core_en: "crop = plants grown and harvested, or the harvest itself",
+    core_cn: "crop 的核心是“长出来并被收割的一批作物”。",
+    etymology_en: "From Old English cropp, meaning 'top, sprout, head of a plant'. The sense moved to the part harvested, then to cultivated plants and yield.",
+    etymology_cn: "crop 来自古英语 cropp，原意是植物的顶部、芽、头部。人们收割时关注植物长出的可收部分，于是 crop 从“植物顶部/长出的部分”发展为“作物、收成、一批产出”。",
+    memory_cn: "记 crop 时想象麦田里一片麦穗：它们从土地里长出来，成熟后被割下。wheat crop 是小麦作物；a good crop 是好收成；a crop of problems 是一批冒出来的问题。",
+    extension_cn: "crop 作动词可表示收割、修剪、裁剪图片。crop up 表示突然出现，像芽从地里冒出来。crop rotation 是轮作。",
+    example_en: "Heavy rain damaged the rice crop this year.",
+    example_cn: "大雨损坏了今年的水稻作物。",
+    components: [
+      { part: "crop / cropp", en: "top; sprout; harvested plant growth", cn: "顶部；芽；长出并可收割的部分" }
+    ],
+    core: "crop = harvested growth.",
+    ety: "Old English cropp = plant top/sprout. 从植物长出的顶部到作物收成。",
+    mem: "土地里长出一批可收割的东西，就是 crop。",
+    cmp: "crop 是作物或收成；plant 是植物；harvest 是收割或收获；yield 是产量。",
+    read: "a crop of... 可比喻“一批新出现的……”，如 problems/talents。",
+    one_en: "A crop is a plant grown for harvest, or the amount harvested.",
+    one_cn: "crop 是种出来并收割的一批作物，也可指收成。",
+    hook: "crop 原是植物冒出的头，后来成了收成。"
+  },
+  {
+    word: "brand",
+    core_en: "brand = a mark burned onto something, later a commercial identity",
+    core_cn: "brand 的核心是“烙上的标记”：从牲畜烙印到商品身份。",
+    etymology_en: "From Old English brand, meaning 'fire, flame, burning piece of wood, sword'. The mark sense came from burning a mark onto animals or goods.",
+    etymology_cn: "brand 来自古英语 brand，原意是火、火焰、燃烧的木头，也可指剑。后来人们用烧红的铁在牲畜或物品上烙印标记，brand 就发展出“烙印、标记”的意思。现代品牌 brand 其实就是商业世界里让人识别来源、质量和形象的标记。",
+    memory_cn: "记 brand 时想象牛身上的烙印：这个标记告诉别人“它属于谁”。今天商品包装上的 logo、名字、风格也是一种烙印，告诉消费者“这是谁家的、代表什么”。",
+    extension_cn: "brand 可作名词“品牌、烙印”，也可作动词“给……贴标签/打上烙印”。brand image 是品牌形象；personal brand 是个人品牌；brand someone as... 可表示把某人污名化为……。",
+    example_en: "The company built a strong brand by focusing on quality and trust.",
+    example_cn: "这家公司通过重视质量和信任建立了强大的品牌。",
+    components: [
+      { part: "brand", en: "fire; burning mark", cn: "火；燃烧；烙印标记" }
+    ],
+    core: "brand = burned mark turned identity.",
+    ety: "Old English brand = fire/flame. 品牌义来自火烙标记。",
+    mem: "牲畜烙印变成现代 logo：brand。",
+    cmp: "brand 强调可识别的商业身份；trademark 是注册商标；label 是标签；reputation 是声誉。",
+    read: "brand 作动词时可能是“把某人贴上某种标签”，常带负面。",
+    one_en: "A brand is an identifying mark or identity, originally a burned mark.",
+    one_cn: "brand 是被烙上的识别标记，现代就是品牌身份。",
+    hook: "brand 从火烙印到商业品牌。"
+  },
+  {
+    word: "launch",
+    core_en: "launch = to send something forcefully into motion or into public life",
+    core_cn: "launch 的核心是“把东西推/放出去”：船下水、火箭发射、产品上线。",
+    etymology_en: "From Old Northern French lancher, from Late Latin lanceare 'to wield a lance', from lancea 'lance'. The image is throwing or driving something forward.",
+    etymology_cn: "launch 来自古北法语 lancher，深层与晚期拉丁语 lanceare（使用长矛）和 lancea（长矛）有关。原始动作是把东西向前掷出、推出。后来用于把船推入水中，再扩展为发射火箭、推出产品、发起活动。",
+    memory_cn: "记 launch 时想象长矛被猛地投出去：动作有方向、有力量、有开始。launch a ship 是让船下水；launch a rocket 是发射火箭；launch a campaign 是发起运动；launch a product 是推出产品。",
+    extension_cn: "launch 可作动词和名词。product launch 是新品发布；launch pad 是发射台；launch into 表示突然开始做或说某事。",
+    example_en: "The company plans to launch its new app next month.",
+    example_cn: "公司计划下个月推出新的应用程序。",
+    components: [
+      { part: "lance", en: "spear; throw forward", cn: "长矛；向前投掷" },
+      { part: "launch", en: "send out; set in motion", cn: "发出；推出；使开始运行" }
+    ],
+    core: "launch = throw/push into motion.",
+    ety: "Linked with lance = spear. launch 的底层是向前发出。",
+    mem: "像投长矛一样把东西送出去：launch。",
+    cmp: "launch 强调推出/发起；start 更普通；release 强调放出；initiate 更正式，强调启动过程。",
+    read: "launch 的宾语决定译法：rocket 发射，ship 下水，product 推出，campaign 发起。",
+    one_en: "To launch is to send something out or start it publicly and forcefully.",
+    one_cn: "launch 是把船、火箭、产品或行动正式推送出去。",
+    hook: "lance 是长矛，launch 是把东西向前发出去。"
+  },
+  {
+    word: "agriculture",
+    core_en: "agriculture = the cultivation of fields to grow crops and raise animals",
+    core_cn: "agriculture 的核心是“耕作土地”：通过田地种植和养殖来生产食物。",
+    etymology_en: "From Latin agricultura, from ager 'field' + cultura 'cultivation', from colere 'to till, cultivate'.",
+    etymology_cn: "agriculture 来自拉丁语 agricultura：ager = 田地、土地，cultura = 耕种、培育，来自 colere（耕作、照料、培养）。所以 agriculture 的底层画面是人在田地上耕作、播种、照料、收获，也包括畜牧和农业生产体系。",
+    memory_cn: "记 agriculture 时把 agri- 和 field 绑定：agriculture 是人在田地里工作，利用土壤、水、阳光和技术生产作物与牲畜。它不是单个 crop，而是整个农业活动和系统。",
+    extension_cn: "agricultural 是农业的；agriculturist 是农业专家。culture 和 agriculture 同源：一个培养土地，一个培养人和社会习惯。",
+    example_en: "Modern agriculture depends heavily on water, energy, and technology.",
+    example_cn: "现代农业高度依赖水、能源和技术。",
+    components: [
+      { part: "agri / ager", en: "field", cn: "田地；土地" },
+      { part: "culture / cultura", en: "cultivation; tending", cn: "耕种；培育；照料" }
+    ],
+    core: "agriculture = field cultivation.",
+    ety: "Latin ager + cultura = field cultivation. agriculture 是对土地的系统培育。",
+    mem: "agri 是田，culture 是培育：农业就是培育田地。",
+    cmp: "agriculture 是农业系统；farming 更口语，指务农；crop 是作物；cultivation 是耕种/培养。",
+    read: "agriculture 常与 food security, climate, technology, rural economy 等主题相连。",
+    one_en: "Agriculture is the cultivation of land for crops, animals, and food production.",
+    one_cn: "agriculture 是对田地和动植物的系统培育，用来生产食物和资源。",
+    hook: "agri 田地 + culture 培育 = agriculture 农业。"
+  }
+]);

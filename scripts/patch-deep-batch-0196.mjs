@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "greenhouse",
+    core_en: "greenhouse = a glass or plastic building that traps warmth and light for growing plants",
+    core_cn: "greenhouse 的核心是“让绿色植物在被包住的温暖空间里生长”，所以是温室。",
+    etymology_en: "A transparent compound from green + house. Green points to living plants; house is a shelter or enclosed place. A greenhouse is literally a house for green growing things. The greenhouse-effect sense comes from the way glass lets sunlight in and reduces heat loss, though Earth's atmosphere is not exactly a glass house.",
+    etymology_cn: "greenhouse 是 green（绿色、植物生命）+ house（房子、庇护空间）。词源结构很直观：给绿色植物住的房子。温室通过玻璃或塑料让阳光进来，同时把热量留在里面。greenhouse effect 温室效应就是借这个画面说明大气中某些气体让热量不容易散出去，但地球大气并不真的是玻璃房。",
+    memory_cn: "记 greenhouse 时，想象冬天外面很冷，玻璃房里却有番茄、花苗、绿叶植物继续生长。green 是植物，house 是保护空间；温室就是把植物和温暖留在一起的房子。",
+    extension_cn: "greenhouse gas 温室气体；greenhouse effect 温室效应；greenhouse emissions 温室气体排放；glass greenhouse 玻璃温室；greenhouse farming 温室农业。气候阅读里 greenhouse 几乎总和 gas/effect/emission 搭配。",
+    example_en: "Carbon dioxide is a major greenhouse gas because it helps trap heat in the atmosphere.",
+    example_cn: "二氧化碳是一种主要温室气体，因为它有助于把热量困在大气中。",
+    components: [
+      { part: "green", en: "living plants; green growth", cn: "绿色植物、生命生长" },
+      { part: "house", en: "shelter, enclosed place", cn: "房子、庇护空间" }
+    ],
+    core: "warm house for green growth",
+    ety: "greenhouse = green + house, a protected warm house for plants; climate sense comes from heat being trapped like in a glass house.",
+    mem: "寒冷外界中，一个玻璃房把阳光和热量留给绿色植物：greenhouse。",
+    cmp: "greenhouse 是温室；nursery 可指苗圃或托儿所；conservatory 可指温室/音乐学院；greenhouse effect 是气候机制，不是建筑本身。",
+    read: "阅读中 greenhouse 常进入气候议题：greenhouse gases trap heat，重点是“保温、困住热量”。",
+    one_en: "A greenhouse is a warm protected house for green plants.",
+    one_cn: "greenhouse 是保护植物并困住热量的绿色房子。",
+    hook: "green + house"
+  },
+  {
+    word: "visual",
+    core_en: "visual = relating to seeing, sight, or images",
+    core_cn: "visual 的核心是“和看见、视觉、图像有关”。",
+    etymology_en: "From Late Latin visualis 'of sight', from Latin visus 'sight', past participle of videre 'to see'. The same see-root appears in vision, visible, evidence, and video. Visual means information comes through the eyes rather than through sound or touch.",
+    etymology_cn: "visual 来自晚期拉丁语 visualis（视觉的），深层来自拉丁语 visus（看见、视觉），而 visus 又来自动词 videre（看）。同根词有 vision 视力/愿景，visible 可见的，video 视频，evidence 证据中也有“看出来”的历史线索。visual 的核心就是通过眼睛获得的信息。",
+    memory_cn: "记 visual 时，想象课堂上老师不只是讲，还放图表、照片、视频。耳朵听到的是 audio，眼睛看到的是 visual。visual learner 就是更依赖图像、颜色、空间关系来理解的人。",
+    extension_cn: "visual information 视觉信息；visual image 视觉图像；visual arts 视觉艺术；visual effect 视觉效果；visual learner 视觉型学习者；visualize 想象、可视化；visible 可见的。",
+    example_en: "Charts provide a clear visual representation of the data.",
+    example_cn: "图表为这些数据提供了清晰的视觉呈现。",
+    components: [
+      { part: "videre/vis-", en: "to see; sight", cn: "看见；视觉" },
+      { part: "-ual", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "related to sight",
+    ety: "visual < Latin visualis < visus < videre = to see. It is eye-based information.",
+    mem: "耳朵接收 audio，眼睛接收 visual：图像、颜色、形状都属于 visual。",
+    cmp: "visual 强调视觉；visible 强调看得见；vision 可指视力或愿景；optical 更偏光学/眼睛机制；graphic 更偏图形呈现。",
+    read: "visual 常修饰 image, information, arts, evidence, effect。遇到 visual representation 通常指用图形把信息呈现出来。",
+    one_en: "Visual means belonging to sight and images.",
+    one_cn: "visual 是属于眼睛、视觉和图像的信息。",
+    hook: "videre = see"
+  },
+  {
+    word: "electric",
+    core_en: "electric = relating to electricity, or producing a sudden exciting feeling",
+    core_cn: "electric 的核心是“电的”，也可引申为像电流一样令人兴奋、紧张。",
+    etymology_en: "From New Latin electricus, coined from Latin electrum 'amber', from Greek elektron 'amber'. Ancient observers noticed that rubbed amber attracts light objects through static electricity. The word moved from amber to the invisible force we now call electricity.",
+    etymology_cn: "electric 来自新拉丁语 electricus，而 electricus 源自拉丁语 electrum、希腊语 elektron，意思是琥珀。古人发现琥珀被摩擦后会吸引轻小物体，这就是静电现象。后来这个和琥珀相关的词被用来命名 electricity 电，electric 就成了“电的”。",
+    memory_cn: "记 electric 时，不要只想插座，先想一块琥珀被布摩擦后吸起小纸屑：看不见的力量突然出现。现代 electric car、电灯、电网都来自这条“琥珀静电”线。形容气氛 electric，则像空气里有电流一样紧张兴奋。",
+    extension_cn: "electric car 电动汽车；electric current 电流；electric shock 电击；electric power 电力；electric atmosphere 令人兴奋的气氛；electrical 更偏电气系统或学科；electricity 电。",
+    example_en: "The crowd created an electric atmosphere before the final match began.",
+    example_cn: "决赛开始前，人群营造出一种令人兴奋的紧张气氛。",
+    components: [
+      { part: "elektron/electrum", en: "amber", cn: "琥珀" },
+      { part: "-ic", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "of electricity; charged excitement",
+    ety: "electric < New Latin electricus < Greek elektron = amber, because rubbed amber shows static attraction.",
+    mem: "琥珀摩擦后吸起纸屑，这个看不见的力量后来叫 electricity；electric 就是带电的。",
+    cmp: "electric 多形容用电驱动或电的；electrical 更偏电气系统、工程属性；electronic 指电子设备/电子技术；charged 可指带电或情绪紧张。",
+    read: "electric atmosphere / electric performance 是引申义，表示像电流一样让人兴奋，不是字面有电。",
+    one_en: "Electric begins with amber's static pull and becomes the word for electricity.",
+    one_cn: "electric 从摩擦琥珀的静电现象，发展成“电的”。",
+    hook: "elektron = amber"
+  },
+  {
+    word: "luxury",
+    core_en: "luxury = expensive comfort, pleasure, or elegance beyond basic need",
+    core_cn: "luxury 的核心是“超出基本需要的昂贵享受”，也就是奢侈、奢侈品。",
+    etymology_en: "From Old French luxurie, from Latin luxuria 'excess, extravagance, rank growth'. It is related to luxus 'excess, dislocation, extravagance'. The root image is not mere richness but going beyond proper measure into abundance and indulgence.",
+    etymology_cn: "luxury 来自古法语 luxurie，深层是拉丁语 luxuria，意思是过度、奢华、过分生长，也和 luxus（过度、奢侈、偏离正常）有关。注意它不只是“贵”，而是超过生活必要尺度的舒适、享受和炫耀性消费。",
+    memory_cn: "记 luxury 时，想象一张普通椅子已经够坐，但有人要真皮、手工、限量、名牌、私人定制。多出来的不是生存需要，而是 comfort, status, pleasure。luxury 的核心是 excess beyond necessity。",
+    extension_cn: "luxury goods 奢侈品；luxury brand 奢侈品牌；luxury hotel 豪华酒店；a luxury lifestyle 奢华生活方式；afford the luxury of... 有条件享受……；luxurious 豪华的。",
+    example_en: "For many families, a week-long holiday is a luxury they cannot afford.",
+    example_cn: "对许多家庭来说，一周的度假是他们负担不起的奢侈享受。",
+    components: [
+      { part: "luxuria", en: "excess, extravagance, overgrowth", cn: "过度、奢华、过分生长" },
+      { part: "luxus", en: "excess, extravagance", cn: "过度、奢侈" }
+    ],
+    core: "comfort beyond necessity",
+    ety: "luxury < Latin luxuria = excess/extravagance. It means comfort and pleasure beyond basic need.",
+    mem: "不是够用，而是远远超过够用：更贵、更舒服、更有身份感，这就是 luxury。",
+    cmp: "luxury 强调超出必要的昂贵享受；comfort 是舒适；wealth 是财富；extravagance 强调铺张浪费；necessity 是必需品。",
+    read: "luxury 可作可数/不可数：a luxury 是一项奢侈享受；luxury goods 是奢侈品。也可指“难得的条件”：the luxury of time。",
+    one_en: "Luxury is costly comfort beyond basic need.",
+    one_cn: "luxury 是超出基本需要的昂贵舒适和享受。",
+    hook: "luxuria = excess"
+  },
+  {
+    word: "tall",
+    core_en: "tall = greater than average in height",
+    core_cn: "tall 的核心是“高度高于一般”，用于人、树、建筑等竖向物体。",
+    etymology_en: "From Old English getæl 'swift, prompt, ready' and later Middle English senses such as handsome, bold, fine, and then high in stature. The semantic path is not a neat modern compound; the current height meaning became dominant later.",
+    etymology_cn: "tall 的历史比较曲折，不是现代可硬拆的词。它来自古英语 getæl 一类形式，早期有迅速、能干、勇敢、漂亮、高大等意义发展，到了中古英语以后逐渐稳定为“身材高、物体高”。所以记 tall 不要追求假词根，而要抓现代核心：竖直方向比一般高。",
+    memory_cn: "记 tall 时，想象排队量身高：别人到肩膀，他高出一截。tall 常用于人、树、建筑、烟囱等“从地面往上长”的东西。高山通常用 high mountain，因为 high 更强调位置或海拔高。",
+    extension_cn: "a tall man 高个子男人；a tall building 高楼；tall trees 高树；tall order 难办的要求；stand tall 昂首挺立；taller/tallest 更高/最高。",
+    example_en: "The city is known for its tall buildings and narrow streets.",
+    example_cn: "这座城市以高楼和狭窄街道闻名。",
+    components: [
+      { part: "tall", en: "old Germanic/English word whose modern height sense developed later", cn: "古英语/日耳曼词，现代高度义后来稳定" }
+    ],
+    core: "above-average height",
+    ety: "tall has a complex Old English/Middle English development; do not fake-split it. Modern core: high in stature or vertical height.",
+    mem: "站在人群里高出一截，或者建筑从地面直直升高：tall。",
+    cmp: "tall 多指人或竖直物体高；high 指位置、水平、海拔或抽象程度高；lofty 更文学；elevated 强调被抬高。",
+    read: "tall order 是习语，表示难以完成的要求；不是“高订单”。",
+    one_en: "Tall means high in vertical height, especially for people and upright things.",
+    one_cn: "tall 是竖向高度高，尤其用于人和直立物体。",
+    hook: "vertical height"
+  },
+  {
+    word: "entrance",
+    core_en: "entrance = a way into a place; also the act of entering",
+    core_cn: "entrance 的核心是“进入某处的口或动作”，所以是入口、进入。",
+    etymology_en: "From enter + -ance. Enter comes from Old French entrer, from Latin intrare 'to go in', from intra 'inside, within'. Entrance is the point or act of going inside. A separate verb entrance meaning 'fill with wonder' comes from trance and is historically different.",
+    etymology_cn: "entrance 来自 enter + -ance。enter 源自古法语 entrer，深层是拉丁语 intrare（进入），来自 intra（在里面）。所以 entrance 的名词核心是“进入里面的通道或动作”：building entrance 建筑入口，entrance exam 入学考试。注意还有一个动词 entrance，表示使着迷、使出神，来自 trance 线，和入口义不是一条来源。",
+    memory_cn: "记 entrance 时，想象一栋楼外面有一扇门，门外是 outside，穿过门进入 inside。这个门就是 entrance；进入这个动作也叫 entrance。考试里的 entrance exam 是“进入学校前的考试”。",
+    extension_cn: "main entrance 正门；entrance hall 入口大厅；entrance exam 入学考试；gain entrance 获准进入；enter 进入；entry 进入、条目。动词 entrance = 使入迷，读音重音不同，需看语境。",
+    example_en: "Visitors must show their tickets at the main entrance.",
+    example_cn: "游客必须在主入口出示门票。",
+    components: [
+      { part: "intra/intrare", en: "inside; to go in", cn: "在里面；进入" },
+      { part: "-ance", en: "action or result noun suffix", cn: "动作或结果名词后缀" }
+    ],
+    core: "way or act of going in",
+    ety: "entrance < enter < Latin intrare = go in, from intra = inside. It is the way or act of entering.",
+    mem: "从外面穿过门进入里面：那扇门和这个动作都是 entrance。",
+    cmp: "entrance 是入口或进入；entry 更宽，可指进入、参赛作品、词条；exit 是出口；access 是进入权或通道；door 是门。",
+    read: "entrance exam 是入学考试；entrance fee 是入场费；不要和动词 entrance '使着迷' 混淆。",
+    one_en: "An entrance is the way or act of going inside.",
+    one_cn: "entrance 是从外到里的入口或进入动作。",
+    hook: "intra = inside"
+  },
+  {
+    word: "snack",
+    core_en: "snack = a small amount of food eaten between meals; in some slang, something easy",
+    core_cn: "snack 的核心是“正餐之外的小口食物”，也可口语化表示容易办到的事。",
+    etymology_en: "Probably from Middle Dutch or related Germanic words meaning 'to snap, bite, seize quickly'. The old sound/action image is a quick bite. From a quick bite came the modern meaning of a small casual food item.",
+    etymology_cn: "snack 很可能来自中古荷兰语或相关日耳曼语中表示咬、快速抓取、啪地一下咬住的词。它的原始画面不是正式大餐，而是 quick bite：随手咬一口、吃一点。后来就成了两餐之间吃的小食、点心。",
+    memory_cn: "记 snack 时，想象你学习到下午饿了，不做一顿饭，只拿一块饼干、一根能量棒、一包坚果，快速咬几口。snack 是小、快、非正餐。口语里 a snack / a piece of cake 都可能表示容易的事，但考试主要掌握食物义。",
+    extension_cn: "healthy snack 健康零食；snack food 零食；midnight snack 夜宵；snack bar 小吃店；snack on nuts 吃坚果当零食；a snack 可在俚语里指有吸引力的人或容易的事，语境要谨慎。",
+    example_en: "Many students bring a small snack to eat between classes.",
+    example_cn: "许多学生会带一点小零食在课间吃。",
+    components: [
+      { part: "snack", en: "Germanic quick bite / snap-like action", cn: "日耳曼语中快速咬一口、啪地咬住的动作" }
+    ],
+    core: "quick small bite",
+    ety: "snack likely comes from a Germanic snap/bite word. The quick bite becomes a small food between meals.",
+    mem: "不是坐下吃大餐，而是随手快速咬一口：snack。",
+    cmp: "snack 是零食/小吃；meal 是正餐；dessert 是甜点；refreshment 是点心饮料，较正式；bite 可口语表示随便吃点。",
+    read: "snack on something = 把某物当零食吃；snack bar 是小吃柜台/店，不是“零食酒吧”。",
+    one_en: "A snack is a quick small bite between meals.",
+    one_cn: "snack 是正餐之间快速吃的一点小食。",
+    hook: "quick bite"
+  },
+  {
+    word: "rat",
+    core_en: "rat = a small long-tailed rodent; also a contemptible person or informer",
+    core_cn: "rat 的核心是“老鼠”，引申为卑鄙的人、告密者。",
+    etymology_en: "From Old English ræt, probably from a Germanic source; the deeper origin is uncertain. The negative human sense comes from cultural associations of rats with dirt, disease, stealing food, and secret movement. In slang, to rat on someone means to inform against them.",
+    etymology_cn: "rat 来自古英语 ræt，可能属于日耳曼语来源，更深词源不确定。它的引申义来自文化联想：老鼠常和肮脏、疾病、偷吃、夜间潜行联系在一起，所以 rat 可骂卑鄙的人；rat on someone 则是告密、出卖某人。",
+    memory_cn: "记 rat 时，先想夜里在仓库角落窜动的老鼠，偷食物、躲光、让人厌恶。人如果像这样偷偷出卖别人，就被骂作 rat。注意 rat 和 mouse 都是鼠，但 rat 通常更大、更脏、更负面。",
+    extension_cn: "lab rat 实验鼠；rat race 激烈竞争、疲于奔命；rat on sb 告发某人；smell a rat 觉得可疑；dirty rat 卑鄙小人；rats! 表示懊恼。",
+    example_en: "The workers began to smell a rat when the manager refused to show the documents.",
+    example_cn: "经理拒绝出示文件时，工人们开始觉得事情可疑。",
+    components: [
+      { part: "rat", en: "Old English/Germanic animal word; deeper origin uncertain", cn: "古英语/日耳曼动物词，更深来源不确定" }
+    ],
+    core: "rodent; despised informer",
+    ety: "rat < Old English ræt; deeper origin uncertain. Human insult grows from the animal's negative cultural image.",
+    mem: "黑暗角落里偷跑的老鼠，引申成偷偷出卖人的 rat。",
+    cmp: "rat 通常比 mouse 大且负面更强；mouse 可中性可可爱；rodent 是啮齿动物总称；informant 是告密者，正式中性一些。",
+    read: "rat race 是高频习语，指现代社会无休止竞争；smell a rat = 察觉可疑。",
+    one_en: "Rat is a rodent whose cultural image becomes a word for a contemptible informer.",
+    one_cn: "rat 是老鼠，也可指像老鼠一样卑鄙告密的人。",
+    hook: "dirty secret rodent"
+  },
+  {
+    word: "channel",
+    core_en: "channel = a route through which water, signals, information, or effort flows",
+    core_cn: "channel 的核心是“让流动通过的通道”，可以是水道、频道、渠道。",
+    etymology_en: "From Old French chanel, from Latin canalis 'pipe, groove, channel', from canna 'reed, cane, tube'. The original image is a hollow tube or groove that guides flow. Later it extends to radio/TV frequencies, communication routes, and ways of directing energy.",
+    etymology_cn: "channel 来自古法语 chanel，深层是拉丁语 canalis（管道、水槽、沟渠），来自 canna（芦苇、管状物）。原始画面是中空的管或沟，把水流引到某个方向。后来扩展为电视/广播频道、沟通渠道、销售渠道，以及 channel one's energy 把精力导向某处。",
+    memory_cn: "记 channel 时，想象一条沟渠把水从河里引到田里。信息也需要沟渠：电视信号有频道，商业有销售渠道，情绪和精力也可以被导入某个方向。channel 的核心是 guided flow。",
+    extension_cn: "TV channel 电视频道；communication channel 沟通渠道；sales channel 销售渠道；English Channel 英吉利海峡；channel resources into education 把资源导向教育；canal 运河，同源相关。",
+    example_en: "Social media has become an important channel for public communication.",
+    example_cn: "社交媒体已经成为公共沟通的重要渠道。",
+    components: [
+      { part: "canna", en: "reed, cane, tube", cn: "芦苇、藤杖、管状物" },
+      { part: "canalis", en: "pipe, groove, channel", cn: "管道、水槽、通道" }
+    ],
+    core: "guided route for flow",
+    ety: "channel < Latin canalis = pipe/groove/channel, from canna = tube-like reed. It is a path that guides flow.",
+    mem: "沟渠引水，频道引信号，渠道引信息和资源：channel。",
+    cmp: "channel 强调流动路径；canal 多指人工水道；route 是路线；medium 是媒介；platform 是平台。",
+    read: "channel 在阅读中非常抽象：communication channel, distribution channel, channel resources 都是“导流路径”。",
+    one_en: "A channel is a guided path through which something flows.",
+    one_cn: "channel 是引导水、信号、信息或资源流动的通道。",
+    hook: "canalis = pipe/channel"
+  },
+  {
+    word: "reply",
+    core_en: "reply = to answer or respond to something said, asked, or written",
+    core_cn: "reply 的核心是“对别人发来的话再折回去回答”，也就是回复、答复。",
+    etymology_en: "From Old French replier 'to fold back, bend back', from Latin replicare 'to fold back, repeat', from re- 'back, again' + plicare 'to fold'. The answer sense developed from turning or folding back toward a previous statement.",
+    etymology_cn: "reply 来自古法语 replier（折回、弯回），深层是拉丁语 replicare（折回、重复），由 re-（回、再次）+ plicare（折叠）构成。词源画面很妙：别人抛出一句话，你把话“折回去”回应他。现代 reply 就是口头、书面、邮件、消息中的回答。",
+    memory_cn: "记 reply 时，想象一张纸被折回去：对方的问题在一边，你的回答沿着原路折回到对方那里。re- 是 back，ply/plic 是 fold，reply 就是把回应折回去。",
+    extension_cn: "reply to an email 回复邮件；quick reply 快速回复；in reply to 回应；no reply 没有答复；replicate 复制、重复；reply 和 response 都常见，reply 更像具体回答动作。",
+    example_en: "She replied to the email within ten minutes.",
+    example_cn: "她在十分钟内回复了这封邮件。",
+    components: [
+      { part: "re-", en: "back, again", cn: "回、再次" },
+      { part: "plicare", en: "to fold", cn: "折叠" }
+    ],
+    core: "fold an answer back",
+    ety: "reply < Latin replicare = fold back/repeat, from re- back + plicare fold. A response is folded back toward the original message.",
+    mem: "对方的话过来，你把回答沿原路折回去：reply。",
+    cmp: "reply 强调具体回答；respond 更宽，可指反应；answer 最普通；retort 是反驳式回答；comment 是评论，不一定回答问题。",
+    read: "reply 常和 to 搭配：reply to a question/email/request；in reply to 表示“作为对……的回应”。",
+    one_en: "To reply is to fold an answer back to the original speaker.",
+    one_cn: "reply 是把回答折回给提出问题的人。",
+    hook: "re + plicare = fold back"
+  }
+]);

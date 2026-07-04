@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "sum",
+    core_en: "sum = the total amount produced by adding parts together",
+    core_cn: "sum 的核心是“把各部分加到一起后的总量”，也就是总和、合计。",
+    etymology_en: "From Old French summe, from Latin summa 'top, highest point, total', feminine of summus 'highest'. In accounts, the total was often placed at the top or final head of a column. The meaning moved from highest point to the whole amount reached by addition.",
+    etymology_cn: "sum 来自古法语 summe，深层是拉丁语 summa，原意是最高处、顶点、总数，来自 summus（最高的）。账目里把一列数字归到一个总额，像把所有部分汇到一个最高/最终位置。于是 sum 的核心变成“加总后的总数”。",
+    memory_cn: "记 sum 时，想象一张账单：每一行是小金额，最后一行把它们合在一起，这个合计就是 sum。它不是随便一个数字，而是多个部分经过 addition 后得到的整体。",
+    extension_cn: "sum of money 一笔钱；the sum of all parts 所有部分的总和；sum up 总结、概括；summary 摘要；summit 顶峰也来自同一“最高处”语义线；in sum 总之。",
+    example_en: "The sum of the three payments was higher than we expected.",
+    example_cn: "这三笔付款的总和比我们预期的更高。",
+    components: [
+      { part: "summus/summa", en: "highest point; total", cn: "最高处；总数" }
+    ],
+    core: "total reached by addition",
+    ety: "sum < Latin summa = top/highest point/total, from summus highest. A total is the final amount gathered from parts.",
+    mem: "一列数字最后汇到一个合计处：sum。",
+    cmp: "sum 强调加总后的总量；total 更普通；amount 是数量/金额；whole 强调整体；summary 是文字上的概括。",
+    read: "sum up 是高频短语，表示把要点加总成总结；a sum of money 是一笔钱，不一定强调数学加法。",
+    one_en: "A sum is the total gathered from parts.",
+    one_cn: "sum 是各部分相加后汇成的总量。",
+    hook: "summa = total/top"
+  },
+  {
+    word: "cheat",
+    core_en: "cheat = to act dishonestly in order to gain an advantage or avoid loss",
+    core_cn: "cheat 的核心是“用不诚实手段占便宜”，所以是作弊、欺骗。",
+    etymology_en: "From escheat, a legal term from Old French escheat 'that which falls to a lord', from escheoir 'to fall to', from Latin excadere 'to fall out'. The modern dishonest sense developed through tricks and legal/financial manipulation connected with property falling into someone's hands.",
+    etymology_cn: "cheat 的历史有点绕：它来自 escheat，一个法律词，指财产因无继承人等原因“归于”领主，来自古法语 escheoir（落到、归到），深层是拉丁语 excadere（落出、落下）。后来这个词和财产归属、钻空子、欺诈操作联系起来，逐渐发展出“欺骗、作弊”的现代义。重点不是硬拆，而是看到：通过不正当方式让利益落到自己手里。",
+    memory_cn: "记 cheat 时，想象考试中有人偷看答案，或交易中有人做手脚，让结果不公平地落到自己这边。cheat 的核心不是“聪明”，而是破坏规则来拿 advantage。",
+    extension_cn: "cheat in an exam 考试作弊；cheat customers 欺骗顾客；cheat sb out of money 骗走某人的钱；cheater 作弊者；cheat code 游戏作弊码；cheat sheet 小抄/速查表。",
+    example_en: "The company cheated customers by hiding extra fees in the contract.",
+    example_cn: "这家公司通过在合同中隐藏额外费用来欺骗顾客。",
+    components: [
+      { part: "escheat", en: "property falling to a lord by law", cn: "财产依法归属领主" },
+      { part: "excadere", en: "to fall out", cn: "落出、落下" }
+    ],
+    core: "dishonest advantage",
+    ety: "cheat developed from escheat, a property-law word about something falling to someone; modern sense is gaining by dishonest manipulation.",
+    mem: "破坏规则，让利益不公平地落到自己手里：cheat。",
+    cmp: "cheat 强调为获利而欺骗/作弊；deceive 强调使人相信假事；trick 强调用计；fraud 是正式的欺诈罪；plagiarize 是剽窃。",
+    read: "cheat sb out of sth = 骗走某人的东西；cheat death = 侥幸逃过死亡，不是欺骗死神那么直译。",
+    one_en: "To cheat is to gain advantage by breaking honesty or rules.",
+    one_cn: "cheat 是用不诚实手段破坏规则、占到便宜。",
+    hook: "unfair gain"
+  },
+  {
+    word: "injure",
+    core_en: "injure = to cause physical, legal, or moral harm to someone or something",
+    core_cn: "injure 的核心是“造成伤害、损害”，尤其指使身体受伤。",
+    etymology_en: "From Latin iniuriare 'to wrong, treat unjustly', from iniuria 'wrong, injustice, injury', built from in- 'not, against' + ius/iur- 'right, law'. To injure is historically to violate what is rightful or intact; physical harm is the common modern result.",
+    etymology_cn: "injure 来自拉丁语 iniuriare，意思是冤枉、伤害、不公正对待，来自 iniuria（不公、伤害）。结构是 in-（不、违反）+ ius / iur-（法律、权利、正当）。所以 injure 的深层核心不是单纯“碰疼”，而是侵犯身体完整、权益或名誉，使其受损。",
+    memory_cn: "记 injure 时，想象一个人的身体本来完整，事故把这个完整性破坏了；或者一个人的名誉本来应被尊重，谣言损害了它。injure 是动词，injury 是造成后的伤害结果。",
+    extension_cn: "injure one's knee 伤到膝盖；seriously injured 严重受伤；injure reputation 损害名誉；injured party 受害方；injury 损伤；injurious 有害的。",
+    example_en: "Several passengers were injured when the bus hit a tree.",
+    example_cn: "公交车撞到树时，有几名乘客受伤。",
+    components: [
+      { part: "in-", en: "not, against", cn: "不、违反" },
+      { part: "ius/iur-", en: "right, law, justice", cn: "权利、法律、正当" },
+      { part: "-ure/-are line", en: "verb formation through Latin/French", cn: "经拉丁语/法语形成动词" }
+    ],
+    core: "cause harm by violating integrity",
+    ety: "injure < Latin iniuriare = wrong/treat unjustly, from in- against + ius right/law. Harm is a violation of integrity.",
+    mem: "完整的身体、名誉或权利被破坏：injure。",
+    cmp: "injure 是使受伤；hurt 更口语，可身体也可感情；wound 常指造成伤口；damage 可用于物；harm 最宽泛。",
+    read: "be injured 是新闻和事故报道高频；injure reputation/interest 是抽象损害，不一定身体受伤。",
+    one_en: "To injure is to damage bodily or rightful integrity.",
+    one_cn: "injure 是破坏身体、名誉或权益的完整性。",
+    hook: "against right/integrity"
+  },
+  {
+    word: "superior",
+    core_en: "superior = higher in position, rank, quality, or amount",
+    core_cn: "superior 的核心是“在上方、等级更高”，所以是优越的、上级的、较好的。",
+    etymology_en: "From Latin superior 'higher, upper', comparative of superus 'that is above', from super 'above, over'. The word's spatial image is being above; from height come rank, authority, quality, and sometimes attitude of looking down.",
+    etymology_cn: "superior 来自拉丁语 superior，意思是更高的、上方的，是 superus（在上面的）的比较级，来自 super（在上、超过）。词源画面是位置在上：职位在上就是上级，质量在上就是更好，态度上“高高在上”就可能是自以为优越。",
+    memory_cn: "记 superior 时，想象一张层级图：上面那层在位置、权力或质量上高于下面。superior product 是质量更高的产品；superior officer 是上级军官；superiority complex 是优越感过强。",
+    extension_cn: "superior quality 优良品质；superior officer 上级军官；be superior to 优于；superiority 优越性；inferior 下级的、较差的；superb 极好的也有 super 语感。",
+    example_en: "The new material is superior to plastic in both strength and durability.",
+    example_cn: "这种新材料在强度和耐用性上都优于塑料。",
+    components: [
+      { part: "super", en: "above, over", cn: "在上、超过" },
+      { part: "-ior", en: "comparative ending in Latin", cn: "拉丁语比较级后缀" }
+    ],
+    core: "higher than another",
+    ety: "superior < Latin superior = higher, from super = above/over. Height becomes rank, quality, or advantage.",
+    mem: "站在更高一层：职位更高、质量更高、能力更高，就是 superior。",
+    cmp: "superior 强调更高/更好；better 更普通；senior 强调资历或级别高；excellent 强调优秀；inferior 是反义。",
+    read: "be superior to 是固定搭配；superior 也可作名词“上级”。注意不要只译成“优良的”。",
+    one_en: "Superior means higher, literally or in rank, quality, and power.",
+    one_cn: "superior 是处在更高位置，因而更高级、更好或更有权。",
+    hook: "super = above"
+  },
+  {
+    word: "tackle",
+    core_en: "tackle = to deal with a difficult problem; originally gear for handling work, or a physical stop in sport",
+    core_cn: "tackle 的核心是“拿工具或身体正面处理难题 / 对手”，所以是处理、应付、擒抱。",
+    etymology_en: "From Middle English takel 'equipment, gear, rigging', probably from a Germanic source related to tools and apparatus. Fishing tackle and ship tackle are gear for handling a task. The verb developed from using gear or grasping/attacking something to dealing with a problem or stopping a player.",
+    etymology_cn: "tackle 来自中古英语 takel，意思是装备、工具、船具、索具，可能来自日耳曼语中与工具设备有关的来源。fishing tackle 是钓具，ship's tackle 是船上索具。后来 tackle 从“用工具处理事情”扩展为“着手处理难题”；体育里则是正面抱摔、阻截对手。",
+    memory_cn: "记 tackle 时，想象你面对一团乱绳和一个难题：不能绕开，只能拿工具上手处理。tackle a problem 就是正面动手解决；football tackle 是用身体阻止对手前进。",
+    extension_cn: "tackle a problem 处理问题；tackle climate change 应对气候变化；fishing tackle 钓具；tackle box 工具/钓具盒；tackle an opponent 阻截对手；tackle with 不常用，常直接及物。",
+    example_en: "The government needs a long-term plan to tackle youth unemployment.",
+    example_cn: "政府需要一个长期计划来解决青年失业问题。",
+    components: [
+      { part: "takel", en: "gear, equipment, rigging", cn: "装备、工具、索具" }
+    ],
+    core: "gear up and deal with",
+    ety: "tackle < Middle English takel = gear/equipment. From handling with gear comes dealing with problems and stopping opponents.",
+    mem: "拿工具上手处理麻烦，或正面扑住对手：tackle。",
+    cmp: "tackle 强调正面处理难题；deal with 更普通；address 较正式，强调着手应对；solve 强调解决完成；handle 强调处理掌控。",
+    read: "tackle 后常直接接 problem/issue/challenge，不一定表示体育擒抱。",
+    one_en: "To tackle is to gear up and take on a problem directly.",
+    one_cn: "tackle 是拿出工具和行动，正面处理难题。",
+    hook: "gear for handling"
+  },
+  {
+    word: "maximum",
+    core_en: "maximum = the greatest possible or allowed amount, degree, or level",
+    core_cn: "maximum 的核心是“最大限度、最高值”，也就是最大的、最大量。",
+    etymology_en: "From Latin maximum, neuter of maximus 'greatest', superlative of magnus 'great, large'. It is the farthest upper point on a scale, the opposite of minimum.",
+    etymology_cn: "maximum 来自拉丁语 maximum，是 maximus（最大的）的中性形式，而 maximus 是 magnus（大的、伟大的）的最高级。词源核心是“大到最高点”。所以 maximum speed 是最高速度，maximum number 是最大数量，maximum benefit 是最大收益。",
+    memory_cn: "记 maximum 时，想象一个刻度表从低到高，指针顶到最上端，再也不能更高。max- 这条线和 major, magnitude, magnificent 等“巨大、重要”语义相近；maximum 是其中的最高级。",
+    extension_cn: "maximum speed 最高速度；maximum capacity 最大容量；maximum benefit 最大收益；maximize 最大化；minimum 最小值；at maximum capacity 达到最大容量。",
+    example_en: "The elevator can carry a maximum of ten people.",
+    example_cn: "这部电梯最多可承载十个人。",
+    components: [
+      { part: "magnus", en: "great, large", cn: "大的、伟大的" },
+      { part: "maximus/maximum", en: "greatest", cn: "最大的、最高值" }
+    ],
+    core: "greatest possible amount",
+    ety: "maximum < Latin maximus = greatest, superlative of magnus = great/large. It marks the top limit.",
+    mem: "刻度条顶到最上端，达到最大允许值：maximum。",
+    cmp: "maximum 是最大值/最大的；minimum 是最小值；optimum 是最佳值，不一定最大；peak 是峰值；limit 是限制边界。",
+    read: "a maximum of ten = 最多十个；maximum 可作形容词或名词，注意和 maximize 动词区分。",
+    one_en: "Maximum is the greatest point a scale or limit can reach.",
+    one_cn: "maximum 是数量、程度或限制能到达的最高点。",
+    hook: "maximus = greatest"
+  },
+  {
+    word: "tuition",
+    core_en: "tuition = teaching or instruction; especially the fee paid for education",
+    core_cn: "tuition 的核心本来是“看护式教学指导”，现代常指学费。",
+    etymology_en: "From Latin tuitio 'a guarding, watching, protection', from tueri 'to watch over, guard'. The teaching sense developed from the idea of a tutor watching over and guiding a student. The fee sense is the money paid for that instruction.",
+    etymology_cn: "tuition 来自拉丁语 tuitio，意思是看守、保护、照看，来自动词 tueri（注视、守护、保护）。教学义来自 tutor 像守护者一样看着学生、指导学生。后来 tuition 在英语里既可指教学、辅导，也常指为这种教育服务支付的费用，即学费。",
+    memory_cn: "记 tuition 时，想象家庭教师坐在学生旁边，不只是讲课，还看着他练习、纠错、保护学习过程。这个 watch over 的动作后来变成 instruction；支付给这套教学服务的钱就是 tuition fee。",
+    extension_cn: "tuition fee 学费；college tuition 大学学费；private tuition 私人辅导；tuition costs 学费成本；tutor 家庭教师、导师；tutorial 教程、辅导课。",
+    example_en: "Rising college tuition has become a major concern for many families.",
+    example_cn: "不断上涨的大学学费已成为许多家庭的主要担忧。",
+    components: [
+      { part: "tueri", en: "to watch over, guard, protect", cn: "注视、守护、保护" },
+      { part: "tuitio", en: "guarding, protection", cn: "看护、保护" }
+    ],
+    core: "guided instruction; education fee",
+    ety: "tuition < Latin tuitio = watching/guarding, from tueri watch over. Teaching grows from guided supervision.",
+    mem: "老师像守护者一样盯着学生学，后来这份教学服务的钱叫 tuition。",
+    cmp: "tuition 在美式英语常指学费；fee 是费用；instruction 是教学指导；tutoring 是辅导；education 是教育整体。",
+    read: "tuition 在教育政策文章里多指大学学费；private tuition 在英式语境可指私人补习。",
+    one_en: "Tuition is guided teaching, and often the money paid for it.",
+    one_cn: "tuition 本是看护式教学指导，现代常指为教育支付的学费。",
+    hook: "tueri = watch over"
+  },
+  {
+    word: "appointment",
+    core_en: "appointment = an arranged meeting time; also the act of assigning someone to a position",
+    core_cn: "appointment 的核心是“指定一个点”，可以是约定时间，也可以是任命到职位。",
+    etymology_en: "From appoint + -ment. Appoint comes from Old French apointer 'to arrange, settle, point out', from a- 'to' + point. The basic image is pointing to a fixed time, place, task, or office.",
+    etymology_cn: "appointment 来自 appoint + -ment。appoint 源自古法语 apointer，意思是安排、确定、指出，由 a-（到）+ point（点）构成。词源画面是把手指指向某个固定点：时间点就是预约，职位点就是任命，任务点就是指定。",
+    memory_cn: "记 appointment 时，想象日历上被圈出的一个点：3 点看医生，这是 appointment。再想象组织结构图上某个职位被指给一个人：任命某人为经理，也是 appointment。",
+    extension_cn: "doctor's appointment 医生预约；make an appointment 预约；appointment as manager 任命为经理；presidential appointment 总统任命；appoint 任命、指定；appointee 被任命者。",
+    example_en: "She made an appointment to see the doctor on Friday morning.",
+    example_cn: "她预约了周五上午去看医生。",
+    components: [
+      { part: "a-/ad-", en: "to, toward", cn: "到、朝向" },
+      { part: "point", en: "point, fixed mark", cn: "点、固定标记" },
+      { part: "-ment", en: "result or action noun suffix", cn: "动作或结果名词后缀" }
+    ],
+    core: "fixed pointed arrangement",
+    ety: "appointment < appoint < Old French apointer = arrange/point out. It fixes a point in time or office.",
+    mem: "日历上圈定一点是预约；职位图上指给某人一点是任命：appointment。",
+    cmp: "appointment 是预约或任命；meeting 是会议；reservation 是预订座位/房间；nomination 是提名；assignment 是任务分派。",
+    read: "appointment 有两个高频义：medical appointment 预约；political/judicial appointment 任命。看搭配判断。",
+    one_en: "An appointment is a fixed point in time or position assigned to someone.",
+    one_cn: "appointment 是被指定好的时间点或职位点。",
+    hook: "appoint = point to"
+  },
+  {
+    word: "ingredient",
+    core_en: "ingredient = one of the parts that goes into a mixture, recipe, or result",
+    core_cn: "ingredient 的核心是“放进去构成整体的一种成分”。",
+    etymology_en: "From Latin ingrediens, present participle of ingredi 'to go into, enter', from in- 'in' + gradi 'to step, go'. An ingredient is literally something that goes into a mixture. The sense extends from cooking to any factor that enters a result.",
+    etymology_cn: "ingredient 来自拉丁语 ingrediens，是 ingredi（进入、走进去）的现在分词。结构是 in-（进入）+ gradi（走、迈步）。所以 ingredient 的词源画面是：某个东西“走进”混合物里，成为整体的一部分。做菜里是配料，成功里是要素，政策效果里是组成因素。",
+    memory_cn: "记 ingredient 时，想象做汤：盐、洋葱、番茄、牛肉一个个进入锅里，每个进入锅里的东西都是 ingredient。抽象里，trust is an ingredient of cooperation，信任也是合作这锅汤里的成分。",
+    extension_cn: "main ingredient 主要成分；secret ingredient 秘密配方；natural ingredients 天然成分；essential ingredient 必要要素；ingredient list 配料表；go into 进入、构成。",
+    example_en: "Trust is an essential ingredient in any successful partnership.",
+    example_cn: "信任是任何成功合作关系中的必要要素。",
+    components: [
+      { part: "in-", en: "in, into", cn: "进入、在内" },
+      { part: "gradi", en: "to step, go", cn: "迈步、走" }
+    ],
+    core: "part that goes into a whole",
+    ety: "ingredient < Latin ingredi = go into, from in- into + gradi step/go. It is what enters a mixture or result.",
+    mem: "一个个材料走进锅里，变成整道菜的一部分：ingredient。",
+    cmp: "ingredient 多指配料/构成要素；component 是组成部件；element 是元素/要素；factor 是影响因素；material 是材料。",
+    read: "ingredient 可抽象使用：ingredient in success/cooperation/growth = 构成成功或合作的要素。",
+    one_en: "An ingredient is something that goes into a mixture or outcome.",
+    one_cn: "ingredient 是进入整体并构成结果的一种成分。",
+    hook: "in + gradi = step into"
+  },
+  {
+    word: "spare",
+    core_en: "spare = extra and available; also to save someone from harm or avoid using something",
+    core_cn: "spare 的核心是“留出来、不用掉”，所以是空闲的、备用的、饶恕、节省。",
+    etymology_en: "From Old English sparian 'to refrain from harming, save, preserve', from a Germanic root meaning to spare or be frugal. The adjective 'spare' means left over or not currently used; the verb means not to spend, not to harm, or to keep someone from suffering.",
+    etymology_cn: "spare 来自古英语 sparian，意思是克制不伤害、节省、保留，属于日耳曼语中“省着用、留下来”的语义线。形容词 spare 表示多出来可用的、空闲的、备用的；动词 spare 表示省去、饶恕、不让某人遭受某事。核心都是：本可以用掉或伤害，但把它留住了。",
+    memory_cn: "记 spare 时，想象你有一把备用钥匙 spare key：平时不用，留着以备需要。spare time 是没被工作占用、留下来的时间。spare someone's life 是本可以杀害但放过。",
+    extension_cn: "spare time 空闲时间；spare key 备用钥匙；spare parts 备件；spare no effort 不遗余力；spare sb trouble 免去某人麻烦；spare one's life 饶某人一命。",
+    example_en: "If you have a few spare minutes, please check the report again.",
+    example_cn: "如果你有几分钟空闲时间，请再检查一下这份报告。",
+    components: [
+      { part: "sparian", en: "to save, preserve, refrain from harming", cn: "节省、保留、克制不伤害" }
+    ],
+    core: "kept back and available",
+    ety: "spare < Old English sparian = save/preserve/refrain from harming. It keeps something unused, unharmed, or available.",
+    mem: "留一把钥匙、留一点时间、留一条命：spare。",
+    cmp: "spare 作形容词是备用/空闲；extra 是额外；available 是可用；save 是节省/拯救；forgive 是原谅，不等于 spare。",
+    read: "spare no effort 表示不保留努力；spare sb sth = 使某人免受某事，结构很常见。",
+    one_en: "Spare means kept back, available, or saved from use or harm.",
+    one_cn: "spare 是留下来没用掉，也可以是不让某人受害。",
+    hook: "save and keep back"
+  }
+]);

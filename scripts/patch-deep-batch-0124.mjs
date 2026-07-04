@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "stock",
+    core_en: "stock = a stored supply, a source stem, or a share in ownership",
+    core_cn: "stock 的核心是“固定在那里的一堆/一根底子”：库存、血统、牲畜、股票都从“储备和根基”发展出来。",
+    etymology_en: "From Old English stocc, meaning 'tree trunk, stump, post, block'. The sense extended to a stem/source, stored goods, livestock, and later capital shares.",
+    etymology_cn: "stock 来自古英语 stocc，原意是树干、树桩、柱子、木块。树干是植物的主干和来源，于是 stock 可表示血统、家系、植物砧木；木块/固定物又引申为储备的一堆东西；农场里作为财产储备的 livestock 也带 stock；商业里投入企业的资本份额后来成了股票 stock。",
+    memory_cn: "记 stock 时想一根粗树干：它是根基和来源；再想仓库里堆着一批货，它们像固定储备；最后想公司资本被分成许多份，每份也是企业“资本库存”的一部分，所以是 stock。",
+    extension_cn: "stock 可指库存、存货、股票、血统、牲畜、汤底。stock market 是股票市场；out of stock 是缺货；take stock of 表示盘点、审视现状。",
+    example_en: "The store keeps a large stock of winter clothes.",
+    example_cn: "这家商店储备了大量冬季服装。",
+    components: [
+      { part: "stock / stocc", en: "trunk; stump; fixed block; stored base", cn: "树干；树桩；固定木块；储备根基" }
+    ],
+    core: "stock = base trunk / stored supply / ownership share.",
+    ety: "Old English stocc = tree trunk/stump. 从主干根基到库存、血统、资本份额。",
+    mem: "树干是根基，仓库存货是储备，公司股票是资本份额。",
+    cmp: "stock 作库存时接近 inventory；作股票时是 share/equity；作血统时接近 lineage；store 强调储存动作或商店。",
+    read: "stock 的含义跨度大，看到时先判断语境是商业库存、金融股票、家系血统还是固定表达。",
+    one_en: "Stock can mean stored goods, lineage, livestock, or ownership shares, all linked to a fixed base or supply.",
+    one_cn: "stock 从树干/根基发展出库存、家系、牲畜和股票这些“储备/来源/份额”义。",
+    hook: "stock 原来像一根树干：根基、储备、资本都从这里长出来。"
+  },
+  {
+    word: "quick",
+    core_en: "quick = alive, moving fast, or happening without delay",
+    core_cn: "quick 的核心先是“有生命的、活的”，再发展为“动作快、反应快”。",
+    etymology_en: "From Old English cwic, meaning 'alive, living'. The sense shifted from lively and active to fast.",
+    etymology_cn: "quick 来自古英语 cwic，原意是活着的、有生命的。活物会动、有反应、灵敏，于是 quick 从“活的、敏捷的”发展为现代最常见的“快的、迅速的”。短语 the quick and the dead 里 quick 仍保留“活人”的古义。",
+    memory_cn: "记 quick 时不要只背“快”。先想一条活鱼：它会突然摆动、反应灵敏。这种 alive and lively 的感觉，后来变成行动迅速、理解快、反应快。",
+    extension_cn: "quick 可表示速度快、时间短、反应灵敏。quickly 是迅速地；quicken 是加快或使活跃；quick-witted 是机智的。",
+    example_en: "She gave a quick answer and returned to her work.",
+    example_cn: "她迅速回答后又回去工作。",
+    components: [
+      { part: "quick / cwic", en: "alive; living; lively", cn: "活的；有生命的；活跃的" }
+    ],
+    core: "quick = lively, then fast.",
+    ety: "Old English cwic = alive. 从生命活力到迅速敏捷。",
+    mem: "活鱼一摆尾，反应很快：quick。",
+    cmp: "quick 强调快且常带反应敏捷；fast 强调速度快；rapid 较正式；prompt 强调及时。",
+    read: "quick 在 old/literary phrase the quick and the dead 中是“活人”，不是“快的人”。",
+    one_en: "Quick means fast or prompt, originally linked to being alive and lively.",
+    one_cn: "quick 原本是活的、有生命力的，后来表示动作和反应迅速。",
+    hook: "quick 的老底子是活，活物才反应快。"
+  },
+  {
+    word: "fly",
+    core_en: "fly = to move through the air with wings or speed",
+    core_cn: "fly 的核心是“离开地面，在空中快速移动”。",
+    etymology_en: "From Old English fleogan 'to fly', a native Germanic verb. The noun fly for the insect is related but developed as 'the flying thing'.",
+    etymology_cn: "fly 来自古英语 fleogan，意思是飞行，是英语本族日耳曼动词。它的核心画面是鸟、昆虫或飞机离开地面在空中移动。名词 fly 表示苍蝇，也可理解为“会飞的小东西”，但现代词义要按语境区分。",
+    memory_cn: "记 fly 时想象鸟突然展开翅膀离地：空间上离开地面，速度上很快。因此 time flies 是时间飞快过去；rumors fly 是谣言快速传播。",
+    extension_cn: "fly 可作动词飞行，也可作名词苍蝇。flyer/flier 是飞行者、传单；flight 是飞行或航班；flying 表示飞行中的。",
+    example_en: "Birds fly south when the weather becomes cold.",
+    example_cn: "天气变冷时，鸟儿向南飞。",
+    components: [
+      { part: "fly / fleogan", en: "move through the air", cn: "在空中移动；飞" }
+    ],
+    core: "fly = move in air.",
+    ety: "Old English fleogan = fly. 基础动作词，不宜硬拆。",
+    mem: "翅膀一展开，离地入空，就是 fly。",
+    cmp: "fly 强调飞；float 强调漂浮；soar 强调高飞翱翔；glide 强调滑翔。",
+    read: "time flies 是时间过得快；fly 作名词多是苍蝇或裤门，按语境判断。",
+    one_en: "To fly is to move through the air, especially with wings or an aircraft.",
+    one_cn: "fly 是离开地面在空中移动，也可指会飞的苍蝇。",
+    hook: "fly 的画面就是离地入空。"
+  },
+  {
+    word: "heat",
+    core_en: "heat = warmth or high temperature, and the energy behind it",
+    core_cn: "heat 的核心是“热量/高温”：让东西变暖、变烫的能量状态。",
+    etymology_en: "From Old English haetu, from hat 'hot'. It names the state or quality of being hot.",
+    etymology_cn: "heat 来自古英语 haetu，源自 hat（hot，热的）。它就是 hot 的名词化：热这种状态、热量、温度高的能量。后来还可引申为压力、激烈状态、比赛预赛或情绪热度。",
+    memory_cn: "记 heat 时想象火焰把锅底加热：温度上升，能量传入。the heat of debate 是辩论的火热激烈；under heat 是承受压力；heat wave 是热浪。",
+    extension_cn: "heat 可作名词“热、热量、压力、激烈”，也可作动词“加热”。heating 是供暖；heated argument 是激烈争论。",
+    example_en: "The metal expands when it is exposed to heat.",
+    example_cn: "金属受热时会膨胀。",
+    components: [
+      { part: "heat / hot", en: "hotness; warmth; high temperature", cn: "热；温暖；高温" }
+    ],
+    core: "heat = hotness/thermal energy.",
+    ety: "Old English haetu < hat/hot. heat 是 hot 的状态和能量。",
+    mem: "火把温度推高，产生 heat。",
+    cmp: "heat 是热量或高温；temperature 是温度数值；warmth 是温暖；fever 是发烧。",
+    read: "heat 可物理也可抽象，heat of competition/debate 表示激烈程度。",
+    one_en: "Heat is the energy or condition that makes things hot.",
+    one_cn: "heat 是让物体变热的能量和高温状态，也可引申为压力或激烈。",
+    hook: "hot 的名词状态就是 heat。"
+  },
+  {
+    word: "candidate",
+    core_en: "candidate = a person put forward for selection, originally dressed in white",
+    core_cn: "candidate 的核心是“被拿出来供选择的人”，词源里还有“穿白衣竞选”的历史画面。",
+    etymology_en: "From Latin candidatus, 'person dressed in white', from candidus 'white, bright'. Roman office-seekers wore whitened togas.",
+    etymology_cn: "candidate 来自拉丁语 candidatus，字面是“穿白衣的人”，来自 candidus（白的、明亮的）。古罗马竞选公职的人会穿漂白的白袍 toga candida，以显示公开、醒目、体面。后来 candidate 就成了“候选人”。",
+    memory_cn: "记 candidate 时想象古罗马广场上竞选者穿着亮白袍子站出来，让公民看见并选择。今天 candidate 可以是职位候选人、考试考生、可能方案或可能原因。",
+    extension_cn: "candidate 常用于 politics, job, exam, research。presidential candidate 是总统候选人；candidate gene 是候选基因；candid 诚实坦率也同源于“白、明亮”。",
+    example_en: "Each candidate had ten minutes to explain his or her plan.",
+    example_cn: "每位候选人有十分钟解释自己的计划。",
+    components: [
+      { part: "candid", en: "white; bright", cn: "白的；明亮的" },
+      { part: "-ate", en: "person/state suffix in historical form", cn: "历史形式中表示人或状态的后缀" }
+    ],
+    core: "candidate = person presented for choice.",
+    ety: "Latin candidatus = white-robed office seeker. 候选人与古罗马白袍竞选有关。",
+    mem: "穿白袍站出来让人选择的人，就是 candidate。",
+    cmp: "candidate 是候选人或候选项；applicant 是申请人；nominee 是被提名者；competitor 是竞争者。",
+    read: "candidate 不一定是政治人物，也可指候选方案、可能原因或考生。",
+    one_en: "A candidate is someone or something proposed for selection.",
+    one_cn: "candidate 是被摆出来供选择的人或方案，词源来自古罗马白袍竞选者。",
+    hook: "candidate 穿着 candid 白袍站出来。"
+  },
+  {
+    word: "identity",
+    core_en: "identity = who or what something is, and sameness with itself",
+    core_cn: "identity 的核心是“同一性”：我是谁，以及我与我自己保持一致的特征。",
+    etymology_en: "From Latin identitas, from idem 'the same'.",
+    etymology_cn: "identity 来自拉丁语 identitas，源头是 idem，意思是“同一个、相同的”。所以 identity 的底层不是简单“身份证”，而是同一性：一个人或事物凭什么被认出为它自己，以及它与自身保持一致的那些特征。",
+    memory_cn: "记 identity 时想象警察问 Who are you? 你要回答能证明“你就是你”的信息：姓名、经历、群体、价值观、记忆、证件。social identity 则是你在群体和社会关系中的身份。",
+    extension_cn: "identity 可指身份、特征、认同、同一性。ID 是 identification 的缩写；identify 是识别或认同；identical 是完全相同的。",
+    example_en: "Language is an important part of cultural identity.",
+    example_cn: "语言是文化身份的重要组成部分。",
+    components: [
+      { part: "ident / idem", en: "same", cn: "相同；同一个" },
+      { part: "-ity", en: "state or quality", cn: "性质或状态" }
+    ],
+    core: "identity = sameness / who-ness.",
+    ety: "Latin idem = the same. identity 是“同一性”发展出的身份认同。",
+    mem: "能证明你就是你的一组特征，就是 identity。",
+    cmp: "identity 强调身份和同一性；identification 强调识别过程或证件；personality 强调性格；role 强调社会角色。",
+    read: "identity 在文化、政治、心理阅读中常指身份认同，不只是身份证明。",
+    one_en: "Identity is who or what someone is, based on the features that make them the same self.",
+    one_cn: "identity 是一个人或事物之所以是自己的身份、特征和同一性。",
+    hook: "idem 是 same，identity 是“我还是同一个我”。"
+  },
+  {
+    word: "repair",
+    core_en: "repair = to make something damaged whole or usable again",
+    core_cn: "repair 的核心是“重新准备好”：把坏掉的东西修回可用状态。",
+    etymology_en: "From Old French reparer, from Latin reparare, from re- 'again' + parare 'to prepare, make ready'.",
+    etymology_cn: "repair 来自古法语 reparer，源头是拉丁语 reparare：re- = 再、重新，parare = 准备、使就绪。所以 repair 的词源核心是“重新准备好”。东西坏了、关系破了、损害发生了，通过修补让它再次可用、可承受。",
+    memory_cn: "记 repair 时想象一辆坏自行车：链条掉了、轮胎破了，修好后又能骑。repair a relationship 是修复关系，让关系重新能运转。",
+    extension_cn: "repair 可作动词和名词。repairman 是修理工；repairable 是可修复的；beyond repair 是无法修复。",
+    example_en: "It took two days to repair the damaged bridge.",
+    example_cn: "修复受损桥梁花了两天时间。",
+    components: [
+      { part: "re-", en: "again", cn: "重新；再次" },
+      { part: "pair / parare", en: "prepare; make ready", cn: "准备；使就绪" }
+    ],
+    core: "repair = make ready again.",
+    ety: "Latin reparare = prepare again/restore. repair 是让损坏之物重新就绪。",
+    mem: "坏了的东西重新能用，就是 repair。",
+    cmp: "repair 强调修理恢复；fix 更口语；mend 常指修补衣物或关系；restore 强调恢复原状。",
+    read: "repair damage/relationship/system 可具体也可抽象，都是恢复可用或健康状态。",
+    one_en: "To repair is to restore something damaged so it works or is whole again.",
+    one_cn: "repair 是把受损的东西重新修到可用、完整或健康的状态。",
+    hook: "re + prepare：重新准备好。"
+  },
+  {
+    word: "eight",
+    core_en: "eight = the number after seven and before nine",
+    core_cn: "eight 的核心就是数字 8，位于 seven 和 nine 之间。",
+    etymology_en: "From Old English eahta, from Proto-Germanic *ahto, from Proto-Indo-European *okto(u), the ancient word for eight.",
+    etymology_cn: "eight 来自古英语 eahta，往前可追到原始日耳曼语 *ahto，再往前是原始印欧语 *okto(u)。它是非常古老的基础数字词，和 Latin octo、Greek okto、Sanskrit ashta 都是远亲。",
+    memory_cn: "记 eight 时可以和 octopus、October 的 oct- 联系：oct- 本来表示八。虽然现代 October 是十月，但在古罗马旧历中它原本是第八个月。",
+    extension_cn: "eight 是基数八；eighth 是第八；eighteen 是十八；eighty 是八十。注意 eight 中 gh 不发音。",
+    example_en: "The meeting starts at eight in the morning.",
+    example_cn: "会议早上八点开始。",
+    components: [
+      { part: "eight / oct", en: "ancient number eight", cn: "古老数字词：八" },
+      { part: "silent gh", en: "historical spelling, not pronounced", cn: "历史拼写痕迹，不发音" }
+    ],
+    core: "eight = 8.",
+    ety: "Old English eahta < PIE *okto(u). 和 octo 八同源。",
+    mem: "octopus 有八条腕，oct- 帮你记 eight。",
+    cmp: "eight 是八；eighth 是第八；eighty 是八十；eighteen 是十八。",
+    read: "eight 的 gh 不发音；数字词本身不用硬拆。",
+    one_en: "Eight is the number 8.",
+    one_cn: "eight 是数字 8，一个古老基础数字词，gh 不发音。",
+    hook: "oct- 是八，帮你记 eight。"
+  },
+  {
+    word: "tear",
+    core_en: "tear = a drop from the eye, or to pull something apart",
+    core_cn: "tear 有两条核心：眼泪；撕裂。它们同形但来源和读音不同。",
+    etymology_en: "Tear meaning 'drop from the eye' comes from Old English tear/taer. Tear meaning 'rip' comes from Old English teran 'to tear, lacerate'. They are historically distinct words.",
+    etymology_cn: "tear 有两个常见词：名词“眼泪”来自古英语 tear / taer；动词“撕裂”来自古英语 teran（撕、扯破）。它们现代拼写相同，但读音不同：眼泪 tear /tɪər/，撕裂 tear /teər/。不要把它们强行讲成一个词源。",
+    memory_cn: "记 tear 时分两张图：第一张是眼睛流下一滴泪；第二张是双手把纸撕开。考试中要靠句子结构和发音场景区分。",
+    extension_cn: "tear up 可表示撕碎，也可表示眼含泪水；tear apart 表示撕开或使痛苦分裂；in tears 表示流着泪。",
+    example_en: "A tear rolled down her face as she read the letter.",
+    example_cn: "她读信时，一滴眼泪顺着脸颊滚落下来。",
+    components: [
+      { part: "tear (eye)", en: "drop from the eye", cn: "眼睛流下的泪滴" },
+      { part: "tear (rip)", en: "pull apart; rip", cn: "撕裂；扯开" }
+    ],
+    core: "tear = eye drop OR rip apart.",
+    ety: "Two distinct Old English lines: tear = eye drop; teran = rip. 同形不同源/不同读音要分清。",
+    mem: "一滴泪，一张撕开的纸：两个 tear。",
+    cmp: "tear 眼泪不同于 cry 哭；tear 撕裂接近 rip；split 强调分开；shred 强调撕成碎片。",
+    read: "看到 tears 多半是眼泪；tear the paper 是撕纸；tear up 要看是撕碎还是泪目。",
+    one_en: "Tear can mean a drop from the eye or, as a different word, to rip something apart.",
+    one_cn: "tear 可指眼泪，也可指撕裂；两个词同形但读音和来源不同。",
+    hook: "tear 一边是泪滴，一边是撕纸。"
+  },
+  {
+    word: "web",
+    core_en: "web = a woven network of threads, links, or relations",
+    core_cn: "web 的核心是“织出来的网状结构”：线与线相连，形成网络。",
+    etymology_en: "From Old English webb, meaning 'woven fabric, web', from a Germanic root related to weaving.",
+    etymology_cn: "web 来自古英语 webb，意思是织物、网，和 weaving（编织）相关。最早的画面是线被交叉编织成布或网；蜘蛛网就是典型 web。现代 Web 互联网义也是这个图像：页面和链接像线一样交织成网。",
+    memory_cn: "记 web 时想象蜘蛛吐丝，一根线连另一根线，最后形成一张网。social web 是人际关系网；World Wide Web 是全球网页链接网。",
+    extension_cn: "web 可指蜘蛛网、网络、复杂关系网。webpage 是网页；website 是网站；web of relationships 是关系网络。注意 Internet 是底层网络基础设施，Web 是建立在其上的网页链接系统。",
+    example_en: "The spider built a web between the two branches.",
+    example_cn: "蜘蛛在两根树枝之间结了一张网。",
+    components: [
+      { part: "web / webb", en: "woven fabric; network", cn: "织物；网状结构" },
+      { part: "weave", en: "interlace threads", cn: "编织；交织线条" }
+    ],
+    core: "web = woven network.",
+    ety: "Old English webb = woven fabric/web. 从织物到蜘蛛网，再到万维网。",
+    mem: "线交织成网，链接交织成 Web。",
+    cmp: "web 强调网状交织；net/network 更泛指网络；mesh 强调网格结构；internet 与 Web 不完全相同。",
+    read: "the Web 常指万维网；a web of lies/relations 是复杂交织的谎言或关系。",
+    one_en: "A web is a woven network of threads, links, or relationships.",
+    one_cn: "web 是由线、链接或关系交织出来的网状结构。",
+    hook: "web 来自 weave：织出来的网。"
+  }
+]);

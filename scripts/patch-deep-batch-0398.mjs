@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "scarce",
+    core_en: "Scarce means not enough in supply, hard to find, or available only in small amounts.",
+    core_cn: "scarce 的核心是“数量少到不够用”：不是普通少，而是资源紧、难找到、供给不足。",
+    etymology_en: "scarce comes from Old French scars or escars, meaning scanty or restricted. Its deeper origin is uncertain, though it is often connected with ideas of being shortened, cut off, or limited. The stable historical sense is insufficiency: there is less than people need or expect.",
+    etymology_cn: "scarce 来自古法语 scars / escars，意思是稀少的、不足的、受限制的。更深来源不完全确定，所以不要硬拆。最稳的词源核心是“供应被限制、数量不够”。它不是 simply few，而是 few in relation to need：相对于需求来说太少。",
+    memory_cn: "记 scarce，想象干旱地区的水：不是世界上没有水，而是在这个地方、这个时候，水少到每个人都要节约。scarce resources、scarce jobs、scarce evidence 都有“想要的人多，可用的太少”的紧张感。",
+    extension_cn: "scarce resources 是稀缺资源；make oneself scarce 是赶紧离开、躲开；scarcely 是几乎不。rare 强调罕见，scarce 强调供应不足、难以获得。",
+    example_en: "Clean water became scarce after months without rain.",
+    example_cn: "数月无雨之后，清洁用水变得稀缺。",
+    components: [
+      { part: "scarce", en: "Old French scanty/restricted; deeper origin uncertain", cn: "古法语：不足的、受限制的；深源不确定" }
+    ],
+    core: "not enough available",
+    ety: "Old French scars/escars scanty or restricted -> scarce; deeper origin uncertain",
+    mem: "需求像杯子很大，供给却只剩几滴，这就是 scarce。",
+    cmp: "rare 是罕见；scarce 是不够用、供给不足、难得到。",
+    read: "scarce 常修饰 resources, food, water, jobs, evidence；scarcely = 几乎不。",
+    one_en: "Scarce means too limited in supply for the need.",
+    one_cn: "scarce 表示供应或数量不足，因而稀缺、难以得到。",
+    hook: "limited supply, strong need"
+  },
+  {
+    word: "thunder",
+    core_en: "Thunder is the loud sound that follows lightning in a storm.",
+    core_cn: "thunder 的核心是“天空轰鸣的声音”：严格说是雷声，不是闪电本身。",
+    etymology_en: "thunder comes from Old English thunor, thunder, from a Germanic word connected with loud sky noise. It is also related to the name Thor, the Norse thunder god. The word preserves the ancient human experience of hearing the sky roar during storms.",
+    etymology_cn: "thunder 来自古英语 thunor，表示雷声，是日耳曼语族里的老词，和天空中的巨大轰鸣有关。它还和北欧雷神 Thor 的名字同源或密切相关。注意词表中文写“闪电”容易误导：lightning 是闪电，thunder 是闪电之后听到的雷声。",
+    memory_cn: "记 thunder，想象暴风雨中先看到 lightning 一闪，几秒后天空轰隆一声，那一声才是 thunder。古人把这种巨大声音和雷神的锤子、天上的力量联系起来，所以这个词有原始的震撼感。",
+    extension_cn: "thunderstorm 是雷暴；thunderous applause 是雷鸣般掌声；thunder can also mean to move or speak with a loud heavy sound。lightning 是光，thunder 是声，考试里要分清。",
+    example_en: "The children counted the seconds between the lightning and the thunder.",
+    example_cn: "孩子们数着闪电和雷声之间隔了几秒。",
+    components: [
+      { part: "thunor", en: "Old English thunder; sky roar", cn: "古英语：雷声；天空轰鸣" },
+      { part: "Thor", en: "Norse thunder god, related name", cn: "北欧雷神；相关名称" }
+    ],
+    core: "loud storm sound",
+    ety: "Old English thunor thunder -> thunder, related to Germanic thunder-god names",
+    mem: "lightning 是亮光，thunder 是随后从天空滚下来的轰隆声。",
+    cmp: "lightning 是闪电；thunder 是雷声。词表中文若写闪电，要按英文实际义修正。",
+    read: "thunderous 可形容声音巨大，如 thunderous applause 雷鸣般掌声。",
+    one_en: "Thunder is the sky's roar after lightning.",
+    one_cn: "thunder 是暴风雨中伴随闪电出现的雷声、轰鸣声。",
+    hook: "sky roar, not lightning"
+  },
+  {
+    word: "timber",
+    core_en: "Timber is wood prepared for building, or trees suitable for such wood.",
+    core_cn: "timber 的核心是“可用来建造的木材”：树被砍伐、加工，成为建筑或结构材料。",
+    etymology_en: "timber comes from Old English timber, meaning building, structure, or building material. In early Germanic usage it could refer broadly to a house, construction, or the material used to build. The meaning narrowed in modern English toward wood for construction.",
+    etymology_cn: "timber 来自古英语 timber，原来可指建筑、结构、建筑材料。也就是说它早期不只是“木头”，而和“建造房屋、搭结构”紧密相关。后来现代英语里 timber 主要指用于建筑、制作结构的木材，也可指适合砍伐取材的树木。",
+    memory_cn: "记 timber，想象森林里的树被选中、砍下、锯成梁和板，进入房屋、桥梁、船只。wood 是一般木头，timber 更像“能承担结构任务的木材”。喊 Timber! 也是伐木时提醒树要倒了。",
+    extension_cn: "timber industry 是木材业；timber frame 是木结构框架；timberland 是林地；lumber 在美式英语里也常指木材。timber 更偏建筑材料或可采伐树木。",
+    example_en: "The cabin was built from local timber.",
+    example_cn: "这间小木屋是用当地木材建成的。",
+    components: [
+      { part: "timber", en: "Old English building/material/structure", cn: "古英语：建筑、材料、结构" }
+    ],
+    core: "building wood",
+    ety: "Old English timber building/structure/building material -> timber wood for construction",
+    mem: "不是随便一块 wood，而是能变成梁、板、房子的建筑木材。",
+    cmp: "wood 泛指木头；timber 强调用于建筑或采伐的木材。",
+    read: "Timber! 是伐木时喊的警告：树要倒了。",
+    one_en: "Timber is wood viewed as material for building.",
+    one_cn: "timber 是可用于建筑和结构的木材，也可指可取材的树木。",
+    hook: "wood for building"
+  },
+  {
+    word: "accessory",
+    core_en: "An accessory is an extra item added to something useful, decorative, or supportive.",
+    core_cn: "accessory 的核心是“跟着加上去的辅助物”：不是主体，而是附带、配合、补充主体的东西。",
+    etymology_en: "accessory comes from Medieval Latin accessorius, additional, from Latin accedere, to approach or be added, from ad- to and cedere, to go. The original idea is something that comes toward and joins the main thing as an addition.",
+    etymology_cn: "accessory 来自中世纪拉丁语 accessorius，表示附加的、补充的；源头 accedere = approach / be added，走近、加入。ad- = to，向；cedere = go，走。所以 accessory 的词源画面是：一个东西走到主体旁边，附着上去，起辅助或装饰作用。",
+    memory_cn: "记 accessory，想象手机是主体，耳机、保护壳、充电器是 accessories；衣服是主体，项链、围巾、包是 fashion accessories。它们不是核心设备或衣服本身，但能增强功能或效果。",
+    extension_cn: "phone accessories 是手机配件；fashion accessory 是时尚配饰；accessory before/after the fact 在法律中指事前/事后从犯。access 是接近、进入；accessory 是接近主体并附加上去的东西或人。",
+    example_en: "The store sells camera accessories such as lenses and tripods.",
+    example_cn: "这家店出售镜头、三脚架等相机配件。",
+    components: [
+      { part: "ad-/ac-", en: "to; toward", cn: "向；靠近" },
+      { part: "cedere", en: "to go", cn: "走；前往" },
+      { part: "-ory", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "added supporting item",
+    ety: "Latin ad to + cedere go -> accedere approach/add -> accessorius additional -> accessory",
+    mem: "主体站在中间，配件走到旁边加上去，就是 accessory。",
+    cmp: "component 是组成主体的部件；accessory 是额外附加的配件或配饰。",
+    read: "法律语境 accessory 可指从犯，不是配件。",
+    one_en: "An accessory is something that comes alongside as an addition.",
+    one_cn: "accessory 是附加在主体旁边、起辅助或装饰作用的配件。",
+    hook: "go toward and add"
+  },
+  {
+    word: "awe",
+    core_en: "Awe is a deep feeling of wonder mixed with fear, respect, or humility.",
+    core_cn: "awe 的核心是“又震撼又敬畏”：面对巨大、神圣、危险或壮丽的东西，人感到自己变小了。",
+    etymology_en: "awe comes from Old Norse agi, fear, dread, or awe, entering English through northern influence. The older sense leaned toward fear and terror before broadening into reverent wonder. Modern awe often combines fear, respect, beauty, and amazement.",
+    etymology_cn: "awe 来自古诺尔斯语 agi，表示恐惧、畏惧、敬畏，经北方英语影响进入英语。早期更偏 fear / dread，带害怕和战栗；后来扩展为面对宏大、神圣、壮丽事物时的敬畏和惊叹。它不是普通 surprise，而是“被压倒的惊叹”。",
+    memory_cn: "记 awe，想象你站在雪山、星空、巨大教堂或历史遗迹前，一瞬间说不出话。你不是单纯开心，而是感到宏大力量在面前，自己很小，这种震撼和尊敬混合起来就是 awe。",
+    extension_cn: "in awe of someone 是敬畏某人；awesome 原本是令人敬畏的，现代口语常变成“棒极了”；awful 原来也和 awe 有关，后来多变成糟糕的。awe 强调庄严震撼，wonder 更偏惊奇。",
+    example_en: "They stood in awe as the volcano erupted in the distance.",
+    example_cn: "远处火山喷发时，他们敬畏地站在那里。",
+    components: [
+      { part: "agi", en: "Old Norse fear; dread; awe", cn: "古诺尔斯语：恐惧；畏惧；敬畏" }
+    ],
+    core: "reverent fear and wonder",
+    ety: "Old Norse agi fear/dread/awe -> awe",
+    mem: "大到让你安静下来的震撼，里面有惊叹，也有畏惧。",
+    cmp: "wonder 是惊奇；awe 更庄重，混合敬畏、恐惧和震撼。",
+    read: "awesome 现代常口语化为“很棒”，但源头是“令人敬畏”。",
+    one_en: "Awe is wonder so great that it contains fear and respect.",
+    one_cn: "awe 是面对宏大或神圣事物时的震撼、敬畏和惊叹。",
+    hook: "wonder plus fear"
+  },
+  {
+    word: "bath",
+    core_en: "A bath is washing the body in water, or the container or water used for it.",
+    core_cn: "bath 的核心是“让身体进入水中清洗”：可以指洗澡这件事，也可以指浴缸或浴水。",
+    etymology_en: "bath comes from Old English baeth, a washing or bathing, from a Germanic word connected with warming or bathing. Its deeper origin is uncertain. The stable historical meaning is immersion or washing of the body in water.",
+    etymology_cn: "bath 来自古英语 baeth，表示洗浴、沐浴，是日耳曼语族里的老词，和加热、洗浴相关的词群有关；更深来源不完全确定。最稳的核心是：用水清洗身体，常带身体浸入水中的画面。",
+    memory_cn: "记 bath，想象一天结束后人坐进浴缸，热水包围身体，灰尘和疲惫都被洗掉。take a bath 是泡澡/洗澡；bathroom 是浴室；bathe 是动词“洗浴、沐浴”。",
+    extension_cn: "take a bath 是洗澡；bath water 是洗澡水；bathroom 是浴室/厕所；bathtub 是浴缸；bathe 是沐浴，也可指光线笼罩。shower 是淋浴，bath 更偏泡在水里洗。",
+    example_en: "The child took a warm bath before bed.",
+    example_cn: "孩子睡前洗了个温水澡。",
+    components: [
+      { part: "baeth", en: "Old English washing or bathing", cn: "古英语：洗浴、沐浴" }
+    ],
+    core: "washing in water",
+    ety: "Old English baeth washing/bathing -> bath; deeper origin uncertain",
+    mem: "身体进入水里，被水包围着清洗，就是 bath。",
+    cmp: "shower 是淋浴；bath 通常更像泡澡或浴缸里的洗浴。",
+    read: "bath 可指洗澡、浴缸、浴水；bathe 是相关动词。",
+    one_en: "A bath is the act, water, or container for washing the body.",
+    one_cn: "bath 是用水洗身体，也可指浴缸或浴水。",
+    hook: "body in washing water"
+  },
+  {
+    word: "bully",
+    core_en: "A bully is someone who uses strength or power to frighten or hurt weaker people.",
+    core_cn: "bully 的核心是“仗势压人”：用体力、地位、人数或语言让弱者害怕、受伤。",
+    etymology_en: "bully has a surprising history. It probably comes from Middle Dutch boele, lover or brother, and in early English could mean sweetheart, fine fellow, or companion. Later the sense shifted through blustering fellow to someone who intimidates the weak. The semantic path is unusual, so do not treat it as originally violent.",
+    etymology_cn: "bully 的历史很反转。它很可能来自中古荷兰语 boele，意思是爱人、兄弟、亲近的人。早期英语里 bully 甚至可表示亲爱的、好伙伴、棒小伙。后来语义逐渐转向 swaggering fellow，虚张声势的人，再变成欺负弱者的人。这个词不要按现代意思反推，以为它一开始就是暴力词。",
+    memory_cn: "记 bully，想象一个原本只是“称兄道弟的大块头”，后来变成在走廊里用气势压人的人。现代 bully 的重点不是强大本身，而是把强大用来恐吓、羞辱或控制更弱的人。",
+    extension_cn: "school bully 是校园霸凌者；bully someone into doing something 是胁迫某人做某事；cyberbullying 是网络霸凌。tease 是取笑，不一定严重；bully 是持续或明显的压迫、恐吓。",
+    example_en: "The older boys tried to bully him into giving them his lunch money.",
+    example_cn: "那些大男孩试图欺负他，让他交出午餐钱。",
+    components: [
+      { part: "boele", en: "Middle Dutch lover; brother, probable source", cn: "中古荷兰语：爱人、兄弟；可能来源" },
+      { part: "semantic shift", en: "fine fellow -> blusterer -> intimidator", cn: "语义转变：好伙伴 -> 虚张声势者 -> 欺凌者" }
+    ],
+    core: "use power to intimidate",
+    ety: "Probably Middle Dutch boele lover/brother -> early English fine fellow -> bully intimidator",
+    mem: "有力量不是问题，把力量拿去压弱者，才是 bully。",
+    cmp: "tease 是取笑；bully 是利用优势持续恐吓或伤害。",
+    read: "bully 可作名词“霸凌者”，也可作动词“欺负、胁迫”。",
+    one_en: "A bully turns power into intimidation against someone weaker.",
+    one_cn: "bully 是仗势欺负、恐吓或压迫弱者的人或行为。",
+    hook: "power used downward"
+  },
+  {
+    word: "carriage",
+    core_en: "Carriage means the act of carrying, a vehicle for carrying people, or the way someone carries themselves.",
+    core_cn: "carriage 的核心是“承载/运送的方式”：可以是运输，也可以是马车、车厢，还可以是人的姿态。",
+    etymology_en: "carriage comes from carry plus -age. carry entered English through Anglo-French and ultimately from a Celtic or Latin-related source connected with carts or vehicles. -age forms nouns of action, result, or related thing. Carriage therefore centers on carrying: the act, the vehicle, or the manner.",
+    etymology_cn: "carriage = carry + -age。carry 经盎格鲁法语进入英语，和车辆、运送相关的早期词源有关，深层路径较复杂，不宜硬拆成简单拉丁词根。-age 构成动作、结果或相关物名词。所以 carriage 的核心就是 carrying：运送这件事、用于运送的车，或人“承载自己身体”的姿态。",
+    memory_cn: "记 carriage，想象四轮马车 carrying passengers；再想火车 carriage 载着乘客；再想 a graceful carriage，一个人把身体“带”得很优雅。表面义不同，核心都是 carry 的方式。",
+    extension_cn: "horse-drawn carriage 是马车；railway carriage 是火车车厢；carriage of goods 是货物运输；posture/carriage 可指姿态。carrier 是承运人/载体；carry 是携带、运送。",
+    example_en: "The old carriage was pulled by two horses.",
+    example_cn: "那辆旧马车由两匹马拉着。",
+    components: [
+      { part: "carry", en: "to bear; transport", cn: "携带；运送；承载" },
+      { part: "-age", en: "action, result, or related thing", cn: "动作、结果或相关物" }
+    ],
+    core: "carrying or vehicle for carrying",
+    ety: "carry + -age -> carriage, centered on carrying/transport",
+    mem: "马车、车厢、运输、姿态，都是某种 carry 的形式。",
+    cmp: "vehicle 泛指交通工具；carriage 更强调承载乘客/货物的车厢或马车。",
+    read: "carriage 还可指人的姿态，不要只记马车。",
+    one_en: "Carriage is carrying as an action, a vehicle, or a bodily manner.",
+    one_cn: "carriage 表示运输、承载工具，也可表示人的姿态。",
+    hook: "carry + age"
+  },
+  {
+    word: "cube",
+    core_en: "A cube is a solid shape with six equal square faces.",
+    core_cn: "cube 的核心是“六个正方形面围成的立体块”：骰子、冰块、方糖都是典型画面。",
+    etymology_en: "cube comes from Latin cubus, from Greek kybos, a cube or die. The ancient concrete image is a gaming die: a small solid with equal square faces. Mathematics then generalized it into the regular three-dimensional shape.",
+    etymology_cn: "cube 来自拉丁语 cubus，源头是希腊语 kybos，表示立方体、骰子。最早很好想象：一颗骰子，小小的、六个正方形面、每个面大小相同。数学把这种形状抽象成 cube，立方体。",
+    memory_cn: "记 cube，想象 dice 骰子、ice cube 冰块、sugar cube 方糖。它不是普通 box，因为 cube 要求长宽高相等，每个面都是 square。",
+    extension_cn: "ice cube 是冰块；cube root 是立方根；cubic 是立方的；cubism 是立体主义。square 是二维正方形，cube 是三维立方体。",
+    example_en: "The child stacked wooden cubes to build a tower.",
+    example_cn: "孩子把木制方块叠起来搭塔。",
+    components: [
+      { part: "kybos", en: "Greek cube; die", cn: "希腊语：立方体；骰子" },
+      { part: "cubus", en: "Latin cube", cn: "拉丁语：立方体" }
+    ],
+    core: "six-square-faced solid",
+    ety: "Greek kybos cube/die -> Latin cubus -> cube",
+    mem: "骰子就是最直观的 cube：六个一样的正方形面。",
+    cmp: "square 是平面正方形；cube 是三维立方体。",
+    read: "cube root 是立方根；cubic meter 是立方米。",
+    one_en: "A cube is a die-like solid with six equal square faces.",
+    one_cn: "cube 是六个相同正方形面组成的立方体。",
+    hook: "Greek kybos = die"
+  },
+  {
+    word: "elevator",
+    core_en: "An elevator is a machine that lifts people or goods between floors.",
+    core_cn: "elevator 的核心是“把东西往上举的机器”：从 elevate 来，重点是 lift upward。",
+    etymology_en: "elevator comes from elevate plus -or. elevate comes from Latin elevare, to raise or lift up, from e- out/up and levare, to lighten or raise, from levis, light in weight. An elevator is literally something that raises.",
+    etymology_cn: "elevator = elevate + -or。elevate 来自拉丁语 elevare，意思是举起、提高。e- 有 out / up 的方向感；levare = lighten / raise，使轻、举起；levis = light，轻的。所以 elevator 的词源画面是：让重物变得像轻了一样，被向上提升的装置。",
+    memory_cn: "记 elevator，想象电梯把人从一楼 lift 到十楼。它不是自己“高”，而是执行 elevate 的机器。人的 position 也可以 be elevated，被提升到更高职位或更高层次。",
+    extension_cn: "elevator 是美式常用，英式常说 lift；elevate mood 是提升情绪；elevation 是海拔、高度、提升。escalator 是自动扶梯，不是 elevator。",
+    example_en: "We took the elevator to the twentieth floor.",
+    example_cn: "我们乘电梯到了二十楼。",
+    components: [
+      { part: "e-", en: "out; up", cn: "向外；向上" },
+      { part: "levare", en: "to raise; lighten", cn: "举起；使变轻" },
+      { part: "-or", en: "agent or device", cn: "执行者；装置" }
+    ],
+    core: "lifting device",
+    ety: "Latin e/up + levare raise/lighten -> elevare lift up -> elevator",
+    mem: "让人和货物像变轻一样往上升的机器，就是 elevator。",
+    cmp: "elevator 是垂直升降电梯；escalator 是自动扶梯。",
+    read: "美式 elevator，英式 lift；elevate/elevation 是同源高频词。",
+    one_en: "An elevator is a device that raises people or goods.",
+    one_cn: "elevator 是把人或货物在楼层间向上/向下运送的升降机。",
+    hook: "elevate + device"
+  }
+]);

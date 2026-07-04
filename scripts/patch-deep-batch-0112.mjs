@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "former",
+    core_en: "former = earlier in time, or the first of two mentioned things",
+    core_cn: "former 的核心是“在前面的”：可以是在时间上以前，也可以是在顺序上前一个。",
+    etymology_en: "From Old English forma / former, related to fore, meaning 'first, earlier, before'. The center is position before another point in time or order.",
+    etymology_cn: "former 来自古英语 forma / former，和 fore（前面、在前）同源。它的词源核心不是“以前”这个中文标签，而是“站在前面”：在时间线上站在现在之前，或者在两个对象中排在前一个。",
+    memory_cn: "记 former 时，脑子里放一条时间线：former days 是“前面的日子”，a former president 是“在现任总统之前的总统”。如果句子说 A and B, the former...，former 就是“前面那个 A”。",
+    extension_cn: "former 还常和 latter 配对：the former 指前者，the latter 指后者。注意 former 不一定表示“很久以前”，它只强调“已经不是现在这个身份/状态”。",
+    example_en: "The former mayor still has strong influence in the city.",
+    example_cn: "这位前市长在这座城市仍然有很强的影响力。",
+    components: [
+      { part: "fore-", en: "before; in front", cn: "前面；在先" },
+      { part: "-mer / comparative old form", en: "earlier / first in older Germanic forms", cn: "古日耳曼语比较或先后色彩，表示更早、在前" }
+    ],
+    core: "former = earlier / first-mentioned. former 的底层画面是“站在前面的位置”。",
+    ety: "Old English forma / former < fore. 不要拆成 form + er；它和“形式 form”不是同一个核心。",
+    mem: "把 former 想成时间线或列表中“排在前面的人/事”。",
+    cmp: "former 强调以前的或前者；previous 更中性地表示上一个；ex- 更偏曾经有某身份，如 ex-wife。",
+    read: "阅读中看到 the former，立刻回头找前面并列结构中的第一个名词。",
+    one_en: "Former means earlier in time or first of two mentioned items.",
+    one_cn: "former 就是“在前面的”：以前的，或两者中的前者。",
+    hook: "fore 在前，former 就是排在前面的那个。"
+  },
+  {
+    word: "instance",
+    core_en: "instance = a particular example that stands before you as evidence",
+    core_cn: "instance 的核心是“摆在眼前的一个具体例子”。",
+    etymology_en: "From Latin instantia, from instare, 'to stand upon, press, be present', built from in- 'upon/in' + stare 'to stand'. The sense moved from urgent presence to a concrete case presented as an example.",
+    etymology_cn: "instance 来自拉丁语 instantia，源自 instare：in- 表示“在……上/向内”，stare 表示“站立”。原始画面是“站在面前、逼近、当前存在”。后来引申为“当前摆出来的一个具体情况”，也就是“例子、实例”。",
+    memory_cn: "不要只背 instance = 例子。你要想象老师讲道理时，把一个具体案例推到你眼前：Look at this instance. 这个“站在眼前的具体情况”就是 instance。",
+    extension_cn: "for instance = for example，表示“举一个摆在眼前的例子”。在技术语境里 instance 也可指“实例”，如 a class instance，是某个抽象类具体生成出来的对象。",
+    example_en: "In one instance, the system failed because the data was incomplete.",
+    example_cn: "在一个具体案例中，系统失败是因为数据不完整。",
+    components: [
+      { part: "in-", en: "in; upon; toward", cn: "在内；在上；朝向" },
+      { part: "stare", en: "to stand", cn: "站立" },
+      { part: "-ance", en: "noun suffix for state or action", cn: "名词后缀，表示状态或行为" }
+    ],
+    core: "instance = a case/example standing before you.",
+    ety: "Latin instare = to stand upon / be present. 词根 sta/st 表示 stand，和 state, station, statue 有同源关系。",
+    mem: "例子不是抽象道理，而是“站出来给你看”的具体情况。",
+    cmp: "example 最通用；instance 更强调某个具体案例；case 更偏情况、案件、病例或论证材料。",
+    read: "for instance 在阅读中基本等于 for example，用来引出具体说明。",
+    one_en: "An instance is a specific case used as an example.",
+    one_cn: "instance 是一个站到你面前、用来说明问题的具体实例。",
+    hook: "in + stand：站出来的那个例子。"
+  },
+  {
+    word: "release",
+    core_en: "release = to let something go from control, pressure, or restraint",
+    core_cn: "release 的核心是“松开控制，让它出去”。",
+    etymology_en: "From Old French relaisser / relaissier, from Latin relaxare, 'to loosen, stretch out, slacken', from re- + laxare 'to loosen'.",
+    etymology_cn: "release 经由古法语进入英语，深层与拉丁语 relaxare 有关：laxare = 放松、松开，re- 有“回、再、向后”的色彩。词源画面是把原来绷紧、抓住、限制住的东西松开。",
+    memory_cn: "记 release 时想象手里攥着一只鸟：你一松手，它飞出去。这个动作可以是释放犯人、发布消息、发行电影、释放压力、释放化学物质，本质都是“从控制/封闭状态中放出来”。",
+    extension_cn: "release 作名词可表示“释放、发布、发行版本”。软件里的 release 是把内部开发成果放到用户面前；新闻 release 是把信息对外放出。",
+    example_en: "The company will release a new version of the app next month.",
+    example_cn: "公司将在下个月发布这个应用的新版本。",
+    components: [
+      { part: "re-", en: "back; again; away in historical development", cn: "回、再、向后，历史演变中带有松回去的感觉" },
+      { part: "lax / lease root", en: "loose; let go", cn: "松、放开" }
+    ],
+    core: "release = loosen and let go.",
+    ety: "与 relax 的 lax（松）有关。release 不是简单“发布”，发布只是“把信息/产品放出去”的一个场景。",
+    mem: "手一松，鸟飞走：release。",
+    cmp: "release 强调解除限制后放出；free 强调获得自由；publish 强调公开发表；issue 强调正式发出。",
+    read: "遇到 release，要判断被放出的是什么：人、压力、消息、产品、电影、版本、物质。",
+    one_en: "To release is to loosen control and let something out.",
+    one_cn: "release 就是松开束缚，把人、信息、压力或产品放出去。",
+    hook: "relax 是放松，release 是松开之后放出去。"
+  },
+  {
+    word: "front",
+    core_en: "front = the forward-facing side or position",
+    core_cn: "front 的核心是“面向前方的那一面/位置”。",
+    etymology_en: "From Old French front, from Latin frons / frontem, meaning 'forehead, brow, front'. The human forehead became the model for the front side of things.",
+    etymology_cn: "front 来自古法语 front，源头是拉丁语 frons / frontem，意思是“额头、前额、前面”。人的额头是脸最前面、朝外的一面，所以 front 从“前额”扩展到任何事物的“正面、前部、前线”。",
+    memory_cn: "记 front 时先想人的 forehead（额头）：额头朝向外面，是身体最典型的“前面”。车的车头、房子的正面、队伍的前排、战争的前线，都可以用 front 的这个“朝前面”画面理解。",
+    extension_cn: "front 还可表示“表面伪装”，如 a front for illegal activity，因为它是展示给外人看的那一面；也可作动词，表示“面向”或“主持/代表”。",
+    example_en: "The front of the building faces the river.",
+    example_cn: "这栋建筑的正面朝向河流。",
+    components: [
+      { part: "front-", en: "forehead; front side", cn: "前额；正面；前部" }
+    ],
+    core: "front = the face-forward side.",
+    ety: "Latin frons/frontem = forehead. 从人的前额引申为事物的前面。",
+    mem: "额头朝前，所以 front 是正面。",
+    cmp: "front 强调前面/正面；face 强调脸或朝向；forefront 更强调最前沿、领先位置。",
+    read: "in front of 是空间前方；on the front 是前线/封面/正面，要看搭配。",
+    one_en: "Front is the side or position facing forward.",
+    one_cn: "front 是像额头一样朝外、朝前的那一面。",
+    hook: "front 从 forehead 的“前额”来。"
+  },
+  {
+    word: "harm",
+    core_en: "harm = damage or injury that makes someone or something worse",
+    core_cn: "harm 的核心是“造成损害，让状态变坏”。",
+    etymology_en: "From Old English hearm, meaning 'hurt, injury, grief, evil'. It is a native Germanic word connected with damage and distress.",
+    etymology_cn: "harm 来自古英语 hearm，意思包括伤害、损害、痛苦、邪恶。它是英语本族日耳曼词，不是拉丁词。核心画面是某种力量让人或事物受损、痛苦、变坏。",
+    memory_cn: "记 harm 时不要只想“伤口”。它既可以是身体伤害，也可以是心理伤害、环境损害、利益受损。do harm to something 就是“把坏影响施加到某物上”。",
+    extension_cn: "harm 常用于抽象议题：harm the environment, harm public trust, harm children’s development。形容词 harmful 表示“有害的”，harmless 表示“无害的”。",
+    example_en: "The new policy may harm small businesses.",
+    example_cn: "这项新政策可能会损害小企业。",
+    components: [
+      { part: "harm", en: "native Germanic root for injury or damage", cn: "英语本族词根，表示伤害、损害、痛苦" }
+    ],
+    core: "harm = hurtful damage.",
+    ety: "Old English hearm = hurt/injury/grief. 不要硬拆词根，它本身就是核心词。",
+    mem: "harm 是让状态变坏的损害。",
+    cmp: "harm 泛指损害；hurt 更常指疼痛或情感受伤；damage 偏物理或功能损坏；injure 偏身体受伤。",
+    read: "阅读里 harm 常接抽象对象，如 trust, health, environment, economy。",
+    one_en: "Harm is damage or injury that makes a person, thing, or situation worse.",
+    one_cn: "harm 是让人、事物或局面变坏的伤害和损害。",
+    hook: "harm = hurt + damage 的总称。"
+  },
+  {
+    word: "partner",
+    core_en: "partner = someone who shares a part in an activity, relationship, or business",
+    core_cn: "partner 的核心是“和你分担同一份事情的人”。",
+    etymology_en: "From Old French parcener / partener, related to Latin partiri 'to divide, share', from pars 'part'. A partner is someone who has a share or part with another.",
+    etymology_cn: "partner 的源头和 part（部分、一份）有关。古法语 parcener / partener 表示共同分有、共同参与的人，深层来自拉丁语 pars（部分）和 partiri（分配、分享）。所以 partner 不是简单“伙伴”，而是“和你共同拥有一份责任、利益、任务或关系的人”。",
+    memory_cn: "记 partner 时想象一块任务被分成几份：你拿一份，对方也拿一份，但你们共同完成整体。商业合伙人、舞伴、研究伙伴、人生伴侣，本质都是 share a part。",
+    extension_cn: "partner 可以是 business partner（商业合伙人）、research partner（研究伙伴）、dance partner（舞伴）、life partner（人生伴侣）。作动词 partner with 表示与……合作。",
+    example_en: "She chose a local company as her business partner.",
+    example_cn: "她选择了一家本地公司作为商业合作伙伴。",
+    components: [
+      { part: "part", en: "share; portion", cn: "一份；部分；分担" },
+      { part: "-ner", en: "person associated with", cn: "表示相关的人，历史形式中演变出来的人员后缀感" }
+    ],
+    core: "partner = a person sharing a part with you.",
+    ety: "From part/share. 不只是“朋友”，而是共同分担某个部分的人。",
+    mem: "共同拿着同一件事的一部分，就是 partner。",
+    cmp: "partner 强调共同参与/分担；friend 强调情感关系；colleague 是同事；companion 是陪伴者。",
+    read: "阅读中 partner 常和 business, trade, strategic, research 搭配，表示合作关系而不一定是私人朋友。",
+    one_en: "A partner is someone who shares a role, task, risk, or relationship with you.",
+    one_cn: "partner 是和你共同分担一份任务、风险、利益或关系的人。",
+    hook: "part + share：和你分同一份的人。"
+  },
+  {
+    word: "floor",
+    core_en: "floor = the flat lower surface you stand on, or a level in a building",
+    core_cn: "floor 的核心是“脚下那层平面”。",
+    etymology_en: "From Old English flor, meaning 'floor, ground, bottom', related to Germanic words for flat ground or flooring.",
+    etymology_cn: "floor 来自古英语 flor，表示地板、地面、底部。它的核心画面是人站立的平面，也就是脚下那一层。后来从“地板”扩展到“楼层”，因为每一层楼都有自己的 floor。",
+    memory_cn: "记 floor 时先看脚下：你脚踩的平面是 floor。房间里的木地板是 floor，建筑中的三楼是 third floor，会议中 someone has the floor 表示“发言权在他那里”，像把公共空间的地面交给他站上去发言。",
+    extension_cn: "floor 还可作动词，表示“击倒、使震惊”，画面是把人打到地板上。finance 里 price floor 是价格下限，也像地板一样托住价格不再往下掉。",
+    example_en: "The children sat on the floor and listened to the story.",
+    example_cn: "孩子们坐在地板上听故事。",
+    components: [
+      { part: "floor", en: "native Germanic word for ground/bottom surface", cn: "英语本族词，表示地面、底部平面" }
+    ],
+    core: "floor = the lower flat surface under you.",
+    ety: "Old English flor = floor/ground/bottom. 不要硬拆，它是基础空间词。",
+    mem: "低头看脚下，就是 floor。",
+    cmp: "floor 是室内地板或楼层；ground 是室外地面；storey/story 强调建筑层数。",
+    read: "on the floor 可能是地板上，也可能是议会/交易所/会场中，按语境判断。",
+    one_en: "A floor is the flat lower surface people stand on, or one level of a building.",
+    one_cn: "floor 是脚下的平面，也可以是一栋楼中的一层。",
+    hook: "floor 是空间里的“地板线”。"
+  },
+  {
+    word: "imply",
+    core_en: "imply = to fold a meaning into words without saying it directly",
+    core_cn: "imply 的核心是“把意思折进话里，不直接说出来”。",
+    etymology_en: "From Old French emplier, from Latin implicare, 'to enfold, entangle, involve', from in- 'in' + plicare 'to fold'.",
+    etymology_cn: "imply 来自拉丁语 implicare：in- = 在里面，plicare = 折叠。原始画面是“折进去、卷进去、包含在里面”。所以 imply 的真实核心是：说出来的话表面是一层，里面还折着一个没有直接说出的意思。",
+    memory_cn: "记 imply 时想象把一张纸折起来，外面只看到一部分，真正的信息藏在折层里面。He said he was busy 可能 imply that he did not want to come：他没明说不想来，但意思折在话里了。",
+    extension_cn: "imply 是说话者、事实或证据“暗示”；infer 是听者/读者“推断”。这是考研阅读高频区别：speaker implies, reader infers。",
+    example_en: "Her silence seemed to imply agreement.",
+    example_cn: "她的沉默似乎暗示了同意。",
+    components: [
+      { part: "im-/in-", en: "in; into", cn: "在里面；进入" },
+      { part: "ply / plic", en: "to fold", cn: "折叠" }
+    ],
+    core: "imply = fold meaning inside.",
+    ety: "Latin implicare = enfold/involve. 和 complicate, implicit, apply 里的 plic/ply 有关联。",
+    mem: "话没说满，意思折在里面：imply。",
+    cmp: "imply 是暗示；suggest 可暗示也可建议；infer 是根据暗示推断；indicate 更偏表明迹象。",
+    read: "阅读题问 What does the author imply? 要找作者没直说但由文本推出的含义。",
+    one_en: "To imply is to suggest a meaning indirectly rather than state it openly.",
+    one_cn: "imply 是把意思藏在话里，让人自己读出来。",
+    hook: "in + fold：意思折进去了。"
+  },
+  {
+    word: "remove",
+    core_en: "remove = to move something away from its place",
+    core_cn: "remove 的核心是“把东西从原来的位置移开”。",
+    etymology_en: "From Old French removoir, from Latin removere, from re- 'back, away' + movere 'to move'.",
+    etymology_cn: "remove 来自拉丁语 removere：re- 表示回、离开、向后，movere 表示移动。词源画面非常直接：move away，把某物从它原来所在的位置移走。",
+    memory_cn: "记 remove 时只抓一个动作：把桌上的杯子拿走。remove a stain 是把污渍从衣服上移走；remove a person from office 是把人从职位上移走；remove doubt 是把疑虑从心里移走。",
+    extension_cn: "remove 既可用于物理移除，也可用于制度、心理、抽象障碍。名词 removal 表示移除、搬走、免职。",
+    example_en: "Please remove your shoes before entering the room.",
+    example_cn: "进入房间前请脱掉鞋子。",
+    components: [
+      { part: "re-", en: "back; away", cn: "向后；离开" },
+      { part: "move / mov", en: "to move", cn: "移动" }
+    ],
+    core: "remove = move away.",
+    ety: "Latin removere = move back/away. 这是一个非常透明的词。",
+    mem: "move 是移动，remove 是把它移开。",
+    cmp: "remove 强调移开；delete 强调删除数据或文字；eliminate 强调彻底消除；take off 可表示脱掉或拿掉。",
+    read: "remove 的宾语决定中文译法：remove shoes 脱鞋，remove barriers 消除障碍，remove officials 免职。",
+    one_en: "To remove is to move something away from where it is.",
+    one_cn: "remove 就是把某物从原来的位置移开。",
+    hook: "re + move = move away。"
+  },
+  {
+    word: "tradition",
+    core_en: "tradition = something handed down from one generation to another",
+    core_cn: "tradition 的核心是“从上一代递交到下一代的东西”。",
+    etymology_en: "From Latin traditio, 'a handing over, delivery, teaching', from tradere, 'to hand over', from trans- 'across' + dare 'to give'.",
+    etymology_cn: "tradition 来自拉丁语 traditio，意思是交付、传递、传授，源自动词 tradere：trans- = 跨过去，dare = 给。词源画面是把某种做法、信念、故事、仪式从一群人手里交到下一群人手里。",
+    memory_cn: "记 tradition 时想象一支接力棒：祖辈把节日习俗、家庭规矩、宗教仪式、学术方法交给后人。tradition 不是“旧东西”这么简单，而是“被传下来的东西”。",
+    extension_cn: "tradition 可以是文化传统、家庭传统、学术传统、政治传统。traditional 是传统的；traditionally 表示按传统来说。注意 tradition 有时是宝贵经验，有时也可能成为改革的阻力。",
+    example_en: "It is a family tradition to have dinner together on New Year's Eve.",
+    example_cn: "除夕夜一起吃晚饭是这个家庭的传统。",
+    components: [
+      { part: "trans-/tra-", en: "across; over", cn: "跨越；从一边到另一边" },
+      { part: "dit / dare", en: "to give", cn: "给予；交出" },
+      { part: "-ion", en: "noun suffix for action/result", cn: "名词后缀，表示行为或结果" }
+    ],
+    core: "tradition = what is handed across time.",
+    ety: "Latin tradere = hand over. 和 betray 的深层词源也有“交出”相关，但现代意义已分化。",
+    mem: "tradition 是跨代传递的接力棒。",
+    cmp: "tradition 强调传承下来的做法或信念；custom 偏习俗习惯；convention 偏社会约定；heritage 偏遗产和文化继承物。",
+    read: "阅读中 tradition 常与 modernity, reform, innovation 对照，形成传统与现代、传承与变化的张力。",
+    one_en: "A tradition is a belief or practice handed down across generations.",
+    one_cn: "tradition 是跨越时间、从前人手里传到后人手里的做法或信念。",
+    hook: "trans + give：跨代交给你。"
+  }
+]);

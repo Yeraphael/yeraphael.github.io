@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "apple",
+    core_en: "apple = a common round fruit, historically the generic fruit word in English",
+    core_cn: "apple 的核心是“苹果”，但在早期英语里也曾泛指水果。",
+    etymology_en: "From Old English aeppel, a native Germanic word meaning 'apple' and often 'fruit' more generally. Its deeper root is ancient but not safely divisible into modern parts.",
+    etymology_cn: "apple 来自古英语 aeppel，是英语本族日耳曼词。它今天主要指苹果，但在早期英语和一些古代文本中，apple 也可泛指水果或圆形果实。所以它的文化画面不只是超市里的苹果，也包括“果实、诱惑、知识、自然收获”等象征。",
+    memory_cn: "记 apple 时可以想三层画面：第一层是圆圆的红苹果；第二层是古英语中更宽的“果实”；第三层是文化象征，比如 Newton's apple 代表灵感和重力发现，the apple of one's eye 表示掌上明珠、极珍爱的人。",
+    extension_cn: "apple 在表达中很活跃：Adam's apple 是喉结；apple pie 常象征美国传统家庭感；bad apple 指害群之马。注意这些不都是字面水果。",
+    example_en: "An apple fell from the tree and rolled across the grass.",
+    example_cn: "一个苹果从树上掉下来，滚过草地。",
+    components: [
+      { part: "apple / aeppel", en: "native Germanic word for apple or fruit", cn: "英语本族词，表示苹果，也曾泛指果实" }
+    ],
+    core: "apple = familiar round fruit, once a broad fruit word.",
+    ety: "Old English aeppel = apple/fruit. 不要硬拆成 a + pple，它是基础名词。",
+    mem: "圆苹果、牛顿苹果、掌上明珠，都围绕 apple 的果实画面。",
+    cmp: "apple 是苹果；fruit 是水果总称；berry 是浆果；pear 是梨。",
+    read: "apple 出现在习语中时常有象征义，如 the apple of one's eye 表示珍爱之人。",
+    one_en: "An apple is a round fruit, historically also a broader word for fruit.",
+    one_cn: "apple 是苹果，早期还可泛指果实，常带文化象征。",
+    hook: "apple 不只是一颗水果，也是一颗文化里的果实。"
+  },
+  {
+    word: "noise",
+    core_en: "noise = unwanted or confused sound, or meaningless interference",
+    core_cn: "noise 的核心是“扰乱清晰信号的杂声”。",
+    etymology_en: "From Old French noise, meaning 'uproar, quarrel, disturbance'; its deeper origin is uncertain, possibly connected with nausea or nuisance traditions, but not safely fixed.",
+    etymology_cn: "noise 来自古法语 noise，早期意思包括喧闹、争吵、骚动。更深来源并不完全确定，所以不要强行编词根。现代 noise 的核心从“吵闹骚动”发展为“干扰清晰感知的声音或杂讯”。",
+    memory_cn: "记 noise 时想象你想听一句话，但旁边机器轰鸣、人群争吵、信号沙沙响，把真正的信息盖住。声音上的噪音如此，数据里的 noise 也是干扰真实规律的杂讯。",
+    extension_cn: "noise 可指噪音、杂音，也可指数据噪声、通信干扰、无意义舆论。noisy 是吵闹的；noise pollution 是噪音污染。",
+    example_en: "The noise from the construction site made it hard to concentrate.",
+    example_cn: "施工现场的噪音让人很难集中注意力。",
+    components: [
+      { part: "noise", en: "uproar; disturbance; unwanted sound", cn: "喧闹；骚动；不想要的声音" }
+    ],
+    core: "noise = disturbing sound or interference.",
+    ety: "Old French noise = uproar/quarrel/disturbance. 深层来源不确定，要避免伪拆解。",
+    mem: "真正信号被沙沙杂声盖住，就是 noise。",
+    cmp: "noise 是噪音/干扰；sound 是声音总称；voice 是嗓音；signal 是有用信号。",
+    read: "阅读和科技语境中 noise 常指无意义干扰，不一定是耳朵听见的声音。",
+    one_en: "Noise is unwanted sound or meaningless interference that disturbs a signal.",
+    one_cn: "noise 是让声音、信息或规律变得不清楚的杂声和干扰。",
+    hook: "signal 是有用信息，noise 是盖住它的杂讯。"
+  },
+  {
+    word: "employment",
+    core_en: "employment = the state of being used or hired for work",
+    core_cn: "employment 的核心是“被投入使用，尤其是被雇来工作”。",
+    etymology_en: "From employ + -ment. Employ comes from Old French emploier, from Latin implicare 'to enfold, involve, engage', from in- 'in' + plicare 'to fold'.",
+    etymology_cn: "employment 来自 employ + -ment。employ 经古法语进入英语，深层与拉丁语 implicare 有关：in- = 进入，plicare = 折叠、卷入。原始画面是把某人或某物“卷入一项用途/事务中”。后来在工作语境中，employment 就是一个人被雇用、被纳入工作体系的状态。",
+    memory_cn: "记 employment 时不要只背“工作”。它有两个层次：employ a tool 是使用工具，employ a person 是雇用某人。employment 是人被社会生产活动吸纳进去，有岗位、有收入、有劳动关系。",
+    extension_cn: "employment rate 是就业率；unemployment 是失业；self-employment 是自雇。full employment 表示充分就业。in employment 可表示处于就业状态。",
+    example_en: "The new factory will create employment for hundreds of local workers.",
+    example_cn: "新工厂将为数百名本地工人创造就业机会。",
+    components: [
+      { part: "em-/in-", en: "in; into", cn: "在里面；进入" },
+      { part: "ploy / plic", en: "fold; involve; use", cn: "折叠；卷入；投入使用" },
+      { part: "-ment", en: "state or result noun suffix", cn: "名词后缀，表示状态或结果" }
+    ],
+    core: "employment = being engaged in work/use.",
+    ety: "employ 深层与 implicare 有关，核心是 involve/use，不只是 hire。",
+    mem: "一个人被卷入工作系统，有岗位和收入，就是 employment。",
+    cmp: "employment 强调就业或雇用状态；job 是具体工作岗位；work 是劳动/工作活动；occupation 是职业类别。",
+    read: "employment 可指就业，也可指使用，具体看是否与 labor, workers, rate 等搭配。",
+    one_en: "Employment is the state of having paid work or being used for a purpose.",
+    one_cn: "employment 是被纳入工作或用途之中，常指就业状态。",
+    hook: "employ 是把人/物投入用途，employment 是这种状态。"
+  },
+  {
+    word: "advocate",
+    core_en: "advocate = to speak in support of someone or something",
+    core_cn: "advocate 的核心是“站出来替某人/某主张说话”。",
+    etymology_en: "From Latin advocare, from ad- 'to' + vocare 'to call', from vox 'voice'. An advocate was someone called to speak for another.",
+    etymology_cn: "advocate 来自拉丁语 advocare：ad- = 到、向，vocare = 呼叫，vox = 声音。原始画面是“把一个人叫到身边来，让他替你发声”。所以 advocate 既可以是支持者、辩护者，也可以是动词“主张、倡议”。",
+    memory_cn: "记 advocate 时想象法庭上有人被叫到你身边，为你说话、为你的观点发声。环保倡导者、改革支持者、律师辩护者，都在做同一件事：use voice for a cause。",
+    extension_cn: "advocate 可作名词“倡导者、拥护者”，也可作动词“主张、提倡”。advocacy 是倡导、辩护活动。注意动词 advocate 后直接接名词或动名词，不用 advocate to do。",
+    example_en: "Many experts advocate reducing sugar in children's diets.",
+    example_cn: "许多专家主张减少儿童饮食中的糖分。",
+    components: [
+      { part: "ad-", en: "to; toward", cn: "向；到" },
+      { part: "voc", en: "call; voice", cn: "呼叫；声音" },
+      { part: "-ate", en: "verb/person-forming ending", cn: "动词或人物名词词尾" }
+    ],
+    core: "advocate = call a voice to support.",
+    ety: "Latin advocare = call to one's aid. voc 与 voice, vocal, vocabulary 同源。",
+    mem: "被叫到你身边替你发声的人，就是 advocate。",
+    cmp: "advocate 强调公开支持/倡议；support 更普通；argue for 强调论证支持；defend 强调辩护防守。",
+    read: "advocate doing something 是正确搭配；名词 advocate for/of 表示某领域的倡导者。",
+    one_en: "To advocate is to publicly support or argue for a person, policy, or idea.",
+    one_cn: "advocate 是站出来发声，公开支持某人、政策或主张。",
+    hook: "ad + voc：把声音叫到身边，为主张发声。"
+  },
+  {
+    word: "mass",
+    core_en: "mass = a large body, amount, or group gathered together",
+    core_cn: "mass 的核心是“聚成一大块/一大群”。",
+    etymology_en: "From Old French masse, from Latin massa, from Greek maza 'barley cake, lump, kneaded mass'.",
+    etymology_cn: "mass 来自古法语 masse，源头是拉丁语 massa，再往前是希腊语 maza，原指大麦饼、揉成的一团、一块东西。核心画面是零散物质被揉成一大团，于是引申为大量、群众、质量。",
+    memory_cn: "记 mass 时想象面粉和水被揉成一团 dough：原本分散，现在成了一大块。a mass of people 是一大群人，mass production 是大规模生产，physics 里的 mass 是物体所含物质量。",
+    extension_cn: "mass 可作名词“大量、团块、群众、质量”，也可作形容词“大众的、大规模的”。the masses 指大众。Mass 首字母大写还可指弥撒，来源不同语境要分清。",
+    example_en: "A mass of dark clouds gathered over the city.",
+    example_cn: "一大片乌云聚集在城市上空。",
+    components: [
+      { part: "mass / massa", en: "lump; kneaded body; large amount", cn: "团块；揉成的一团；大量" }
+    ],
+    core: "mass = gathered lump or large body.",
+    ety: "Greek maza = kneaded lump/barley cake. 从一团东西到大量人和物。",
+    mem: "散的东西被揉成一大团，就是 mass。",
+    cmp: "mass 强调整体大块/大量；amount 强调数量；crowd 是人群；volume 偏体积或总量。",
+    read: "mass media/production/market 中 mass 表示大众的、大规模的。",
+    one_en: "Mass is a large amount, body, or group gathered as one.",
+    one_cn: "mass 是许多东西聚成的一大块、一大群或一大量。",
+    hook: "mass 像揉成一团的面。"
+  },
+  {
+    word: "contrast",
+    core_en: "contrast = to place things against each other so differences stand out",
+    core_cn: "contrast 的核心是“放在相反位置上，让差异凸显”。",
+    etymology_en: "From French contraste, from Italian contrastare, from Latin contra- 'against' + stare 'to stand'.",
+    etymology_cn: "contrast 来自法语 contraste，源头可追到意大利语 contrastare 和拉丁结构：contra- = 相反、对着，stare = 站立。词源画面是两个东西面对面站着，差异因此更明显。",
+    memory_cn: "记 contrast 时想象黑色和白色并排放：单看黑不一定强烈，和白放一起，差异立刻跳出来。文章中作者常把 two views, two periods, two groups 放在一起对比。",
+    extension_cn: "contrast 可作名词和动词。in contrast 表示相比之下；by contrast 表示相反；contrast A with B 表示把 A 和 B 进行对比。",
+    example_en: "The article contrasts city life with life in the countryside.",
+    example_cn: "这篇文章把城市生活和乡村生活进行对比。",
+    components: [
+      { part: "contra-", en: "against; opposite", cn: "相反；对着" },
+      { part: "st", en: "to stand", cn: "站立" }
+    ],
+    core: "contrast = stand against to show difference.",
+    ety: "Latin contra + stare = stand against. 对立站立让差异显眼。",
+    mem: "黑白并排站，差异跳出来：contrast。",
+    cmp: "contrast 强调差异对照；compare 可同可异；distinguish 强调区分；oppose 强调反对。",
+    read: "in/by contrast 是强转折信号，看到后要找前后两者差异。",
+    one_en: "Contrast means difference shown by placing things side by side or against each other.",
+    one_cn: "contrast 是把事物对着放，让不同点显出来。",
+    hook: "contra + stand：对着站，就是对比。"
+  },
+  {
+    word: "ideal",
+    core_en: "ideal = existing as a perfect idea or model to aim for",
+    core_cn: "ideal 的核心是“头脑中的完美样子”。",
+    etymology_en: "From Late Latin idealis, from Greek idea 'form, pattern, look', from idein 'to see'.",
+    etymology_cn: "ideal 来自晚期拉丁语 idealis，源头是希腊语 idea，意思是形态、样子、观念，来自 idein（看见）。词源画面是“心里看见的一个完美形态”。所以 ideal 可以是理想的、完美的，也可以是理想、典范。",
+    memory_cn: "记 ideal 时想象你脑子里有一个最完美的模型：理想工作、理想社会、理想答案。它可能是目标，也可能过于完美、离现实有距离。",
+    extension_cn: "ideal 可作形容词“理想的、最合适的”，也可作名词“理想、典范”。idealism 是理想主义；idealistic 是理想主义的，有时含“不现实”。",
+    example_en: "This small town is an ideal place for families with young children.",
+    example_cn: "这个小镇是有小孩家庭的理想居住地。",
+    components: [
+      { part: "idea", en: "form; pattern; idea", cn: "形态；样式；观念" },
+      { part: "-al", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "ideal = perfect idea/model.",
+    ety: "Greek idea < idein = to see. ideal 是心中看见的完美形态。",
+    mem: "脑中那个最完美的模型，就是 ideal。",
+    cmp: "ideal 强调理想完美或最合适；perfect 强调无缺陷；imaginary 强调想象的；practical 强调现实可行。",
+    read: "ideal 在阅读中可能带正面“理想的”，也可能带批判“不切实际的理想化”。",
+    one_en: "Ideal means perfect as an idea, model, or goal.",
+    one_cn: "ideal 是心里看见的完美模型，可作为目标，也可能过于理想化。",
+    hook: "idea 是心中形象，ideal 是完美形象。"
+  },
+  {
+    word: "west",
+    core_en: "west = the direction where the sun sets",
+    core_cn: "west 的核心是“太阳落下的方向”。",
+    etymology_en: "From Old English west, a native Germanic direction word, traditionally associated with evening and sunset.",
+    etymology_cn: "west 来自古英语 west，是英语本族日耳曼方向词。它最容易记的自然画面是日落：太阳从东方升起，在西方落下，所以 west 与傍晚、落日、地图左侧方向联系在一起。",
+    memory_cn: "记 west 时想象夕阳落到地平线下。美国历史里的 the West 还可指西部边疆、向西扩张、牛仔和拓荒叙事，但普通词义就是西方/向西。",
+    extension_cn: "west 可作名词、副词、形容词。Western 表示西方的、西部的；the West 可指西方国家或某国西部地区，具体含义看上下文。",
+    example_en: "The sun sets in the west.",
+    example_cn: "太阳从西方落下。",
+    components: [
+      { part: "west", en: "native Germanic direction word linked with sunset", cn: "英语本族方向词，与日落方向相关" }
+    ],
+    core: "west = sunset direction.",
+    ety: "Old English west = west. 基础方向词，不宜硬拆。",
+    mem: "看夕阳落下，那边就是 west。",
+    cmp: "west 是方向/地区；western 是形容词；westward 表示向西；the West 常指西方世界。",
+    read: "the West 在政治文化阅读中常指欧美西方社会，不只是地理方向。",
+    one_en: "West is the direction in which the sun sets.",
+    one_cn: "west 是太阳落下的方向，也可指西方地区或西方世界。",
+    hook: "sunset side = west。"
+  },
+  {
+    word: "vehicle",
+    core_en: "vehicle = something that carries people, goods, or ideas",
+    core_cn: "vehicle 的核心是“承载并运送东西的载体”。",
+    etymology_en: "From Latin vehiculum 'means of transport', from vehere 'to carry, convey'.",
+    etymology_cn: "vehicle 来自拉丁语 vehiculum，意思是运输工具，源自动词 vehere（运送、承载、传送）。它的核心不是“车”这个形状，而是“把人、货物、信息或思想从一处带到另一处的载体”。",
+    memory_cn: "记 vehicle 时想象一个东西承担运输功能：car, bus, truck 是交通工具；language can be a vehicle for culture 语言也可以是文化的载体。",
+    extension_cn: "vehicle 在阅读中很容易出现抽象义：a vehicle for reform 是推动改革的工具/载体；investment vehicle 是投资工具。vehicular 表示车辆的。",
+    example_en: "Bicycles are an important vehicle for short-distance travel in many cities.",
+    example_cn: "在许多城市，自行车是短距离出行的重要交通工具。",
+    components: [
+      { part: "veh", en: "to carry; convey", cn: "运载；传送" },
+      { part: "-icle / -iculum", en: "instrument noun ending", cn: "工具名词词尾，表示用来做某事的东西" }
+    ],
+    core: "vehicle = carrying instrument.",
+    ety: "Latin vehere = carry/convey. vehicle 是承载和传送的工具。",
+    mem: "能把东西载过去的，就是 vehicle。",
+    cmp: "vehicle 比 car 更宽；car 是汽车；transport 是运输行为或系统；carrier 是承载者。",
+    read: "vehicle for... 常是抽象“载体/手段”，不要只译成交通工具。",
+    one_en: "A vehicle is something that carries people, goods, or ideas from one place to another.",
+    one_cn: "vehicle 是承载并传送人、物或思想的工具和载体。",
+    hook: "veh = carry，vehicle = carrying tool。"
+  },
+  {
+    word: "inside",
+    core_en: "inside = the inner side or within the boundaries of something",
+    core_cn: "inside 的核心是“在边界里面的那一侧”。",
+    etymology_en: "From in + side. Side is from Old English side, meaning 'flank, side, surface'.",
+    etymology_cn: "inside 来自 in + side。in 表示在里面，side 来自古英语 side，表示侧面、边、表面。inside 的画面就是越过边界之后，位于内部那一侧。",
+    memory_cn: "记 inside 时想象一个盒子：盒子有外侧和内侧，你把东西放进盒子边界以内，它就在 inside。抽象上，inside information 是内部信息，inside someone's mind 是在某人心里。",
+    extension_cn: "inside 可作介词、副词、名词、形容词。inside out 表示里外翻转；insider 是内部人士；inside job 是内部人员参与的犯罪或事件。",
+    example_en: "The children stayed inside because it was raining.",
+    example_cn: "因为下雨，孩子们待在屋里。",
+    components: [
+      { part: "in", en: "within; into", cn: "在里面；进入" },
+      { part: "side", en: "side; surface; boundary aspect", cn: "侧面；边；边界的一面" }
+    ],
+    core: "inside = inner side.",
+    ety: "in + side = inner side. 结构透明，核心是边界内侧。",
+    mem: "盒子边界以内，就是 inside。",
+    cmp: "inside 强调内部；within 更正式；internal 偏内在结构；outside 是外面。",
+    read: "inside 可指空间内部，也可指组织内部、心理内部、信息内部。",
+    one_en: "Inside means within the inner part or boundary of something.",
+    one_cn: "inside 是在某个边界里面、内侧的位置。",
+    hook: "in + side：里面那一侧。"
+  }
+]);

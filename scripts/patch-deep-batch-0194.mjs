@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "uniform",
+    core_en: "uniform = having one same form; also the special clothing worn by members of a group",
+    core_cn: "uniform 的核心是“同一个形式”，所以既可表示统一的、一致的，也可表示让一群人外观一致的制服。",
+    etymology_en: "From French uniforme, from Latin uniformis, built from unus 'one' + forma 'form, shape'. The adjective means having one form throughout. The noun 'uniform' developed from clothing designed to give soldiers, students, or workers the same outward form.",
+    etymology_cn: "uniform 来自法语 uniforme，深层是拉丁语 uniformis：unus（一个）+ forma（形状、形式）。所以它最底层不是“衣服”，而是“一个形式”。当一支军队或一个学校让成员穿同样的衣服，大家外观变成 one form，这套衣服就叫 uniform。",
+    memory_cn: "记 uniform 时，想象一排学生或士兵站在一起：颜色、剪裁、标志都一样，个人差异被压低，集体身份被突出。形容词 uniform 是形式一致；名词 uniform 是把人变得外观一致的衣服。",
+    extension_cn: "school uniform 校服；military uniform 军装；uniform standard 统一标准；uniform distribution 均匀分布；uniform policy 统一政策；uniformly adv. 一致地、均匀地。",
+    example_en: "The school introduced a uniform policy to reduce visible differences among students.",
+    example_cn: "学校推行校服政策，以减少学生之间可见的差异。",
+    components: [
+      { part: "unus", en: "one", cn: "一个" },
+      { part: "forma", en: "form, shape", cn: "形式、形状" }
+    ],
+    core: "one form",
+    ety: "uniform < Latin uniformis = having one form, from unus 'one' + forma 'form'. The clothing sense comes from making a group look the same.",
+    mem: "一群人穿成同一个 form：uniform；一个标准贯穿全局：uniform。",
+    cmp: "uniform 强调形式一致；same 强调相同；consistent 强调前后一致；standardized 强调按标准统一；identical 强调完全相同。",
+    read: "阅读中 uniform 不一定是制服，常见 uniform standards / rules / distribution，表示一致、统一、均匀。",
+    one_en: "Uniform means one form shared across people, things, or rules.",
+    one_cn: "uniform 是同一个形式，既是统一，也可以是制服。",
+    hook: "unus + forma = one form"
+  },
+  {
+    word: "pair",
+    core_en: "pair = two matching or related things considered together",
+    core_cn: "pair 的核心是“两件相配、相连、被当作一组的东西”，也就是一对。",
+    etymology_en: "From Old French paire, from Latin paria 'equals', neuter plural of par 'equal, matching'. A pair is not just any two objects; it is two that correspond, match, balance, or function together.",
+    etymology_cn: "pair 来自古法语 paire，深层是拉丁语 paria，来自 par（相等的、相配的）。所以 pair 的核心不是简单数字 two，而是 two matching things：两只鞋、两只手套、夫妻、搭档、成对概念。它强调配对关系。",
+    memory_cn: "记 pair 时，想象一双鞋。左脚和右脚不是随便两个物品，而是大小、功能、位置互相对应，合起来才完整。pair 就是这种“两个相配才成一组”的关系。",
+    extension_cn: "a pair of shoes 一双鞋；a pair of glasses 一副眼镜；pair work 两人合作；pair up 配对；in pairs 成对地；paired comparison 配对比较。注意 pair 作量词时常接 of。",
+    example_en: "The researchers asked students to work in pairs and compare their answers.",
+    example_cn: "研究人员要求学生两人一组合作并比较答案。",
+    components: [
+      { part: "par", en: "equal, matching", cn: "相等的、相配的" }
+    ],
+    core: "two matching units",
+    ety: "pair < Latin par = equal/matching. A pair is two things that belong together.",
+    mem: "一双鞋左右相配，合起来才完整：pair。",
+    cmp: "pair 强调成对匹配；couple 可指两个人/几个，也可指情侣；two 只是数字二；set 是一套，数量可多于二。",
+    read: "a pair of 后面常跟复数名词但整体可按一件物品理解，如 a pair of glasses。",
+    one_en: "A pair is two matching things treated as one set.",
+    one_cn: "pair 是两个相配的东西被当作一组。",
+    hook: "par = equal/matching"
+  },
+  {
+    word: "profitable",
+    core_en: "profitable = producing profit, benefit, or useful gain",
+    core_cn: "profitable 的核心是“能带来收益”，可以是赚钱，也可以是有益、有收获。",
+    etymology_en: "From profit + -able. Profit comes through Old French from Latin profectus 'advance, progress, success', from proficere 'to make progress, be useful', built from pro- 'forward' + facere 'to make/do'. The money sense grows from gain or advantage produced by an activity.",
+    etymology_cn: "profitable 来自 profit + -able。profit 深层来自拉丁语 proficere，意思是前进、取得进展、有用，由 pro-（向前）+ facere（做）构成。原始核心不是只盯着钱，而是“做了以后向前推进、得到好处”。商业里这种好处就是利润，所以 profitable 是有利可图的。",
+    memory_cn: "记 profitable 时，想象一项生意做完后不只是忙了一场，而是向前多出一块收益：收入超过成本，有 gain。也可以说 a profitable discussion，意思是讨论有收获，不一定直接赚钱。",
+    extension_cn: "profitable business 有利可图的生意；highly profitable 利润很高的；profitable investment 盈利投资；profit margin 利润率；non-profit 非营利；unprofitable 无利可图的。",
+    example_en: "The company became profitable only after it reduced production costs.",
+    example_cn: "这家公司在降低生产成本后才开始盈利。",
+    components: [
+      { part: "pro-", en: "forward", cn: "向前" },
+      { part: "facere", en: "to make or do", cn: "做、使" },
+      { part: "-able", en: "able to, capable of", cn: "能够……的" }
+    ],
+    core: "able to produce gain",
+    ety: "profitable < profit < Latin proficere = make progress/be useful, from pro- forward + facere do. Profit is gain that moves you forward.",
+    mem: "成本之后还有收益留下，事情做完让你向前一步：profitable。",
+    cmp: "profitable 强调产生利润或收益；beneficial 强调有益；valuable 强调有价值；lucrative 强调赚钱很多。",
+    read: "考研里 profitable 常用于商业模式、投资、产业，也可用于讨论/经验的抽象“有收获”。",
+    one_en: "Profitable means capable of producing gain or useful return.",
+    one_cn: "profitable 是能带来收益，让事情向前推进。",
+    hook: "pro + facere = make forward"
+  },
+  {
+    word: "prison",
+    core_en: "prison = a place where people are legally confined as punishment or while awaiting trial",
+    core_cn: "prison 的核心是“把人抓住并限制在里面的地方”，也就是监狱。",
+    etymology_en: "From Old French prison, from Latin prehensionem/prensio 'a taking, seizing', from prehendere 'to seize, grasp'. The word's deep image is not the building first, but the act of being taken and held.",
+    etymology_cn: "prison 来自古法语 prison，深层与拉丁语 prehendere（抓住、握住、逮住）有关。词源画面先是“抓住某人”，然后是“把被抓住的人关押起来的地方”。所以 prison 的核心不是建筑样式，而是失去自由、被法律或权力限制行动。",
+    memory_cn: "记 prison 时，想象一只手抓住某人，然后铁门关上。prehend- 这条线在 comprehend（抓住意义=理解）、apprehend（逮捕/理解）里也能看到。prison 是人被抓住后被关住的制度空间。",
+    extension_cn: "go to prison 入狱；prison sentence 监禁刑；prisoner 囚犯；imprison 监禁；prison reform 监狱改革；private prison 私营监狱。比喻义可说 be trapped in a prison of fear 被恐惧囚禁。",
+    example_en: "The activist spent several years in prison for challenging the regime.",
+    example_cn: "这位活动人士因挑战该政权而在狱中度过数年。",
+    components: [
+      { part: "prehendere", en: "to seize, grasp, take hold of", cn: "抓住、握住、逮住" }
+    ],
+    core: "place of being seized and confined",
+    ety: "prison < Old French prison < Latin prehendere = seize/grasp. The building grows from the act of taking and holding a person.",
+    mem: "先被抓住，再被铁门限制行动：prison。",
+    cmp: "prison 是监狱；jail 常指拘留所或短期关押；cell 是牢房；custody 是拘押状态；detention 是拘留。",
+    read: "prison 常与 justice, punishment, reform, sentence, prisoner 搭配，讨论法律制度而不只是建筑。",
+    one_en: "A prison is a place where seized people are held without freedom.",
+    one_cn: "prison 是人被抓住并被关押、失去自由的地方。",
+    hook: "prehendere = seize"
+  },
+  {
+    word: "breath",
+    core_en: "breath = the air taken into or sent out of the lungs",
+    core_cn: "breath 的核心是“一口呼吸的气”，是吸进或呼出的空气。",
+    etymology_en: "From Old English bræth 'odor, scent, exhalation, breath'. It belongs to a Germanic word family connected with vapor, smell, and breathing. The stable image is air coming from a living body.",
+    etymology_cn: "breath 来自古英语 bræth，早期可指气味、蒸气、呼出的气、气息，属于日耳曼语中与气、味、呼吸有关的一组词。它的核心画面是活人身体里进出的空气：能呼吸就有生命，一口气也代表短暂的暂停、生命力和情绪状态。",
+    memory_cn: "记 breath 时，想象冬天对着空气呼出一团白雾。你看见的那团气就是 breath。take a deep breath 是深吸一口气；out of breath 是气不够；hold your breath 是屏住气。",
+    extension_cn: "take a breath 呼吸一下；deep breath 深呼吸；out of breath 喘不过气；hold one's breath 屏住呼吸；breathless 喘不过气的；breathe v. 呼吸。注意 breath 是名词，breathe 是动词，发音和拼写都不同。",
+    example_en: "She took a deep breath before answering the difficult question.",
+    example_cn: "回答这个难题前，她深吸了一口气。",
+    components: [
+      { part: "breath", en: "Old English word for exhaled air, scent, vapor", cn: "古英语中呼出的气、气味、蒸气" }
+    ],
+    core: "air of breathing",
+    ety: "breath < Old English bræth = exhalation/odor/vapor. It is the visible or felt air of life.",
+    mem: "冬天呼出白雾，那一口来自身体的气就是 breath。",
+    cmp: "breath 是名词“一口气”；breathe 是动词“呼吸”；air 是空气；respiration 是正式的生理呼吸过程。",
+    read: "阅读里注意 breath/breathe 区分；take a breath 可指冷静一下，new breath of life 可指重新注入活力。",
+    one_en: "Breath is the air moving in and out of living lungs.",
+    one_cn: "breath 是生命进出肺部的一口气。",
+    hook: "visible exhaled air"
+  },
+  {
+    word: "barrier",
+    core_en: "barrier = something that blocks, separates, or prevents movement, access, or progress",
+    core_cn: "barrier 的核心是“横在中间挡住通行或交流的障碍物 / 障碍”。",
+    etymology_en: "From Old French barriere, from barre 'bar, rod, rail'. A barrier is originally something made of bars that closes a passage. The meaning then expands to any physical, social, legal, psychological, or linguistic obstacle.",
+    etymology_cn: "barrier 来自古法语 barriere，源于 barre（横杆、栏杆）。最初画面是一根或一排横杆拦在路口，不让人通过。后来这个“横杆挡路”的图像扩展到抽象障碍：language barrier 语言障碍，trade barrier 贸易壁垒，psychological barrier 心理障碍。",
+    memory_cn: "记 barrier 时，想象景区入口前的栏杆：它不一定很高，但它明确告诉你“不能直接过去”。所以凡是挡住进入、沟通、流动、发展的东西，都可以叫 barrier。",
+    extension_cn: "language barrier 语言障碍；trade barrier 贸易壁垒；barrier reef 堡礁；physical barrier 物理屏障；remove barriers 消除障碍；barrier to entry 进入壁垒。",
+    example_en: "High tuition fees remain a major barrier to higher education.",
+    example_cn: "高昂的学费仍然是接受高等教育的主要障碍。",
+    components: [
+      { part: "barre/bar", en: "bar, rod, rail", cn: "横杆、栏杆" },
+      { part: "-ier", en: "noun-forming ending through French", cn: "经法语形成的名词后缀" }
+    ],
+    core: "bar blocking the way",
+    ety: "barrier < Old French barriere < barre = bar/rail. A barrier is a bar-like block that prevents passage.",
+    mem: "一根横杆挡在路中间，路、话、钱、机会都过不去：barrier。",
+    cmp: "barrier 强调阻隔；obstacle 强调前进路上的障碍；wall 更具体是墙；boundary 是边界，不一定阻挡；hurdle 是需要跨越的难关。",
+    read: "barrier 常与 to 搭配：a barrier to growth/access/education，表示阻碍某事发生。",
+    one_en: "A barrier is a bar across the way, literal or abstract.",
+    one_cn: "barrier 是横在路上的栏杆，引申为任何阻隔发展的障碍。",
+    hook: "bar across the path"
+  },
+  {
+    word: "breed",
+    core_en: "breed = to produce offspring; to raise animals or plants for particular qualities",
+    core_cn: "breed 的核心是“繁殖并养育出后代”，也可指培育某种品种。",
+    etymology_en: "From Old English bredan 'to bring young to birth, cherish, keep warm', related to brood. The old image includes both producing young and nurturing them. From animal reproduction it extends to breeding plants, dogs, ideas, habits, or social conditions.",
+    etymology_cn: "breed 来自古英语 bredan，意思包括生育幼崽、孵育、养护、使温暖，与 brood（窝、孵、沉思）同源相关。它不只是“生出来”，还带有“照料、培育、让某种类型延续”的感觉。所以 breed animals 是繁殖饲养，breed confidence/fear 则是滋生信心或恐惧。",
+    memory_cn: "记 breed 时，想象农场主选择强壮的马进行配种，再照顾小马长大。breed 的重点是让某种特征在下一代继续出现；抽象里，环境也会 breed behavior，滋生某种行为。",
+    extension_cn: "breed animals 繁殖动物；dog breed 犬种；selective breeding 选择性育种；breed fear 滋生恐惧；breeding ground 滋生地；well-bred 有教养的。breed 作名词可指品种。",
+    example_en: "Poor working conditions can breed anger and distrust among employees.",
+    example_cn: "糟糕的工作条件会在员工中滋生愤怒和不信任。",
+    components: [
+      { part: "bredan", en: "to bring young to birth, cherish, keep warm", cn: "生育幼体、养护、保暖" },
+      { part: "brood", en: "related family of young/keeping warm", cn: "相关词，窝、孵育、幼体群" }
+    ],
+    core: "produce and nurture a type",
+    ety: "breed < Old English bredan = bring young to birth and cherish. The word joins reproduction with care and selection.",
+    mem: "让小生命出生、长大，并把特征延续下去：breed。",
+    cmp: "breed 强调繁殖/培育品种；raise 强调养大；reproduce 强调生殖复制；cultivate 强调栽培或培养；generate 强调产生。",
+    read: "breed 的抽象义很重要：conditions breed crime/fear/innovation = 条件滋生某种结果。",
+    one_en: "To breed is to produce and nurture a continuing type.",
+    one_cn: "breed 是繁殖并培育，让某种特征延续。",
+    hook: "birth + nurture"
+  },
+  {
+    word: "painting",
+    core_en: "painting = a picture made with paint; also the act or art of applying paint",
+    core_cn: "painting 的核心是“用颜料涂画出来的图像”，也可指绘画这门行为或艺术。",
+    etymology_en: "From paint + -ing. Paint comes from Old French peint, from Latin pingere 'to paint, embroider, decorate, represent in color'. Painting is therefore the act or result of representing something by applying color.",
+    etymology_cn: "painting 来自 paint + -ing。paint 深层来自拉丁语 pingere，意思是绘画、刺绣、装饰、用颜色表现。painting 可以是动作：painting a wall / painting a portrait；也可以是结果：a famous painting 一幅名画。核心是颜色被涂到表面上，形成图像或装饰。",
+    memory_cn: "记 painting 时，想象画笔蘸上颜料，在画布上一层层铺色。draw 更偏线条，painting 更偏 paint：颜色、颜料、表面、层次。墙面刷漆也可以叫 painting，因为本质也是涂 paint。",
+    extension_cn: "oil painting 油画；watercolor painting 水彩画；landscape painting 风景画；painting technique 绘画技法；paint a picture 画画/描绘；painter 画家/油漆工。注意 painter 可能是艺术画家，也可能是刷墙工。",
+    example_en: "The painting shows a quiet village under a stormy sky.",
+    example_cn: "这幅画描绘了暴风雨天空下一个安静的村庄。",
+    components: [
+      { part: "pingere", en: "to paint, decorate, represent in color", cn: "绘画、装饰、用颜色表现" },
+      { part: "-ing", en: "act or result noun ending", cn: "表示动作或结果的名词后缀" }
+    ],
+    core: "image made with paint",
+    ety: "painting < paint < Latin pingere = paint/decorate/represent in color. It is color applied to a surface as act or result.",
+    mem: "颜料被一层层刷到画布上，颜色变成图像：painting。",
+    cmp: "painting 强调颜料和色彩；drawing 强调线条；picture 泛指图像；portrait 是肖像；illustration 是插图。",
+    read: "painting 既可指一幅画，也可指绘画活动。看冠词：a painting 通常是一幅画；painting as an art 是绘画艺术。",
+    one_en: "A painting is color applied to a surface until it becomes an image.",
+    one_cn: "painting 是颜料在表面上形成的图像或绘画行为。",
+    hook: "paint + image"
+  },
+  {
+    word: "segment",
+    core_en: "segment = one part cut or marked off from a larger whole",
+    core_cn: "segment 的核心是“从整体中切分出来的一段 / 一部分”。",
+    etymology_en: "From Latin segmentum 'a strip, piece cut off', from secare 'to cut'. The same cutting root appears in section, sector, dissect, and insect. A segment is literally a cut-off part.",
+    etymology_cn: "segment 来自拉丁语 segmentum，意思是切下的一片、一段，来自 secare（切）。这个词根还出现在 section（部分、章节）、sector（部门、扇区）、dissect（解剖）、insect（昆虫，原指身体像被切成几段）。所以 segment 的核心就是从整体里切出来的一段。",
+    memory_cn: "记 segment 时，想象把橙子分成一瓣一瓣，每一瓣都是 segment。文章可分段，市场可分群，视频可分片段，线段也可以是 segment。本质都是整体被切开后的部分。",
+    extension_cn: "market segment 细分市场；line segment 线段；video segment 视频片段；body segment 身体节段；segment the market 细分市场；segmentation 分割、细分。",
+    example_en: "The company targets a small but profitable segment of the market.",
+    example_cn: "这家公司瞄准市场中一个规模较小但有利可图的细分领域。",
+    components: [
+      { part: "secare", en: "to cut", cn: "切、割" },
+      { part: "segmentum", en: "piece cut off", cn: "切下来的一段、一片" }
+    ],
+    core: "cut-off part",
+    ety: "segment < Latin segmentum = piece cut off, from secare = cut. It is a part created by division.",
+    mem: "把橙子切成瓣，把市场切成群，把文章切成段：segment。",
+    cmp: "segment 强调切分出的部分；section 也指部分/章节但更宽泛；part 最普通；fragment 常指碎片；portion 强调份额。",
+    read: "market segment 是高频商业词，表示按消费者特征切出来的市场部分。",
+    one_en: "A segment is a piece cut from a larger whole.",
+    one_cn: "segment 是整体被切分后的一段。",
+    hook: "secare = cut"
+  },
+  {
+    word: "dam",
+    core_en: "dam = a barrier built across water to hold it back, control it, or store it",
+    core_cn: "dam 的核心是“横在水流中把水拦住的屏障”，也就是水坝。",
+    etymology_en: "From Middle English dam, probably from Middle Dutch or related Germanic forms meaning a barrier or obstruction to water. The deeper origin is not fully certain. The secure image is stopping or holding back a flow.",
+    etymology_cn: "dam 来自中古英语 dam，很可能受中古荷兰语等日耳曼语中“拦水屏障、阻挡物”影响，更深来源不完全确定。它的稳定核心非常清楚：在河流或水道中建一道障碍，把水拦住、蓄起来、控制流量。",
+    memory_cn: "记 dam 时，想象一条河被混凝土墙截住，水在上游形成水库。dam 的作用是 hold back water。抽象里也可以说 dam up emotions，把情绪像水一样堵住不流出来。",
+    extension_cn: "build a dam 修建水坝；hydroelectric dam 水电站大坝；dam failure 溃坝；dam up 阻塞、压抑；reservoir 水库；flood control 防洪。dam 也可作动词，表示筑坝拦住。",
+    example_en: "The dam was built to control floods and provide electricity.",
+    example_cn: "这座大坝是为了防洪和供电而修建的。",
+    components: [
+      { part: "dam", en: "Germanic word for a barrier holding back water", cn: "日耳曼语中拦水的屏障" }
+    ],
+    core: "barrier holding water back",
+    ety: "dam < Middle English, probably from related Germanic words for a water barrier; deeper origin uncertain. Remember holding back flow.",
+    mem: "水想往前流，一道墙把它拦住、蓄住、控制住：dam。",
+    cmp: "dam 是水坝；barrier 是泛指屏障；dike/dyke 是堤防，常沿水边防洪；reservoir 是水库，不是坝本身。",
+    read: "dam 在环境阅读中常涉及水电、防洪、生态破坏、移民安置。动词 dam up 可抽象表示压抑情绪。",
+    one_en: "A dam is a barrier that holds back flowing water.",
+    one_cn: "dam 是挡住水流、控制水的屏障。",
+    hook: "hold back water"
+  }
+]);

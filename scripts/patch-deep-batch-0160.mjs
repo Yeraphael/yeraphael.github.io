@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "rare",
+    core_en: "rare = thinly spread, not often found, or not fully cooked",
+    core_cn: "rare 的核心是“分布稀、出现少”：稀少的、罕见的、稀薄的，也可指肉半熟。",
+    etymology_en: "From Latin rarus 'thinly sown, loose, sparse'.",
+    etymology_cn: "rare 来自拉丁语 rarus，原意是稀疏的、松散的、散布得很开的。词源画面像田地里种子撒得很稀，每一粒之间距离很大。后来 rare 从空间上的稀疏发展到频率上的少见、数量上的稀少、空气上的稀薄。牛排 rare 的用法表示煎得不透、内部仍红，和“不完全熟透”的特殊烹饪语境有关。",
+    memory_cn: "记 rare 时想象夜空里只有几颗星，稀稀疏疏地分布。rare species 是稀有物种；rare opportunity 是难得机会；rare air 是稀薄空气；rare steak 是三分熟牛排。",
+    extension_cn: "rare 强调少见或稀疏。scarce 强调资源不足；uncommon 是不常见；unusual 是不寻常；precious 强调珍贵。rarely 是副词，表示很少发生。rare disease 常指低患病率疾病。",
+    example_en: "The museum owns a rare collection of early photographs.",
+    example_cn: "这家博物馆收藏了一批罕见的早期照片。",
+    components: [
+      { part: "rarus / rare", en: "sparse; thinly spread; uncommon", cn: "稀疏的；分布稀的；少见的" }
+    ],
+    core: "rare = sparsely found.",
+    ety: "rarus 是稀疏分布；rare 就是数量少、出现少或密度低。",
+    mem: "田里种子撒得很稀，世界里机会出现得很少：rare。",
+    cmp: "rare 罕见/稀疏；scarce 稀缺不足；uncommon 不常见；unusual 不寻常；precious 珍贵。",
+    read: "rare species/disease/opportunity 都强调出现频率低；rare air 是稀薄空气。",
+    one_en: "Rare means not common, thinly spread, or found only on uncommon occasions.",
+    one_cn: "rare 是分布稀、数量少、出现频率低或密度低。",
+    hook: "rare 来自 rarus：撒得很稀。"
+  },
+  {
+    word: "fun",
+    core_en: "fun = pleasure, play, or enjoyment that feels light and lively",
+    core_cn: "fun 的核心是“轻松好玩的快乐”：乐趣、快乐、好玩。",
+    etymology_en: "Origin uncertain; probably from older English fun meaning a trick, joke, or piece of amusement, later developing into enjoyment and playful pleasure.",
+    etymology_cn: "fun 的深层来源不确定。早期英语里的 fun 曾和玩笑、戏弄、把戏、娱乐有关，后来逐渐发展成今天的“乐趣、好玩、快乐”。它的核心不是严肃成就，也不是深层幸福，而是玩起来轻松、让人发笑、让人愿意继续的愉快体验。",
+    memory_cn: "记 fun 时想象朋友聚在一起玩游戏，笑声不断，不为考试、不为业绩，只为开心。have fun 是玩得开心；for fun 是为了好玩；make fun of 是取笑；funny 是好笑的；fun-loving 是爱玩的。",
+    extension_cn: "fun 可作不可数名词，也可口语作形容词。pleasure 更宽泛，可正式；joy 更强烈；entertainment 是娱乐内容；amusement 是消遣和逗乐。make fun of 带取笑意味，和 have fun 不同。",
+    example_en: "Learning a language can be fun when students use it to play and communicate.",
+    example_cn: "当学生用语言玩耍和交流时，学语言可以很有趣。",
+    components: [
+      { part: "fun", en: "joke; trick; amusement; origin uncertain", cn: "玩笑；把戏；娱乐；来源不确定" }
+    ],
+    core: "fun = playful enjoyment.",
+    ety: "fun 深源不稳，但早期和玩笑、娱乐有关，现代核心是轻松好玩的快乐。",
+    mem: "没有压力地玩起来、笑起来：fun。",
+    cmp: "fun 乐趣好玩；pleasure 愉悦；joy 喜悦；entertainment 娱乐；amusement 消遣逗乐。",
+    read: "have fun 是享受乐趣；make fun of 是取笑别人，语气可能负面。",
+    one_en: "Fun is light, playful enjoyment or something that gives that enjoyment.",
+    one_cn: "fun 是轻松、好玩、带游戏感的快乐和乐趣。",
+    hook: "fun 的画面是玩笑和游戏带来的轻快快乐。"
+  },
+  {
+    word: "nine",
+    core_en: "nine = the number after eight and before ten",
+    core_cn: "nine 的核心是“八之后、十之前的数字九”。",
+    etymology_en: "From Old English nigon, from a Germanic form ultimately from Proto-Indo-European *h1newn 'nine'.",
+    etymology_cn: "nine 来自古英语 nigon，属于非常古老的印欧数字词，深层可追到原始印欧语表示九的形式。数字词通常不适合按现代英语词根硬拆，它们是语言中最古老、最稳定的一批词。nine 的核心就是数序中的 9：eight 之后，ten 之前。",
+    memory_cn: "记 nine 时可以把它放进数字序列：seven, eight, nine, ten。九在文化里常有“接近完整”的感觉，如 nine lives 九条命，nine-to-five 朝九晚五，the whole nine yards 全套、全部。",
+    extension_cn: "nine 是基数词；ninth 是序数词第九；nineteen 是十九；ninety 是九十。nine-to-five 指常规上班时间；cloud nine 表示极其高兴。",
+    example_en: "The meeting starts at nine in the morning.",
+    example_cn: "会议早上九点开始。",
+    components: [
+      { part: "nigon / nine", en: "ancient number word for 9", cn: "表示 9 的古老数字词" }
+    ],
+    core: "nine = number 9.",
+    ety: "nine 是古老数字词，不按现代英语硬拆。",
+    mem: "eight 后面、ten 前面，就是 nine。",
+    cmp: "nine 九；ninth 第九；nineteen 十九；ninety 九十。",
+    read: "nine-to-five 是朝九晚五；on cloud nine 是非常高兴。",
+    one_en: "Nine is the number 9, after eight and before ten.",
+    one_cn: "nine 是数字 9，位于 eight 之后、ten 之前。",
+    hook: "nine 是古老数字词，直接记数序。"
+  },
+  {
+    word: "client",
+    core_en: "client = a person under professional care or service",
+    core_cn: "client 的核心是“接受专业服务并被照管的人”：客户、委托人、当事人。",
+    etymology_en: "From Latin cliens, clientis 'follower, dependent, retainer', related to cluere 'to hear, obey' in older explanations; in Roman society a client was under the protection of a patron.",
+    etymology_cn: "client 来自拉丁语 cliens/clientis。在古罗马社会里，client 是依附于 patron（庇护人、资助人）的追随者或受保护者，得到保护、资源或法律帮助，同时承担忠诚和服务关系。现代 client 不再是人身依附，而是接受律师、医生、咨询师、设计师、公司等专业服务的人或组织。",
+    memory_cn: "记 client 时想象律师办公室里来咨询的人：他不是普通 shopper，而是把事务委托给专业人士处理。legal client 是法律委托人；client relationship 是客户关系；client service 是客户服务；client software 是客户端软件。",
+    extension_cn: "client 常用于专业服务和商业关系。customer 更偏购买商品或服务的人；consumer 是消费者；patient 是医生服务中的病人；user 是使用者。计算机里 client 是请求服务器服务的一端，与 server 相对。",
+    example_en: "The lawyer must protect the client's confidential information.",
+    example_cn: "律师必须保护委托人的保密信息。",
+    components: [
+      { part: "cliens / client", en: "dependent follower under protection", cn: "受庇护的追随者；依附者" },
+      { part: "patron-client relation", en: "service and protection relationship", cn: "庇护与服务关系" }
+    ],
+    core: "client = person served by a professional.",
+    ety: "client 原是受 patron 庇护的人，现代变成接受专业服务的客户或委托人。",
+    mem: "把专业事务交给律师、医生或顾问照管的人：client。",
+    cmp: "client 专业客户/委托人；customer 顾客；consumer 消费者；patient 病人；user 使用者。",
+    read: "client 在法律、咨询、商业和计算机语境中都表示接受服务的一端。",
+    one_en: "A client is a person or organization receiving professional service, advice, or care.",
+    one_cn: "client 是接受专业服务、建议或代理照管的人或组织。",
+    hook: "client 原是受庇护者，现代是被专业服务照管的人。"
+  },
+  {
+    word: "saving",
+    core_en: "saving = keeping something from loss, especially money, time, or resources",
+    core_cn: "saving 的核心是“把本会流失的东西保留下来”：节省、储蓄、储蓄金。",
+    etymology_en: "From save + -ing. Save comes from Old French sauver, from Latin salvare 'to make safe', from salvus 'safe'.",
+    etymology_cn: "saving 来自 save + -ing。save 的源头是拉丁语 salvare，使安全、拯救，来自 salvus 安全的。saving 的词源核心是让某物不被损失、不被浪费、不被消耗掉。节省时间是 saving time；省下的钱变成 savings；拯救生命也可以是 saving a life。",
+    memory_cn: "记 saving 时想象水龙头本来一直漏水，你关紧后把水保住。energy saving 是节能；cost saving 是节约成本；life-saving 是救命的；savings account 是储蓄账户；personal savings 是个人存款。",
+    extension_cn: "saving 单数可指节约量或节省行为，savings 常指储蓄金。save 是动词；economy 可指节约或经济；conservation 强调保护资源；rescue 强调救援。saving grace 表示补救性优点。",
+    example_en: "The new system produced significant savings in energy and labor.",
+    example_cn: "新系统在能源和人工方面带来了显著节省。",
+    components: [
+      { part: "salvus / save", en: "safe; rescue; keep from loss", cn: "安全的；拯救；避免损失" },
+      { part: "-ing", en: "action or result", cn: "行为或结果" }
+    ],
+    core: "saving = keeping safe from loss.",
+    ety: "save 深处是 safe；saving 是把时间、钱、生命或资源从损失中保住。",
+    mem: "堵住漏口，留下本会流走的东西：saving。",
+    cmp: "saving 节省/储蓄；savings 储蓄金；conservation 资源保护；rescue 救援；economy 节约/经济。",
+    read: "cost/energy/time savings 通常用复数，表示节约下来的量。",
+    one_en: "Saving is the act or result of keeping money, time, life, or resources from being lost or wasted.",
+    one_cn: "saving 是把钱、时间、生命或资源从损失和浪费中保留下来。",
+    hook: "saving 来自 save/safe：保住不流失。"
+  },
+  {
+    word: "quiet",
+    core_en: "quiet = still, calm, and not making much noise",
+    core_cn: "quiet 的核心是“安静下来、不再扰动”：安静的、平静的、轻声的。",
+    etymology_en: "From Latin quietus 'calm, at rest, free from exertion', from quies 'rest, quiet'.",
+    etymology_cn: "quiet 来自拉丁语 quietus，意思是平静的、休止的、安息的，源头 quies 是休息、安静。它的核心不是单纯无声，而是活动、噪音、冲突和扰动都降下来，进入 rest 的状态。房间 quiet 是声音少，生活 quiet 是不喧闹，market quiet 是交易或波动少。",
+    memory_cn: "记 quiet 时想象湖面没有风，水面平得像镜子。keep quiet 是保持安静；quiet neighborhood 是安静街区；quiet confidence 是沉稳自信；quietly 是安静地、低调地。",
+    extension_cn: "quiet 可指声音小、环境平静、人低调或市场不活跃。silent 是完全无声；calm 强调情绪或环境平静；still 强调静止；peaceful 强调宁静无冲突。quiet 也可作动词，使安静下来。",
+    example_en: "The library is quiet enough for students to concentrate.",
+    example_cn: "图书馆足够安静，学生可以集中注意力。",
+    components: [
+      { part: "quies / quiet", en: "rest; quiet", cn: "休息；安静" },
+      { part: "quietus", en: "at rest; calm", cn: "休止的；平静的" }
+    ],
+    core: "quiet = at rest and low-noise.",
+    ety: "quiet 深处是 quies 休息，声音和扰动降下来。",
+    mem: "风停了，湖面安静下来：quiet。",
+    cmp: "quiet 安静/低调；silent 无声；calm 平静；still 静止；peaceful 宁静和平。",
+    read: "quiet confidence/life/market 不一定是无声，而是低扰动、低张扬。",
+    one_en: "Quiet means calm, at rest, or making little noise.",
+    one_cn: "quiet 是声音少、扰动低、状态平静或低调。",
+    hook: "quiet 来自 rest：一切安静下来。"
+  },
+  {
+    word: "cognitive",
+    core_en: "cognitive = related to knowing, thinking, and mental processing",
+    core_cn: "cognitive 的核心是“与认识和思维加工有关”：认知的。",
+    etymology_en: "From cognition + -ive. Cognition comes from Latin cognoscere 'to get to know', from co- 'together' + gnoscere 'to know'.",
+    etymology_cn: "cognitive 来自 cognition，源头是拉丁语 cognoscere：co- 是一起、完全，gnoscere 是知道、认识。词源画面是把感知、记忆、判断、语言和推理合在一起，形成“认识世界”的心理过程。cognitive 不是单纯“知识的”，而是大脑如何接收、处理、理解和使用信息。",
+    memory_cn: "记 cognitive 时想象大脑把看到的、听到的、记住的、推理出的信息放在一起加工。cognitive ability 是认知能力；cognitive science 是认知科学；cognitive bias 是认知偏差；cognitive development 是认知发展。",
+    extension_cn: "cognitive 强调思维和信息处理。mental 更宽，可指心理和精神；intellectual 强调智力或知识层面；psychological 强调心理过程；perceptual 强调感知。cognition 是名词，cognize 较少用。",
+    example_en: "Sleep affects memory, attention, and other cognitive functions.",
+    example_cn: "睡眠会影响记忆、注意力和其他认知功能。",
+    components: [
+      { part: "co-", en: "together; fully", cn: "一起；完全" },
+      { part: "gnoscere / cognit", en: "know", cn: "知道；认识" },
+      { part: "-ive", en: "related to", cn: "与……有关的" }
+    ],
+    core: "cognitive = related to knowing.",
+    ety: "co + gnoscere，把信息整合起来认识世界，就是 cognitive。",
+    mem: "大脑把感知、记忆、语言和推理一起加工：cognitive。",
+    cmp: "cognitive 认知的；mental 心理/精神的；intellectual 智力的；psychological 心理学的；perceptual 感知的。",
+    read: "cognitive bias/function/development 是心理学、教育和 AI 阅读高频。",
+    one_en: "Cognitive means related to mental processes such as knowing, learning, memory, and reasoning.",
+    one_cn: "cognitive 是与认识、学习、记忆、注意和推理等心理加工有关的。",
+    hook: "cognitive 来自 know：大脑如何认识世界。"
+  },
+  {
+    word: "smell",
+    core_en: "smell = to sense or give off odor through the nose",
+    core_cn: "smell 的核心是“鼻子感知气味/物体散发气味”：闻、气味。",
+    etymology_en: "From Middle English smellen, of Germanic origin; related forms mean to perceive odor or give off odor.",
+    etymology_cn: "smell 来自中古英语 smellen，属于日耳曼语词族，核心一直围绕气味的感知和散发。它既可以是动词：鼻子闻到某种气味；也可以是名词：某种气味本身。smell 还可引申为察觉、怀疑，因为像闻到味道一样感到有某事不对。",
+    memory_cn: "记 smell 时想象面包刚出炉，气味先到鼻子里。smell flowers 是闻花；smell of smoke 是有烟味；a strange smell 是奇怪气味；smell danger 是察觉危险；sense of smell 是嗅觉。",
+    extension_cn: "smell 是闻或气味；odor 较正式，常偏气味；scent 常指香味或踪迹气味；fragrance 是芳香；stink 是臭味。smell 可作系动词：The soup smells good.",
+    example_en: "I could smell smoke before I saw the fire.",
+    example_cn: "我看到火之前就闻到了烟味。",
+    components: [
+      { part: "smellen / smell", en: "perceive or emit odor", cn: "感知或散发气味" }
+    ],
+    core: "smell = nose-sense odor.",
+    ety: "smell 的日耳曼源头围绕闻到气味和散发气味。",
+    mem: "气味先进入鼻子，信息还没看见就被闻到：smell。",
+    cmp: "smell 闻/气味；odor 气味较正式；scent 香味/踪迹；fragrance 芳香；stink 臭味。",
+    read: "smell of, sense of smell, smell danger/trouble 都是高频表达。",
+    one_en: "Smell is the sense of odor, the act of sensing it, or the odor itself.",
+    one_cn: "smell 是嗅觉感知、闻这个动作，也可以指气味本身。",
+    hook: "smell 是鼻子接收的气味信息。"
+  },
+  {
+    word: "additional",
+    core_en: "additional = added on top of what is already there",
+    core_cn: "additional 的核心是“在已有基础上再加的”：额外的、附加的。",
+    etymology_en: "From addition + -al. Addition comes from Latin additio, from addere 'to add', from ad- 'to' + dare 'to give, put'.",
+    etymology_cn: "additional 来自 addition，源头是拉丁语 addere：ad- 是到、朝向，dare 是给予、放置。词源画面是已有一堆东西，你又把新的东西放到它上面或旁边。additional information 是额外信息，additional cost 是额外成本，additional support 是附加支持。",
+    memory_cn: "记 additional 时想象购物车里已有商品，又 add 进去一件。additional resources 是额外资源；additional evidence 是补充证据；additional charge 是附加费；in addition 是此外。",
+    extension_cn: "additional 强调在已有基础上增加。extra 更口语；further 强调进一步；supplementary 强调补充性的；another 是另一个。addition 是名词，加法或增加物；additive 是添加剂。",
+    example_en: "The study needs additional data before any conclusion can be drawn.",
+    example_cn: "这项研究需要更多数据才能得出结论。",
+    components: [
+      { part: "ad-", en: "to; toward", cn: "到；朝向" },
+      { part: "dare / dit", en: "give; put", cn: "给；放置" },
+      { part: "-al", en: "related to", cn: "与……有关的" }
+    ],
+    core: "additional = added to.",
+    ety: "ad + dare，把新的东西放到已有内容上，就是 additional。",
+    mem: "购物车里再加一件：additional。",
+    cmp: "additional 额外附加；extra 额外；further 进一步；supplementary 补充；another 另一个。",
+    read: "additional cost/evidence/support/information 常用于补充条件或新增负担。",
+    one_en: "Additional means added to what already exists or has already been mentioned.",
+    one_cn: "additional 是在已有内容之外再增加、再补上的。",
+    hook: "additional = add + it：再放进去。"
+  },
+  {
+    word: "plastic",
+    core_en: "plastic = able to be shaped, or a synthetic material that can be molded",
+    core_cn: "plastic 的核心是“可被塑造成形”：可塑的、塑料。",
+    etymology_en: "From Greek plastikos 'fit for molding', from plassein 'to mold, form'. The material sense developed because plastics can be molded into shapes.",
+    etymology_cn: "plastic 来自希腊语 plastikos，意思是适合塑造的，源头 plassein 是塑形、形成。它的核心不是一开始就指现代塑料，而是“能被揉、压、模塑成某种形状”。现代 plastic material 之所以叫 plastic，是因为这种合成材料受热或加工后可以被模具塑造成各种形状。抽象上 plastic mind/brain 表示可塑性强。",
+    memory_cn: "记 plastic 时想象软材料被压进模具，冷却后变成瓶子、盒子、零件。plastic bag 是塑料袋；plastic surgery 是整形手术；brain plasticity 是大脑可塑性；plastic arts 是造型艺术。",
+    extension_cn: "plastic 作名词是塑料，作形容词是可塑的或不自然的。elastic 强调有弹性会回弹；flexible 强调可弯曲或灵活；moldable 强调可塑形；synthetic 强调人工合成。plastic smile 可指假笑。",
+    example_en: "Plastic waste has become a major environmental problem.",
+    example_cn: "塑料垃圾已成为一个重大环境问题。",
+    components: [
+      { part: "plassein / plast", en: "mold; form; shape", cn: "塑造；形成；塑形" },
+      { part: "-ic", en: "related to", cn: "与……有关的" }
+    ],
+    core: "plastic = shapeable material.",
+    ety: "plastic 来自希腊语塑形，不先是塑料，而是可被塑造成形。",
+    mem: "材料进模具，被压成想要的形状：plastic。",
+    cmp: "plastic 塑料/可塑；elastic 有弹性；flexible 灵活可弯；moldable 可塑形；synthetic 合成的。",
+    read: "plasticity 是可塑性；plastic surgery 是整形，不是塑料手术。",
+    one_en: "Plastic means capable of being shaped, and as a noun a moldable synthetic material.",
+    one_cn: "plastic 是可被塑形的，也指能被模塑成形的合成材料塑料。",
+    hook: "plastic 来自 plast：塑造形状。"
+  }
+]);

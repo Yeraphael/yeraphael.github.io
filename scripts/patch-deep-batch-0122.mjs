@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "combine",
+    core_en: "combine = to bring two or more things together into one whole",
+    core_cn: "combine 的核心是“把分开的东西合到一起，形成一个整体”。",
+    etymology_en: "From Late Latin combinare, from com- 'together' + bini 'two by two', from bis 'twice'.",
+    etymology_cn: "combine 来自晚期拉丁语 combinare：com- 表示“一起”，bini 表示“两个两个地、一对一对地”，深层和 bis（两次、双）有关。词源画面是把两个或多个原本分开的东西配成一组、合成一个整体。",
+    memory_cn: "记 combine 时想象把两股绳子拧成一根：每一股还在，但合起来力量更大。combine work and study 是把工作和学习结合；combine ingredients 是把配料混合；combine efforts 是合力。",
+    extension_cn: "combine 可作动词，也可作名词表示联合企业或联合收割机。combination 是结合、组合；combined 表示合并后的、共同的。",
+    example_en: "The course combines theory with practical training.",
+    example_cn: "这门课程把理论和实践训练结合起来。",
+    components: [
+      { part: "com-", en: "together", cn: "共同；一起" },
+      { part: "bine / bini", en: "two by two; paired", cn: "两个两个地；成对地" }
+    ],
+    core: "combine = put together into one.",
+    ety: "Late Latin combinare = bring together in pairs. combine 的底层是合并成组。",
+    mem: "两股绳拧成一根，就是 combine。",
+    cmp: "combine 强调结合成整体；mix 强调混合；merge 强调融合成一体；join 强调连接加入。",
+    read: "combine A with B 是高频结构，表示把 A 和 B 结合起来。",
+    one_en: "To combine is to bring separate things together into one whole or set.",
+    one_cn: "combine 是把分开的事物合在一起，形成组合或整体。",
+    hook: "com 一起 + bini 成对：合在一起。"
+  },
+  {
+    word: "ban",
+    core_en: "ban = an official order that forbids something",
+    core_cn: "ban 的核心是“公开宣布禁止”。",
+    etymology_en: "From Old English bannan and Old Norse banna, meaning 'to summon, command, proclaim, forbid', from a Germanic root for public proclamation.",
+    etymology_cn: "ban 来自古英语 bannan 和古诺尔斯语 banna 一类形式，早期意思包括召集、命令、公开宣布、禁止。它的核心不是私人不喜欢，而是有权威地公开发出命令：某事不许做。",
+    memory_cn: "记 ban 时想象城门口贴出公告：No smoking. No entry. 这不是建议，而是正式禁令。ban a product 是禁止某产品，ban someone from a place 是禁止某人进入。",
+    extension_cn: "ban 可作名词“禁令”，也可作动词“禁止”。banned 表示被禁止的；ban on 表示针对某事的禁令；ban from 表示禁止进入或参与。",
+    example_en: "The city introduced a ban on smoking in public buildings.",
+    example_cn: "这座城市出台了公共建筑内禁烟令。",
+    components: [
+      { part: "ban", en: "proclaim; command; forbid", cn: "公开宣布；命令；禁止" }
+    ],
+    core: "ban = official prohibition.",
+    ety: "Germanic ban- originally involved public command/proclamation; prohibition grew from command authority.",
+    mem: "公告贴出来，说不许做，就是 ban。",
+    cmp: "ban 强调正式禁止；forbid 更普通或权威；prohibit 更正式法律化；block 强调阻止通道或行动。",
+    read: "ban on + 事物，ban from + 场所/活动，是常见搭配。",
+    one_en: "A ban is an official rule or order that forbids something.",
+    one_cn: "ban 是由权威公开宣布的禁止或禁令。",
+    hook: "ban 像贴在门口的“不许”。"
+  },
+  {
+    word: "bit",
+    core_en: "bit = a small piece, amount, or unit",
+    core_cn: "bit 的核心是“小小的一块/一点”。",
+    etymology_en: "From Old English bita, 'a bite, morsel, piece bitten off', from bitan 'to bite'. The computing sense is from binary digit.",
+    etymology_cn: "bit 来自古英语 bita，意思是一口、一小块，被咬下来的部分，源自动词 bitan（咬）。所以 bit 的原始画面是从整体上咬下来的一小口。现代计算机里的 bit 则来自 binary digit（二进制数字）的缩写，表示 0 或 1 的最小信息单位。",
+    memory_cn: "记 bit 时想象咬下一小口面包：不是整块，只是一点点。a bit of advice 是一点建议；a little bit 是一点点；computer bit 是信息世界里最小的一小格。",
+    extension_cn: "bit 可表示一点、一小块、片段、钻头、马嚼子，也可指计算机位。bit by bit 表示一点一点地；not a bit 表示一点也不。",
+    example_en: "Could you give me a bit of advice?",
+    example_cn: "你能给我一点建议吗？",
+    components: [
+      { part: "bit / bite", en: "small piece bitten off", cn: "咬下来的一小块" },
+      { part: "binary digit", en: "computing bit: 0 or 1", cn: "计算机中的 bit：二进制位 0 或 1" }
+    ],
+    core: "bit = small piece.",
+    ety: "Old English bita < bite. 计算机 bit 是 binary digit 的缩写，是另一条现代构词线。",
+    mem: "咬下一小口，就是 bit。",
+    cmp: "bit 强调一点点；piece 是一块；part 是部分；fragment 是碎片。",
+    read: "a bit 可表示一点，也可口语修饰形容词；bit by bit 是逐渐地。",
+    one_en: "A bit is a small piece or amount; in computing, the smallest binary unit.",
+    one_cn: "bit 是从整体中取出的一小块、一点点；计算机里是二进制最小单位。",
+    hook: "bit 是 bite 下来的一小口。"
+  },
+  {
+    word: "impossible",
+    core_en: "impossible = not able to happen or be done",
+    core_cn: "impossible 的核心是“做不到、发生不了”。",
+    etymology_en: "From Old French impossible, from Latin impossibilis, from in- 'not' + possibilis 'possible', from posse 'to be able'.",
+    etymology_cn: "impossible 来自拉丁语 impossibilis：im-/in- = 不，possibilis = 可能的，来自 posse（能够）。所以 impossible 的底层是“没有能力成真、没有条件做到”。它不只是“困难”，而是按当前条件无法发生或完成。",
+    memory_cn: "记 impossible 时把 possible 前面加一个否定锁：possible 是能发生，impossible 是这条路被锁住，走不通。It is impossible to finish in one minute 表示一分钟内完成这件事不可能。",
+    extension_cn: "impossible 可修饰任务、目标、情况、人。impossibly 可表示难以置信地，如 impossibly difficult。注意 impossible 与 difficult 不同，difficult 是难，impossible 是不可能。",
+    example_en: "It is impossible to predict the future with complete accuracy.",
+    example_cn: "完全准确地预测未来是不可能的。",
+    components: [
+      { part: "im-/in-", en: "not", cn: "不；否定" },
+      { part: "poss / posse", en: "be able", cn: "能够" },
+      { part: "-ible", en: "able to be", cn: "能够被……的" }
+    ],
+    core: "impossible = not able to be done.",
+    ety: "Latin posse = be able. impossible 是 possible 的否定。",
+    mem: "possible 的门被 im- 锁住，就是 impossible。",
+    cmp: "impossible 是不可能；difficult 是困难；unlikely 是不太可能；unrealistic 是不现实。",
+    read: "impossible to do / impossible for someone to do 是常见句型。",
+    one_en: "Impossible means not able to happen, exist, or be done.",
+    one_cn: "impossible 是在当前条件下不能发生、不能存在或不能完成。",
+    hook: "im + possible：把可能性否掉。"
+  },
+  {
+    word: "nuclear",
+    core_en: "nuclear = relating to the nucleus, the central core of an atom or cell",
+    core_cn: "nuclear 的核心是“关于核心的”：原子核、细胞核、核心能量。",
+    etymology_en: "From nucleus + -ar. Nucleus is Latin for 'kernel, little nut', from nux 'nut'. The scientific sense is the central core.",
+    etymology_cn: "nuclear 来自 nucleus + -ar。nucleus 是拉丁语，意思是果仁、小核，来自 nux（坚果）。科学中 nucleus 指中心核心：原子核、细胞核。nuclear 就是与这个核心有关，尤其常指原子核能量、核武器、核反应。",
+    memory_cn: "记 nuclear 时想象桃子中间的核：外面是果肉，中心有坚硬核心。原子也有中心核心 atomic nucleus，nuclear energy 就是从原子核内部释放出来的能量。",
+    extension_cn: "nuclear family 表示核心家庭，通常指父母和子女组成的小家庭。nuclear power 是核能；nuclear weapon 是核武器；nucleus 是核。",
+    example_en: "Nuclear energy can produce large amounts of electricity with low carbon emissions.",
+    example_cn: "核能可以以较低碳排放产生大量电力。",
+    components: [
+      { part: "nuc / nucleus", en: "kernel; core", cn: "果仁；核心；核" },
+      { part: "-ar", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "nuclear = core-related.",
+    ety: "Latin nucleus = little nut/kernel. nuclear 的底层是核心。",
+    mem: "像果核一样在中心的东西，就是 nucleus；相关的就是 nuclear。",
+    cmp: "nuclear 强调原子核/核心；atomic 更广泛指原子的；central 强调中心；core 强调核心部分。",
+    read: "nuclear 根据语境可译为核的、原子核的、核能的，也可见 nuclear family 核心家庭。",
+    one_en: "Nuclear means related to a nucleus, especially the core of an atom.",
+    one_cn: "nuclear 是与中心之核有关，常指原子核、核能或核武器。",
+    hook: "nucleus 是果仁小核，nuclear 就是关于核心。"
+  },
+  {
+    word: "basis",
+    core_en: "basis = the underlying base on which something rests or is built",
+    core_cn: "basis 的核心是“底下托住一切的基础”。",
+    etymology_en: "From Greek basis, 'step, pedestal, base', from bainein 'to go, step'.",
+    etymology_cn: "basis 来自希腊语 basis，意思是步伐、台座、底座、基础，源自动词 bainein（走、迈步）。词源画面是脚踩的地方或雕像下面的底座；后来引申为理论、计划、关系、判断所依靠的基础。",
+    memory_cn: "记 basis 时想象一座雕像立在底座上：底座稳，雕像才站得住。on the basis of evidence 就是判断站在证据这个底座上。",
+    extension_cn: "basis 的复数是 bases，容易和 base 的复数同形。basic 是基础的；base 是底部或基地；basement 是地下室。",
+    example_en: "Decisions should be made on the basis of evidence, not emotion.",
+    example_cn: "决策应基于证据，而不是情绪。",
+    components: [
+      { part: "bas / basis", en: "base; step; pedestal", cn: "基础；脚步；底座" },
+      { part: "bainein", en: "to go; step", cn: "走；迈步" }
+    ],
+    core: "basis = supporting base.",
+    ety: "Greek basis = step/base. basis 是让观点或结构站住的底座。",
+    mem: "雕像站在底座上，判断站在证据上：basis。",
+    cmp: "basis 强调依据/基础；base 更具体或广泛；foundation 强调地基；principle 强调原则。",
+    read: "on the basis of 是高频短语，表示“基于……”。",
+    one_en: "A basis is the foundation or reason on which something depends.",
+    one_cn: "basis 是支撑观点、行动或结构的底座和依据。",
+    hook: "basis 是让东西站得住的 base。"
+  },
+  {
+    word: "boost",
+    core_en: "boost = to push something upward or increase it",
+    core_cn: "boost 的核心是“往上推一把”：提高、增强、推动。",
+    etymology_en: "Origin uncertain, probably from dialectal English or Scots meaning 'to push, lift, shove upward'.",
+    etymology_cn: "boost 的词源不完全确定，可能来自英语方言或苏格兰语中“推、举、往上顶”的用法。可靠核心就是一个很有画面感的动作：从下面推一把，让东西上去。",
+    memory_cn: "记 boost 时想象有人从后面托你一把，让你翻过墙。boost confidence 是提升信心；boost sales 是提高销量；booster 是助推器或加强针。",
+    extension_cn: "boost 可作动词和名词。rocket booster 是火箭助推器；booster shot 是加强针；boost morale 是提振士气。",
+    example_en: "The new policy is expected to boost economic growth.",
+    example_cn: "这项新政策预计将促进经济增长。",
+    components: [
+      { part: "boost", en: "push upward; lift; increase", cn: "向上推；抬升；增加" }
+    ],
+    core: "boost = upward push/increase.",
+    ety: "Origin uncertain; best remembered as a physical upward push.",
+    mem: "从下面托一把，让它上去：boost。",
+    cmp: "boost 强调提升推动；increase 强调数量增加；raise 强调抬高；promote 强调促进或晋升。",
+    read: "boost confidence/sales/growth/morale 常译为增强、提高、提振。",
+    one_en: "To boost is to push up, increase, or strengthen something.",
+    one_cn: "boost 是往上推一把，让数量、力量、信心或增长提高。",
+    hook: "boost 就是给它一个向上的助推。"
+  },
+  {
+    word: "rain",
+    core_en: "rain = water falling from clouds in drops",
+    core_cn: "rain 的核心是“云中落下来的水滴”。",
+    etymology_en: "From Old English regn / ren, a native Germanic word for rain.",
+    etymology_cn: "rain 来自古英语 regn / ren，是英语本族日耳曼自然词。它指云中的水凝结成滴，从天空落到地面。这个词很基础，不需要硬拆词根。",
+    memory_cn: "记 rain 时想象云层变厚，水滴从天上落下，土地被打湿。rain 也可抽象表示大量落下或倾泻：questions rained down 表示问题像雨点一样落下。",
+    extension_cn: "rain 可作名词和动词。rainfall 是降雨量；rainy 是下雨的；raincoat 是雨衣；rain forest 是雨林。",
+    example_en: "Heavy rain caused flooding in several streets.",
+    example_cn: "大雨导致几条街道积水。",
+    components: [
+      { part: "rain / regn", en: "native Germanic word for falling water from clouds", cn: "英语本族自然词，表示从云中落下的水" }
+    ],
+    core: "rain = falling cloud water.",
+    ety: "Old English regn/ren = rain. 基础自然词，不宜硬拆。",
+    mem: "云把水滴落下来，就是 rain。",
+    cmp: "rain 是雨；shower 是阵雨；drizzle 是毛毛雨；storm 是暴风雨。",
+    read: "rain down 可比喻大量降临，如 criticism, blows, questions。",
+    one_en: "Rain is water that falls from clouds in drops.",
+    one_cn: "rain 是从云中以水滴形式落下来的雨。",
+    hook: "云落水，就是 rain。"
+  },
+  {
+    word: "reserve",
+    core_en: "reserve = to keep something back for future use",
+    core_cn: "reserve 的核心是“先留住，不立刻用掉”。",
+    etymology_en: "From Latin reservare, from re- 'back' + servare 'to keep, save, guard'.",
+    etymology_cn: "reserve 来自拉丁语 reservare：re- = 向后、留回，servare = 保存、守护。词源画面是把某样东西留在后面，不马上拿出来，以备未来需要。因此 reserve 可表示预留、储备、保护区、保留态度。",
+    memory_cn: "记 reserve 时想象你把一部分水、钱、座位放到后面锁起来：现在不动，关键时刻再用。reserve a table 是预订餐桌；oil reserves 是石油储量；nature reserve 是自然保护区。",
+    extension_cn: "reserve 可作动词和名词。reserved 形容人时表示寡言、矜持，因为情感被“留住”不轻易外露。reservation 是预订，也可表示保留意见。",
+    example_en: "We reserved a room at the hotel for two nights.",
+    example_cn: "我们在酒店预订了一个房间，住两晚。",
+    components: [
+      { part: "re-", en: "back", cn: "回；留在后面" },
+      { part: "serv", en: "keep; save; guard", cn: "保存；守护；保留" }
+    ],
+    core: "reserve = keep back.",
+    ety: "Latin reservare = keep back/save. reserve 是把资源留到以后。",
+    mem: "先锁起来，未来再用：reserve。",
+    cmp: "reserve 强调预留/储备；save 强调保存；book 强调预订；preserve 强调保护维持原状。",
+    read: "reserve 可指储备、保护区、预订，也可指保留态度，要按语境选义。",
+    one_en: "To reserve is to keep something back for future use or a special purpose.",
+    one_cn: "reserve 是把东西留住、预留或储备起来，以备以后使用。",
+    hook: "re + serve：留回去保存。"
+  },
+  {
+    word: "dog",
+    core_en: "dog = a domesticated canine animal, and sometimes to follow persistently",
+    core_cn: "dog 的核心是“狗”，引申为像狗一样紧跟不放。",
+    etymology_en: "From Old English docga, a word of uncertain origin that replaced older hound for the general animal in many uses.",
+    etymology_cn: "dog 来自古英语 docga，深层来源不确定。英语里原本 hound 更常作狗的通称，后来 dog 逐渐成为普通词。因为狗会追踪、紧跟，dog 作动词还可表示“纠缠、困扰、跟踪”。",
+    memory_cn: "记 dog 时先想家犬：忠诚、嗅觉强、会追踪。His career was dogged by scandal 里 dogged 不是“像狗一样可爱”，而是丑闻像狗追人一样一直跟着他、甩不掉。",
+    extension_cn: "dog 可指狗，也可在习语中出现：top dog 是头号人物；underdog 是弱势一方；dogged 是顽强的或被纠缠的，取决于语境。",
+    example_en: "The dog followed the children all the way home.",
+    example_cn: "那只狗一路跟着孩子们回家。",
+    components: [
+      { part: "dog / docga", en: "dog; origin uncertain", cn: "狗；来源不确定" }
+    ],
+    core: "dog = canine companion/follower.",
+    ety: "Old English docga, origin uncertain. 不要硬拆；记住它替代 hound 成为普通“狗”。",
+    mem: "狗会跟随和追踪，所以 dog 也能表示纠缠不放。",
+    cmp: "dog 是狗的普通词；hound 原指猎犬或追踪犬；puppy 是小狗；canine 更正式，犬科的。",
+    read: "dog 作动词或 dogged/doggedly 时常与持续追踪、困扰或顽强有关。",
+    one_en: "A dog is a domesticated canine; to dog someone is to follow or trouble them persistently.",
+    one_cn: "dog 是狗；作动词时可表示像狗追踪一样纠缠、困扰。",
+    hook: "dog 会跟着你，问题也可能 dog you。"
+  }
+]);

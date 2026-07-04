@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "honor",
+    core_en: "honor = high respect, moral worth, or public recognition",
+    core_cn: "honor 的核心是“被公开承认的尊严和价值”，所以是荣耀、荣誉、尊重。",
+    etymology_en: "From Old French honor/onor, from Latin honor/honos 'esteem, dignity, office, public mark of respect'. The word begins with public respect and social dignity, then extends to moral integrity and acts done as a sign of respect.",
+    etymology_cn: "honor 来自古法语 honor / onor，深层是拉丁语 honor / honos，意思是尊敬、尊严、官职、公开表示敬意的荣誉。它的核心不是单纯“开心被夸”，而是一个人的品格、地位或贡献被共同体承认为值得尊重。美国英语拼 honor，英式常拼 honour。",
+    memory_cn: "记 honor 时，想象一个人站在众人面前接受勋章：这个勋章不是钱，而是社会对其贡献、勇气或品格的公开承认。honor 也可以内化成 honor code 荣誉准则，即一个人不愿违背的道德底线。",
+    extension_cn: "in honor of 为纪念/向……致敬；honor one's promise 信守承诺；honor code 荣誉准则；guest of honor 贵宾；honorable 光荣的、可敬的；honorary 荣誉的。",
+    example_en: "The award honors scientists who have made major contributions to public health.",
+    example_cn: "这个奖项表彰为公共卫生作出重大贡献的科学家。",
+    components: [
+      { part: "honor/honos", en: "esteem, dignity, public respect", cn: "尊敬、尊严、公开敬意" }
+    ],
+    core: "recognized dignity and respect",
+    ety: "honor < Latin honor/honos = esteem, dignity, public respect. It names respect publicly given and morally held.",
+    mem: "众人把尊重和认可授予一个值得的人：honor。",
+    cmp: "honor 强调荣誉/尊严/尊重；glory 更偏辉煌名声；respect 是尊重；reputation 是名声；award 是奖项。",
+    read: "honor 可作名词和动词；in honor of 是高频短语。honor a promise = 履行承诺，不是“荣耀一个承诺”。",
+    one_en: "Honor is dignity and respect recognized by others and upheld by oneself.",
+    one_cn: "honor 是被他人承认、也被自己坚守的尊严和荣誉。",
+    hook: "public respect"
+  },
+  {
+    word: "vitamin",
+    core_en: "vitamin = a small organic nutrient needed for life and health",
+    core_cn: "vitamin 的核心是“维持生命所需的微量营养物质”，也就是维生素。",
+    etymology_en: "Coined in the early 20th century as vitamine by Casimir Funk, from Latin vita 'life' + amine, because he thought these life-needed substances were amines. Later scientists found not all are amines, so the final -e was dropped: vitamin.",
+    etymology_cn: "vitamin 是 20 世纪初科学构词。Casimir Funk 最初造词 vitamine：vita（拉丁语，生命）+ amine（胺类化合物），因为他以为这些维持生命所必需的物质都是胺。后来发现并非所有维生素都是胺，于是英语去掉词尾 e，变成 vitamin。中文“维生素”正好抓住 vita = life 的核心。",
+    memory_cn: "记 vitamin 时，想象身体像一台复杂机器，不只需要大量燃料，还需要少量关键小零件。维生素量很小，但缺了会出大问题，如维生素 C 缺乏可导致坏血病。",
+    extension_cn: "vitamin C 维生素C；vitamin D 维生素D；vitamin deficiency 维生素缺乏；dietary vitamins 膳食维生素；multivitamin 复合维生素；vital 生命攸关的，同源 vita 线。",
+    example_en: "A balanced diet usually provides the vitamins the body needs.",
+    example_cn: "均衡饮食通常能提供身体所需的维生素。",
+    components: [
+      { part: "vita", en: "life", cn: "生命" },
+      { part: "amine", en: "a class of nitrogen-containing compounds", cn: "胺类化合物" }
+    ],
+    core: "life-needed micronutrient",
+    ety: "vitamin was coined from vita = life + amine; the -e was dropped when not all vitamins proved to be amines.",
+    mem: "少量却维持生命的小营养零件：vitamin。",
+    cmp: "vitamin 是维生素；mineral 是矿物质；nutrient 是营养素总称；supplement 是补充剂；protein 是蛋白质。",
+    read: "vitamin deficiency 表示维生素缺乏。注意 vitamin 是可数名词：different vitamins。",
+    one_en: "A vitamin is a tiny life-supporting nutrient the body must obtain.",
+    one_cn: "vitamin 是身体维持生命和健康所需的微量营养素。",
+    hook: "vita = life"
+  },
+  {
+    word: "transaction",
+    core_en: "transaction = an act of carrying out business, exchange, or a recorded operation",
+    core_cn: "transaction 的核心是“一件被完成的交换或业务操作”，所以是交易、业务、事务处理。",
+    etymology_en: "From Latin transactio, from transigere 'to carry through, accomplish, settle', built from trans- 'across, through' + agere 'to drive, do, act'. A transaction is something acted through to completion between parties.",
+    etymology_cn: "transaction 来自拉丁语 transactio，源自动词 transigere，意思是完成、解决、办理到底，由 trans-（穿过、跨过）+ agere（做、驱动、行动）构成。词源画面是双方之间有一件事，从开始被推进到完成。商业上就是交易；数据库里 transaction 是一组要么全部完成、要么全部撤回的操作。",
+    memory_cn: "记 transaction 时，想象买东西刷卡：商品、价格、付款、记录都穿过系统完成一次闭环。trans- 是跨过，act/agere 是行动；transaction 是行动被推过全过程。",
+    extension_cn: "financial transaction 金融交易；business transaction 商业交易；transaction cost 交易成本；online transaction 在线交易；database transaction 数据库事务；transact 办理、交易。",
+    example_en: "Every online transaction must be recorded securely.",
+    example_cn: "每一笔在线交易都必须被安全记录。",
+    components: [
+      { part: "trans-", en: "across, through", cn: "跨过、贯穿" },
+      { part: "agere/act", en: "to do, drive, act", cn: "做、推动、行动" },
+      { part: "-tion", en: "action/result noun suffix", cn: "动作或结果名词后缀" }
+    ],
+    core: "action carried through between parties",
+    ety: "transaction < Latin transigere = carry through/settle, from trans- through + agere do/drive.",
+    mem: "双方之间的一件事被系统推进到完成闭环：transaction。",
+    cmp: "transaction 强调一笔交易或事务操作；trade 强调买卖交换；deal 是交易/协议；operation 是操作；business 泛指商业活动。",
+    read: "transaction 在金融、商业、数据库语境都高频，核心都是“被完整处理的一次业务”。",
+    one_en: "A transaction is an action carried through to completion between parties or systems.",
+    one_cn: "transaction 是双方或系统之间被完整处理的一次交易/操作。",
+    hook: "trans + act = act through"
+  },
+  {
+    word: "relief",
+    core_en: "relief = the easing or lifting of pain, pressure, duty, or anxiety",
+    core_cn: "relief 的核心是“压力被抬走后轻松下来”，所以是宽慰、缓解、救济。",
+    etymology_en: "From Old French relief, from relever 'to raise, lift up', from Latin relevare 'to raise, lighten', from re- 'again, back' + levare 'to lift, make light'. Relief is literally a lifting that makes a burden lighter.",
+    etymology_cn: "relief 来自古法语 relief，源自 relever（抬起、重新扶起），深层是拉丁语 relevare：re-（再次、回）+ levare（举起、变轻）。所以 relief 的词源画面是肩上的重物被抬走，人一下轻松了。痛苦减轻是 pain relief，焦虑放下是 a sense of relief，灾后救援也是 relief。",
+    memory_cn: "记 relief 时，想象你背着很重的包，终于有人帮你拿下来，肩膀轻了，心也松了。这种“负担被 lifted”的感觉就是 relief。",
+    extension_cn: "pain relief 止痛/缓解疼痛；a sigh of relief 松了一口气；disaster relief 灾害救济；relief fund 救济基金；relieve 缓解、解除；relieved 感到宽慰的。",
+    example_en: "She felt a great sense of relief when she heard that her family was safe.",
+    example_cn: "听到家人平安时，她感到如释重负。",
+    components: [
+      { part: "re-", en: "again, back", cn: "再次、回" },
+      { part: "levare", en: "to lift, make light", cn: "举起、使变轻" }
+    ],
+    core: "burden lifted lighter",
+    ety: "relief < Latin relevare = raise/lighten, from re- + levare lift. Relief is a burden being lifted.",
+    mem: "肩上的重物被抬走，那口气终于松下来：relief。",
+    cmp: "relief 强调负担减轻后的宽慰或救济；comfort 是安慰；aid 是援助；release 是释放；ease 是减轻。",
+    read: "relief 可指情绪宽慰、疼痛缓解、灾害救济，也可在地理中指地形起伏。",
+    one_en: "Relief is the feeling or help that comes when a burden is lifted.",
+    one_cn: "relief 是负担被抬走后产生的轻松，或帮助别人减轻负担。",
+    hook: "levare = lift"
+  },
+  {
+    word: "civil",
+    core_en: "civil = relating to citizens, public society, law, or polite behavior",
+    core_cn: "civil 的核心是“属于公民社会的”，所以是公民的、民事的、文明礼貌的。",
+    etymology_en: "From Latin civilis 'relating to citizens', from civis 'citizen'. The word first belongs to the city/citizen sphere, not the military or religious sphere. From orderly citizen life came civil law, civil rights, civil service, and civil politeness.",
+    etymology_cn: "civil 来自拉丁语 civilis，意思是公民的、城市共同体的，来自 civis（公民）。它的核心是 citizen life：人与人作为公民在公共秩序、法律和社会礼貌中相处。因此 civil law 是民法，civil rights 是公民权利，civil behavior 是文明礼貌行为，civilian 是平民。",
+    memory_cn: "记 civil 时，想象古罗马城市中的公民：他们不在战场上，而在公共广场、法庭、行政系统中处理共同生活。civil 的核心是公民社会的秩序。",
+    extension_cn: "civil rights 公民权利；civil law 民法；civil war 内战；civil service 公务员系统；civil society 公民社会；civilian 平民；civic 城市/公民的。",
+    example_en: "The movement fought for equal civil rights for all citizens.",
+    example_cn: "这场运动为所有公民争取平等的公民权利。",
+    components: [
+      { part: "civis", en: "citizen", cn: "公民" },
+      { part: "-ilis/-il", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "of citizens and public order",
+    ety: "civil < Latin civilis = of citizens, from civis = citizen. Public citizen life gives the legal and polite senses.",
+    mem: "公民在城市共同体里依法、礼貌、有秩序地生活：civil。",
+    cmp: "civil 强调公民/民事/文明；civic 偏城市或公民职责；civilian 是平民；polite 是礼貌；legal 是法律的。",
+    read: "civil war 是内战，civil law 是民法，civil rights 是公民权利；不要都译成“文明”。",
+    one_en: "Civil means belonging to citizens, public order, and non-military society.",
+    one_cn: "civil 是属于公民社会、民事法律和公共礼貌秩序的。",
+    hook: "civis = citizen"
+  },
+  {
+    word: "mirror",
+    core_en: "mirror = a reflective surface that shows an image; also something that reflects a condition or truth",
+    core_cn: "mirror 的核心是“能反照出形象的表面”，引申为反映现实的东西。",
+    etymology_en: "From Old French mireor, from mirer 'to look at, gaze', from Latin mirari 'to wonder at, admire'. A mirror is historically an object one looks into, often with wonder. The reflective sense becomes a metaphor for revealing or reflecting reality.",
+    etymology_cn: "mirror 来自古法语 mireor，源自动词 mirer（看、凝视），深层是拉丁语 mirari（惊奇地看、赞叹）。所以 mirror 的历史画面是人盯着某物看，尤其是能映出自己形象的东西。后来 mirror 也可作动词：art mirrors society，艺术反映社会。",
+    memory_cn: "记 mirror 时，想象人第一次在清水或金属镜面中看到自己，会惊奇地盯着看。mirror 不只是玻璃镜子，也是一种“把真实样子反回来”的东西。",
+    extension_cn: "look in the mirror 照镜子；rear-view mirror 后视镜；mirror image 镜像；mirror society 反映社会；mirroring 镜像/映射；admire 与 mirari 的惊看赞叹线相关。",
+    example_en: "The novel mirrors the fears and hopes of its age.",
+    example_cn: "这部小说反映了其时代的恐惧与希望。",
+    components: [
+      { part: "mirari", en: "to wonder at, admire, look with surprise", cn: "惊奇地看、赞叹" },
+      { part: "mirer/mirer", en: "to look at, gaze", cn: "观看、凝视" }
+    ],
+    core: "surface/object that reflects what is looked at",
+    ety: "mirror < Old French mireor < mirer look at < Latin mirari wonder/admire. It is what one gazes into and what reflects back.",
+    mem: "一个让你凝视并看见自己真实样子的表面：mirror。",
+    cmp: "mirror 是镜子或反映；reflect 强调反射/反映动作；image 是图像；reflection 是倒影/反思；copy 是复制品。",
+    read: "mirror 作动词常表示“反映”：data mirror trends, literature mirrors society。",
+    one_en: "A mirror reflects an image back to the one who looks.",
+    one_cn: "mirror 是把你所看之物反照回来的表面或媒介。",
+    hook: "mirari = gaze in wonder"
+  },
+  {
+    word: "costly",
+    core_en: "costly = expensive, or involving great loss, effort, or sacrifice",
+    core_cn: "costly 的核心是“代价很高”，可以是钱贵，也可以是损失大。",
+    etymology_en: "From cost + -ly. Cost comes from Old French coster, from Latin constare 'to stand together, cost', from con- 'together' + stare 'to stand'. The price is what a thing stands at; costly means standing at a high price or high consequence.",
+    etymology_cn: "costly 来自 cost + -ly。cost 深层来自拉丁语 constare，意思是共同站立、确定、花费，由 con-（一起）+ stare（站立）构成。价格可以理解为某物“站定”的数值。costly 就是这个代价站得很高：costly mistake 是代价高昂的错误，不一定只是花钱。",
+    memory_cn: "记 costly 时，想象价格牌高高挂起：买它要付很多钱；再想象一个错误让公司失去客户、名誉和时间，这也是 costly，因为代价很高。",
+    extension_cn: "costly mistake 代价高昂的错误；costly war 代价惨重的战争；costly equipment 昂贵设备；cost 费用、代价；at all costs 不惜一切代价；cost-effective 性价比高的。",
+    example_en: "Ignoring early warnings proved to be a costly mistake.",
+    example_cn: "忽视早期警告后来证明是一个代价高昂的错误。",
+    components: [
+      { part: "con-", en: "together", cn: "一起" },
+      { part: "stare", en: "to stand", cn: "站立、确定" },
+      { part: "-ly", en: "adjective-forming suffix here meaning having the quality of", cn: "形容词后缀，表示具有……性质" }
+    ],
+    core: "high in price or consequence",
+    ety: "costly < cost < Latin constare = stand at/cost, from con- + stare stand. Costly stands at a high price or consequence.",
+    mem: "价格或后果站得很高，付起来很痛：costly。",
+    cmp: "costly 强调代价高；expensive 偏价格贵；valuable 是有价值；dear 可贵/昂贵；damaging 强调造成损害。",
+    read: "costly 常修饰 mistake, war, delay, equipment。costly mistake 多指后果严重，不一定金钱昂贵。",
+    one_en: "Costly means carrying a high price or painful consequence.",
+    one_cn: "costly 是需要付出很高金钱或后果代价的。",
+    hook: "high cost"
+  },
+  {
+    word: "plus",
+    core_en: "plus = added to; also a positive amount or advantage",
+    core_cn: "plus 的核心是“更多、加上”，所以是加号、加上、正的、有利因素。",
+    etymology_en: "From Latin plus 'more'. In mathematics it marks addition and positive quantity. From 'more' came the general sense of an added advantage, as in 'a plus'.",
+    etymology_cn: "plus 直接来自拉丁语 plus，意思是更多。数学里 plus sign 是加号，表示把数量加上去；正数是 plus number；日常里 a plus 是额外优点，因为它让整体“多一项好处”。",
+    memory_cn: "记 plus 时，脑中直接出现 + 号：左边已有，右边再加一点。plus 的核心永远是 more / added。experience is a plus，就是经验能给候选人额外加分。",
+    extension_cn: "plus sign 加号；two plus two 二加二；plus point 优点；a plus advantage 加分项；plus or minus 正负、上下浮动；A+ A加。",
+    example_en: "Experience with data analysis is a plus for this job.",
+    example_cn: "有数据分析经验对这份工作来说是一个加分项。",
+    components: [
+      { part: "plus", en: "Latin word meaning more", cn: "拉丁语中更多" }
+    ],
+    core: "more added on",
+    ety: "plus < Latin plus = more. Addition and advantage both grow from the idea of more.",
+    mem: "一个 + 号把东西加上去，多出来的好处也是 plus。",
+    cmp: "plus 表示加上/正的/优点；add 是动词加；positive 是正的或积极的；advantage 是优势；bonus 是额外奖励。",
+    read: "plus 可作介词、名词、形容词。a plus = 加分项，plus or minus = 正负/大约。",
+    one_en: "Plus means more added to what is already there.",
+    one_cn: "plus 是在原有基础上再加，多出来就是加分。",
+    hook: "plus = more"
+  },
+  {
+    word: "chip",
+    core_en: "chip = a small piece broken off; also a thin slice of food or a microelectronic piece",
+    core_cn: "chip 的核心是“从整体上削下或碎裂出的一小片”，后来指薯片、筹码、芯片。",
+    etymology_en: "From Old English cipp/cippian related to a small piece of wood or cutting. The core image is a small fragment cut or broken off. From small piece came wood chip, potato chip, poker chip, and silicon chip.",
+    etymology_cn: "chip 来自古英语 cipp / cippian 一类词，和小木片、削片、切削动作有关。核心画面是从整体上削下、碎下的一小片。木片是 chip，土豆切成薄片炸出来是 potato chip，赌场筹码是小片状 token，硅片上的微型电子器件也叫 chip。",
+    memory_cn: "记 chip 时，想象木头被斧头削下一小片。这个“小片”可以是木片、薯片、筹码，也可以是现代电子芯片：本质都是小而扁、从材料中切分出来的 piece。",
+    extension_cn: "wood chip 木片；potato chip 薯片；computer chip 电脑芯片；poker chip 扑克筹码；chip away at 一点点削弱；a chip on one's shoulder 心怀怨气。",
+    example_en: "The new phone uses a faster and more efficient chip.",
+    example_cn: "这款新手机使用了更快、更高效的芯片。",
+    components: [
+      { part: "chip/cipp", en: "small piece cut or broken off", cn: "削下或碎裂出的小片" }
+    ],
+    core: "small cut-off piece",
+    ety: "chip < Old English cipp/cippian, tied to small cut pieces. The fragment image expands to food, tokens, and microelectronics.",
+    mem: "从木头上削下一小片，这个小片一路变成薯片、筹码和芯片：chip。",
+    cmp: "chip 是小片/芯片/筹码；piece 是块；fragment 是碎片；slice 是薄片；microchip 是微芯片。",
+    read: "chip away at 表示一点点削弱；chip on one's shoulder 是怨气或好斗心理。",
+    one_en: "A chip is a small piece cut from a larger whole.",
+    one_cn: "chip 是从整体中切下或碎出的小片。",
+    hook: "small cut-off piece"
+  },
+  {
+    word: "insert",
+    core_en: "insert = to put something into or between other things",
+    core_cn: "insert 的核心是“把东西放进中间或里面”，所以是插入、嵌入。",
+    etymology_en: "From Latin inserere 'to put in, insert, implant', from in- 'in, into' + serere 'to join, link, plant in a row'. The word pictures placing something into a prepared space or sequence.",
+    etymology_cn: "insert 来自拉丁语 inserere，意思是放入、插入、植入，由 in-（进入）+ serere（连接、排列、播种）构成。词源画面是把一个东西放进已有序列、空间或结构中：插入一句话、插入图片、插入卡片、植入设备。",
+    memory_cn: "记 insert 时，想象书页中间留了一个空位，你把一张纸片塞进去。in- 是进入，sert/serere 是连接排列，insert 就是把新东西接入原来的结构。",
+    extension_cn: "insert a card 插入卡片；insert a sentence 插入一句话；insert image 插入图片；insertion 插入；inserted material 插入材料；assert/desert 等有不同词源线，别混。",
+    example_en: "Please insert your card and enter your password.",
+    example_cn: "请插入银行卡并输入密码。",
+    components: [
+      { part: "in-", en: "in, into", cn: "进入、放入" },
+      { part: "serere", en: "to join, link, plant in a row", cn: "连接、排列、播种" }
+    ],
+    core: "put into a sequence or space",
+    ety: "insert < Latin inserere = put in/implant, from in- into + serere join or plant in a row.",
+    mem: "把一张纸、一句话、一张卡塞进已有结构中：insert。",
+    cmp: "insert 强调插入内部或中间；put 放置最普通；include 强调包含；embed 强调嵌入固定；inject 强调注入。",
+    read: "insert 常用于文档、数据库、设备操作：insert text/card/record/image。",
+    one_en: "To insert is to put something into a space or sequence.",
+    one_cn: "insert 是把东西放进已有空间或序列中。",
+    hook: "in + serere = join into"
+  }
+]);

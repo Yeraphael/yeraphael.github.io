@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "hence",
+    core_en: "hence = from here, from this time, or as a result of this",
+    core_cn: "hence 的核心不是只背“因此”，而是“从这里/从这个点推出去”。",
+    etymology_en: "hence comes from Middle English hennes, from Old English heonan, meaning away from here or from this place. The older spatial meaning 'from here' later developed into logical meaning 'from this fact, therefore'.",
+    etymology_cn: "hence 来自中古英语 hennes，更早是古英语 heonan，意思是“从这里离开、从此处”。它最早是空间方向：从这里出发；后来变成逻辑方向：从这个事实出发，所以得出结论。",
+    memory_cn: "记 hence，可以想象你站在一个点上画箭头：从这里往外走，是空间 hence；从这个原因往外推，是逻辑 hence。因此 hence 比 so 更正式，有“由此可得”的推理感。",
+    extension_cn: "hence the problem 是因此产生这个问题；two years hence 是两年后；henceforth 是从今以后；hence 可用于正式写作中的因果推论。",
+    example_en: "The evidence was weak; hence, the case was dismissed.",
+    example_cn: "证据不足，因此案件被驳回。",
+    components: [
+      { part: "heonan", en: "away from here, from this place", cn: "从这里离开、从此处" }
+    ],
+    core: "from this point",
+    ety: "Middle English hennes < Old English heonan = away from here; later logical 'therefore'.",
+    mem: "hence 是从这个点推出去：地点上从这里，逻辑上由此可得。",
+    cmp: "hence is formal therefore; thus is also formal and result-focused; so is common; therefore is explicit logical consequence.",
+    read: "hence 后可直接接名词短语：hence the need for reform = 因此需要改革。",
+    one_en: "Hence means from this point, and therefore from this reason.",
+    one_cn: "hence 是从此处或从此理推出去。",
+    hook: "从这里出发，所以得到结论。"
+  },
+  {
+    word: "celebrity",
+    core_en: "celebrity = fame or a famous person who is publicly celebrated",
+    core_cn: "celebrity 的核心不是普通“有名”，而是“被公众反复谈论、赞扬、观看的人或名声”。",
+    etymology_en: "celebrity comes from Latin celebritas, fame, crowdedness, or renown, from celeber, frequented, crowded, or famous. The word moved from a place or event filled with people to the public fame surrounding a person.",
+    etymology_cn: "celebrity 来自拉丁语 celebritas，意思包括“名声、热闹、人群聚集、声望”，源于 celeber“人多的、常被访问的、著名的”。所以 celebrity 的底层是人群聚焦：很多人知道、谈论、围观。",
+    memory_cn: "记 celebrity，可以想象红毯两边挤满人和摄像机。celebrity 不是私人优秀，而是被大众视线包围。celebrate 也同源，都是公开聚集、宣扬、庆祝的感觉。",
+    extension_cn: "celebrity culture 是名人文化；celebrity status 是名人地位；become a celebrity 是成为名人；celebrated writer 是著名作家。",
+    example_en: "The actor became a celebrity after the film's success.",
+    example_cn: "这部电影成功后，那位演员成了名人。",
+    components: [
+      { part: "celeber", en: "crowded, frequented, famous", cn: "人多的、常被访问的、著名的" },
+      { part: "-ity", en: "state or quality", cn: "状态或性质" }
+    ],
+    core: "public fame / famous person",
+    ety: "Latin celebritas < celeber = crowded, frequented, famous.",
+    mem: "celebrity 是被人群和镜头围住的名声：大家都看、都谈、都知道。",
+    cmp: "celebrity is public fame/person; fame is renown; star is entertainment-focused; public figure includes politicians and officials.",
+    read: "celebrity 可指“名声”也可指“名人”，现代更常指名人本人。",
+    one_en: "Celebrity is fame made visible by public attention.",
+    one_cn: "celebrity 是被公众注意力照亮的名声或名人。",
+    hook: "人群聚焦，就成 celebrity。"
+  },
+  {
+    word: "prior",
+    core_en: "prior = earlier in time, order, or importance",
+    core_cn: "prior 的核心是“在前面”：时间在前、顺序在前、重要性在前。",
+    etymology_en: "prior comes from Latin prior, meaning former, earlier, or first of two. It is related to prae, before. The core idea is precedence: something comes before another.",
+    etymology_cn: "prior 来自拉丁语 prior，意思是“前一个、较早的、二者中在前的”，和 prae“在前”有关。它的核心是 precedence：某物在另一个东西之前。",
+    memory_cn: "记 prior，可以想象排队时站在前面的那一个。prior experience 是之前经验；prior approval 是事先批准；prior to 是在……之前。它比 before 更正式，常用于学术和法律语境。",
+    extension_cn: "prior to 是在……之前；prior knowledge 是先前知识；prior approval 是事先批准；priority 是优先权；prioritize 是优先处理。",
+    example_en: "Applicants with prior experience will be considered first.",
+    example_cn: "有先前经验的申请者将被优先考虑。",
+    components: [
+      { part: "prior", en: "former, earlier, first of two", cn: "前者、较早者、二者中在前者" },
+      { part: "prae", en: "before", cn: "在前" }
+    ],
+    core: "coming before",
+    ety: "Latin prior = earlier/former/first of two; related to prae = before.",
+    mem: "prior 是站在前面的：时间前、顺序前、权重也可能更前。",
+    cmp: "prior is formal earlier/before; previous is earlier in sequence; former contrasts with latter; priority is importance/order first.",
+    read: "prior to 是介词短语，后接名词或 -ing，不直接接完整句。",
+    one_en: "Prior means placed before another in time, order, or importance.",
+    one_cn: "prior 是在时间、顺序或重要性上位于前面。",
+    hook: "prior 站在前，priority 先处理。"
+  },
+  {
+    word: "forever",
+    core_en: "forever = for all future time; continually or permanently",
+    core_cn: "forever 的核心是“往前的时间一直延伸，没有终点”。",
+    etymology_en: "forever is formed from for plus ever. Ever comes from Old English aefre, at any time or always. Together the word means for ever, through all time ahead.",
+    etymology_cn: "forever = for + ever。ever 来自古英语 aefre，意思是“在任何时候、一直”。合起来就是 for ever：贯穿所有未来时间，所以是永远、永久。",
+    memory_cn: "记 forever，可以想象一条时间线从现在一直向前延伸，箭头没有终点。I will remember it forever 是记忆一直延续；forever changing 有时表示“总是在变”。",
+    extension_cn: "forever and ever 是永永远远；last forever 是永存；forever young 是永远年轻；forever doing something 可表示老是做某事，常带抱怨。",
+    example_en: "The old song will stay in my memory forever.",
+    example_cn: "这首老歌会永远留在我的记忆里。",
+    components: [
+      { part: "for", en: "through, during", cn: "贯穿、持续" },
+      { part: "ever", en: "always, at any time", cn: "一直、任何时候" }
+    ],
+    core: "for all time ahead",
+    ety: "for + ever; ever < Old English aefre = always/at any time.",
+    mem: "forever 是时间箭头没有终点：一直往前，一直持续。",
+    cmp: "forever means for all future time; always can include all times generally; permanently stresses no change; eternally is more poetic/religious.",
+    read: "forever doing something 可表示“老是……”，不一定真是永远。",
+    one_en: "Forever means for all the time that stretches ahead.",
+    one_cn: "forever 是未来时间一直延伸下去。",
+    hook: "for ever：贯穿所有时间。"
+  },
+  {
+    word: "machinery",
+    core_en: "machinery = machines collectively; also the system of parts that makes something operate",
+    core_cn: "machinery 的核心是“一整套机器或运转机制”。",
+    etymology_en: "machinery comes from machine plus -ery. Machine goes through Latin machina from Greek mekhane, a device, machine, or contrivance. Machinery can mean physical machines or the organized mechanism of a system.",
+    etymology_cn: "machinery = machine + -ery。machine 经由拉丁语 machina 来自希腊语 mekhane，意思是“机器、装置、巧妙设计”。machinery 指机器总称，也可指一个系统背后的运转机构。",
+    memory_cn: "记 machinery，可以想象工厂里一整排齿轮、传送带、发动机一起运作。政治 machinery、legal machinery 则是抽象机器：机构、程序、人员一起让系统运转。",
+    extension_cn: "heavy machinery 是重型机械；farm machinery 是农业机械；government machinery 是政府机构运转系统；machinery of justice 是司法机制。",
+    example_en: "The factory replaced old machinery with automated equipment.",
+    example_cn: "工厂用自动化设备替换了旧机械。",
+    components: [
+      { part: "mekhane", en: "machine, device, contrivance", cn: "机器、装置、巧妙设计" },
+      { part: "-ery", en: "collection or system", cn: "集合或系统" }
+    ],
+    core: "machine system",
+    ety: "machine + -ery; machine < Latin machina < Greek mekhane = device/machine.",
+    mem: "machinery 是一套会运转的机器群：工厂如此，政府和法律系统也可以像机器。",
+    cmp: "machinery is collective machines/system; machine is one device; mechanism is working arrangement; equipment is tools/devices for use.",
+    read: "machinery 不一定都是金属机器，也可指制度机器、运作机制。",
+    one_en: "Machinery is the set of machines or mechanisms that make work happen.",
+    one_cn: "machinery 是让工作运转的一整套机器或机制。",
+    hook: "一台 machine，一整套 machinery。"
+  },
+  {
+    word: "census",
+    core_en: "census = an official count of people or things in a population",
+    core_cn: "census 的核心是“官方清点人口或总体数量”。",
+    etymology_en: "census comes from Latin census, a registering and assessing of citizens and property, from censere, to assess, rate, or count. In Rome the census was tied to taxation, military service, and civic ranking.",
+    etymology_cn: "census 来自拉丁语 census，意思是“登记、评估公民和财产”，源自动词 censere“评估、估价、清点”。在古罗马，census 与税收、兵役、公民等级有关，不只是数人头。",
+    memory_cn: "记 census，可以想象政府挨家挨户登记：有多少人、住在哪里、年龄结构如何。现代人口普查用于政策、教育、住房和资源分配。",
+    extension_cn: "population census 是人口普查；census data 是普查数据；conduct a census 是进行普查；census taker 是普查员。",
+    example_en: "The national census is conducted every ten years.",
+    example_cn: "全国人口普查每十年进行一次。",
+    components: [
+      { part: "censere", en: "to assess, rate, count", cn: "评估、估价、清点" }
+    ],
+    core: "official count/assessment",
+    ety: "Latin census = registration/assessment < censere = assess/count.",
+    mem: "census 是国家级点名和登记：数人口，也为治理和资源分配服务。",
+    cmp: "census counts the whole population; survey samples people; poll asks opinions; register records names.",
+    read: "census 往往强调官方、全面、周期性。",
+    one_en: "A census is an official counting and recording of a population.",
+    one_cn: "census 是官方对人口或总体进行清点登记。",
+    hook: "罗马登记公民和财产，现代人口普查。"
+  },
+  {
+    word: "fade",
+    core_en: "fade = to gradually lose color, brightness, sound, strength, or presence",
+    core_cn: "fade 的核心是“慢慢变淡、变弱、消失”。",
+    etymology_en: "fade comes from Old French fader, to become weak or lose freshness, from fade meaning dull or insipid. The deeper origin is uncertain. The core image is freshness, color, or force draining away.",
+    etymology_cn: "fade 来自古法语 fader“变弱、失去新鲜感”，源于 fade“乏味的、无光泽的、淡的”。更深来源不完全确定。它的核心是颜色、声音、力量或存在感一点点流失。",
+    memory_cn: "记 fade，可以想象一张照片被太阳晒久了，颜色逐渐变浅；音乐慢慢变小；记忆慢慢模糊；希望也可能 fade。它不是突然消失，而是渐渐淡出。",
+    extension_cn: "fade away 是逐渐消失；fade out 是淡出；faded jeans 是褪色牛仔裤；memory fades 是记忆淡去。",
+    example_en: "The sound of the train faded into the distance.",
+    example_cn: "火车的声音渐渐消失在远方。",
+    components: [
+      { part: "fade", en: "dull, weak, insipid; deeper origin uncertain", cn: "暗淡的、弱的、乏味的；更深来源不确定" }
+    ],
+    core: "gradual loss",
+    ety: "Old French fader = become weak/lose freshness; deeper origin uncertain.",
+    mem: "fade 是慢慢淡出：颜色淡，声音远，记忆弱，希望也会退。",
+    cmp: "fade is gradual loss; disappear can be sudden or gradual; vanish suggests sudden disappearance; weaken stresses loss of strength.",
+    read: "fade out 常用于声音、画面、灯光淡出。",
+    one_en: "To fade is to lose presence little by little.",
+    one_cn: "fade 是一点点失去颜色、声音、力量或存在感。",
+    hook: "不是消失，是慢慢淡掉。"
+  },
+  {
+    word: "addict",
+    core_en: "addict = a person strongly bound to a habit or substance; to cause such dependence",
+    core_cn: "addict 的核心不是简单“喜欢”，而是“被某种东西绑过去、离不开”。",
+    etymology_en: "addict comes from Latin addictus, assigned, surrendered, or bound over, from addicere, to award or devote, built from ad- to and dicere to say or declare. In Roman law a debtor could be assigned to a creditor; later the word shifted to being enslaved by habit.",
+    etymology_cn: "addict 来自拉丁语 addictus“被判给、被交付、被绑定”，源自动词 addicere“宣告给、判给、献给”，由 ad- “朝向”加 dicere“说、宣布”构成。在罗马法律语境中，债务人可能被判给债主；后来引申为被习惯或物质控制。",
+    memory_cn: "记 addict，可以想象法官一宣布，人就被交给某个力量。现代 addict 是被毒品、游戏、手机、赌博等“判给”了习惯，像失去自由一样被牵着走。",
+    extension_cn: "drug addict 是吸毒成瘾者；be addicted to 是对……上瘾；addiction 是成瘾；addictive 是使人上瘾的。",
+    example_en: "He became addicted to online games and lost interest in school.",
+    example_cn: "他沉迷网络游戏，失去了对学校的兴趣。",
+    components: [
+      { part: "ad-", en: "to, toward", cn: "朝向、交给" },
+      { part: "dicere", en: "to say, declare", cn: "说、宣布" }
+    ],
+    core: "bound over to a habit",
+    ety: "Latin addictus < addicere = assign/award/devote; ad- to + dicere declare.",
+    mem: "addict 是被宣布交给某种东西：习惯成了主人，人被牵走。",
+    cmp: "addict is dependent person; enthusiast likes strongly but freely; habit is repeated behavior; obsession is consuming thought.",
+    read: "be addicted to 后接名词或 -ing，强调依赖和难以摆脱。",
+    one_en: "An addict is someone bound over to a substance or habit.",
+    one_cn: "addict 是被某种物质或习惯绑住、难以脱身的人。",
+    hook: "被判给习惯，就成 addict。"
+  },
+  {
+    word: "anyway",
+    core_en: "anyway = in any case, regardless of what has been said or what happens",
+    core_cn: "anyway 的核心是“无论走哪条路，结论仍然这样”。",
+    etymology_en: "anyway is a compound of any plus way. Any means one or some without restriction; way means path or manner. Together it means by any path or in any case.",
+    etymology_cn: "anyway = any + way。any 表示“任何一个、无论哪个”，way 表示“道路、方式”。合起来就是：不管哪条路、不管哪种情况，仍然如此。",
+    memory_cn: "记 anyway，可以想象讨论绕了很多路，但最后你说 anyway，把话题拉回主线：无论如何，我还是要做；反正，事实还是这样。",
+    extension_cn: "anyway 可表示“无论如何、反正”；anyway, let's continue 用来转回话题；not ... anyway 表示反正也不……；any way 分开写时常是“任何方式”。",
+    example_en: "It was raining, but we went hiking anyway.",
+    example_cn: "当时下着雨，但我们还是去徒步了。",
+    components: [
+      { part: "any", en: "whichever, without restriction", cn: "任何、无论哪个" },
+      { part: "way", en: "path, manner, case", cn: "道路、方式、情况" }
+    ],
+    core: "in any case",
+    ety: "any + way = by any path/in any case.",
+    mem: "anyway 是不管哪条路都这样：雨也好、反对也好，还是继续。",
+    cmp: "anyway means regardless/in any case; anyhow is close; nevertheless stresses contrast; besides adds another point.",
+    read: "anyway 和 any way 要区分：anyway 是副词，any way 是名词短语“任何方式”。",
+    one_en: "Anyway means whatever the path, the point still stands.",
+    one_cn: "anyway 是无论哪种情况，结论仍然成立。",
+    hook: "any way 都挡不住：anyway。"
+  },
+  {
+    word: "tolerant",
+    core_en: "tolerant = willing or able to accept differences, discomfort, or things one dislikes",
+    core_cn: "tolerant 的核心是“能承受并允许不同或不舒服的东西存在”。",
+    etymology_en: "tolerant comes from Latin tolerare, to bear, endure, or support, plus -ant. The original image is carrying or bearing a weight; socially it becomes bearing differences without attacking them.",
+    etymology_cn: "tolerant 来自拉丁语 tolerare“承受、忍受、支撑”，加 -ant 构成形容词。最初的图像像背负重量；在社会和心理上，就是能承受差异、不同意见或不舒服感，而不立刻排斥攻击。",
+    memory_cn: "记 tolerant，可以想象一个容器有容量：能装下不同声音、不同文化、不同生活方式。tolerant 不一定等于喜欢，而是能允许它存在。",
+    extension_cn: "be tolerant of 是容忍/包容；religious tolerance 是宗教宽容；tolerance 是容忍度、耐受性；zero tolerance 是零容忍。",
+    example_en: "A tolerant society allows people with different beliefs to live together.",
+    example_cn: "一个宽容的社会允许拥有不同信仰的人共同生活。",
+    components: [
+      { part: "tolerare", en: "to bear, endure, support", cn: "承受、忍受、支撑" },
+      { part: "-ant", en: "having the quality of", cn: "具有……性质的" }
+    ],
+    core: "able to bear/accept",
+    ety: "Latin tolerare = bear/endure/support + -ant.",
+    mem: "tolerant 是容量大：能承受不一样，不喜欢也不马上排斥。",
+    cmp: "tolerant means accepting differences; patient bears delay; permissive allows much; open-minded is willing to consider new ideas.",
+    read: "tolerant of 后接人、行为、观点、差异；医学里也可指对药物/物质耐受。",
+    one_en: "Tolerant means able to bear difference without rejecting it.",
+    one_cn: "tolerant 是能承受差异，并允许其存在。",
+    hook: "tolerare 承受，tolerant 能容。"
+  }
+]);

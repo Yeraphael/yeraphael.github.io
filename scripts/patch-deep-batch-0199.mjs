@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "tour",
+    core_en: "tour = a journey around places and back; also a planned visit through a place",
+    core_cn: "tour 的核心是“转一圈式的旅行或参观”，不是单纯从 A 到 B 的移动。",
+    etymology_en: "From Old French tour 'a turn, circuit, round', from Latin tornus 'lathe, turner's wheel', from Greek tornos 'tool for drawing a circle, lathe'. The deep image is turning in a circle, then making a circuit through places.",
+    etymology_cn: "tour 来自古法语 tour，意思是转动、一圈、巡回，深层来自拉丁语 tornus（车床、旋转工具），再到希腊语 tornos（画圆工具、车床）。所以 tour 的核心不是“随便旅行”，而是像画圆一样绕行：去几个地方参观、巡演、巡视，最后形成一个路线圈。",
+    memory_cn: "记 tour 时，想象旅行路线图上画了一个环：博物馆导览带你绕一圈，乐队巡演绕多个城市，游客参观城市景点。tour 强调有路线、有安排、有一圈一圈经过的感觉。",
+    extension_cn: "city tour 城市游览；guided tour 导览；world tour 世界巡演；tourist 游客；tourism 旅游业；tour de force 杰作、力作。on tour 表示在巡演/巡回中。",
+    example_en: "The guide gave us a tour of the old castle and explained its history.",
+    example_cn: "导游带我们参观了这座古堡，并讲解了它的历史。",
+    components: [
+      { part: "tornos", en: "circle-drawing tool, lathe", cn: "画圆工具、车床" },
+      { part: "tour", en: "turn, round, circuit", cn: "转动、一圈、巡回" }
+    ],
+    core: "circular journey or visit",
+    ety: "tour < Old French tour = turn/circuit < Latin tornus < Greek tornos = lathe/circle tool. A tour is a journey that turns through places.",
+    mem: "在地图上绕一圈，沿路线参观或巡回：tour。",
+    cmp: "tour 强调参观或巡回路线；trip 是一次出行；travel 泛指旅行；journey 强调旅程过程；voyage 多指长途海空旅行。",
+    read: "tour 可指旅游参观，也可指乐队、政治家、运动队的巡回活动；tour of duty 是服役期。",
+    one_en: "A tour is a journey that turns through a planned circuit of places.",
+    one_cn: "tour 是沿安排路线绕行参观或巡回的一趟行程。",
+    hook: "turn/circuit"
+  },
+  {
+    word: "steel",
+    core_en: "steel = a strong hard alloy of iron and carbon; also to make oneself mentally firm",
+    core_cn: "steel 的核心是“坚硬有韧性的钢”，也可引申为让意志变硬。",
+    etymology_en: "From Old English style/stiele 'steel', from Proto-Germanic *stahliją. The deeper origin is uncertain, but the historical sense is the hard metal made from iron. Because steel is hard, strong, and resilient, it becomes a metaphor for mental firmness.",
+    etymology_cn: "steel 来自古英语 style / stiele，源自原始日耳曼语 *stahliją，更深来源不完全确定。稳定核心是由铁和碳形成的坚硬合金：比普通铁更硬、更强、更适合工具、武器和建筑。因为钢给人的感觉是硬、韧、冷、强，所以 steel oneself 表示让自己心理变得坚强，准备承受困难。",
+    memory_cn: "记 steel 时，想象一根钢梁支撑高楼，或者一把钢刀保持锋利。steel 不只是“金属”，而是强度、硬度、韧性。人 steel himself，就是把心像钢一样绷紧、变硬。",
+    extension_cn: "steel industry 钢铁工业；stainless steel 不锈钢；steel bridge 钢桥；steel oneself for sth 硬起心来准备面对；nerves of steel 钢铁般的神经；steelworks 钢铁厂。",
+    example_en: "She steeled herself for the difficult conversation with her manager.",
+    example_cn: "她硬起心来，准备和经理进行这场艰难的谈话。",
+    components: [
+      { part: "steel", en: "Old English/Germanic word for hard iron alloy", cn: "古英语/日耳曼语中坚硬铁合金" }
+    ],
+    core: "hard resilient metal",
+    ety: "steel < Old English style/stiele < Proto-Germanic *stahliją; deeper origin uncertain. The metaphor comes from hard strength.",
+    mem: "钢梁能撑楼，钢刀能保持锋利；人的意志也可以 steel。",
+    cmp: "steel 是钢；iron 是铁；metal 是金属总称；alloy 是合金；steely 是钢铁般冷硬的。",
+    read: "steel 作动词时常为 steel oneself for/against，表示做好心理准备，不是字面变成钢。",
+    one_en: "Steel is hard iron alloy, and steel-like firmness becomes courage.",
+    one_cn: "steel 是坚硬有韧性的钢，也引申为钢铁般的意志。",
+    hook: "hard resilient metal"
+  },
+  {
+    word: "beneath",
+    core_en: "beneath = below or under something, often at a lower level or hidden under the surface",
+    core_cn: "beneath 的核心是“在下方、在表面之下”，可指位置低，也可指地位低或隐藏在内里。",
+    etymology_en: "From Old English beneoðan, from be- 'by, near, around' + neoðan 'below, from below', related to nether 'lower'. The word points to what lies lower than the visible or expected level.",
+    etymology_cn: "beneath 来自古英语 beneoðan，由 be-（在旁、周围）+ neoðan（在下面、从下方）构成，和 nether（较低的、地下的）同源相关。它比 under 更带一点“层级/表面之下”的感觉：beneath the surface 表面之下，beneath one's dignity 有失身份。",
+    memory_cn: "记 beneath 时，想象一层地板，上面是你看见的世界，beneath 是地板下面、表面下面、身份下面。它既能说位置，也能说心理或社会层级。",
+    extension_cn: "beneath the surface 表面之下；beneath the table 在桌子下面；beneath one's dignity 有失身份；beneath contempt 不值得一顾；lie beneath 位于……之下。beneath 常比 under 更书面。",
+    example_en: "Beneath the calm surface, the community was full of tension.",
+    example_cn: "在平静的表面之下，这个社区充满了紧张。",
+    components: [
+      { part: "be-", en: "by, near, around", cn: "在旁、周围" },
+      { part: "neoðan/nether", en: "below, lower", cn: "在下面、较低的" }
+    ],
+    core: "lower than surface/level",
+    ety: "beneath < Old English beneoðan = below, from be- + neoðan below; related to nether.",
+    mem: "表面之下、地板之下、身份之下：beneath。",
+    cmp: "beneath 较书面，强调层级或表面之下；under 最普通；below 强调位置/数值低；underneath 更具体在正下方或隐藏下面。",
+    read: "beneath the surface 是高频抽象搭配，常提示外表与真实情况不同。",
+    one_en: "Beneath means lower than the visible surface or accepted level.",
+    one_cn: "beneath 是在表面或层级之下。",
+    hook: "nether = lower"
+  },
+  {
+    word: "discount",
+    core_en: "discount = a reduction in price; also to treat something as less important or less likely",
+    core_cn: "discount 的核心是“从原数里减掉一部分”，所以是折扣，也可表示低估、不重视。",
+    etymology_en: "From dis- 'away, off' + count. Count comes from Latin computare 'to calculate'. A discount is literally something counted off or deducted from a total. The mental sense is to deduct weight or credibility from an idea.",
+    etymology_cn: "discount 来自 dis-（离开、减去）+ count（计算），count 深层来自拉丁语 computare（计算）。所以 discount 的词源核心是“从总数里算掉一部分”。价格上算掉一部分就是折扣；判断上把某个因素的分量减掉，就是 discount a claim 低估或不采信某个说法。",
+    memory_cn: "记 discount 时，想象价格标签 100 元，被划掉 20 元，只算 80 元。这个“算掉”就是 discount。抽象里，如果你 discount someone's warning，就是把警告的重要性从判断中扣掉了。",
+    extension_cn: "give a discount 打折；at a discount 以折扣价；discount rate 折现率/贴现率；discount a theory 不重视某理论；discounted price 折后价；count 计算。",
+    example_en: "Experts warned that we should not discount the risks of rapid climate change.",
+    example_cn: "专家警告说，我们不应低估快速气候变化的风险。",
+    components: [
+      { part: "dis-", en: "off, away", cn: "离开、减去" },
+      { part: "count/computare", en: "to calculate", cn: "计算" }
+    ],
+    core: "count off; reduce value",
+    ety: "discount = dis- off + count, from computare calculate. It is value counted off from price or credibility.",
+    mem: "从价格或可信度里扣掉一块：discount。",
+    cmp: "discount 是折扣或不重视；deduction 是扣除；rebate 是返利；ignore 是忽视；underestimate 是低估。",
+    read: "discount 不只表示打折；discount the possibility/risk/evidence = 低估或不重视可能性、风险、证据。",
+    one_en: "A discount is value counted off from the full amount or weight.",
+    one_cn: "discount 是从原价、原数或原可信度里扣掉一部分。",
+    hook: "dis + count = count off"
+  },
+  {
+    word: "trace",
+    core_en: "trace = a remaining mark, sign, or very small amount; also to follow a line back",
+    core_cn: "trace 的核心是“留下的痕迹”和“沿痕迹追踪”。",
+    etymology_en: "From Old French trace 'track, footprint, path', from tracier 'to make one's way, follow a track'. The deeper origin is uncertain, possibly connected with drawing or dragging. The secure image is a track left behind that can be followed.",
+    etymology_cn: "trace 来自古法语 trace，意思是足迹、轨迹、路径，动词 tracier 表示开路、沿踪迹前进。更深来源不完全确定，可能与拖拽、画线等动作有关。最可靠的核心画面是：某物经过后留下痕迹，后来的人可以沿着这个痕迹追溯回去。",
+    memory_cn: "记 trace 时，想象雪地上的脚印。脚印是 trace，因为它是留下的痕迹；侦探沿脚印追踪，也是 trace。化学里 trace amounts 是微量，因为只剩一点点痕迹。",
+    extension_cn: "trace evidence 痕迹证据；trace the origin 追溯来源；trace amount 微量；without a trace 无影无踪；traces of blood 血迹；trace back to 追溯到。",
+    example_en: "Researchers traced the disease back to contaminated water.",
+    example_cn: "研究人员把这种疾病追溯到被污染的水源。",
+    components: [
+      { part: "trace", en: "Old French track, footprint, path", cn: "古法语中轨迹、足迹、路径" }
+    ],
+    core: "mark left behind; follow the mark",
+    ety: "trace < Old French trace = track/footprint/path; deeper origin uncertain. The key image is a mark left to follow.",
+    mem: "雪地脚印留下痕迹，也给你追踪路线：trace。",
+    cmp: "trace 是痕迹/追踪；track 也可轨迹但更强调路径；sign 是迹象；mark 是标记；clue 是线索。",
+    read: "trace back to 是高频结构；trace amount 表示微量，不是“痕迹数量”。",
+    one_en: "A trace is a mark left behind that can be followed back.",
+    one_cn: "trace 是留下来的痕迹，也可以沿痕迹追溯。",
+    hook: "footprint path"
+  },
+  {
+    word: "unfortunately",
+    core_en: "unfortunately = in a way that is unlucky, regrettable, or bad for the situation",
+    core_cn: "unfortunately 的核心是“事情没有落到好运那一边”，所以是不幸地、遗憾地。",
+    etymology_en: "From unfortunate + -ly. Fortunate comes from Latin fortunatus 'prospered, lucky', from fortuna 'chance, luck, fortune'. Un- negates it. Unfortunately marks that chance or outcome has turned against what was hoped.",
+    etymology_cn: "unfortunately 来自 unfortunate + -ly。fortunate 深层来自拉丁语 fortunatus（幸运的、顺利的），来自 fortuna（命运、机会、运气）。un- 是否定前缀，所以 unfortunate 是不幸运的，unfortunately 是“以不幸运/令人遗憾的方式”。它常用来引出坏消息或不理想结果。",
+    memory_cn: "记 unfortunately 时，想象命运女神 Fortuna 的轮盘本来可能转到好运，但这次转到了坏结果。写作里 unfortunately 常放在句首，礼貌地告诉读者：接下来是遗憾信息。",
+    extension_cn: "Unfortunately, ... 不幸的是/遗憾的是；unfortunate accident 不幸事故；fortunate 幸运的；fortune 运气、财富；fortunately 幸运地。注意 unfortunately 常表达遗憾，不一定是灾难级不幸。",
+    example_en: "Unfortunately, the museum was closed when we arrived.",
+    example_cn: "遗憾的是，我们到达时博物馆已经关门了。",
+    components: [
+      { part: "un-", en: "not", cn: "不、非" },
+      { part: "fortuna", en: "chance, luck, fortune", cn: "命运、机会、运气" },
+      { part: "-ly", en: "adverb suffix", cn: "副词后缀" }
+    ],
+    core: "not by good fortune",
+    ety: "unfortunately = un- not + fortunate < Latin fortuna = luck/chance + -ly. It signals an unlucky or regrettable outcome.",
+    mem: "命运轮盘没转到好运那一格：unfortunately。",
+    cmp: "unfortunately 表示遗憾地/不幸地；sadly 更带情感悲伤；regrettably 更正式；luckily/fortunately 是反义。",
+    read: "unfortunately 常作话语标记，提示作者态度和转折：后面多是不理想事实。",
+    one_en: "Unfortunately means the outcome turns away from good fortune.",
+    one_cn: "unfortunately 是结果没有落到幸运的一边。",
+    hook: "un + fortuna"
+  },
+  {
+    word: "laboratory",
+    core_en: "laboratory = a place equipped for scientific experiments, testing, or research",
+    core_cn: "laboratory 的核心是“进行实验和研究工作的地方”，也就是实验室。",
+    etymology_en: "From Latin laboratorium 'a place for labor or work', from laborare 'to work', from labor 'work, toil'. The scientific sense developed because experiments require controlled, repeated, careful work in a dedicated space.",
+    etymology_cn: "laboratory 来自拉丁语 laboratorium，意思是工作的地方，来自 laborare（工作、劳动）和 labor（工作、劳作）。后来专门指科学实验的工作场所，因为实验不是随便观察，而是在受控环境中反复操作、测试、记录的 labor。",
+    memory_cn: "记 laboratory 时，想象白大褂、试管、仪器、记录本：这里的核心不是“房间”，而是专门为科学劳动配置的空间。lab 是 laboratory 的缩写。",
+    extension_cn: "research laboratory 研究实验室；language laboratory 语言实验室；lab test 实验室检测；laboratory equipment 实验室设备；labor 劳动；collaborate 共同工作也含 labor 线。",
+    example_en: "The samples were sent to a laboratory for further testing.",
+    example_cn: "这些样本被送往实验室做进一步检测。",
+    components: [
+      { part: "labor", en: "work, toil", cn: "工作、劳作" },
+      { part: "-atory", en: "place connected with an action", cn: "与某动作相关的场所" }
+    ],
+    core: "place for scientific work",
+    ety: "laboratory < Latin laboratorium = place for work, from laborare work. Science lab work gives the modern sense.",
+    mem: "科学不是空想，而是在专门空间里反复 labor：laboratory。",
+    cmp: "laboratory/lab 是实验室；workshop 是工坊/研讨会；studio 是工作室；clinic 是诊所；facility 是设施。",
+    read: "laboratory 可指科学实验室，也可作形容词：laboratory tests 实验室检测。",
+    one_en: "A laboratory is a dedicated place for careful scientific work.",
+    one_cn: "laboratory 是为科学实验和检测而设的工作场所。",
+    hook: "labor = work"
+  },
+  {
+    word: "belt",
+    core_en: "belt = a band worn around the body or a long strip-like zone",
+    core_cn: "belt 的核心是“环绕或带状的一条东西”，所以是腰带、皮带，也可指地带。",
+    etymology_en: "From Old English belt, from Latin balteus 'belt, girdle, sword-belt'. The object is a band that goes around the waist or carries tools. From the band shape come meanings like industrial belt, Bible Belt, asteroid belt, and conveyor belt.",
+    etymology_cn: "belt 来自古英语 belt，深层来自拉丁语 balteus，意思是腰带、束带、佩剑带。核心画面是一条带子环绕身体或承载物品。因为形状像长条带，belt 又可指地理、工业、文化上的带状区域，比如 industrial belt 工业带，asteroid belt 小行星带。",
+    memory_cn: "记 belt 时，先想腰上一圈皮带。然后把这条带子放大到地图上：一片长条区域也像 belt；放到机器上，conveyor belt 是传送带；放到天文学里，asteroid belt 是小行星带。",
+    extension_cn: "seat belt 安全带；leather belt 皮带；conveyor belt 传送带；industrial belt 工业带；Bible Belt 美国圣经带；belt and braces 双保险；tighten one's belt 勒紧裤腰带、节省。",
+    example_en: "Factories once formed a dense industrial belt around the city.",
+    example_cn: "工厂曾在这座城市周围形成密集的工业带。",
+    components: [
+      { part: "balteus", en: "belt, girdle, sword-belt", cn: "腰带、束带、佩剑带" }
+    ],
+    core: "band around or strip-shaped zone",
+    ety: "belt < Latin balteus = belt/girdle. A body band becomes any long band-like region or device.",
+    mem: "腰上一圈带子，地图上一条地带，机器上一条传送带：belt。",
+    cmp: "belt 是带子/地带；band 也指带状物或乐队；strap 是细带/皮带；zone 是区域；strip 是狭长条。",
+    read: "belt 的地理文化义很常见：Rust Belt, Bible Belt, commuter belt。核心都是带状区域。",
+    one_en: "A belt is a band around something or a strip-like zone.",
+    one_cn: "belt 是环绕身体的带子，也可指带状区域。",
+    hook: "band around"
+  },
+  {
+    word: "march",
+    core_en: "march = to walk with regular, forceful steps; also a borderland or the month March",
+    core_cn: "march 的核心常用义是“整齐有力地行进”，另有边境和三月等历史义。",
+    etymology_en: "The walking verb comes from French marcher 'to walk, stride', probably from Frankish/Germanic roots. A separate noun march meaning borderland comes from Old French marche, from Germanic *marka 'boundary', related to mark. The month March comes from Latin Martius, the month of Mars, the Roman god of war.",
+    etymology_cn: "march 有几条历史线。动词“行进”来自法语 marcher（走、跨步），可能源自法兰克/日耳曼语。march 作“边境地带”时来自古法语 marche，深层是日耳曼语 *marka（边界），和 mark 相关。March 三月则来自拉丁语 Martius，即战神马尔斯 Mars 的月份。考试中最常见是动词：队伍有节奏地前进。",
+    memory_cn: "记 march 时，先听见军队或游行队伍整齐的脚步声：one-two, one-two。三月 March 在古罗马与战神 Mars 相关，春天也常是军事行动开始的季节。不同义项不要硬合并。",
+    extension_cn: "march forward 向前行进；protest march 抗议游行；military march 军事行军；the march of time 时间推进；March 三月；border march 边境地区（较古/专门）。",
+    example_en: "Thousands of people marched through the city to demand cleaner air.",
+    example_cn: "数千人游行穿过城市，要求更清洁的空气。",
+    components: [
+      { part: "marcher", en: "to walk, stride", cn: "走、跨步行进" },
+      { part: "marka", en: "boundary, border", cn: "边界、边境" },
+      { part: "Mars/Martius", en: "Roman war god; month of March", cn: "罗马战神；三月" }
+    ],
+    core: "regular forward stride",
+    ety: "march has separate lines: walk/stride from French marcher; borderland from Germanic boundary; March from Mars.",
+    mem: "整齐脚步向前推进是 march；March 三月另走 Mars 战神线。",
+    cmp: "march 强调有节奏、有目的行进；walk 普通走；stride 大步走；parade 列队展示；protest march 是抗议游行。",
+    read: "march of time/progress 表示时间或进步不可阻挡地推进，是抽象用法。",
+    one_en: "To march is to move forward with regular determined steps.",
+    one_cn: "march 是有节奏、有目标地向前行进。",
+    hook: "regular steps"
+  },
+  {
+    word: "tendency",
+    core_en: "tendency = a natural direction, inclination, or likelihood to behave or develop in a certain way",
+    core_cn: "tendency 的核心是“往某个方向倾斜的趋势或倾向”。",
+    etymology_en: "From tend + -ency. Tend comes from Latin tendere 'to stretch, extend, direct oneself toward'. A tendency is a stretching or leaning toward a direction, whether in behavior, statistics, society, or nature.",
+    etymology_cn: "tendency 来自 tend + -ency。tend 深层来自拉丁语 tendere，意思是伸展、延伸、朝向。tendency 的词源画面是某种力量把人、事物或数据往一个方向拉伸、倾斜。它不是已经完成的结果，而是发展方向或行为倾向。",
+    memory_cn: "记 tendency 时，想象一棵树长期被风吹，树干慢慢向一边倾斜。人的性格、社会变化、数据走势也会这样：not fixed yet, but leaning that way。",
+    extension_cn: "a tendency to do sth 做某事的倾向；natural tendency 自然倾向；social tendency 社会趋势；upward tendency 上升趋势；tend to 倾向于；trend 趋势，常更偏外在走势。",
+    example_en: "Children have a natural tendency to learn through play.",
+    example_cn: "儿童有通过玩耍学习的自然倾向。",
+    components: [
+      { part: "tendere", en: "to stretch, extend, direct toward", cn: "伸展、延伸、朝向" },
+      { part: "-ency", en: "state or quality", cn: "状态、性质" }
+    ],
+    core: "leaning toward a direction",
+    ety: "tendency < tend < Latin tendere = stretch/direct toward. It is a leaning or pull toward a behavior or development.",
+    mem: "像树被风吹得朝一边倾斜，行为和趋势也会有 tendency。",
+    cmp: "tendency 强调内在倾向或发展方向；trend 更强调观察到的走势；inclination 更偏个人倾向；habit 是习惯；potential 是潜力。",
+    read: "a tendency to do 是核心搭配；注意 tendency 不是确定结果，而是更可能朝某方向发展。",
+    one_en: "A tendency is a leaning or pull toward a certain direction.",
+    one_cn: "tendency 是行为或发展向某个方向倾斜的趋势。",
+    hook: "tendere = stretch toward"
+  }
+]);

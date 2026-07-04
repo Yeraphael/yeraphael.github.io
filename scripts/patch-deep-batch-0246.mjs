@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "equivalent",
+    core_en: "equivalent = equal in value, force, meaning, function, or effect",
+    core_cn: "equivalent 的核心不是表面“相同”，而是“价值、作用或效果等同”。",
+    etymology_en: "equivalent comes from Late Latin aequivalentem, from aequi- meaning equal and valere meaning to be strong, be worth, or have value. Something equivalent has equal value or force, even if it is not identical in form.",
+    etymology_cn: "equivalent 来自晚期拉丁语 aequivalentem，由 aequi- “相等”加 valere“有力量、有价值、值……”构成。所以 equivalent 的词源核心是 equal value：形式可以不同，但价值、功能、效果相当。",
+    memory_cn: "记 equivalent，可以想象两种货币外形不同，但兑换后价值相等；两句话表达不同，但意思等价；两个方案路径不同，但效果相同。equivalent 不要求长得一样，只要求“抵得上”。",
+    extension_cn: "equivalent value 是等值；English equivalent 是英文对应词；equivalent effect 是等同效果；equivalence 是等价关系。",
+    example_en: "One dollar was roughly equivalent to seven yuan in the example.",
+    example_cn: "在这个例子中，一美元大约相当于七元人民币。",
+    components: [
+      { part: "aequi-/equi-", en: "equal", cn: "相等" },
+      { part: "valere", en: "to be worth, be strong", cn: "有价值、有力量" }
+    ],
+    core: "equal in value/effect",
+    ety: "Late Latin aequivalentem = equal in value/force; aequi- equal + valere be worth/strong.",
+    mem: "equivalent 是“不一样但抵得上”：价值相当、意思相当、作用相当。",
+    cmp: "equivalent stresses equal value/function; identical means exactly the same; similar means alike but not equal; equal is broader.",
+    read: "equivalent 后常接 to：be equivalent to something。",
+    one_en: "Equivalent means different in form but equal in value or effect.",
+    one_cn: "equivalent 是形式可不同，但价值或效果相等。",
+    hook: "equi 相等 + valent 有价值。"
+  },
+  {
+    word: "ultimate",
+    core_en: "ultimate = last, final, furthest, or most fundamental",
+    core_cn: "ultimate 的核心不是只背“终极”，而是“到最后一层、最远一点、最根本处”。",
+    etymology_en: "ultimate comes from Late Latin ultimatus and Latin ultimus, meaning last, furthest, or final, from a base meaning beyond. The word points to the end point beyond which nothing further in that sequence remains.",
+    etymology_cn: "ultimate 来自晚期拉丁语 ultimatus 和拉丁语 ultimus，意思是“最后的、最远的、终点的”，和“超出、在远端”的概念有关。它的底层是序列尽头：再往后没有下一层了。",
+    memory_cn: "记 ultimate，可以想象一路追问 why，追到最后那个不能再往下解释的原因：ultimate cause。比赛里的 ultimate goal 是最终目标，哲学里的 ultimate reality 是最根本实在。",
+    extension_cn: "ultimate goal 是最终目标；ultimate cause 是根本原因；ultimate authority 是最高权威；ultimately 是最终、归根结底。",
+    example_en: "The ultimate goal of the project is to reduce waste.",
+    example_cn: "这个项目的最终目标是减少浪费。",
+    components: [
+      { part: "ultimus", en: "last, furthest, final", cn: "最后的、最远的、最终的" },
+      { part: "-ate", en: "adjective-forming ending", cn: "形容词构成成分" }
+    ],
+    core: "final/furthest point",
+    ety: "Latin ultimus = last, furthest, final; later ultimate.",
+    mem: "ultimate 是一路走到最末端：最后目标、根本原因、最高权威。",
+    cmp: "ultimate is final or fundamental; final stresses last in time/order; fundamental stresses basic root; supreme stresses highest rank.",
+    read: "ultimately 常表示“最终/归根结底”，用于收束论证。",
+    one_en: "Ultimate means reaching the last or deepest point in a chain.",
+    one_cn: "ultimate 是到达链条的最后或最深一层。",
+    hook: "ultimus 最后，ultimate 终点。"
+  },
+  {
+    word: "excess",
+    core_en: "excess = more than the proper, needed, or allowed amount",
+    core_cn: "excess 的核心是“越过限度之后多出来的部分”。",
+    etymology_en: "excess comes from Latin excessus, a going out or beyond, from excedere, to go beyond. It is built from ex- out and cedere to go. The quantity has gone beyond the limit.",
+    etymology_cn: "excess 来自拉丁语 excessus“走出去、超出”，源自动词 excedere“越过”。ex- 是 out“向外”，cedere 是“走”。所以 excess 的词源图像是数量走出了边界线。",
+    memory_cn: "记 excess，可以想象杯子有刻度线，水倒过线后溢出的部分就是 excess。钱、脂肪、消费、权力、情绪都可能 excess：不是有，而是多过合理范围。",
+    extension_cn: "in excess of 是超过；excess weight 是超重；excessive 是过度的；excess capacity 是过剩产能；excess baggage 是超重行李。",
+    example_en: "The company sold its excess inventory at a discount.",
+    example_cn: "公司打折出售了多余库存。",
+    components: [
+      { part: "ex-", en: "out, beyond", cn: "向外、超出" },
+      { part: "cedere", en: "to go", cn: "走、移动" }
+    ],
+    core: "beyond the limit",
+    ety: "Latin excessus < excedere = go beyond; ex- out + cedere go.",
+    mem: "excess 是越过刻度线的多余部分：多到超过需要或规则。",
+    cmp: "excess is amount beyond limit; surplus is extra supply often neutral; overflow spills out; abundance can be positive plenty.",
+    read: "excess 常带负面：过量、过度、超标。",
+    one_en: "Excess is what goes beyond the proper line.",
+    one_cn: "excess 是越过合理界线后多出来的部分。",
+    hook: "ex 出去 + ceed 走：走过线了。"
+  },
+  {
+    word: "stream",
+    core_en: "stream = a flowing body of water; by extension, any continuous flow of data, people, events, or media",
+    core_cn: "stream 的核心是“连续流动的一股东西”。",
+    etymology_en: "stream comes from Old English stream, meaning a current or flow of water, from a Germanic base. The water-flow image later extended to light, people, data, media, and time.",
+    etymology_cn: "stream 来自古英语 stream，意思是“水流、河流、流动”，日耳曼语族中有相关形式。最初是水的连续流，后来扩展到光流、人流、数据流、媒体流和时间流。",
+    memory_cn: "记 stream，可以想象一条小溪不断往前流。视频 streaming 是数据像水一样连续传来，不是一次性下载完；a stream of visitors 是访客一拨接一拨流进来。",
+    extension_cn: "mountain stream 是山溪；stream of traffic 是车流；data stream 是数据流；stream a video 是在线播放视频；mainstream 是主流。",
+    example_en: "A stream of messages appeared on the screen during the live event.",
+    example_cn: "直播期间，一连串消息出现在屏幕上。",
+    components: [
+      { part: "stream", en: "current, flow of water", cn: "水流、流动" }
+    ],
+    core: "continuous flow",
+    ety: "Old English stream = current/flow of water; Germanic base.",
+    mem: "stream 是水一样连续不断：溪流、车流、信息流、视频流。",
+    cmp: "stream is continuous flow; river is larger watercourse; flow is general movement; current stresses directional movement in water/air/electricity.",
+    read: "streaming media 的 stream 就是“连续数据流”。",
+    one_en: "A stream is a continuous flow moving like water.",
+    one_cn: "stream 是像水一样连续向前的一股流。",
+    hook: "小溪不断流，数据也能 stream。"
+  },
+  {
+    word: "vice",
+    core_en: "vice = moral fault or bad habit; also a substitute rank in compounds like vice-president",
+    core_cn: "vice 有两条线：恶习/罪恶，以及 vice-president 里的“副”。考研常见多为恶习、缺点。",
+    etymology_en: "vice meaning moral fault comes from Latin vitium, fault, defect, or vice. Vice meaning deputy or in place of comes from Latin vice, in place of, ablative of vicis, change or turn. These are historically different lines, so do not merge them.",
+    etymology_cn: "vice 表示“恶习、缺点、罪恶”来自拉丁语 vitium“缺陷、过错、恶”。vice 表示“副的、代替的”，如 vice-president，则来自拉丁语 vice“代替、处于……位置”，源于 vicis“轮换、替代”。两条词源不同，不要混为一谈。",
+    memory_cn: "记 vice，要分清：抽烟、贪婪、懒惰等 moral vice 是品格上的缺陷；vice-president 是“代替总统位置的副职”。一个是 vitium 缺陷，一个是 in place of 代位。",
+    extension_cn: "virtue and vice 是美德与恶习；social vice 是社会恶习；vice-president 是副总统/副总裁；vice versa 是反之亦然，也来自“转过来”的替换关系。",
+    example_en: "Greed is often treated as a vice in moral philosophy.",
+    example_cn: "在道德哲学中，贪婪常被视为一种恶习。",
+    components: [
+      { part: "vitium", en: "fault, defect, vice", cn: "缺陷、过错、恶习" },
+      { part: "vice/vicis", en: "in place of, turn, change", cn: "代替、轮换、转变" }
+    ],
+    core: "moral defect / in place of",
+    ety: "Moral vice < Latin vitium = fault/defect; deputy vice < Latin vice/vicis = in place of/turn.",
+    mem: "vice 要分线：恶习是人格缺陷，vice-president 是代位副职。",
+    cmp: "vice is moral bad habit; sin is religious/moral offense; flaw is defect; deputy/vice in titles means second-in-command.",
+    read: "看到 vice-president 不要译成恶总统；看到 virtue and vice 才是美德与恶习。",
+    one_en: "Vice is either a moral defect or, in titles, a role acting in another's place.",
+    one_cn: "vice 要么是道德缺陷，要么在职衔中表示代位的副职。",
+    hook: "vice 一词两路：恶习和副职别混。"
+  },
+  {
+    word: "coal",
+    core_en: "coal = black carbon-rich fuel formed from ancient plant matter",
+    core_cn: "coal 的核心不是只背“煤”，而是“远古植物被压成的黑色可燃碳”。",
+    etymology_en: "coal comes from Old English col, originally meaning charcoal or glowing ember, from a Germanic base. As mineral coal became a major fuel, the word settled on the black fossil fuel dug from the earth.",
+    etymology_cn: "coal 来自古英语 col，早期可指木炭、炭火、发红的煤炭，日耳曼语族中有相关形式。随着地下矿物煤成为重要燃料，coal 稳定指从地下挖出的黑色化石燃料。",
+    memory_cn: "记 coal，可以想象远古森林被埋在地下，经过高压和漫长时间变成黑色煤层。工业革命中，coal 是蒸汽机、工厂和铁路的重要能量来源。",
+    extension_cn: "coal mine 是煤矿；coal-fired power plant 是燃煤电厂；coal industry 是煤炭工业；charcoal 是木炭，不等于 mineral coal。",
+    example_en: "The town grew around a coal mine in the nineteenth century.",
+    example_cn: "这座城镇在十九世纪围绕一座煤矿发展起来。",
+    components: [
+      { part: "col", en: "charcoal, ember, coal", cn: "木炭、炭火、煤" }
+    ],
+    core: "black carbon fuel",
+    ety: "Old English col = charcoal/ember/coal; Germanic base.",
+    mem: "coal 是远古森林压出来的黑色能量，点燃后推动工业时代。",
+    cmp: "coal is fossil fuel; charcoal is wood burned with little air; carbon is the element; oil and gas are other fossil fuels.",
+    read: "coal 常和 energy, mining, pollution, industrial revolution 联系。",
+    one_en: "Coal is ancient plant matter compressed into black fuel.",
+    one_cn: "coal 是远古植物被地层压成的黑色燃料。",
+    hook: "地下的远古森林，变成煤。"
+  },
+  {
+    word: "setback",
+    core_en: "setback = a problem or reversal that pushes progress back",
+    core_cn: "setback 的核心是“把原本往前的进展往后推了一下”。",
+    etymology_en: "setback is a compound of set plus back. The image is progress being set or placed back from its intended forward position. It is a later English compound, transparent in meaning.",
+    etymology_cn: "setback = set + back，是英语内部透明合成词。set 有“放置、使处于某状态”的意思，back 是“向后”。所以 setback 的画面就是：原本前进的事情被放回后面，进度倒退。",
+    memory_cn: "记 setback，可以想象棋子好不容易走到前面，突然被拿回几格。考试失败、资金延迟、实验出错都不是终点，但会把计划往后拖。",
+    extension_cn: "a major setback 是重大挫折；suffer a setback 是遭受挫折；temporary setback 是暂时挫折；set back 作动词可表示推迟、阻碍。",
+    example_en: "The failed test was a setback, but the team continued working.",
+    example_cn: "测试失败是一个挫折，但团队继续工作。",
+    components: [
+      { part: "set", en: "put, place, make situated", cn: "放置、使处于" },
+      { part: "back", en: "backward, behind", cn: "向后、后方" }
+    ],
+    core: "progress pushed backward",
+    ety: "set + back = put back; transparent English compound.",
+    mem: "setback 是进度被往后放：失败拖慢你，但不一定终止你。",
+    cmp: "setback is reversal/delay; failure can be final or serious; obstacle blocks ahead; delay makes later.",
+    read: "temporary setback 常用于安慰或分析：挫折是暂时倒退，不是彻底失败。",
+    one_en: "A setback is a backward push in forward progress.",
+    one_cn: "setback 是前进过程中被往后推的一次挫折。",
+    hook: "set back：放回后面。"
+  },
+  {
+    word: "deadline",
+    core_en: "deadline = the final time or date by which something must be done",
+    core_cn: "deadline 的核心是“不能越过的最后线”。",
+    etymology_en: "deadline is a compound of dead plus line. In nineteenth-century American prison usage it referred to a line beyond which prisoners could be shot. Later it became the final line in time for completing work, especially in journalism and business.",
+    etymology_cn: "deadline = dead + line。十九世纪美国监狱语境中，deadline 曾指囚犯不能越过的界线，越线可能被射杀。后来这个空间上的“死线”变成时间上的最后期限，尤其在新闻出版和工作管理中常见。",
+    memory_cn: "记 deadline，可以想象地上画了一条不能跨过的线。工作里的 deadline 没有真的死亡，但有强烈的最后边界感：过了这条时间线，就算迟交、失效或出问题。",
+    extension_cn: "meet a deadline 是按时完成；miss a deadline 是错过截止日期；tight deadline 是紧迫期限；deadline pressure 是截止压力。",
+    example_en: "We have to finish the report before the Friday deadline.",
+    example_cn: "我们必须在周五截止日期前完成报告。",
+    components: [
+      { part: "dead", en: "dead, no longer alive; final in this compound", cn: "死的；在此表示强烈终止感" },
+      { part: "line", en: "boundary line", cn: "界线" }
+    ],
+    core: "final boundary in time",
+    ety: "dead + line; from a prison boundary sense, later final time limit.",
+    mem: "deadline 是时间地面上的死线：线前完成，线后就晚。",
+    cmp: "deadline is final due time; due date is expected date; time limit is broader; schedule is plan of times.",
+    read: "meet/miss/extend a deadline 是最常见搭配。",
+    one_en: "A deadline is the final line in time that work must not cross.",
+    one_cn: "deadline 是任务不能越过的最后时间线。",
+    hook: "dead line：不能越过的线。"
+  },
+  {
+    word: "spelling",
+    core_en: "spelling = the correct arrangement of letters that forms a word",
+    core_cn: "spelling 的核心是“按顺序把字母拼成一个词”。",
+    etymology_en: "spelling comes from spell plus -ing. Spell in this sense comes from Old French espeller or Germanic-related forms meaning to name letters one by one; another older spell means story or saying. Modern spelling is the letter-by-letter form of a word.",
+    etymology_cn: "spelling = spell + -ing。spell 表示“拼写”与逐个说出字母有关，经由古法语 espeller 或相关日耳曼形式发展而来；另一个古老 spell 可指故事、话语、咒语。现代 spelling 主要是词的字母排列方式。",
+    memory_cn: "记 spelling，可以想象老师问：How do you spell it? 你一个字母一个字母说出来。spelling 不是发音，而是书面字母顺序；pronunciation 是读音。",
+    extension_cn: "correct spelling 是正确拼写；spelling mistake 是拼写错误；spell check 是拼写检查；spelling bee 是拼字比赛。",
+    example_en: "The word has a difficult spelling but a simple meaning.",
+    example_cn: "这个词拼写较难，但意思很简单。",
+    components: [
+      { part: "spell", en: "name letters one by one; form a word in letters", cn: "逐个说出字母、拼成词" },
+      { part: "-ing", en: "action or result", cn: "行为或结果" }
+    ],
+    core: "letter arrangement",
+    ety: "spell + -ing; spell in spelling sense = name letters/form word letter by letter; history partly mixed with Old French/Germanic forms.",
+    mem: "spelling 是字母排队：顺序一错，词就写错；读音是另一回事。",
+    cmp: "spelling is written letter form; pronunciation is spoken sound; grammar is sentence rule; vocabulary is word stock.",
+    read: "spelling bee 是拼字比赛，不是蜜蜂相关。",
+    one_en: "Spelling is the ordered letter-shape of a word.",
+    one_cn: "spelling 是一个词按顺序排列的字母形式。",
+    hook: "字母一个个排队。"
+  },
+  {
+    word: "hinder",
+    core_en: "hinder = to make progress, movement, or action difficult or slower",
+    core_cn: "hinder 的核心是“挡在后面或路上，让前进变慢”。",
+    etymology_en: "hinder comes from Old English hindrian, to injure or hold back, related to hinder or hind meaning behind. The image is something at the rear or in the way preventing forward movement.",
+    etymology_cn: "hinder 来自古英语 hindrian，意思是“伤害、阻止、拖住”，和 hind / hinder“后面的、在后方”有关。它的底层画面是有东西拖在后面或挡住路径，使人不能顺利向前。",
+    memory_cn: "记 hinder，可以想象跑步时身后拖着重物，或者路上有障碍。它不一定完全 stop，而是让进展变慢、变难、受阻。",
+    extension_cn: "hinder progress 是阻碍进展；hinder development 是阻碍发展；be hindered by 是受到……阻碍；hindrance 是障碍、妨碍。",
+    example_en: "Poor communication can hinder teamwork.",
+    example_cn: "沟通不畅会阻碍团队合作。",
+    components: [
+      { part: "hind", en: "behind, at the back", cn: "后面的、在后方" },
+      { part: "-er", en: "verb-forming ending in this word", cn: "动词构成成分" }
+    ],
+    core: "hold back progress",
+    ety: "Old English hindrian = injure/hold back; related to hind/hinder = behind.",
+    mem: "hinder 是把你往后拖：不一定拦死，但会让前进变慢、变难。",
+    cmp: "hinder slows or makes difficult; prevent stops; obstruct blocks; interfere disrupts by getting in between.",
+    read: "hinder 常接 progress, development, growth, communication。",
+    one_en: "To hinder is to hold movement or progress back.",
+    one_cn: "hinder 是把行动或进展往后拖住。",
+    hook: "hind 在后，hinder 从后面拖住。"
+  }
+]);

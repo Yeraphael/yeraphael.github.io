@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "burden",
+    core_en: "burden = a load that has to be carried, physically or mentally",
+    core_cn: "burden 的核心是“必须背着走的重量”：负担、重担、责任压力。",
+    etymology_en: "From Old English byrthen 'a load, what is borne', from beran 'to bear, carry'.",
+    etymology_cn: "burden 来自古英语 byrthen，意思是负载、被背负的东西，源头和 beran（bear，携带、承受）有关。它的词源画面非常直观：一个人肩上背着一包东西，必须带着它往前走。后来这个“重量”从身体负重引申到心理压力、经济责任、社会成本和证明责任。",
+    memory_cn: "记 burden 时想象肩上压着一个沉重背包，每走一步都被它拖慢。financial burden 是经济负担；heavy burden 是沉重负担；burden of proof 是举证责任；be burdened with debt 是背负债务。",
+    extension_cn: "burden 强调让人承受的重量或责任。load 更中性，可指载荷；pressure 强调压力；responsibility 强调责任；obligation 强调义务。burden 也可作动词，表示使某人背负负担。",
+    example_en: "Rising medical costs have become a heavy burden for many families.",
+    example_cn: "不断上涨的医疗费用已成为许多家庭的沉重负担。",
+    components: [
+      { part: "beran / bear", en: "carry; bear", cn: "携带；承受" },
+      { part: "byrthen / burden", en: "a load carried", cn: "被背负的重量；负担" }
+    ],
+    core: "burden = carried load.",
+    ety: "burden 和 bear 同源，原本就是肩上或心里必须承受的重量。",
+    mem: "肩上背着沉重包袱，想放却放不下：burden。",
+    cmp: "burden 负担重担；load 载荷；pressure 压力；responsibility 责任；obligation 义务。",
+    read: "burden of proof 是法律和议论文高频，指谁负责拿出证据。",
+    one_en: "A burden is a load, duty, or worry that someone has to carry.",
+    one_cn: "burden 是身体、经济、心理或法律上必须背负的重量。",
+    hook: "burden 来自 bear：要背着走的东西。"
+  },
+  {
+    word: "king",
+    core_en: "king = a male ruler who stands at the head of a kingdom",
+    core_cn: "king 的核心是“统治共同体的男性首领”：国王、王者。",
+    etymology_en: "From Old English cyning 'king', from Germanic forms related to kin and kind, probably meaning leader or man of the kin-group.",
+    etymology_cn: "king 来自古英语 cyning，属于日耳曼词族，常被认为和 kin（亲族、族群）有关。早期社会里 king 不是抽象国家机器的职位，而是某个族群、部落或共同体的最高首领：保护族人、分配权力、代表血缘或政治共同体。后来随王国和国家制度发展，king 成为君主称号。",
+    memory_cn: "记 king 时想象一个早期部落把最有权威的人推到中心：他代表 kin-group，后来成为 kingdom 的 ruler。kingdom 是王国；kingly 是国王般的；the king of pop 是流行音乐之王，表示某领域顶尖人物。",
+    extension_cn: "king 是男性君主；queen 是女性君主或王后；monarch 是君主总称；emperor 是皇帝，通常统治帝国。king 也可比喻某领域最重要的人或物，如 cash is king。",
+    example_en: "The king was expected to protect the kingdom and uphold its laws.",
+    example_cn: "国王被期望保护王国并维护法律。",
+    components: [
+      { part: "cyning", en: "king", cn: "国王；首领" },
+      { part: "kin", en: "family or people group, historically related", cn: "亲族；族群，历史上有关联" }
+    ],
+    core: "king = head of a people or kingdom.",
+    ety: "king 的古英语 cyning 可能和 kin 族群有关，核心是共同体首领。",
+    mem: "族群中央被拥立的最高首领：king。",
+    cmp: "king 国王；queen 女王/王后；monarch 君主；emperor 皇帝；ruler 统治者。",
+    read: "king 可字面指君主，也常比喻某领域支配者，如 market king 或 cash is king。",
+    one_en: "A king is a male monarch who rules a kingdom or is treated as supreme in a field.",
+    one_cn: "king 是统治王国的男性君主，也可比喻某领域的王者。",
+    hook: "king 是 kin-group 的首领画面。"
+  },
+  {
+    word: "salary",
+    core_en: "salary = fixed regular pay for work, especially professional work",
+    core_cn: "salary 的核心是“按期固定发给工作的报酬”：薪水、薪金。",
+    etymology_en: "From Latin salarium, originally money connected with salt allowance, from sal 'salt'. The exact Roman payment history is often simplified, but the salt connection is real.",
+    etymology_cn: "salary 来自拉丁语 salarium，和 sal（盐）有关。古代盐很重要，用于保存食物和生活消费，salarium 可能指与买盐津贴相关的钱，后来泛化为固定报酬。常见说法“罗马士兵直接用盐发工资”过于简化，但 salary 与 salt 的词源联系是真实的。现代 salary 指按月、按年等固定周期支付的薪金。",
+    memory_cn: "记 salary 时想象古人拿一笔固定津贴去买珍贵的盐，今天变成每月到账的工资。annual salary 是年薪；monthly salary 是月薪；salary increase 是加薪；salary range 是薪资范围。",
+    extension_cn: "salary 通常指固定薪金，尤其白领或专业岗位。wage 常按小时、天或件计酬；pay 是报酬总称；income 是收入；bonus 是奖金。salaried employee 是领固定工资的雇员。",
+    example_en: "The company offers a competitive salary and health benefits.",
+    example_cn: "这家公司提供有竞争力的薪资和健康福利。",
+    components: [
+      { part: "sal", en: "salt", cn: "盐" },
+      { part: "salarium", en: "salt money; later fixed pay", cn: "与盐津贴有关的钱；后来指固定薪酬" }
+    ],
+    core: "salary = regular fixed pay.",
+    ety: "salary 和 salt 同源，原与盐津贴相关，后来变成固定工资。",
+    mem: "古代重要的盐津贴，现代每月固定到账：salary。",
+    cmp: "salary 固定薪金；wage 计时/计件工资；pay 报酬总称；income 收入；bonus 奖金。",
+    read: "salary package/range/increase 常用于招聘、职场和经济阅读。",
+    one_en: "A salary is fixed regular payment for a job, often stated by month or year.",
+    one_cn: "salary 是按固定周期发放的工作薪金，常按月薪或年薪计算。",
+    hook: "salary 的深处藏着 salt：盐钱到薪水。"
+  },
+  {
+    word: "mountain",
+    core_en: "mountain = a large natural mass of land rising high above the ground",
+    core_cn: "mountain 的核心是“从地面高高升起的大块陆地”：山、高山。",
+    etymology_en: "From Old French montaigne, from Latin montanea, from mons, montis 'mountain'.",
+    etymology_cn: "mountain 来自古法语 montaigne，源头是拉丁语 mons/montis，意思是山。它和 mount（登上、山）同源，核心画面是地表向上隆起，形成高大的自然陆地。mountain 也可引申为大量堆积的东西或巨大困难，因为它像山一样高、重、难越过。",
+    memory_cn: "记 mountain 时想象平地上突然升起巨大岩体，路必须绕行或攀登。mountain range 是山脉；climb a mountain 是爬山；a mountain of work 是堆积如山的工作；mountainous 是多山的或巨大的。",
+    extension_cn: "mountain 通常比 hill 更高大、更陡峭。mount 可作名词表示山，也可作动词登上、安装、增加。peak 是山峰顶点；range 是山脉。a mountain of problems 表示大量难题。",
+    example_en: "The village lies at the foot of a snow-covered mountain.",
+    example_cn: "这个村庄坐落在一座雪山脚下。",
+    components: [
+      { part: "mons / mont-", en: "mountain", cn: "山" },
+      { part: "-ain", en: "French-derived noun ending", cn: "经法语形成的名词结尾" }
+    ],
+    core: "mountain = high rising land mass.",
+    ety: "mons/mont- 是山；mountain 是从地面高高隆起的大地形。",
+    mem: "大地向上隆起，挡在眼前的一整块高地：mountain。",
+    cmp: "mountain 山；hill 小山；peak 山峰；range 山脉；mount 登上/山。",
+    read: "a mountain of debt/work/problems 是比喻堆积巨大，不一定真有山。",
+    one_en: "A mountain is a large high mass of land, often steep and difficult to cross.",
+    one_cn: "mountain 是高大隆起的自然陆地，也可比喻巨大负担或数量。",
+    hook: "mountain 来自 mont：大地向上升起。"
+  },
+  {
+    word: "religious",
+    core_en: "religious = related to religion, faith, worship, or deep devotion",
+    core_cn: "religious 的核心是“与宗教信仰和敬奉绑定”：宗教的、虔诚的、严谨投入的。",
+    etymology_en: "From religion + -ous. Religion comes from Latin religio; ancient explanations connect it either with relegere 'to go over carefully' or religare 'to bind', and the exact origin is debated.",
+    etymology_cn: "religious 来自 religion + -ous。religion 的拉丁语 religio 源头有争议：古代解释一条说来自 relegere，表示反复阅读、谨慎对待仪式；另一条常见解释联系 religare，表示重新绑定、把人与神圣义务连接起来。无论哪条，religious 的现代核心都是人与信仰、仪式、神圣价值之间形成严肃联系。",
+    memory_cn: "记 religious 时想象一个人定期祈祷、守仪式、遵守信仰规则，把生活和神圣对象连接起来。religious belief 是宗教信仰；religious freedom 是宗教自由；religious leader 是宗教领袖；religious about exercise 可引申为非常认真坚持锻炼。",
+    extension_cn: "religious 可指宗教相关，也可指人虔诚。spiritual 更偏精神或灵性，不一定有组织宗教；sacred 强调神圣；devout 强调虔诚。religious 还可引申为极其认真、坚持不懈。",
+    example_en: "The law protects people from discrimination based on religious belief.",
+    example_cn: "该法律保护人们不因宗教信仰而受到歧视。",
+    components: [
+      { part: "religio", en: "religion; sacred obligation", cn: "宗教；神圣义务" },
+      { part: "-ous", en: "full of; related to", cn: "充满……的；与……有关的" }
+    ],
+    core: "religious = bound to sacred belief.",
+    ety: "religio 的深源有争议，但核心是对神圣事物的谨慎敬奉和绑定。",
+    mem: "信仰、仪式和生活被严肃地连接起来：religious。",
+    cmp: "religious 宗教的/虔诚的；spiritual 灵性的；sacred 神圣的；devout 虔诚的。",
+    read: "religious freedom/belief/practice 常见于社会、法律和文化阅读。",
+    one_en: "Religious means connected with religion or deeply devoted in a religion-like way.",
+    one_cn: "religious 是与宗教信仰、仪式和虔诚投入有关的。",
+    hook: "religious 可记为被神圣信念绑定。"
+  },
+  {
+    word: "guarantee",
+    core_en: "guarantee = a promise that something will happen or be protected",
+    core_cn: "guarantee 的核心是“站出来担保”：保证、保障、保修、担保物。",
+    etymology_en: "From Old French garantie/garantir, related to warrant, from Germanic roots meaning to protect or defend. Guarantee and warranty are historical cousins.",
+    etymology_cn: "guarantee 来自古法语 garantie/garantir，和 warrant/warranty 是历史亲戚，深层日耳曼语义和保护、防卫、担保有关。词源画面是有人站出来说：如果出问题，我负责；如果条件满足，我保证结果或赔偿。现代 guarantee 可指承诺、法律担保、产品保修，也可指保障机制。",
+    memory_cn: "记 guarantee 时想象商家在产品旁盖章：坏了我修，出了问题我负责。money-back guarantee 是退款保证；guarantee safety 是保障安全；no guarantee 是不能保证；guaranteed income 是有保障收入。",
+    extension_cn: "guarantee 强调承诺和责任承担。promise 是承诺泛称；ensure 是确保结果；warranty 常指商品保修；assure 强调使人放心。guarantee 可作动词和名词。",
+    example_en: "The policy does not guarantee success, but it reduces the risk of failure.",
+    example_cn: "这项政策不能保证成功，但能降低失败风险。",
+    components: [
+      { part: "garant / warrant", en: "protect; defend; give assurance", cn: "保护；防卫；担保" },
+      { part: "guarantee", en: "promise with responsibility", cn: "带责任的保证" }
+    ],
+    core: "guarantee = stand behind a promise.",
+    ety: "guarantee 和 warranty 同族，核心是保护和担保：出事我负责。",
+    mem: "盖章承诺：坏了我修，风险我担：guarantee。",
+    cmp: "guarantee 保证/担保；promise 承诺；ensure 确保；warranty 保修；assure 使放心。",
+    read: "no guarantee that... 常表示无法确保；guarantee 可指政策保障或商品保修。",
+    one_en: "A guarantee is a promise or assurance backed by responsibility.",
+    one_cn: "guarantee 是有人承担责任的保证、保障或担保。",
+    hook: "guarantee = 站出来替承诺兜底。"
+  },
+  {
+    word: "annual",
+    core_en: "annual = happening once every year or lasting for one year",
+    core_cn: "annual 的核心是“按一年这个周期来的”：每年的、年度的、一年生的。",
+    etymology_en: "From Latin annualis, from annus 'year'.",
+    etymology_cn: "annual 来自拉丁语 annualis，源头 annus，意思是年。它的核心非常稳定：以 year 为单位。annual meeting 是每年一次的会议，annual report 是年度报告，annual income 是年收入。植物学里 annual plant 是一年完成生命周期的一年生植物。",
+    memory_cn: "记 annual 时想象日历从一月翻到十二月，又回到新的一年：这个循环每年发生一次。annual fee 是年费；annual growth 是年度增长；annual leave 是年假；annual rainfall 是年降雨量。",
+    extension_cn: "annual 强调一年一次或一年的总量。yearly 和 annual 接近，但 annual 更正式；perennial 是多年生、长期存在；biennial 是两年一次或持续两年。anniversary 也来自 year 词根，指周年纪念。",
+    example_en: "The organization publishes an annual report on global education trends.",
+    example_cn: "该组织每年发布一份关于全球教育趋势的年度报告。",
+    components: [
+      { part: "annus / ann-", en: "year", cn: "年" },
+      { part: "-al", en: "related to", cn: "与……有关的" }
+    ],
+    core: "annual = yearly.",
+    ety: "annus 是年；annual 就是按年发生或计算。",
+    mem: "日历转完一整圈，又到同一节点：annual。",
+    cmp: "annual 年度的；yearly 每年的；perennial 多年生/长期；biennial 两年一次。",
+    read: "annual report/income/growth/fee 是商业和统计阅读高频。",
+    one_en: "Annual means occurring once a year or measured over one year.",
+    one_cn: "annual 是每年发生一次，或以一年为周期统计的。",
+    hook: "annual 看到 ann，就想到 year。"
+  },
+  {
+    word: "ease",
+    core_en: "ease = freedom from difficulty, pain, or pressure",
+    core_cn: "ease 的核心是“没有卡住、没有压迫”：容易、舒适、减轻。",
+    etymology_en: "From Old French aise 'comfort, opportunity, well-being', of uncertain origin. The verb means to make less difficult or painful.",
+    etymology_cn: "ease 来自古法语 aise，意思是舒适、便利、安适，深层来源不确定。它的核心不是“懒”，而是状态顺、压力小、阻力少。作为名词，ease 是轻松、舒适；作为动词，ease 是减轻困难、疼痛、紧张或限制，让事情变得更容易承受。",
+    memory_cn: "记 ease 时想象紧绷的绳子被慢慢放松，压力下降。ease pain 是缓解疼痛；ease pressure 是减轻压力；with ease 是轻松地；at ease 是自在、不拘束；ease into 是慢慢适应进入。",
+    extension_cn: "ease 和 easy 同族。relieve 强调解除痛苦或压力；reduce 强调数量降低；comfort 强调安慰或舒适；facilitate 强调使过程更容易。ease 可表示经济政策中放松限制，如 ease restrictions。",
+    example_en: "The new medicine helped ease the patient's pain.",
+    example_cn: "这种新药帮助减轻了病人的疼痛。",
+    components: [
+      { part: "aise / ease", en: "comfort; absence of difficulty", cn: "舒适；没有困难" }
+    ],
+    core: "ease = less pressure and difficulty.",
+    ety: "古法语 aise 表舒适便利；ease 就是让阻力、痛苦或压力变小。",
+    mem: "紧绷的绳子慢慢松开，压力降下来：ease。",
+    cmp: "ease 减轻/轻松；relieve 缓解；reduce 减少；comfort 安慰；facilitate 促进便利。",
+    read: "ease pain/pressure/restrictions/tensions 都是让负担或限制变轻。",
+    one_en: "Ease is comfort or lack of difficulty, and to ease is to make something less severe.",
+    one_cn: "ease 是轻松舒适，也可以表示减轻痛苦、压力或限制。",
+    hook: "ease 的画面是把紧绷放松。"
+  },
+  {
+    word: "telephone",
+    core_en: "telephone = a device or system for carrying sound across distance",
+    core_cn: "telephone 的核心是“把声音送到远处”：电话、打电话。",
+    etymology_en: "A modern compound from Greek tele- 'far' + phone 'voice, sound'.",
+    etymology_cn: "telephone 是 tele- + phone。tele- 来自希腊语，意思是远；phone 来自希腊语 phōnē，意思是声音、嗓音。telephone 的词源画面非常清楚：让人的声音跨过距离到达另一个地方。它既可指电话设备，也可作动词表示给某人打电话。",
+    memory_cn: "记 telephone 时想象你的 voice 被一根线或无线信号带到很远的人耳边。telephone number 是电话号码；telephone call 是电话；telephone interview 是电话采访；telephone line 是电话线。",
+    extension_cn: "telephone 比 phone 更正式或完整，phone 是日常缩略词。mobile phone/cell phone 是手机；smartphone 是智能手机；telecommunication 是远距离通信。tele- 还出现在 television, telescope, telegraph 中，都有 far 的感觉。",
+    example_en: "The invention of the telephone changed long-distance communication.",
+    example_cn: "电话的发明改变了远距离通信。",
+    components: [
+      { part: "tele-", en: "far", cn: "远" },
+      { part: "phone / phōnē", en: "voice; sound", cn: "声音；嗓音" }
+    ],
+    core: "telephone = far voice.",
+    ety: "tele 是远，phone 是声音；telephone 是远距离传声。",
+    mem: "把你的声音送到远处的人耳边：telephone。",
+    cmp: "telephone 电话较正式；phone 电话日常；smartphone 智能手机；telecommunication 远程通信。",
+    read: "telephone interview/call/line/number 常见；作动词时 telephone someone 是打电话给某人。",
+    one_en: "A telephone carries a person's voice across distance.",
+    one_cn: "telephone 是把人的声音传到远处的设备或通信方式。",
+    hook: "telephone = tele + phone：远处的声音。"
+  },
+  {
+    word: "garden",
+    core_en: "garden = an enclosed or cultivated place for growing plants",
+    core_cn: "garden 的核心是“围起来、培育植物的地方”：花园、菜园、园艺空间。",
+    etymology_en: "From Old North French gardin, from Frankish or Germanic roots related to yard and guard, meaning an enclosed place.",
+    etymology_cn: "garden 来自古北法语 gardin，深层和日耳曼语表示围住、保护的词族有关，也和 yard 有历史亲缘。它的原始画面不是随便一片自然野地，而是被围起来、被照看、被培育的地方。人在里面种花、种菜、修枝、浇水，让自然按人的设计生长。",
+    memory_cn: "记 garden 时想象一圈篱笆围出的绿地，里面的花草被人精心照料。flower garden 是花园；vegetable garden 是菜园；garden tools 是园艺工具；gardening 是园艺活动。",
+    extension_cn: "garden 强调栽培和围护。yard 是院子，不一定种植物；park 是公共公园；orchard 是果园；field 是田地。garden 也可作动词，表示从事园艺。British garden 常对应美式 yard 的部分场景。",
+    example_en: "She grows tomatoes and herbs in a small garden behind the house.",
+    example_cn: "她在屋后的小菜园里种番茄和香草。",
+    components: [
+      { part: "gardin / yard", en: "enclosed place", cn: "围起来的地方" },
+      { part: "garden", en: "cultivated enclosed plant space", cn: "被围护和栽培的植物空间" }
+    ],
+    core: "garden = enclosed cultivated ground.",
+    ety: "garden 原是围起来照看的地方，后来专指种植物的园地。",
+    mem: "篱笆围起来，人在里面照料植物：garden。",
+    cmp: "garden 花园/菜园；yard 院子；park 公园；orchard 果园；field 田地。",
+    read: "garden 可字面指园地，也可和 urban/community garden 构成城市与社区阅读话题。",
+    one_en: "A garden is an enclosed or cared-for place where plants are grown.",
+    one_cn: "garden 是被围护、照料并用于栽培植物的地方。",
+    hook: "garden 的深层画面是 guard/yard：围起来保护植物。"
+  }
+]);

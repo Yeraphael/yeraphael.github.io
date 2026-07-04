@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "satisfy",
+    core_en: "satisfy = to make enough / to meet a need, demand, doubt, or standard",
+    core_cn: "satisfy 的核心是“让某种需要、要求、疑问或标准得到足够满足”。",
+    etymology_en: "From Latin satis 'enough' + facere 'to make, do', through Old French satisfaire. The original idea is literally 'to make enough'. It can satisfy hunger, a desire, a legal requirement, or a person's doubt.",
+    etymology_cn: "satisfy 来自拉丁语 satis（足够）+ facere（做、使成为），经由古法语进入英语。词源画面不是简单“满意”，而是“把某个缺口做到足够”。胃饿了，需要食物来 make enough；老师有要求，需要作业达到标准；法庭有疑问，需要证据让疑问被填满。",
+    memory_cn: "记 satisfy 时，不要只背“满意”。想象一个空杯子，上面画着一条及格线：你不断往里倒水，倒到线以上，杯子就被 satisfy 了。人的 hunger、curiosity、requirements、conditions 都像杯子，satisfy 就是把它们填到“够了”。",
+    extension_cn: "常见搭配：satisfy needs/demand/requirements/conditions 表示满足需要、需求、要求、条件；satisfy curiosity 表示满足好奇心；be satisfied with 表示对结果感到满意；satisfying 强调事情让人有完成感、满足感。",
+    example_en: "The evidence was enough to satisfy the court that the claim was true.",
+    example_cn: "这些证据足以使法院确信该主张是真实的。",
+    components: [
+      { part: "satis", en: "enough", cn: "足够" },
+      { part: "facere/fy", en: "to make or cause", cn: "使成为、做到" }
+    ],
+    core: "make enough; meet a need or standard",
+    ety: "Latin satis + facere = make enough",
+    mem: "把空杯子倒到及格线以上：够了，就是 satisfy。",
+    cmp: "satisfy 比 please 更偏“达到需要/标准”；please 更偏“让人高兴”。",
+    read: "阅读中看到 satisfy 后面接 requirement/condition/evidence 时，多半不是“高兴”，而是“满足条件、足以证明”。",
+    one_en: "To satisfy is to make something enough.",
+    one_cn: "satisfy 不是单纯开心，而是把缺口补到“够了”。",
+    hook: "satis = enough"
+  },
+  {
+    word: "recruit",
+    core_en: "recruit = to bring new strength into a group; a newly enlisted person",
+    core_cn: "recruit 的核心是“给队伍补进新力量”，既可指招募，也可指新成员/新兵。",
+    etymology_en: "From French recruter, related to recrue 'new growth, new levy', ultimately from re- 'again' + a root connected with growing or increasing. The military sense developed from filling up an army with fresh people.",
+    etymology_cn: "recruit 经由法语进入英语，早期和“新长出来的东西、新补充的人”有关。它的核心不是普通 hiring，而是一个队伍、军队、组织因为人手不够，需要把 fresh people 补进来，让力量重新增长。",
+    memory_cn: "想象一支队伍打完仗后人数变少，军官在城镇里张贴告示，把新人一个个招进来。队伍像一棵被剪过的树，需要重新长出新枝。recruit 就是“重新补枝、补人、补战力”。",
+    extension_cn: "作动词：recruit volunteers/staff/members 招募志愿者、员工、成员；作名词：a new recruit 新兵、新成员。现代商业里 recruit 常用于公司招聘，但语感仍带有“把人吸收到组织里”的动作。",
+    example_en: "The company is trying to recruit more engineers for its new research team.",
+    example_cn: "公司正试图为新的研究团队招聘更多工程师。",
+    components: [
+      { part: "re-", en: "again, back", cn: "重新、再" },
+      { part: "cruit/recrue", en: "new growth or new levy", cn: "新增长、新补充人员" }
+    ],
+    core: "bring in new people to strengthen a group",
+    ety: "French recruter/recrue, originally fresh growth or new levy",
+    mem: "队伍缺人，重新长出新枝，就是 recruit。",
+    cmp: "hire 偏雇佣关系；recruit 偏主动寻找并吸纳进组织、军队或团队。",
+    read: "阅读中 recruitment/recruiter 常对应招聘制度、招募者；new recruit 常是刚加入的人。",
+    one_en: "To recruit is to bring fresh people into a group.",
+    one_cn: "recruit 是给组织补进新鲜力量。",
+    hook: "new people as fresh growth"
+  },
+  {
+    word: "skin",
+    core_en: "skin = the outer covering of a body, fruit, object, or interface",
+    core_cn: "skin 的核心是“包在外面的那层皮/外壳/外观”。",
+    etymology_en: "An old Germanic word related to Old Norse skinn 'animal hide, fur'. It is not a modern compound. The concrete sense is the covering of a living body; from there it extends to fruit skin, surface layer, and visual appearance.",
+    etymology_cn: "skin 是古老日耳曼词，和古诺斯语 skinn（兽皮、毛皮）有关，不要把它拆成现代词根。最原始的画面是动物或人的外层覆盖物。后来从身体表皮扩展到水果皮、机器外壳、液体表面薄膜、软件皮肤/主题外观。",
+    memory_cn: "记 skin 时，脑子里先出现一层“覆盖物”：人有皮肤，苹果有皮，鼓有鼓皮，牛奶冷了表面有一层膜，软件也有换 skin 的外观主题。核心永远是 outer covering。",
+    extension_cn: "常见表达：skin color 肤色；thin skin 薄皮、也可指敏感；save one's skin 保住性命；by the skin of one's teeth 勉强地；skin a knee 擦破膝盖；skin an animal 剥皮。",
+    example_en: "The apple's skin protects the fruit inside.",
+    example_cn: "苹果皮保护里面的果肉。",
+    components: [
+      { part: "skin", en: "old Germanic word for hide or outer covering", cn: "古日耳曼语中表示兽皮、外层覆盖物的词" }
+    ],
+    core: "outer covering",
+    ety: "Old Germanic; related to Old Norse skinn, animal hide",
+    mem: "任何东西最外面那层“皮”，就是 skin。",
+    cmp: "skin 多指天然或贴附的外层；leather 是加工后的皮革；hide 可指兽皮或隐藏。",
+    read: "阅读中 skin 可很具体，也可抽象成外观界面；看它修饰的是 body、fruit、device 还是 software。",
+    one_en: "Skin is the outer covering of something.",
+    one_cn: "skin 就是包在外面的那一层。",
+    hook: "outer covering"
+  },
+  {
+    word: "retail",
+    core_en: "retail = selling goods in small amounts directly to final consumers",
+    core_cn: "retail 的核心是“把货物拆成小份，直接卖给最终消费者”。",
+    etymology_en: "From Old French retaillier 'to cut back, cut off, divide', from re- + taillier 'to cut'. The commercial sense comes from selling goods cut into smaller portions, opposite to wholesale selling in bulk.",
+    etymology_cn: "retail 来自古法语 retaillier，意思是切下、分割；taille/taillier 和 cut 有关。商业里的 retail 就是把大批货拆成小份卖出去。它和 wholesale（批发）相对：批发是一大包卖给中间商，零售是切小份卖给最终消费者。",
+    memory_cn: "想象商人面前有一大块布。wholesale 是整卷卖；retail 是按尺剪下来，一段一段卖给顾客。retail 的词源图像就是“切小了卖”。",
+    extension_cn: "retail store 零售店；retail price 零售价；retailer 零售商；online retail 在线零售。作动词时也可说 goods retail at $50，意思是商品零售价为 50 美元。",
+    example_en: "The brand sells its products both wholesale and retail.",
+    example_cn: "这个品牌既批发也零售其产品。",
+    components: [
+      { part: "re-", en: "back or again; in this French formation part of the verb", cn: "前缀成分，此处不宜机械理解" },
+      { part: "tail/taillier", en: "to cut", cn: "切割" }
+    ],
+    core: "sell in small quantities to consumers",
+    ety: "Old French retaillier = cut off, divide into portions",
+    mem: "把整卷布剪成小段卖：retail。",
+    cmp: "retail 是零售；wholesale 是批发、大宗销售。",
+    read: "阅读商业文章时，retail 常和 consumer、store、price、sales 连用，指面向终端消费者的销售环节。",
+    one_en: "Retail is selling goods cut into consumer-sized portions.",
+    one_cn: "retail 是把大货拆小份卖给顾客。",
+    hook: "tail = cut"
+  },
+  {
+    word: "sick",
+    core_en: "sick = physically ill; also disgusted, tired of, or intensely impressive in slang",
+    core_cn: "sick 的核心是“身体或心理状态不正常、不舒服”，后来可引申为厌恶，俚语中也可反向表示很酷。",
+    etymology_en: "An old Germanic word, related to Old English seoc 'ill, diseased'. It is not a modern compound. The base meaning is illness or bodily disorder, then emotional nausea or disgust, and in modern slang sometimes extreme impressiveness.",
+    etymology_cn: "sick 是古英语 seoc 一类的古老日耳曼词，核心就是 ill/diseased，不是现代可拆词。最基本是身体生病；再扩展到心理上“恶心、厌烦”；美国口语里有时反讽式地表示“厉害、酷”，但考试阅读里首先按“病的、不舒服的、厌恶的”理解。",
+    memory_cn: "想象身体报警灯亮了：发烧、恶心、胃里翻腾，这就是 sick。然后这个感觉转到心理上：I am sick of it，不是真的发烧，而是这件事让你心理上恶心、受够了。",
+    extension_cn: "be sick 生病；feel sick 想吐/不舒服；be sick of 对……厌烦；sick leave 病假；sick pay 病假工资；a sick joke 病态的笑话。",
+    example_en: "She felt sick after the long bus ride.",
+    example_cn: "长途公交车之后她觉得恶心不舒服。",
+    components: [
+      { part: "sick", en: "old Germanic word for ill or diseased", cn: "古日耳曼语中表示生病的词" }
+    ],
+    core: "ill or unwell",
+    ety: "Old English seoc = ill, diseased",
+    mem: "身体报警到心理恶心，都是 sick。",
+    cmp: "sick 和 ill 都可指生病；sick 在美式英语更常用，也常指恶心想吐；ill 稍正式。",
+    read: "看到 sick of 时不要译成“生病的……”，而是“厌烦、受够”。",
+    one_en: "Sick means unwell in body or feeling.",
+    one_cn: "sick 是身体或心理上的“不舒服”。",
+    hook: "unwell"
+  },
+  {
+    word: "grain",
+    core_en: "grain = a small seed-like particle; cereal seed; the tiny texture of a material",
+    core_cn: "grain 的核心是“小颗粒”，尤其是谷粒，也可指木材、照片、材料里的细小纹理颗粒。",
+    etymology_en: "From Latin granum 'seed, grain', through Old French grain. The core image is a small hard seed or particle. From cereal seed it extends to tiny particles, texture, and the direction of fibers in wood.",
+    etymology_cn: "grain 来自拉丁语 granum，意思是种子、谷粒。核心不是“谷物”这么窄，而是“小而硬的颗粒”。麦粒、米粒、沙粒、盐粒都符合这个颗粒感；木材里的纹理也像一条条细小颗粒/纤维排列，所以叫 grain。",
+    memory_cn: "把 grain 想成手心里的一粒麦子：小、硬、可数、有纹理。然后把这个画面放大到谷仓是 grain，缩小到砂纸表面是 grain，转到木板上就是 wood grain 木纹。",
+    extension_cn: "grain of rice 一粒米；whole grain 全谷物；a grain of truth 一点真实；against the grain 逆着纹理，也可指违背天性或常规；grainy 照片颗粒感明显的。",
+    example_en: "The table was polished to show the natural grain of the wood.",
+    example_cn: "桌子被打磨得能显出木材的天然纹理。",
+    components: [
+      { part: "granum", en: "seed, grain", cn: "种子、谷粒" }
+    ],
+    core: "small seed or particle; texture made of tiny particles",
+    ety: "Latin granum = seed, grain",
+    mem: "手心一粒麦子：小颗粒，就是 grain。",
+    cmp: "grain 强调一粒粒或谷类种子；corn 在英美语中含义不同，美式多指玉米，英式可泛指谷物。",
+    read: "阅读中 grain 可从食物转向材料纹理，wood grain/photo grain 都是“颗粒/纹理”逻辑。",
+    one_en: "A grain is a tiny seed-like particle.",
+    one_cn: "grain 的底层画面是一粒小颗粒。",
+    hook: "granum = seed"
+  },
+  {
+    word: "eager",
+    core_en: "eager = sharply wanting to do or get something",
+    core_cn: "eager 的核心是“愿望很尖锐、很急切地向前伸”。",
+    etymology_en: "From Old French aigre 'sharp, sour, keen', from Latin acer 'sharp'. The older physical idea of sharpness became mental keenness: a desire that points forward strongly.",
+    etymology_cn: "eager 经由古法语 aigre（尖锐的、酸的、强烈的）进入英语，源头与拉丁语 acer（尖的、锐利的）有关。今天的 eager 不是普通 want，而是“心里的欲望很尖、很急、很向前”。",
+    memory_cn: "想象一个人身体前倾，眼睛发亮，像箭头一样指向目标：想开始、想得到、想知道。这种“尖尖地往前冲”的愿望就是 eager。它的词源 sharpness 可以帮你记住：欲望像尖刀一样突出。",
+    extension_cn: "be eager to do 急切想做；be eager for success 渴望成功；eagerly 急切地；eagerness 急切、热切。它通常是积极语气，但过度 eager 也可能显得太急。",
+    example_en: "The students were eager to hear the results of the competition.",
+    example_cn: "学生们急切地想听到比赛结果。",
+    components: [
+      { part: "acer/aigre", en: "sharp, keen", cn: "尖锐的、强烈的" }
+    ],
+    core: "keenly and urgently wanting",
+    ety: "Latin acer = sharp; Old French aigre = sharp, keen",
+    mem: "愿望像箭头一样尖尖地指向目标：eager。",
+    cmp: "eager 偏热切、急切；anxious 可指焦虑担心，也可指急切，语气更不安。",
+    read: "be eager to 后面常接行动，表示主语主动想做，不等于被迫。",
+    one_en: "Eager means keenly ready and wanting.",
+    one_cn: "eager 是欲望很尖、很急地指向目标。",
+    hook: "sharp desire"
+  },
+  {
+    word: "proposal",
+    core_en: "proposal = something put forward for consideration, acceptance, or marriage",
+    core_cn: "proposal 的核心是“把一个想法/计划/请求向前摆出来，让别人考虑或接受”。",
+    etymology_en: "From propose, from Latin proponere: pro- 'forward' + ponere 'to put, place'. A proposal is literally something placed forward. It may be a plan, a formal offer, a research outline, or a request to marry.",
+    etymology_cn: "proposal 来自 propose，而 propose 源于拉丁语 proponere：pro-（向前）+ ponere（放置）。所以 proposal 的底层画面是：把一个东西放到别人面前。这个东西可以是方案、建议、研究计划、商业报价，也可以是求婚时把“结婚请求”放到对方面前。",
+    memory_cn: "想象会议桌上你把一份文件推到大家面前：Here is my proposal. 求婚也是同一动作，只不过推到对方面前的不是文件，而是一枚戒指和一个未来计划。",
+    extension_cn: "business proposal 商业提案；research proposal 研究计划；marriage proposal 求婚；make/submit/accept/reject a proposal 提出、提交、接受、拒绝提议。",
+    example_en: "The committee rejected the proposal because it lacked a clear budget.",
+    example_cn: "委员会拒绝了这个提案，因为它缺少清晰的预算。",
+    components: [
+      { part: "pro-", en: "forward", cn: "向前" },
+      { part: "pose/ponere", en: "to put, place", cn: "放置" },
+      { part: "-al", en: "noun suffix", cn: "名词后缀" }
+    ],
+    core: "a plan or request put forward",
+    ety: "Latin proponere = put forward",
+    mem: "把方案推到桌子前方：proposal。",
+    cmp: "proposal 比 suggestion 更正式；suggestion 可只是随口建议，proposal 往往是可被评估、批准或拒绝的方案。",
+    read: "考研阅读中 proposal 常指政策/研究/商业方案，不一定是“求婚”。",
+    one_en: "A proposal is an idea put forward for acceptance.",
+    one_cn: "proposal 是被推到别人面前等待接受的方案或请求。",
+    hook: "pro + pose = put forward"
+  },
+  {
+    word: "excerpt",
+    core_en: "excerpt = a selected piece taken out from a larger text, speech, or work",
+    core_cn: "excerpt 的核心是“从整体里挑选并摘出来的一段”。",
+    etymology_en: "From Latin excerptus, past participle of excerpere: ex- 'out' + carpere 'to pluck, pick'. The original image is picking something out, like plucking a piece from a larger body.",
+    etymology_cn: "excerpt 来自拉丁语 excerpere：ex-（出来）+ carpere（采摘、摘取）。所以它不是随便复制，而是从一本书、一篇文章、一次演讲里“摘”出一小段。中文“摘录”的“摘”非常贴合词源。",
+    memory_cn: "想象你在一棵大树上摘下一片叶子。整棵树是完整作品，你摘下来的那片叶子就是 excerpt。它保留原文的一部分，但不是全文。",
+    extension_cn: "an excerpt from a novel 小说节选；short excerpts 短摘录；excerpted from 摘自。作动词时 excerpt a passage 表示摘录一段文字。",
+    example_en: "The textbook includes an excerpt from Darwin's original work.",
+    example_cn: "这本教材收录了一段达尔文原著的节选。",
+    components: [
+      { part: "ex-", en: "out", cn: "出来" },
+      { part: "cerpt/carpere", en: "to pluck, pick", cn: "采摘、摘取" }
+    ],
+    core: "a piece picked out from a larger work",
+    ety: "Latin excerpere = pick out",
+    mem: "从大树上摘下一片叶子：excerpt。",
+    cmp: "excerpt 是从原作摘出的一段；summary 是对整体的概括，不一定保留原文。",
+    read: "看到 excerpt from，要理解为“摘自……的一段”，不是完整文本。",
+    one_en: "An excerpt is a piece picked out of a larger work.",
+    one_cn: "excerpt 是从整体里摘出来的一段。",
+    hook: "ex + carpere = pick out"
+  },
+  {
+    word: "brief",
+    core_en: "brief = short in time, length, or words; also a concise document or instruction",
+    core_cn: "brief 的核心是“短而精简”，可以指时间短、文字短，也可指简报/指令摘要。",
+    etymology_en: "From Latin brevis 'short', through Old French bref. The basic idea is shortness. Legal and administrative uses developed from short written statements or summaries.",
+    etymology_cn: "brief 来自拉丁语 brevis，意思就是 short。进入英语后既能形容时间短、文章短，也能名词化为“简短文件、案情摘要、任务说明”。所以 brief 的关键不是“简单”，而是“短、压缩、抓重点”。",
+    memory_cn: "想象老板说：Give me a brief answer. 他要的不是随便答，而是把长内容压成短版本。brief 像把一篇长报告压缩成一页纸，只留下关键点。",
+    extension_cn: "a brief visit 短暂访问；a brief explanation 简短解释；in brief 简言之；briefly 简要地；briefing 简报会；legal brief 法律案情摘要。",
+    example_en: "The manager gave a brief summary of the project's progress.",
+    example_cn: "经理简要概述了项目进展。",
+    components: [
+      { part: "brevis", en: "short", cn: "短的" }
+    ],
+    core: "short and concise",
+    ety: "Latin brevis = short",
+    mem: "把长报告压缩成一页纸：brief。",
+    cmp: "brief 强调短而抓重点；short 只是一般的短；concise 强调无多余废话。",
+    read: "in brief 是阅读里常见总结信号，意思是“简言之”。",
+    one_en: "Brief means short and to the point.",
+    one_cn: "brief 是短而抓重点。",
+    hook: "brevis = short"
+  }
+]);

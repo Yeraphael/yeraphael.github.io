@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "harvest",
+    core_en: "harvest = the gathering of ripe crops; by extension, the result gained after work or time",
+    core_cn: "harvest 的核心不是只背“收获”，而是“成熟之后把成果集中收回来”。",
+    etymology_en: "harvest comes from Old English haerfest, originally meaning autumn, the season when crops are gathered. Because autumn was the time of gathering grain, the word shifted from the season to the act and result of collecting crops.",
+    etymology_cn: "harvest 来自古英语 haerfest，早期主要指“秋天”。秋天正是庄稼成熟、谷物收割入仓的季节，所以 harvest 从“秋收季节”转成“收割、收获、收成”。",
+    memory_cn: "记 harvest，可以想象一年辛苦种植后，秋天把麦子割下、捆好、运进仓库。后来任何长期努力后的结果都可以叫 harvest：知识的收获、投资的回报、数据的采集。",
+    extension_cn: "harvest crops 是收割庄稼；a good harvest 是好收成；harvest data 是采集数据；reap the harvest 是收获成果，也可能承担后果。",
+    example_en: "After months of hard work, the farmers celebrated a rich harvest.",
+    example_cn: "几个月辛勤劳作之后，农民们庆祝丰收。",
+    components: [
+      { part: "haerfest", en: "autumn, harvest season", cn: "秋天、收获季节" }
+    ],
+    core: "gather ripe results",
+    ety: "Old English haerfest = autumn; later crop gathering and the yield gathered.",
+    mem: "harvest 是秋天把成熟成果收回仓里：庄稼如此，努力和数据也如此。",
+    cmp: "harvest is gathering mature crops/results; crop is what grows; yield is amount produced; reap is the act of cutting/gathering.",
+    read: "harvest 可作名词和动词，现代科技里 harvest data/cells 也常见。",
+    one_en: "Harvest is the moment when mature growth is gathered as result.",
+    one_cn: "harvest 是成果成熟后被集中收回的时刻。",
+    hook: "秋天成熟，收进仓里。"
+  },
+  {
+    word: "mouse",
+    core_en: "mouse = a small rodent; also a small hand-held device that moves a computer pointer",
+    core_cn: "mouse 的核心是“小而灵活的鼠”，后来电脑鼠标因形状和尾线像小鼠而得名。",
+    etymology_en: "mouse comes from Old English mus, from a very old Indo-European word for mouse, with relatives in Latin mus and Greek mys. The computer device was named in the twentieth century because its small body and cord resembled a mouse with a tail.",
+    etymology_cn: "mouse 来自古英语 mus，是非常古老的印欧词，拉丁语 mus、希腊语 mys 都是亲戚。电脑 mouse 是二十世纪的新义，因为早期鼠标小小的机身加上一根线，很像一只带尾巴的小鼠。",
+    memory_cn: "记 mouse，先想小鼠在角落里快速移动；再想电脑屏幕上的 pointer 也跟着手里的小设备灵活移动。动物的“小、灵活、带尾巴”变成了电子设备名。",
+    extension_cn: "field mouse 是田鼠；computer mouse 是电脑鼠标；mouse pointer 是鼠标指针；mouse pad 是鼠标垫；mice 是复数。",
+    example_en: "She moved the mouse and clicked the icon on the screen.",
+    example_cn: "她移动鼠标，点击了屏幕上的图标。",
+    components: [
+      { part: "mus", en: "mouse, small rodent", cn: "鼠、小型啮齿动物" }
+    ],
+    core: "small quick rodent / pointer device",
+    ety: "Old English mus < ancient Indo-European mouse word; computer sense from resemblance to a tailed mouse.",
+    mem: "mouse 是小鼠，也成了鼠标：小身体、快移动、早期还有一根尾线。",
+    cmp: "mouse is small rodent/device; rat is usually larger; pointer is the screen arrow controlled by the mouse.",
+    read: "mouse 复数动物常用 mice；设备复数可用 mice 或 mouses，技术语境两者都见过。",
+    one_en: "A mouse is a small quick creature, and by resemblance a small device that moves a pointer.",
+    one_cn: "mouse 是小鼠，也因形状和动作像小鼠而指鼠标。",
+    hook: "小鼠带尾巴，鼠标也曾带尾线。"
+  },
+  {
+    word: "fox",
+    core_en: "fox = a small wild canine associated with cleverness, stealth, and reddish fur",
+    core_cn: "fox 的核心不是只背“狐狸”，而是“灵巧、狡黠、会躲会绕的小型犬科动物”。",
+    etymology_en: "fox comes from Old English fox, from a Germanic word for the animal. The deeper origin is uncertain. Its cultural meanings developed from the animal's observed stealth, speed, and clever hunting behavior.",
+    etymology_cn: "fox 来自古英语 fox，日耳曼语族中有相关形式，指这种动物本身；更深来源不完全确定。它的文化含义来自狐狸在人类观察中的形象：行动隐蔽、反应快、善于绕开危险。",
+    memory_cn: "记 fox，可以想象红棕色狐狸在夜里悄悄穿过草地。童话、寓言里 fox 常代表狡猾聪明的人；但核心不是邪恶，而是机敏、会隐藏、会找机会。",
+    extension_cn: "red fox 是赤狐；sly as a fox 是像狐狸一样狡猾；fox 可作动词表示使困惑/难住；foxy 可指狐一般狡黠，也有口语“性感”的意思。",
+    example_en: "The fox slipped through the fence before anyone saw it.",
+    example_cn: "狐狸在任何人看见之前就悄悄穿过了篱笆。",
+    components: [
+      { part: "fox", en: "wild canine; deeper origin uncertain", cn: "狐狸；更深来源不确定" }
+    ],
+    core: "clever stealthy wild canine",
+    ety: "Old English fox; Germanic animal name; deeper origin uncertain.",
+    mem: "fox 是夜色里的机敏小猎手：会藏、会绕、会突然逃脱。",
+    cmp: "fox is smaller and slyer in cultural image; wolf is larger and pack-associated; dog is domestic; jackal is another wild canine.",
+    read: "fox 的比喻常围绕 clever/sly，不一定完全负面。",
+    one_en: "A fox is a stealthy small wild canine that became a symbol of cleverness.",
+    one_cn: "fox 是灵巧隐蔽的小型野犬，也象征机敏狡黠。",
+    hook: "夜里一闪而过的聪明红影。"
+  },
+  {
+    word: "liquid",
+    core_en: "liquid = a substance that flows and takes the shape of its container",
+    core_cn: "liquid 的核心是“能流动、不固定成形，会顺着容器变形”。",
+    etymology_en: "liquid comes from Latin liquidus, fluid, flowing, or clear, from liquere, to be fluid or be clear. The physical sense is matter that flows rather than holding a fixed shape.",
+    etymology_cn: "liquid 来自拉丁语 liquidus，意思是“流动的、液态的、清澈的”，源自动词 liquere“成为液体、清澈”。所以 liquid 的底层是流动性：不像固体那样固定形状。",
+    memory_cn: "记 liquid，可以想象水倒进杯子就是杯子形，倒进碗里就是碗形。金融里 liquid assets 是流动资产，因为能快速“流动”成现金。",
+    extension_cn: "liquid water 是液态水；liquid fuel 是液体燃料；liquid assets 是流动资产；liquidity 是流动性；liquor 也和液体相关。",
+    example_en: "Water is a liquid at room temperature.",
+    example_cn: "水在室温下是液体。",
+    components: [
+      { part: "liquere", en: "to be fluid, be clear", cn: "成为液体、清澈" },
+      { part: "-id", en: "having the quality of", cn: "具有……性质的" }
+    ],
+    core: "flowing matter",
+    ety: "Latin liquidus = fluid/flowing/clear < liquere = be fluid or clear.",
+    mem: "liquid 是会流的东西：没有固定形状，容器什么样它就贴成什么样。",
+    cmp: "liquid flows and has volume; solid keeps shape; gas expands to fill space; fluid can include liquids and gases.",
+    read: "liquid 在金融语境中表示容易变现、流动性强。",
+    one_en: "A liquid flows and takes the shape of what holds it.",
+    one_cn: "liquid 是能流动并随容器成形的物质。",
+    hook: "水一倒，就知道 liquid。"
+  },
+  {
+    word: "ancestor",
+    core_en: "ancestor = a person, animal, or form from whom later people or things descend",
+    core_cn: "ancestor 的核心不是只背“祖先”，而是“在前面走过、后代从其而来的人或源头”。",
+    etymology_en: "ancestor comes through Old French ancestre from Latin antecessor, one who goes before, from ante- before and cedere to go. The core image is someone who went before in the line of descent.",
+    etymology_cn: "ancestor 经由古法语 ancestre 来自拉丁语 antecessor，意思是“走在前面的人、先行者”。ante- 是 before“在前”，cedere 是“走”。所以 ancestor 的底层图像是：在血缘、物种或发展链条上先走在前面的人或源头。",
+    memory_cn: "记 ancestor，可以想象一条家族道路：你站在后面，父母、祖父母、远古先人一代代站在前方。物种也有 ancestor，技术和语言也可以有 ancestral forms。",
+    extension_cn: "common ancestor 是共同祖先；human ancestors 是人类祖先；ancestral home 是祖居；ancestry 是血统、祖先来源。",
+    example_en: "Scientists believe humans and chimpanzees share a common ancestor.",
+    example_cn: "科学家认为人类和黑猩猩拥有共同祖先。",
+    components: [
+      { part: "ante-", en: "before", cn: "在前" },
+      { part: "cedere", en: "to go", cn: "走、前进" }
+    ],
+    core: "one who went before",
+    ety: "Old French ancestre < Latin antecessor = one who goes before; ante- before + cedere go.",
+    mem: "ancestor 是在你之前走过的人：血缘、物种、语言和技术都可能有祖先。",
+    cmp: "ancestor is earlier source in descent; descendant comes after; forefather is human/male-leaning; predecessor is earlier holder of a role.",
+    read: "common ancestor 是进化论和科学阅读中的高频表达。",
+    one_en: "An ancestor is one who went before and from whom later lives or forms descend.",
+    one_cn: "ancestor 是先走在前、后代从其而来的源头。",
+    hook: "ante 在前 + cedere 走：祖先先走。"
+  },
+  {
+    word: "triumph",
+    core_en: "triumph = a great victory or public celebration of victory",
+    core_cn: "triumph 的核心不是普通“赢”，而是“重大胜利以及胜利后的凯旋庆祝”。",
+    etymology_en: "triumph comes from Latin triumphus, a Roman general's victory procession, from Greek thriambos, a hymn to Dionysus. The exact earlier ritual path is complex, but in Roman history it became the grand public parade after military victory.",
+    etymology_cn: "triumph 来自拉丁语 triumphus，指罗马将军胜利后的凯旋式；更早与希腊语 thriambos 有关，原是献给酒神狄俄尼索斯的颂歌。早期仪式路径较复杂，但罗马历史中它明确变成“重大胜利后的公开凯旋”。",
+    memory_cn: "记 triumph，可以想象古罗马将军打赢大战后乘战车进城，士兵、战利品、群众欢呼一起构成凯旋式。triumph 不是小赢一局，而是值得高声庆祝的胜利。",
+    extension_cn: "a triumph over adversity 是战胜逆境；triumphant 是胜利的、得意的；triumphal procession 是凯旋队伍；triumph of science 是科学的胜利。",
+    example_en: "Her recovery was a triumph of courage and medical skill.",
+    example_cn: "她的康复是勇气和医疗技术的胜利。",
+    components: [
+      { part: "triumphus", en: "Roman victory procession", cn: "罗马凯旋式" },
+      { part: "thriambos", en: "hymn to Dionysus; earlier ritual term", cn: "献给酒神的颂歌；更早的仪式词" }
+    ],
+    core: "great celebrated victory",
+    ety: "Latin triumphus = victory procession < Greek thriambos, ritual hymn; later public military victory celebration.",
+    mem: "triumph 是凯旋进城的胜利：大、公开、值得庆祝。",
+    cmp: "triumph is grand victory; victory is general; success is achieving aim; conquest implies taking control by force.",
+    read: "triumph over something 常表示战胜困难、疾病、压迫等。",
+    one_en: "Triumph is victory large enough to feel like a public procession.",
+    one_cn: "triumph 是像凯旋式一样值得庆祝的重大胜利。",
+    hook: "罗马凯旋，才叫 triumph。"
+  },
+  {
+    word: "folk",
+    core_en: "folk = ordinary people of a community; also traditional culture or music of those people",
+    core_cn: "folk 的核心是“一个共同体里的普通人及其传统”。",
+    etymology_en: "folk comes from Old English folc, meaning people, nation, or tribe, from a Germanic base. It originally referred to a body of people, then to the traditional songs, stories, customs, and art belonging to common people.",
+    etymology_cn: "folk 来自古英语 folc，意思是“人群、民族、部族、人民”，日耳曼语族中有相关形式。它先指共同体中的人，后来指普通人民流传下来的歌曲、故事、习俗和艺术。",
+    memory_cn: "记 folk，可以想象村庄里一代代人唱的歌、讲的故事、过的节日。folk music 不是宫廷音乐，而是民间生活里长出来的音乐；folks 在口语里也可指“人们、家人”。",
+    extension_cn: "folk music 是民间音乐；folk tale 是民间故事；folk culture 是民俗文化；folks 是人们/家人/父母；folk wisdom 是民间智慧。",
+    example_en: "The song began as a folk tune sung by farmers.",
+    example_cn: "这首歌最初是农民传唱的民歌曲调。",
+    components: [
+      { part: "folc", en: "people, nation, tribe", cn: "人民、民族、部族" }
+    ],
+    core: "ordinary people and their tradition",
+    ety: "Old English folc = people/nation/tribe; Germanic base.",
+    mem: "folk 是普通人的共同体：他们的歌、故事、习俗就是 folk culture。",
+    cmp: "folk emphasizes ordinary traditional people; people is broad; public is society at large; ethnic stresses cultural descent group.",
+    read: "folk 既可指人群，也可修饰民间传统，如 folk music/tale/art。",
+    one_en: "Folk are the people of a community and the traditions they carry.",
+    one_cn: "folk 是共同体里的普通人，以及他们传下来的民间传统。",
+    hook: "folc 人民，folk 民间。"
+  },
+  {
+    word: "guilty",
+    core_en: "guilty = responsible for wrongdoing; or feeling that one has done wrong",
+    core_cn: "guilty 的核心是“与过错相连”：法律上有罪，心理上内疚。",
+    etymology_en: "guilty comes from guilt plus -y. Guilt comes from Old English gylt, meaning crime, sin, fault, or debt. Guilty therefore means having the quality of guilt: blameworthy or feeling blame.",
+    etymology_cn: "guilty = guilt + -y。guilt 来自古英语 gylt，意思是“罪、过错、罪责、债”。所以 guilty 是带有 guilt 的状态：客观上有罪责，或主观上感到内疚。",
+    memory_cn: "记 guilty，可以想象一根线把人和错误连起来。法院说 guilty，是判定他对犯罪负责；心里 feel guilty，是自己感觉和某个错误或亏欠连在一起。",
+    extension_cn: "be guilty of 是犯有……罪/有……过错；feel guilty 是感到内疚；guilty conscience 是内疚的良心；not guilty 是无罪。",
+    example_en: "He felt guilty about lying to his friend.",
+    example_cn: "他因为对朋友撒谎而感到内疚。",
+    components: [
+      { part: "guilt", en: "crime, sin, fault, debt", cn: "罪、过错、罪责、债" },
+      { part: "-y", en: "having the quality of", cn: "具有……性质的" }
+    ],
+    core: "bearing fault",
+    ety: "guilt + -y; guilt < Old English gylt = crime/sin/fault/debt.",
+    mem: "guilty 是身上挂着过错：法律判有罪，内心感亏欠。",
+    cmp: "guilty means responsible for wrong; ashamed is feeling bad about self; responsible can be neutral; liable is legally accountable.",
+    read: "guilty of + 名词/doing；feel guilty about + 事情。",
+    one_en: "Guilty means carrying guilt, either by judgment or by conscience.",
+    one_cn: "guilty 是背负罪责或内疚的状态。",
+    hook: "guilt 挂在身上，就是 guilty。"
+  },
+  {
+    word: "permission",
+    core_en: "permission = approval that allows someone to do something",
+    core_cn: "permission 的核心是“允许通过”：权威或相关人放行某个行动。",
+    etymology_en: "permission comes from Latin permissionem, from permittere, to let go through, allow, or send forward. Permit is per- through plus mittere to send. Permission is the state or act of being allowed to pass into action.",
+    etymology_cn: "permission 来自拉丁语 permissionem，源自动词 permittere“允许、放行、让通过”。permit = per- through“通过” + mittere“发送、放出”。所以 permission 的底层画面是：原本有门槛，有人允许你通过。",
+    memory_cn: "记 permission，可以想象门口的管理员点头放行。ask permission 是请求许可；without permission 是没被放行就做；permission slip 是许可单。",
+    extension_cn: "ask for permission 是请求允许；give permission 是给予许可；without permission 是未经许可；permission to enter 是进入许可。",
+    example_en: "You need permission from the owner before using the photo.",
+    example_cn: "使用这张照片前，你需要得到所有者许可。",
+    components: [
+      { part: "per-", en: "through", cn: "通过、穿过" },
+      { part: "mittere", en: "to send, let go", cn: "发送、放出" },
+      { part: "-ion", en: "act or state", cn: "行为或状态" }
+    ],
+    core: "allowed to pass/do",
+    ety: "Latin permissionem < permittere = allow/let go through; per- through + mittere send.",
+    mem: "permission 是门口放行：有许可，行动才能通过门槛。",
+    cmp: "permission is allowance; approval may include favorable judgment; consent is agreement; license is formal legal permission.",
+    read: "permission 强调被允许做某事，常和 from/by/for 搭配。",
+    one_en: "Permission is the yes that lets an action pass.",
+    one_cn: "permission 是让行动通过门槛的许可。",
+    hook: "per 通过 + mit 放行。"
+  },
+  {
+    word: "pour",
+    core_en: "pour = to make liquid or many things flow out in a stream",
+    core_cn: "pour 的核心是“让液体或大量东西连续流出”。",
+    etymology_en: "pour comes from Middle English pouren. Its deeper origin is uncertain, possibly related to Old French or imitative flow words. The reliable core is a continuous flow outward, especially of liquid.",
+    etymology_cn: "pour 来自中古英语 pouren，更深来源不完全确定，可能与古法语或模仿流动声音的词有关，不要硬拆。最可靠的核心是：液体或大量事物连续向外流。",
+    memory_cn: "记 pour，可以想象水从壶嘴不断流进杯子。雨可以 pour down，people can pour into a city，人群像液体一样涌入；pour out feelings 是把情感倾倒出来。",
+    extension_cn: "pour water 是倒水；pour down 是大雨倾盆而下；pour into 是涌入；pour out 是倾诉/倒出；pour over 可指仔细阅读，也可指把液体倒在上面。",
+    example_en: "She poured tea into the cup and watched the rain pour down outside.",
+    example_cn: "她把茶倒进杯子，看着外面大雨倾盆而下。",
+    components: [
+      { part: "pour", en: "continuous outward flow; deeper origin uncertain", cn: "连续向外流；更深来源不确定" }
+    ],
+    core: "continuous flow out",
+    ety: "Middle English pouren; deeper origin uncertain.",
+    mem: "pour 是水流不断出来：倒茶、倾盆雨、人群涌入、情感倾泻。",
+    cmp: "pour is continuous flow; spill is accidental overflow; flow moves naturally; dump is sudden heavy emptying.",
+    read: "pour into/out of 可用于人群、资金、信息，不只液体。",
+    one_en: "To pour is to send liquid or a mass outward in a continuous flow.",
+    one_cn: "pour 是让液体或大量事物连续流出。",
+    hook: "壶嘴不断流，就是 pour。"
+  }
+]);

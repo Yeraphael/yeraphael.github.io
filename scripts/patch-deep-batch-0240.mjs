@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "forth",
+    core_en: "forth = forward, outward, or away from a starting point",
+    core_cn: "forth 的核心不是死背“向前”，而是“从原点往外、往前拿出来或走出去”。",
+    etymology_en: "forth comes from Old English forth, meaning forward, onward, or out, from a Germanic adverbial base. It belongs with the idea of movement away from a point into open space or onward progress.",
+    etymology_cn: "forth 来自古英语 forth，意思是“向前、继续向前、向外”。它是古老日耳曼副词，核心画面是从一个起点离开，朝外面或前方展开。",
+    memory_cn: "记 forth，可以想象门被打开，人、声音、光、话语从里面出来：go forth 是出发，bring forth 是产生/拿出，put forth 是提出/使出，from this day forth 是从今天往后。",
+    extension_cn: "go forth 是出发、前进；bring forth 是产生、提出；put forth effort 是付出努力；and so forth 是等等；back and forth 是来回。",
+    example_en: "The speaker put forth a new idea and asked the audience to think it over.",
+    example_cn: "演讲者提出了一个新想法，并请听众认真考虑。",
+    components: [
+      { part: "forth", en: "forward, outward, onward", cn: "向前、向外、继续向前" }
+    ],
+    core: "forward/outward from a point",
+    ety: "Old English forth = forward, onward, out; Germanic adverbial base.",
+    mem: "forth 是从里面往外、从现在往后：想法拿出来，力量使出来，人走出去。",
+    cmp: "forth is formal/literary for forward/out; forward stresses direction; out stresses leaving inside; onward stresses continuation.",
+    read: "put forth, bring forth, set forth, and so forth 都围绕“向外拿出/展开”。",
+    one_en: "Forth means moving out from a point and onward.",
+    one_cn: "forth 是从起点向外、向前展开。",
+    hook: "门一开，东西 forth 出来。"
+  },
+  {
+    word: "oblige",
+    core_en: "oblige = to bind someone by duty, law, gratitude, or social pressure",
+    core_cn: "oblige 的核心不是粗暴“强迫”，而是“用义务、规则或人情把人绑住”。",
+    etymology_en: "oblige comes from Old French obliger and Latin obligare, to bind, bind up, or put under obligation. It is built from ob- meaning toward/against and ligare meaning to bind. The mental image is being tied to a duty.",
+    etymology_cn: "oblige 经由古法语 obliger 来自拉丁语 obligare，意思是“捆绑、使承担义务”。ob- 有“朝向、对着”的感觉，ligare 是“绑、系”。所以 oblige 的底层画面是：某种责任把你绑住，使你不得不做。",
+    memory_cn: "记 oblige，可以想象一根看不见的绳子：法律、承诺、礼貌、人情都可能把人系住。be obliged to do 是“有义务/不得不做”；much obliged 是“非常感谢”，因为对方帮忙让你有感激之债。",
+    extension_cn: "be obliged to do 是被迫/有义务做；oblige someone by doing something 是帮某人一个忙；obligation 是义务；obligatory 是强制性的。",
+    example_en: "Employees are obliged to follow safety rules in the factory.",
+    example_cn: "员工有义务遵守工厂的安全规则。",
+    components: [
+      { part: "ob-", en: "toward, against", cn: "朝向、对着" },
+      { part: "ligare", en: "to bind", cn: "绑、系" }
+    ],
+    core: "bind by duty",
+    ety: "Latin obligare = bind, put under obligation; ob- + ligare bind.",
+    mem: "oblige 是义务的绳子：法律绑住你，承诺绑住你，人情也会绑住你。",
+    cmp: "oblige stresses duty or social binding; force is stronger physical/authority pressure; compel is formal force; require is rule-based.",
+    read: "much obliged 是老派感谢语，字面像“我欠你一份情”。",
+    one_en: "To oblige is to bind someone to an action by duty or favor.",
+    one_cn: "oblige 是用义务、规则或人情把人系到某个行动上。",
+    hook: "ligare 绑住，oblige 义务绑住。"
+  },
+  {
+    word: "spouse",
+    core_en: "spouse = a husband or wife joined by marriage",
+    core_cn: "spouse 的核心不是性别，而是“通过婚姻承诺结合在一起的人”。",
+    etymology_en: "spouse comes through Old French espos or espouse from Latin sponsus or sponsa, betrothed man or woman, from spondere, to promise solemnly. The core is not romance first, but a formal promise.",
+    etymology_cn: "spouse 经由古法语 espos / espouse 来自拉丁语 sponsus / sponsa，指“订婚的人、配偶”，源自动词 spondere“郑重承诺”。所以 spouse 的词源核心是 promise：婚姻承诺把两个人连在一起。",
+    memory_cn: "记 spouse，可以联想到 sponsor 也和 spondere“承诺、担保”有关。spouse 不是 boyfriend/girlfriend，而是被婚姻誓言和法律关系正式连接的人。",
+    extension_cn: "current spouse 是现任配偶；former spouse 是前配偶；spousal support 是配偶赡养费/扶养费；espouse 是支持、拥护，来自“接受为自己的”。",
+    example_en: "The form asks whether the applicant has a spouse or dependents.",
+    example_cn: "这张表格询问申请人是否有配偶或受抚养人。",
+    components: [
+      { part: "spondere", en: "to promise solemnly", cn: "郑重承诺" },
+      { part: "sponsus/sponsa", en: "betrothed person, spouse", cn: "订婚者、配偶" }
+    ],
+    core: "marriage-promise partner",
+    ety: "Old French espos/espouse < Latin sponsus/sponsa < spondere = solemnly promise.",
+    mem: "spouse 是被誓言和法律承诺连在一起的人，不强调男或女。",
+    cmp: "spouse is gender-neutral husband/wife; partner can be unmarried or business; fiancé/fiancée is engaged but not married.",
+    read: "正式文件里常用 spouse，因为它比 husband/wife 更中性、更法律化。",
+    one_en: "A spouse is the person joined to you by a solemn marriage promise.",
+    one_cn: "spouse 是因婚姻承诺而与你结合的配偶。",
+    hook: "spondere 承诺，spouse 是婚姻承诺的人。"
+  },
+  {
+    word: "tension",
+    core_en: "tension = a state of being stretched tight; mental, social, or physical strain",
+    core_cn: "tension 的核心是“被拉紧”，所以可指张力、紧张、冲突压力。",
+    etymology_en: "tension comes from Latin tensionem, a stretching, from tendere, to stretch. The physical image of a rope pulled tight became mental stress, social conflict, and dramatic suspense.",
+    etymology_cn: "tension 来自拉丁语 tensionem“拉伸、拉紧”，源自动词 tendere“拉伸”。一根绳子被两端拉紧，是物理张力；人的神经被压力拉紧，是紧张；群体关系被利益拉扯，是冲突张力。",
+    memory_cn: "记 tension，先想一根绷紧的弦。弦越紧，越容易发声，也越容易断。tension 在文章里常表示关系、情绪、局势被拉到紧绷状态。",
+    extension_cn: "muscle tension 是肌肉紧张；racial tension 是种族紧张关系；dramatic tension 是戏剧张力；high tension 是高压/高度紧张。",
+    example_en: "There was growing tension between the two communities.",
+    example_cn: "两个社区之间的紧张关系不断加剧。",
+    components: [
+      { part: "tendere", en: "to stretch", cn: "拉伸" },
+      { part: "-ion", en: "state, action, result", cn: "状态、行为、结果" }
+    ],
+    core: "stretched tightness",
+    ety: "Latin tensionem < tendere = stretch.",
+    mem: "tension 是绷紧的弦：身体紧、神经紧、社会关系也紧。",
+    cmp: "tension is stretched strain; stress is pressure/load; anxiety is worry; conflict is open clash.",
+    read: "tension 常不等于已经爆发冲突，而是冲突前的紧绷状态。",
+    one_en: "Tension is the tightness created when forces pull against each other.",
+    one_cn: "tension 是力量相互拉扯造成的紧绷。",
+    hook: "tend 拉伸，tension 拉紧。"
+  },
+  {
+    word: "bargain",
+    core_en: "bargain = an agreement after negotiation; by extension, a good deal at a low price",
+    core_cn: "bargain 的核心不是只背“便宜货”，而是“讨价还价后达成的交易”。",
+    etymology_en: "bargain comes from Old French bargaignier, to haggle or negotiate, of uncertain deeper origin. The word first points to bargaining as a negotiation, then to the favorable deal produced by it.",
+    etymology_cn: "bargain 来自古法语 bargaignier，意思是“讨价还价、协商交易”，更深来源不确定。它先表示谈判和交易过程，再引申为谈出来的好价钱、便宜货。",
+    memory_cn: "记 bargain，可以想象集市上买卖双方来回拉价：卖家要高，买家压低，最后握手成交。这个成交就是 bargain；如果价格特别划算，就说 it's a bargain。",
+    extension_cn: "make a bargain 是达成协议；bargain with someone 是与某人讨价还价；bargain price 是低价；drive a hard bargain 是很会谈判、条件很强硬。",
+    example_en: "She found a real bargain at the second-hand bookstore.",
+    example_cn: "她在二手书店淘到了一件真正划算的东西。",
+    components: [
+      { part: "bargaignier", en: "to haggle, negotiate", cn: "讨价还价、协商" }
+    ],
+    core: "negotiated deal",
+    ety: "Old French bargaignier = haggle/negotiate; deeper origin uncertain.",
+    mem: "bargain 是价格被来回谈出来：谈判是过程，便宜货是好结果。",
+    cmp: "bargain is negotiated deal or cheap buy; deal is broader; discount is price reduction; contract is formal agreement.",
+    read: "bargain 可作名词和动词，drive a hard bargain 是高频习语。",
+    one_en: "A bargain is a deal shaped by negotiation, often a very good one.",
+    one_cn: "bargain 是讨价还价形成的交易，常指划算交易。",
+    hook: "市场上来回讲价，讲出 bargain。"
+  },
+  {
+    word: "chicken",
+    core_en: "chicken = a young domestic fowl; also the meat, and by metaphor a coward",
+    core_cn: "chicken 的核心是“家禽小鸡/鸡肉”，口语里还可指“胆小鬼”。",
+    etymology_en: "chicken comes from Old English cicen, meaning a young fowl. The deeper origin is uncertain, perhaps imitative or nursery-like. The coward sense is later, probably from the image of a timid small bird.",
+    etymology_cn: "chicken 来自古英语 cicen，意思是“小鸡、幼禽”。更深来源不确定，可能带有拟声或儿童语感。后来 chicken 在口语里指胆小鬼，可能来自小鸡受惊、脆弱、容易逃的形象。",
+    memory_cn: "记 chicken，一边是餐桌上的鸡肉，一边是院子里容易受惊的小鸡。英语里 call someone chicken 是说人胆小，不是说他像鸡肉，而是说他像小鸡一样害怕退缩。",
+    extension_cn: "fried chicken 是炸鸡；chicken soup 是鸡汤；Don't be chicken 是别胆小；chicken out 是因害怕而退出。",
+    example_en: "He wanted to jump from the rock, but he chickened out at the last second.",
+    example_cn: "他本想从岩石上跳下去，但最后一秒因为害怕退缩了。",
+    components: [
+      { part: "cicen", en: "young fowl", cn: "小鸡、幼禽" }
+    ],
+    core: "young fowl / timid person",
+    ety: "Old English cicen = young fowl; deeper origin uncertain.",
+    mem: "chicken 是小鸡，也能说胆小：受惊的小鸡一缩，人害怕退出也 chicken out。",
+    cmp: "chicken is domestic fowl/meat; hen is adult female; rooster is adult male; coward is formal for 胆小鬼.",
+    read: "chicken out 是动词短语，表示临阵退缩。",
+    one_en: "Chicken names the small domestic bird, and in slang the fear that makes someone back away.",
+    one_cn: "chicken 是小鸡，也可比喻害怕退缩的人。",
+    hook: "小鸡一惊就退，chicken out。"
+  },
+  {
+    word: "comprehensive",
+    core_en: "comprehensive = including all or nearly all important parts; broad and complete",
+    core_cn: "comprehensive 的核心是“把各部分一起抓住、覆盖全面”。",
+    etymology_en: "comprehensive comes from Latin comprehendere, to grasp together, from com- together and prehendere to seize or grasp. Something comprehensive mentally or structurally takes in all the relevant parts.",
+    etymology_cn: "comprehensive 来自拉丁语 comprehendere“抓在一起、理解”，由 com- “一起”和 prehendere“抓住”构成。comprehensive 的底层是把相关部分全部抓到手里，所以是全面的、综合的。",
+    memory_cn: "记 comprehensive，可以想象一只大手把所有重要部分都抓住：comprehensive review 是全面审查，comprehensive education 是综合教育，comprehensive understanding 是完整理解。",
+    extension_cn: "comprehensive plan 是全面计划；comprehensive exam 是综合考试；comprehensive coverage 是全面覆盖；comprehend 是理解。",
+    example_en: "The report gives a comprehensive analysis of the problem.",
+    example_cn: "这份报告对这个问题进行了全面分析。",
+    components: [
+      { part: "com-", en: "together", cn: "一起" },
+      { part: "prehendere", en: "to seize, grasp", cn: "抓住" },
+      { part: "-ive", en: "having the quality of", cn: "具有……性质的" }
+    ],
+    core: "grasping all parts together",
+    ety: "Latin comprehendere = grasp together; com- together + prehendere grasp.",
+    mem: "comprehensive 是一只大手把相关内容全部抓住：所以全面、综合、覆盖广。",
+    cmp: "comprehensive stresses covering all parts; complete stresses nothing missing; broad stresses wide scope; thorough stresses careful detail.",
+    read: "comprehensive 和 comprehend 同源：一个是抓全内容，一个是抓住意思。",
+    one_en: "Comprehensive means grasping the whole range of relevant parts.",
+    one_cn: "comprehensive 是把相关部分整体抓住的全面。",
+    hook: "com 一起，prehend 抓住：全抓住。"
+  },
+  {
+    word: "limitation",
+    core_en: "limitation = a boundary, restriction, or weakness that stops something from going beyond a certain point",
+    core_cn: "limitation 的核心是“画出边界，使事情不能无限扩张”。",
+    etymology_en: "limitation comes from limit plus -ation. Limit comes from Latin limes or limit-, meaning boundary, path, or frontier. Limitation is the act or result of setting a boundary, or the boundary itself.",
+    etymology_cn: "limitation = limit + -ation。limit 来自拉丁语 limes / limit-，意思是“边界、界线、边境道路”。limitation 就是设边界这件事，或这个边界造成的限制、局限。",
+    memory_cn: "记 limitation，可以想象地图上画了一条线：线内可以活动，线外不行。能力有 limitation，研究有 limitation，法律有 statute of limitations，都是给行动或判断设边界。",
+    extension_cn: "limitations of a study 是研究局限；physical limitation 是身体限制；time limitation 是时间限制；statute of limitations 是诉讼时效。",
+    example_en: "The study has one major limitation: the sample size is too small.",
+    example_cn: "这项研究有一个主要局限：样本量太小。",
+    components: [
+      { part: "limit", en: "boundary, frontier", cn: "边界、界限" },
+      { part: "-ation", en: "act or result", cn: "行为或结果" }
+    ],
+    core: "boundary that restricts",
+    ety: "limit + -ation; limit < Latin limes/limit- = boundary/frontier/path.",
+    mem: "limitation 是地图上的线：线一画，能力、时间、法律、研究都有边界。",
+    cmp: "limitation stresses a boundary or weakness; restriction is a rule constraint; limit is the boundary itself; weakness is internal shortcoming.",
+    read: "论文和阅读里 limitations 常指方法、数据、结论的局限，不是错误。",
+    one_en: "A limitation is the boundary that prevents something from going farther.",
+    one_cn: "limitation 是让事情不能再往外走的边界。",
+    hook: "limit 画线，limitation 成限制。"
+  },
+  {
+    word: "weekly",
+    core_en: "weekly = happening once a week, every week, or published each week",
+    core_cn: "weekly 的核心是“按 week 这个七天周期重复”。",
+    etymology_en: "weekly is formed from week plus -ly. Week comes from Old English wice or wucu, a seven-day period, from Germanic roots. The suffix -ly makes it mean by the week or every week.",
+    etymology_cn: "weekly = week + -ly。week 来自古英语 wice / wucu，表示七天周期，日耳曼语族中有相关形式。-ly 让它变成“按周地、每周的、周刊”。",
+    memory_cn: "记 weekly，只要看到 week 的节奏：每天太频繁，每月太久，weekly 是七天一次的节拍。weekly meeting、weekly report、weekly magazine 都围绕这个周期。",
+    extension_cn: "weekly meeting 是每周会议；weekly report 是周报；a weekly 是周刊；weekly pay 是周薪；twice weekly 是每周两次。",
+    example_en: "The team holds a weekly meeting every Monday morning.",
+    example_cn: "团队每周一上午举行一次周会。",
+    components: [
+      { part: "week", en: "seven-day period", cn: "一周、七天周期" },
+      { part: "-ly", en: "in this manner or frequency", cn: "以这种方式或频率" }
+    ],
+    core: "by the week",
+    ety: "week + -ly; week < Old English wice/wucu = seven-day period.",
+    mem: "weekly 是七天一个节拍：周会、周报、周刊都按这个节拍来。",
+    cmp: "weekly = every week; daily = every day; monthly = every month; fortnightly = every two weeks in British English.",
+    read: "a weekly 可作名词，指每周出版的刊物。",
+    one_en: "Weekly means moving to the rhythm of a week.",
+    one_cn: "weekly 是按一周这个节奏发生或出版。",
+    hook: "week + ly：按周来。"
+  },
+  {
+    word: "foster",
+    core_en: "foster = to care for, raise, or encourage growth in someone or something not originally one's own",
+    core_cn: "foster 的核心不是只背“培养”，而是“照料、养育、促进成长，常带替别人养/扶持的感觉”。",
+    etymology_en: "foster comes from Old English fostrian, to feed, nourish, or bring up, related to food and nourishment. It first meant raising or feeding a child, then broadened to encouraging development of ideas, relationships, or abilities.",
+    etymology_cn: "foster 来自古英语 fostrian，意思是“喂养、滋养、抚育”，和 food/nourishment 的概念相近。它先指养育孩子，特别是非亲生照料，后来扩展为培养关系、促进能力、鼓励发展。",
+    memory_cn: "记 foster，可以想象一株小苗被别人临时接手照料：浇水、遮风、给营养，让它能长起来。foster family 是寄养家庭；foster creativity 是培养创造力；foster cooperation 是促进合作。",
+    extension_cn: "foster care 是寄养照护；foster parents 是养父母/寄养父母；foster growth 是促进增长；foster understanding 是增进理解。",
+    example_en: "Good teachers foster curiosity rather than simply demand answers.",
+    example_cn: "好老师培养好奇心，而不只是要求答案。",
+    components: [
+      { part: "fostrian", en: "to feed, nourish, bring up", cn: "喂养、滋养、抚育" }
+    ],
+    core: "nourish and help grow",
+    ety: "Old English fostrian = feed, nourish, bring up; related to food/nurture ideas.",
+    mem: "foster 是替成长提供营养：养孩子，养能力，养关系，养合作。",
+    cmp: "foster stresses nurturing growth; cultivate also means carefully develop; promote stresses advancing; adopt makes someone legally one's child.",
+    read: "foster 后面常接抽象好东西：creativity, cooperation, trust, understanding。",
+    one_en: "To foster is to feed and protect growth until it can stand stronger.",
+    one_cn: "foster 是给成长以照料和营养，让它发展起来。",
+    hook: "像喂养小苗一样培养。"
+  }
+]);

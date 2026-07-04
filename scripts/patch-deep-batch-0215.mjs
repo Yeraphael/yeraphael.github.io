@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "nearby",
+    core_en: "nearby = close in place; not far away from the speaker, object, or situation.",
+    core_cn: "nearby 的核心是“就在近处”。它强调空间距离近，可以作形容词也可以作副词。",
+    etymology_en: "nearby is a transparent compound of near + by. Near comes from Old English near/nearra, originally a comparative form meaning nearer; by comes from Old English bi, near or beside. Together they reinforce the idea of being close beside something.",
+    etymology_cn: "nearby = near + by，是很透明的英语复合词。near 来自古英语 near/nearra，本来带有“更近”的比较含义；by 来自古英语 bi，表示“在旁边、靠近”。两个部分叠在一起，就是“在近旁、就在附近”。",
+    memory_cn: "记 nearby，可以想象地图上你所在位置旁边亮起一个小圈。near 是近，by 是旁边；nearby 就是“近旁这一圈”。a nearby school 是附近学校；live nearby 是住在附近。",
+    extension_cn: "nearby 可放在名词前：nearby shops，也可作副词：The shops are nearby。nearby residents 附近居民，nearby area 附近地区。",
+    example_en: "A nearby library became the meeting place for students after school.",
+    example_cn: "一座附近的图书馆成了学生放学后的聚会地点。",
+    components: [
+      { part: "near", en: "close, nearer", cn: "近的、更近的" },
+      { part: "by", en: "beside, near", cn: "在旁边、靠近" }
+    ],
+    core: "close beside",
+    ety: "near + by: close and beside, a reinforced nearness compound.",
+    mem: "nearby = near 的地方就在 by 旁边。",
+    cmp: "nearby 强调附近；near 可作介词/形容词/副词更泛；close 强调距离近或关系亲近；adjacent 强调相邻接壤；local 强调本地。",
+    read: "阅读中 nearby 常限定影响范围：nearby residents, nearby towns, nearby facilities。它提示地理距离近，未必说明关系亲密。",
+    one_en: "nearby = close beside a place or person.",
+    one_cn: "nearby = 就在附近、近旁。",
+    hook: "near 是近，by 是旁边；nearby 就是近在旁边。"
+  },
+  {
+    word: "exciting",
+    core_en: "exciting = causing strong interest, energy, or emotion.",
+    core_cn: "exciting 的核心是“把情绪和能量激起来”。它不是自己兴奋，而是让人兴奋、令人激动。",
+    etymology_en: "exciting comes from excite + -ing. Excite comes from Latin excitare, to call forth, rouse, or stir up, from ex- out and citare, to summon or set in motion. The original image is calling something out of stillness into activity.",
+    etymology_cn: "exciting 来自 excite + -ing。excite 源头是拉丁语 excitare，意思是“唤起、激发、使动起来”，由 ex- out“向外” + citare“召唤、推动、使行动”构成。exciting 的画面是：原本平静的兴趣、情绪、能量被叫出来、点燃起来。",
+    memory_cn: "记 exciting，可以想象舞台灯光亮起，人群开始欢呼。不是事情本身在兴奋，而是它把人的心跳、注意力和期待激出来。an exciting discovery 是令人激动的发现；excited 是人感到兴奋。",
+    extension_cn: "exciting news 令人兴奋的消息；exciting opportunity 激动人心的机会；excited about sth 对某事兴奋。注意 exciting 修饰引发情绪的事物，excited 修饰感到兴奋的人。",
+    example_en: "The most exciting part of the project was seeing an idea become a working tool.",
+    example_cn: "这个项目最令人兴奋的部分，是看到一个想法变成可运行的工具。",
+    components: [
+      { part: "ex-", en: "out", cn: "向外、出来" },
+      { part: "citare / cite", en: "to summon, call, set in motion", cn: "召唤、唤起、推动" },
+      { part: "-ing", en: "causing or characterized by an action", cn: "造成某动作/具有某性质的" }
+    ],
+    core: "calling energy out",
+    ety: "Latin excitare = call forth, rouse; exciting makes energy come out.",
+    mem: "exciting = 把沉睡的情绪叫出来。",
+    cmp: "exciting 强调令人兴奋；excited 是人兴奋；interesting 强调有趣但不一定激动；thrilling 更强烈，带刺激；inspiring 强调鼓舞。",
+    read: "阅读中 exciting 常用于科学发现、机会、变化、技术，但作者可能随后转向风险，注意不要只读出正面情绪。",
+    one_en: "exciting = stirring people from calm into energy and interest.",
+    one_cn: "exciting = 把人的兴趣和情绪激起来的。",
+    hook: "ex + cite：把能量召唤出来，所以令人兴奋。"
+  },
+  {
+    word: "freeze",
+    core_en: "freeze = to turn into ice or become fixed and unable to move.",
+    core_cn: "freeze 的核心是“冷到凝固，动不了”。可以是水结冰、人僵住、资金冻结、画面定格。",
+    etymology_en: "freeze comes from Old English freosan, to freeze, from a Germanic source. The deeper Indo-European connections point broadly to frost and freezing, but the safe memory is the old physical process of water becoming solid through cold.",
+    etymology_cn: "freeze 来自古英语 freosan，意思就是“冻结、结冰”，属于日耳曼来源。更深词源和 frost 一类寒冷、霜冻概念有联系，但不需要硬拆。它的基本画面是水遇冷变成固体，运动停止；后来引申为身体僵住、账户冻结、工资冻结、画面暂停。",
+    memory_cn: "记 freeze，可以想象流动的水突然变成冰。只要原本流动、可动、可用的东西被冷住/锁住，都可以 freeze：人吓得 freeze，账户被 freeze，视频 freeze 在某一帧。",
+    extension_cn: "freezing cold 极冷；freeze wages 冻结工资；freeze assets 冻结资产；freeze frame 定格画面；freezer 冰柜；frozen food 冷冻食品。",
+    example_en: "The bank froze the account while investigators checked the source of the money.",
+    example_cn: "调查人员核查资金来源期间，银行冻结了该账户。",
+    components: [
+      { part: "freosan / freeze", en: "Old English: become frozen, turn to ice", cn: "古英语：冻结、结冰" }
+    ],
+    core: "cold makes motion stop",
+    ety: "Old English freosan: water or matter made solid by cold; later any stopping/fixing.",
+    mem: "freeze = 流动的东西被冷成不动。",
+    cmp: "freeze 强调因冷或制度而停止；frost 强调霜覆盖；solidify 强调变固体，更技术；pause 强调暂停；suspend 强调暂时中止。",
+    read: "阅读里 freeze 常是比喻：asset freeze, hiring freeze, wage freeze。看到它要找“原本能流动/使用的东西被锁住”。",
+    one_en: "freeze = become solid or fixed so movement stops.",
+    one_cn: "freeze = 冷到或被限制到不再流动、不再能动。",
+    hook: "freeze 的画面是一条河被冻住。"
+  },
+  {
+    word: "lake",
+    core_en: "lake = a large area of water surrounded by land.",
+    core_cn: "lake 的核心是“陆地包围着的一片大水”。它不同于 river 的流动，也不同于 sea 的开放咸水。",
+    etymology_en: "lake comes from Old French lac, from Latin lacus, meaning lake, basin, or pool. The same source is related to lagoon through later forms. The core image is a hollow or basin holding water.",
+    etymology_cn: "lake 来自古法语 lac，源头是拉丁语 lacus，意思是“湖、池、盆状水域”。它的底层画面不是水本身，而是一个地面凹陷或盆地里盛着水。湖被陆地围住，水通常相对稳定，不像河流那样一路流动。",
+    memory_cn: "记 lake，可以想象大地像碗一样凹下去，里面盛满水。river 是流动的线，lake 是陆地中间的一片水面；sea/ocean 更大、更开放，通常是咸水。",
+    extension_cn: "freshwater lake 淡水湖；salt lake 盐湖；lake district 湖区；lakeside 湖边；Great Lakes 五大湖。lagoon 是潟湖/环礁湖，和 lac/lacus 有历史联系。",
+    example_en: "The lake stores winter snowmelt and supplies water to farms in summer.",
+    example_cn: "这个湖储存冬季融雪，并在夏季为农场供水。",
+    components: [
+      { part: "lacus / lac", en: "lake, basin, pool", cn: "湖、盆状水域、水池" }
+    ],
+    core: "a land-held water basin",
+    ety: "Latin lacus = lake or basin; lake is water held in land.",
+    mem: "lake = 大地这个碗里盛着水。",
+    cmp: "lake 是陆地围住的大水面；pond 通常更小；river 是河流；sea 是海；reservoir 是人工或管理型水库。",
+    read: "阅读中 lake 常进入生态、水资源、污染、气候变化。看它是自然湖、盐湖还是水库功能。",
+    one_en: "lake = a body of water held in a basin of land.",
+    one_cn: "lake = 陆地凹地中盛着的一片水。",
+    hook: "lake 来自 lacus：像盆一样装水的地方。"
+  },
+  {
+    word: "flat",
+    core_en: "flat = level and even; also an apartment in British English, or lacking energy, variation, or depth.",
+    core_cn: "flat 的核心是“平，没有起伏”。可以是平面、公寓，也可以是声音平、情绪低、轮胎瘪。",
+    etymology_en: "flat comes from Old Norse flatr, meaning flat or level, from a Germanic source. The apartment sense developed in British English from a flat floor or set of rooms on one level. The figurative senses come from lack of rise, curve, air, or liveliness.",
+    etymology_cn: "flat 来自古诺尔斯语 flatr，意思是“平的、水平的”，属于日耳曼来源。英式英语里 flat 表示公寓，是因为一套房通常在同一层平面上。其他引申也围绕“没有起伏”：flat voice 是声音没起伏，flat tire 是轮胎没气瘪了，flat market 是市场平淡。",
+    memory_cn: "记 flat，可以想象一张没有坡度的桌面。空间上平，声音上没有高低，故事上没有层次，轮胎上没有鼓起的气，都是 flat。",
+    extension_cn: "flat surface 平面；flat tire 瘪胎；flat rate 固定费率；flat refusal 断然拒绝；flat out 全力地/直截了当地；a flat in London 伦敦一套公寓。",
+    example_en: "The presentation felt flat because every slide had the same tone and rhythm.",
+    example_cn: "这场展示显得平淡，因为每一页幻灯片的语气和节奏都一样。",
+    components: [
+      { part: "flatr / flat", en: "Old Norse: level, even", cn: "古诺尔斯语：平的、水平的" }
+    ],
+    core: "without rise or variation",
+    ety: "Old Norse flatr = level; modern flat extends from physical levelness to lack of energy or air.",
+    mem: "flat = 没有坡、没有鼓、没有起伏。",
+    cmp: "flat 强调平或无变化；level 强调水平；even 强调均匀；plain 强调朴素；dull 强调无趣但不一定平。",
+    read: "阅读里 flat 可能是公寓、平面、固定价格或平淡状态。英式语境 a flat 通常是 apartment。",
+    one_en: "flat = level, unraised, or lacking variation.",
+    one_cn: "flat = 平、瘪、无起伏、无层次。",
+    hook: "flat 就是一条水平线：没有起伏。"
+  },
+  {
+    word: "lend",
+    core_en: "lend = to give something temporarily with the expectation that it will be returned.",
+    core_cn: "lend 的核心是“暂时交给别人，之后要还”。也可引申为“给予支持、增添某种效果”。",
+    etymology_en: "lend comes from Old English lænan, to lend, from læn, loan. It belongs to the Germanic loan/lend family. The core is temporary transfer, not permanent giving.",
+    etymology_cn: "lend 来自古英语 lænan“借出”，源头 læn 是“贷款、借出的东西”，和 loan 同族。它的核心是 temporary transfer：东西暂时从你这里转到别人那里，但所有权或应归还关系仍在。给出去不还叫 give，暂时给出叫 lend。",
+    memory_cn: "记 lend，可以想象你把书递给朋友，同时心里有一根线连着：下周还给我。lend a hand 是把你的手暂时拿来帮忙；lend support 是给予支持；lend color to sth 是给某事增添色彩或可信度。",
+    extension_cn: "lend sb sth / lend sth to sb 借给某人某物；lend a hand 帮忙；lend support 给予支持；lender 出借人；loan 是名词或动词。",
+    example_en: "The local bank agreed to lend money to farmers after the harvest failed.",
+    example_cn: "收成失败后，当地银行同意向农民贷款。",
+    components: [
+      { part: "læn / loan", en: "loan, something lent", cn: "贷款、借出物" },
+      { part: "lænan / lend", en: "to lend", cn: "借出" }
+    ],
+    core: "temporary giving with return expected",
+    ety: "Old English lænan from læn: lend/loan as temporary transfer.",
+    mem: "lend = 给出去，但线还牵着，要回来。",
+    cmp: "lend 是借出；borrow 是借入；loan 可作贷款名词/动词；give 是给，不要求归还；rent 是出租/租用，通常有费用。",
+    read: "阅读中 lend 也常抽象：lend support/credibility/weight to an argument = 给论点增加支持/可信度/分量。",
+    one_en: "lend = let someone use something for a time.",
+    one_cn: "lend = 暂时借给别人使用，预期会归还。",
+    hook: "lend 和 loan 是一家：借出去，不是送出去。"
+  },
+  {
+    word: "consult",
+    core_en: "consult = to seek advice or information from someone or something, or to discuss before deciding.",
+    core_cn: "consult 的核心是“坐到一起商量/求意见”。可以咨询专家，也可以查阅资料。",
+    etymology_en: "consult comes from Latin consultare, to deliberate or ask advice, related to consulere, to take counsel. The deeper origin is debated, but the secure historical meaning is deliberation and seeking counsel.",
+    etymology_cn: "consult 来自拉丁语 consultare“商议、征求意见”，与 consulere“考虑、商议、请教”有关。更深来源有争议，不宜硬拆。最稳的词源核心是 counsel：遇到问题时，不是自己闷头决定，而是去问专家、查资料、共同讨论。",
+    memory_cn: "记 consult，可以想象医生、律师、顾问坐在桌前听你描述问题，然后给建议。consult a doctor 是咨询医生；consult a dictionary 是查词典；consult with colleagues 是和同事商量。",
+    extension_cn: "consult sb about sth 就某事咨询某人；consult a map/dictionary/manual 查地图/词典/手册；consultation 咨询、会诊、磋商；consultant 顾问。",
+    example_en: "Before changing the design, the team consulted users who relied on the old system.",
+    example_cn: "在改变设计之前，团队咨询了依赖旧系统的用户。",
+    components: [
+      { part: "consultare / consulere", en: "to deliberate, ask advice, take counsel", cn: "商议、征求意见、考虑" }
+    ],
+    core: "seek counsel before acting",
+    ety: "Latin consultare: deliberate and seek advice; deeper origin uncertain.",
+    mem: "consult = 有问题先找人/资料一起商量。",
+    cmp: "consult 强调咨询或查阅；ask 更普通；advise 是给建议；discuss 强调讨论；refer to 强调查阅或提及。",
+    read: "阅读里 consult 的宾语很关键：consult an expert 是咨询专家；consult a document 是查阅文件；consult with stakeholders 是与利益相关者协商。",
+    one_en: "consult = seek advice or information before deciding.",
+    one_cn: "consult = 决定前去请教、查阅或商量。",
+    hook: "consult 的核心是 counsel：找建议。"
+  },
+  {
+    word: "interrupt",
+    core_en: "interrupt = to break into an action, speech, or process so that it stops or is disturbed.",
+    core_cn: "interrupt 的核心是“从中间打断”。它不是结束全部，而是切入正在进行的流程，使其停顿或受扰。",
+    etymology_en: "interrupt comes from Latin interruptus, past participle of interrumpere: inter- meaning between and rumpere meaning to break. The same break-root appears in rupture and abrupt. The literal image is breaking something in the middle.",
+    etymology_cn: "interrupt 来自拉丁语 interrumpere 的过去分词 interruptus。inter- 表示“在中间”，rumpere 表示“打破、断裂”。所以 interrupt 的词源画面是：一条正在连续进行的线，被人在中间折断。说话被打断、会议被中断、电力被切断，都是中间断开。",
+    memory_cn: "记 interrupt，可以想象别人正在说一句话，你突然插进去，把他的句子从中间切开。inter 是 between，rupt 是 break；interrupt 就是 break in between。",
+    extension_cn: "interrupt sb 打断某人；interrupt a process 中断流程；interruption 打断/中断；service interruption 服务中断；uninterrupted 不间断的。",
+    example_en: "Frequent messages interrupted her concentration and made the task take twice as long.",
+    example_cn: "频繁的消息打断了她的专注，使任务花了两倍时间。",
+    components: [
+      { part: "inter-", en: "between, among", cn: "在中间、在……之间" },
+      { part: "rumpere / rupt", en: "to break", cn: "打破、断裂" }
+    ],
+    core: "break in the middle",
+    ety: "Latin interrumpere = break between.",
+    mem: "interrupt = inter 中间 + rupt 破：从中间打断。",
+    cmp: "interrupt 强调打断进行中事物；disturb 强调打扰安宁；disrupt 强调扰乱系统秩序，影响更大；stop 强调停止；pause 强调暂停。",
+    read: "阅读中 interrupt 可用于交流、注意力、服务、电力、供应链。它强调连续性被切断。",
+    one_en: "interrupt = break into the middle of an ongoing flow.",
+    one_cn: "interrupt = 从中间切入，打断正在进行的流程。",
+    hook: "rupt 是破，inter 是中间；interrupt 就是在中间破开。"
+  },
+  {
+    word: "dictation",
+    core_en: "dictation = spoken words written down by someone else; also the act of saying words for writing.",
+    core_cn: "dictation 的核心是“说出来让别人写下”。语言从口中被规定/说出，再变成文字。",
+    etymology_en: "dictation comes from dictate, from Latin dictare, to say repeatedly or prescribe, a frequentative of dicere, to say. The root dic-/dict- appears in dictionary, predict, verdict, and indicate. Dictation is speech made into written form under guidance.",
+    etymology_cn: "dictation 来自 dictate，源头是拉丁语 dictare“反复说、口授、规定”，它又来自 dicere“说”。dic-/dict- 这个根出现在 dictionary、predict、verdict、indicate 等词里。dictation 的画面是：一个人把词句说出来，另一个人按他说的写下来。",
+    memory_cn: "记 dictation，就抓 dict = say。老师读单词，学生写，这就是 dictation。老板口述信件，秘书记录，也是 dictation。它和 dictionary 同族，dictionary 是“说出的词/词语”的集合。",
+    extension_cn: "take dictation 做听写/记录口述；dictation exercise 听写练习；dictate a letter 口述一封信；dictate terms 规定条件。dictator 独裁者也是“发号施令者”。",
+    example_en: "The teacher used dictation to train students to connect pronunciation with spelling.",
+    example_cn: "老师用听写训练学生把发音和拼写联系起来。",
+    components: [
+      { part: "dicere / dict", en: "to say, speak, declare", cn: "说、讲、宣告" },
+      { part: "-ation", en: "process or result noun", cn: "过程或结果名词" }
+    ],
+    core: "spoken words directed into writing",
+    ety: "Latin dictare from dicere = to say; dictation is saying for transcription.",
+    mem: "dictation = dict 说 + 写下来。",
+    cmp: "dictation 是听写/口述记录；transcription 是转录，来源可为录音；quotation 是引用；recitation 是背诵；dictate 是口述或规定。",
+    read: "阅读里 dictation 可能是语言教学，也可能是办公室口述记录。抓住“说出来让别人写”。",
+    one_en: "dictation = speech given so it can be written down.",
+    one_cn: "dictation = 口中说出，别人按声音写下。",
+    hook: "dict 是说；dictation 就是把说的话写下来。"
+  },
+  {
+    word: "shall",
+    core_en: "shall = a modal verb marking future, obligation, promise, or formal requirement.",
+    core_cn: "shall 的核心是“将要/应当，由说话者或规则推动”。现代常见于正式规定、承诺、法律文本。",
+    etymology_en: "shall comes from Old English sceal, meaning owe, must, or be obliged to. It is related to German sollen. The future sense developed from obligation: what one must do becomes what is expected to happen.",
+    etymology_cn: "shall 来自古英语 sceal，原义接近“欠、必须、有义务”，和德语 sollen 同族。它最早不是单纯 future，而带有 obligation“应当、必须”。后来“有义务要做的事”自然发展成“将会发生的事”。所以 shall 在法律和规则里仍然很强：The tenant shall pay... 表示必须支付。",
+    memory_cn: "记 shall，可以想象一条规则在背后推着你：你将要这样做，因为规则/承诺/义务要求你这样做。日常英语里 will 更常用；shall 常显得正式、法律化或带承诺。",
+    extension_cn: "Shall we...? 用于提议；I shall return 带庄重承诺；legal shall 表示必须；shall not 可表示不得。现代口语中 shall 使用减少，但考试阅读法律/制度文本里仍重要。",
+    example_en: "The contract states that the supplier shall deliver the goods within thirty days.",
+    example_cn: "合同规定供应商应在三十天内交付货物。",
+    components: [
+      { part: "sceal / shall", en: "Old English: must, owe, be obliged", cn: "古英语：必须、欠、有义务" }
+    ],
+    core: "future pushed by obligation",
+    ety: "Old English sceal = must/owe; future meaning grew from obligation.",
+    mem: "shall 的将来感背后站着 obligation：规则说你要做。",
+    cmp: "shall 比 will 更正式或带义务；must 强制更直接；should 表示应当但较弱；will 表普通将来或意愿；may 表许可或可能。",
+    read: "阅读中 shall 尤其在法律、合同、规章里等于 must/应当，不要只译成轻飘飘的“将”。",
+    one_en: "shall = future or action required by duty, rule, or formal promise.",
+    one_cn: "shall = 由义务、规则或正式承诺推动的将要/应当。",
+    hook: "shall 原来像 must：先有义务，后有将来。"
+  }
+]);

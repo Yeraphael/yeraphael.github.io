@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "guideline",
+    core_en: "guideline = a line or principle that guides action, judgment, or design",
+    core_cn: "guideline 的核心是“引导你往正确方向走的一条线”，所以是指导方针、指导原则。",
+    etymology_en: "A transparent compound of guide + line. Guide is related to directing or leading someone along a way; line gives the image of a marked path or boundary. A guideline is not always a strict rule, but a line that helps people decide how to act.",
+    etymology_cn: "guideline 是 guide + line。guide 是引导、带路，line 是线、路径、界限。词源画面很直接：地上画了一条线，你沿着它走，就不容易偏离方向。现代 guideline 常指原则性建议，不一定像 law/rule 那样绝对强制，但它会告诉你应当怎样判断和行动。",
+    memory_cn: "记 guideline 时，想象新手开车时道路上有白线，白线不替你开车，但给你方向和边界。医学 guideline、写作 guideline、设计 guideline 都是这种“辅助判断的路线线”。",
+    extension_cn: "clinical guideline 临床指南；design guideline 设计规范；follow guidelines 遵循指导原则；general guideline 一般指导方针；guidebook 指南书；guidance 指导。",
+    example_en: "The school issued new guidelines on the use of AI tools.",
+    example_cn: "学校发布了关于使用 AI 工具的新指导原则。",
+    components: [
+      { part: "guide", en: "to lead or direct", cn: "引导、指导" },
+      { part: "line", en: "marked path or boundary", cn: "线、路径、界限" }
+    ],
+    core: "guiding line for action",
+    ety: "guide + line = a line that guides",
+    mem: "地上的白线不替你走路，但告诉你别走偏：guideline。",
+    cmp: "guideline 通常是指导原则；rule 更强制；instruction 更具体地告诉步骤。",
+    read: "guideline 常表示建议性或专业性规范，翻译时可用“指南、准则、指导方针”。",
+    one_en: "A guideline is a line that helps judgment stay on course.",
+    one_cn: "guideline 是帮行动和判断不跑偏的指导线。",
+    hook: "guide + line"
+  },
+  {
+    word: "route",
+    core_en: "route = a planned way or path from one place to another",
+    core_cn: "route 的核心是“从起点到终点的一条走法”，所以是路线、途径。",
+    etymology_en: "From Old French route 'road, way, path', from Latin rupta via 'a broken-open road', from rumpere 'to break'. The historical image is a path opened through land. Modern route is the selected path for travel, delivery, data, or progress.",
+    etymology_cn: "route 来自古法语 route，表示道路、路线；深层可追到拉丁语 rupta via，字面是“被开辟出来的路”，和 rumpere（打破、破开）有关。词源画面是在人群、森林、土地中破开一条可走的通道。现代 route 可指旅行路线、公交线路、物流路径、网络数据路径。",
+    memory_cn: "记 route 时，想象地图上从 A 到 B 被画出一条线。真正的重点不是 road 本身，而是选择哪条 path 来到达目标。网络里的 route 也是数据包从起点到终点走的路径。",
+    extension_cn: "bus route 公交线路；trade route 贸易路线；route map 路线图；route data 路由数据；en route 在途中；router 路由器。",
+    example_en: "The driver chose a shorter route through the hills.",
+    example_cn: "司机选择了一条穿过丘陵的较短路线。",
+    components: [
+      { part: "rupta via", en: "broken/opened road", cn: "被开辟出来的路" },
+      { part: "rumpere", en: "to break", cn: "打破、破开" }
+    ],
+    core: "chosen path from A to B",
+    ety: "Old French route; linked to Latin rupta via = opened road",
+    mem: "地图上从 A 到 B 被画出来的一条走法：route。",
+    cmp: "route 强调规划路径；road 是道路实体；way 更宽泛，可指方法。",
+    read: "route 可用于交通、贸易、物流、网络和抽象成功途径。",
+    one_en: "A route is the path chosen to get somewhere.",
+    one_cn: "route 是从起点到终点选定的一条路径。",
+    hook: "opened road"
+  },
+  {
+    word: "whenever",
+    core_en: "whenever = at any time when; every time that",
+    core_cn: "whenever 的核心是“无论哪一个时间点，只要发生就成立”。",
+    etymology_en: "A transparent compound of when + ever. When marks time; ever expands it to any time. Whenever therefore means at any time that a condition is met, or every time it happens.",
+    etymology_cn: "whenever 是 when + ever。when 询问或标记时间，ever 把范围扩大成“任意时候”。所以 whenever 的底层逻辑是：不限定具体时间，只要那个时刻出现，后面的事就成立。Whenever you need help = 任何你需要帮助的时候。",
+    memory_cn: "记 whenever 时，想象时间轴上有很多点：早上、晚上、明天、考试前、困难时。ever 像把所有时间点都圈起来，说“哪一个都可以”。",
+    extension_cn: "whenever possible 只要可能；whenever you like 你愿意什么时候都行；whenever it happens 无论何时发生；wherever 无论何地；whatever 无论什么。",
+    example_en: "You can call me whenever you need advice.",
+    example_cn: "无论什么时候你需要建议，都可以给我打电话。",
+    components: [
+      { part: "when", en: "at what time, at the time that", cn: "何时、在……时候" },
+      { part: "ever", en: "at any time, in any case", cn: "任何时候、无论" }
+    ],
+    core: "at any time when",
+    ety: "when + ever = at any time that",
+    mem: "时间轴上的任何一个点都被圈起来：whenever。",
+    cmp: "whenever 强调任意时间条件；when 可指具体时间；while 强调同时或对比。",
+    read: "whenever possible 是高频压缩结构，意思是“只要可能”。",
+    one_en: "Whenever means any time the condition appears.",
+    one_cn: "whenever 是无论哪个时间点，只要条件出现就成立。",
+    hook: "when + ever"
+  },
+  {
+    word: "solid",
+    core_en: "solid = firm, not liquid or gas; also reliable, strong, or well-founded",
+    core_cn: "solid 的核心是“结实成一整块”，所以是固体的、坚实的、可靠的。",
+    etymology_en: "From Latin solidus 'firm, whole, entire, solid'. The physical idea is a compact whole that holds its shape. From material firmness it extends to reliable evidence, strong performance, and well-built arguments.",
+    etymology_cn: "solid 来自拉丁语 solidus，意思是坚固的、完整的、整个的。它的底层画面是一整块结实材料，能保持形状，不像液体流动，也不像气体扩散。于是 solid evidence 是站得住的证据，solid argument 是结构坚实的论证。",
+    memory_cn: "记 solid 时，想象一块厚石头：完整、结实、不会一碰就散。物理里 solid 是固体；学习里 solid foundation 是扎实基础；人说 solid performance，是表现稳定可靠。",
+    extension_cn: "solid object 固体物；solid evidence 可靠证据；solid foundation 坚实基础；solidarity 团结，同族有“结成整体”的感觉；solidify 使凝固、巩固。",
+    example_en: "The theory is supported by solid evidence.",
+    example_cn: "这一理论有可靠证据支持。",
+    components: [
+      { part: "solidus/solid", en: "firm, whole, entire", cn: "坚固的、完整的、整个的" }
+    ],
+    core: "firm whole that holds shape",
+    ety: "Latin solidus = firm, whole",
+    mem: "一整块厚石头，站得住、不散架：solid。",
+    cmp: "solid 强调结实可靠；firm 强调稳固；hard 强调硬度高。",
+    read: "solid 可从物理固体转向证据、基础、表现的可靠性。",
+    one_en: "Solid means firm enough to hold together and hold its shape.",
+    one_cn: "solid 是结实成一整块，能站住、靠得住。",
+    hook: "solidus = firm whole"
+  },
+  {
+    word: "tap",
+    core_en: "tap = to touch lightly; also a device or action that draws liquid, energy, or resources from a source",
+    core_cn: "tap 的核心有两条常见线：轻敲；接上源头并取用资源。",
+    etymology_en: "The 'light touch' sense is probably imitative of a small tapping sound. The noun tap as a device for drawing liquid is from an old Germanic word for a plug or spigot. Modern abstract use 'tap resources' means draw from a source.",
+    etymology_cn: "tap 有两条常见语义线。第一是拟声式的轻敲：tap on the door，声音短而轻。第二是水龙头/塞子/出液装置：tap 可以从桶、管道或系统中引出液体。抽象上 tap talent/data/resources 就是接入一个源头，把里面的价值提取出来。",
+    memory_cn: "记 tap 时，想象两个动作：手指在桌上 tap tap 轻敲；水龙头一开，水从管道里被取出。考试阅读里 tap into 常很重要，意思是“开发、利用、接入某种资源”。",
+    extension_cn: "tap the screen 轻点屏幕；tap water 自来水；tap into resources 利用资源；wiretap 窃听；tap someone for advice 向某人求助/征询。",
+    example_en: "The company hopes to tap into the growing demand for online education.",
+    example_cn: "公司希望利用在线教育不断增长的需求。",
+    components: [
+      { part: "tap", en: "light striking sound; also spigot/plug source line", cn: "轻敲声；也有龙头/塞子取源语义线" }
+    ],
+    core: "light touch; draw from a source",
+    ety: "light-touch sense imitative; spigot sense from older Germanic source",
+    mem: "手指轻敲 tap tap；水龙头打开取出水：tap。",
+    cmp: "tap 轻点/取用；knock 更重地敲；exploit 可指利用资源但常带剥削意味。",
+    read: "tap into 是高频短语，表示接入并利用资源、市场、潜力或情绪。",
+    one_en: "Tap means touch lightly or open a source to draw from it.",
+    one_cn: "tap 是轻轻点一下，也是在源头上开口取用。",
+    hook: "tap tap / water tap"
+  },
+  {
+    word: "myself",
+    core_en: "myself = my own self; used for reflexive action or emphasis by the speaker",
+    core_cn: "myself 的核心是“我这个自己”，用于反身或强调“我亲自”。",
+    etymology_en: "A transparent compound of my + self. Self is an old Germanic word for one's own person or identity. Myself marks that the subject and object are the same 'I', or emphasizes the speaker personally.",
+    etymology_cn: "myself 是 my + self。self 是古老日耳曼词，表示自己的身份、本人。myself 的功能有两种：反身，I hurt myself，动作回到我自己身上；强调，I did it myself，说明不是别人，是我亲自做的。",
+    memory_cn: "记 myself 时，想象一个箭头从 I 出发，又转回 I。动作的发出者和承受者都是我，这就是反身。再想象你拍着胸口说“我亲自来”，这是强调用法。",
+    extension_cn: "by myself 独自；for myself 为我自己；I myself 我本人；help myself 自取；be myself 做真实的自己；yourself/himself 同类反身代词。",
+    example_en: "I fixed the bike myself after watching a short video.",
+    example_cn: "看完一个短视频后，我自己修好了自行车。",
+    components: [
+      { part: "my", en: "belonging to me", cn: "我的" },
+      { part: "self", en: "one's own person or identity", cn: "自己、本身" }
+    ],
+    core: "my own self",
+    ety: "my + self",
+    mem: "箭头从 I 出发又回到 I：myself。",
+    cmp: "myself 是反身/强调；me 是宾格我；mine 是名词性物主代词。",
+    read: "by myself 可表示独自；I myself 是强调“我本人”。",
+    one_en: "Myself points the action or emphasis back to me.",
+    one_cn: "myself 是动作回到我自己，或强调我本人亲自。",
+    hook: "my + self"
+  },
+  {
+    word: "seed",
+    core_en: "seed = the small living beginning of a plant; also the starting source of a future result",
+    core_cn: "seed 的核心是“未来生命或结果的起点”，具体是种子，抽象是萌芽。",
+    etymology_en: "From Old English saed 'that which is sown, seed', from a Germanic root related to sowing. The literal seed contains future growth in a small form; the metaphor extends to ideas, conflicts, companies, and data randomness.",
+    etymology_cn: "seed 来自古英语 saed，表示被播下的东西、种子，与 sow 播种一类概念相关。种子很小，但内部含有未来植物的可能性。于是 seed idea 是想法的萌芽，seed money 是启动资金，the seeds of conflict 是冲突的种子。",
+    memory_cn: "记 seed 时，想象手心里一粒小种子：现在只是一个点，但埋进土里会长成树。seed 的力量在 future potential，小小起点能长出巨大结果。",
+    extension_cn: "plant seeds 播种；seed money 种子资金；seed of doubt 怀疑的种子；seed data 种子数据；seedless 无籽的；sow seeds 播下种子。",
+    example_en: "The teacher planted the seeds of curiosity in her students.",
+    example_cn: "老师在学生心中播下了好奇心的种子。",
+    components: [
+      { part: "seed/saed", en: "that which is sown", cn: "被播下的东西、种子" }
+    ],
+    core: "small beginning with future growth inside",
+    ety: "Old English saed = seed, what is sown",
+    mem: "手心一点小种子，未来可能长成一棵树：seed。",
+    cmp: "seed 是种子或起点；grain 是颗粒/谷粒；source 是来源，不一定有生长潜力。",
+    read: "seed money/seed idea/seeds of conflict 都是从“未来结果的起点”引申。",
+    one_en: "A seed is a small beginning that can grow into something larger.",
+    one_cn: "seed 是把未来藏在很小起点里的东西。",
+    hook: "sown beginning"
+  },
+  {
+    word: "protest",
+    core_en: "protest = to publicly declare objection, resistance, or disagreement",
+    core_cn: "protest 的核心是“站出来公开声明反对”，所以是抗议、反对。",
+    etymology_en: "From Latin protestari 'to declare publicly, testify', from pro- 'forth, before' + testari 'to bear witness', from testis 'witness'. The original sense is public declaration; modern protest is public witness against something.",
+    etymology_cn: "protest 来自拉丁语 protestari：pro-（向前、公开）+ testari（作证、声明），testis 是证人。它的词源核心不是单纯喊叫，而是“站到前面公开作证/表态”。现代 protest 就是公开表达反对：对政策、战争、不公、决定提出抗议。",
+    memory_cn: "记 protest 时，想象人群举着标语站到广场前方：他们不是私下抱怨，而是把反对意见作为公共证词说出来。protest 的力量在 public objection。",
+    extension_cn: "protest against 抗议……；public protest 公众抗议；protester 抗议者；under protest 勉强地、提出异议地；protest one's innocence 坚称自己无罪。",
+    example_en: "Thousands of people gathered to protest against the new law.",
+    example_cn: "数千人聚集起来抗议这项新法律。",
+    components: [
+      { part: "pro-", en: "forth, publicly, before", cn: "向前、公开、在前" },
+      { part: "test/testari", en: "to witness, testify", cn: "作证、声明" }
+    ],
+    core: "public witness against",
+    ety: "Latin protestari = declare publicly, testify",
+    mem: "站到人群前公开作证：我反对：protest。",
+    cmp: "protest 强调公开反对；object 可正式或口头反对；complain 强调抱怨。",
+    read: "protest one's innocence 是“坚称清白”，不是抗议清白。",
+    one_en: "To protest is to bear public witness against something.",
+    one_cn: "protest 是把反对意见公开说出来作证。",
+    hook: "pro + test = testify forth"
+  },
+  {
+    word: "submit",
+    core_en: "submit = to send something under authority for review, or to yield to authority or force",
+    core_cn: "submit 的核心是“放到下面去”，一条线是递交给上级审查，一条线是屈服于权威。",
+    etymology_en: "From Latin submittere: sub- 'under' + mittere 'to send, put'. Literally, to send or place under. You submit a paper under a reviewer; you submit to a ruler, law, or pressure by placing yourself under it.",
+    etymology_cn: "submit 来自拉丁语 submittere：sub-（在下面）+ mittere（送、放）。词源画面是把东西送到某个权威之下。提交论文是把文件送到评审系统下；submit to authority 是把自己置于权威之下，因此顺从、屈服。",
+    memory_cn: "记 submit 时，想象你把申请表放到老师办公桌上：文件现在在老师的 authority 下等待审查。再想象一个人低头站在权力之下，这就是 submit to power。",
+    extension_cn: "submit an application 提交申请；submit a report 提交报告；submit to rules 遵守/服从规则；submission 提交、屈服；submissive 顺从的。",
+    example_en: "Students must submit their essays by Friday.",
+    example_cn: "学生必须在周五前提交论文。",
+    components: [
+      { part: "sub-", en: "under", cn: "在下面" },
+      { part: "mittere/mit", en: "to send, put", cn: "送、放" }
+    ],
+    core: "send or place under authority",
+    ety: "Latin submittere = send under",
+    mem: "把文件放到老师桌上，进入审查权威之下：submit。",
+    cmp: "submit 强调正式递交或服从；hand in 更口语；surrender 更强烈地表示投降。",
+    read: "submit to 后多是“服从/屈服于”；submit something 是“提交某物”。",
+    one_en: "To submit is to put something, or oneself, under authority.",
+    one_cn: "submit 是把文件或自己放到某个权威之下。",
+    hook: "sub + mit = send under"
+  },
+  {
+    word: "musical",
+    core_en: "musical = relating to music; pleasant or skilled in sound and melody",
+    core_cn: "musical 的核心是“与音乐和旋律感有关”，也可指悦耳的、有音乐天赋的。",
+    etymology_en: "From music + -al. Music comes from Greek mousike 'art of the Muses', from Mousa 'Muse', the divine inspirers of poetry, song, and art. Musical means belonging to the art of sound, rhythm, melody, and performance.",
+    etymology_cn: "musical 来自 music + -al。music 深层来自希腊语 mousike，意思是缪斯女神的艺术；Muses 是掌管诗歌、音乐、艺术灵感的女神。musical 因此不仅是“音乐的”，还可以指声音有旋律感、语言悦耳、一个人有音乐才能。",
+    memory_cn: "记 musical 时，想象古希腊的 Muse 把旋律灵感吹进诗人和歌者心里。musical voice 是像音乐一样悦耳；musical child 是对音高、节奏、旋律敏感的孩子；a musical 作名词是音乐剧。",
+    extension_cn: "musical instrument 乐器；musical talent 音乐天赋；musical voice 悦耳嗓音；a musical 音乐剧；musicology 音乐学；musician 音乐家。",
+    example_en: "She has a clear, musical voice that people love to hear.",
+    example_cn: "她有一副清亮悦耳的嗓音，人们很爱听。",
+    components: [
+      { part: "music/mousike", en: "art of the Muses", cn: "缪斯女神的艺术、音乐" },
+      { part: "-al", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "related to music or melodious sound",
+    ety: "Greek mousike = art of the Muses",
+    mem: "缪斯带来的旋律感进入声音和表演：musical。",
+    cmp: "musical 指音乐的/悦耳的；music 是音乐名词；melodious 更专指旋律优美。",
+    read: "musical 作名词是音乐剧，作形容词是音乐的或有音乐感的。",
+    one_en: "Musical means touched by music, melody, or the art of the Muses.",
+    one_cn: "musical 是带有音乐、旋律和缪斯艺术感的。",
+    hook: "Muse -> music"
+  }
+]);

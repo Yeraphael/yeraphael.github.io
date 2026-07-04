@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "cloud",
+    core_en: "cloud = a visible mass of vapor in the sky; something that covers, darkens, or makes unclear",
+    core_cn: "cloud 的核心不是只背“云”，而是“聚成一团、遮住视线、让东西变得不清楚的东西”。",
+    etymology_en: "cloud is from Old English clud, originally meaning a mass of rock or hill; later, probably by comparison with a huge visible mass in the sky, it shifted to mean a mass of vapor. The deeper Germanic origin is uncertain, so do not force a neat root split.",
+    etymology_cn: "cloud 来自古英语 clud，早期意思接近“岩块、山丘、成团的块状物”。后来人们把天空中一大团可见水汽也想成“空中的块状团”，于是 cloud 变成“云”。更深层来源不完全确定，不要硬拆词根。",
+    memory_cn: "记 cloud 时，脑子里不要只出现白云两个字，而要出现“一团东西挡在眼前”的画面：天上的云遮住太阳，脸上的阴影遮住表情，疑虑遮住判断，网络里的 cloud 则是看不见但聚合在远端的大量计算和数据。",
+    extension_cn: "cloud 可以指真实的云，也可以指遮蔽和不清楚：a cloud of smoke 是一团烟；a cloud of suspicion 是一层疑云；cloud computing 是把数据和计算放到远端服务器组成的“云”。",
+    example_en: "Dark clouds covered the sun, and a cloud of doubt crossed his mind.",
+    example_cn: "乌云遮住了太阳，一层疑虑也掠过他的心头。",
+    components: [
+      { part: "cloud", en: "visible mass; later vapor mass", cn: "可见的一团；后来指天空中的水汽团" }
+    ],
+    core: "visible mass / cover / make unclear",
+    ety: "Old English clud = mass of rock or hill; later vapor mass in the sky; deeper origin uncertain.",
+    mem: "cloud 是“一团遮住东西的东西”：云遮太阳，烟遮视线，疑云遮判断，云计算把数据聚到远端。",
+    cmp: "cloud is a visible mass; fog is cloud-like vapor near the ground; mist is thinner; smoke comes from burning.",
+    read: "看到 cloud，要从“云”扩展到“遮蔽、不明朗、远端聚合”的画面。",
+    one_en: "A cloud is a mass that gathers and can cover what lies behind it.",
+    one_cn: "cloud 是聚成一团、可能遮住背后东西的“云状物”。",
+    hook: "一团东西挡住光线和判断。"
+  },
+  {
+    word: "interfere",
+    core_en: "interfere = to get in the middle and disturb, block, or affect what is happening",
+    core_cn: "interfere 的核心不是普通“参与”，而是“插到中间去，打乱原本的运行”。",
+    etymology_en: "interfere comes through Old French entreferir, meaning to strike each other or clash, from entre- meaning between and ferir meaning to strike. Its later English sense moved from physical clashing to meddling, obstructing, or disturbing a process.",
+    etymology_cn: "interfere 经由古法语 entreferir 而来，意思是“互相撞击、冲突”。entre- 表示 between“在中间”，ferir 表示 strike“击打”。所以它的底层画面是：两个东西在中间撞到一起，原本的路线被打断。",
+    memory_cn: "记 interfere，可以想象两辆车本来各走各的路，突然有人横插进中间，路线相撞，节奏被打乱。这就是 interfere：不是单纯出现，而是进入中间造成干扰。",
+    extension_cn: "interfere with 常表示妨碍某事：noise interferes with sleep；interfere in 常表示干涉某个事务：interfere in politics。介词不同，画面也不同：with 是影响过程，in 是插手领域。",
+    example_en: "Loud noise can interfere with concentration.",
+    example_cn: "巨大的噪音会干扰注意力。",
+    components: [
+      { part: "inter-", en: "between, among", cn: "在……之间" },
+      { part: "ferir", en: "to strike, hit", cn: "击打、撞击" }
+    ],
+    core: "get between and disrupt",
+    ety: "Old French entreferir = strike each other, clash; entre- between + ferir strike.",
+    mem: "interfere 是“插到中间撞一下”：原本顺畅的睡眠、工作、政治过程都被打乱。",
+    cmp: "interfere often means disruptive involvement; intervene can be neutral or helpful; meddle is usually nosy and unwelcome.",
+    read: "interfere with a process; interfere in an affair. 一个偏影响过程，一个偏插手事务。",
+    one_en: "To interfere is to get between things and disturb their natural course.",
+    one_cn: "interfere 就是插到中间，打乱事情原本的走向。",
+    hook: "inter + strike：中间撞上，事情就乱。"
+  },
+  {
+    word: "poet",
+    core_en: "poet = a maker of poems; a person who creates language with rhythm, image, and feeling",
+    core_cn: "poet 的核心不是“会押韵的人”，而是“用语言创造世界的人”。",
+    etymology_en: "poet comes from Greek poietes, meaning maker or author, from poiein, to make or create. The word originally frames the poet as a creator, not merely a decorator of language.",
+    etymology_cn: "poet 来自希腊语 poietes，意思是“制造者、创造者”，源自动词 poiein“制作、创造”。所以 poet 的词源核心不是“写几句漂亮话”，而是 maker：用词语制造意义、形象和情感的人。",
+    memory_cn: "记 poet，可以把诗人想成“语言工匠”。木匠用木头造桌子，雕塑家用石头造形体，poet 用声音、节奏、意象和情绪造出一首诗。",
+    extension_cn: "poetry 是诗；poetic 是诗意的；poetics 是诗学。a poet of nature 不一定只写自然，也可能是“最能表达自然的人”。",
+    example_en: "The poet turned a simple walk in the rain into a meditation on memory.",
+    example_cn: "这位诗人把雨中的一次普通散步写成了关于记忆的沉思。",
+    components: [
+      { part: "poiein", en: "to make, create", cn: "制作、创造" },
+      { part: "-et / -tes", en: "agent, person who does", cn: "做某事的人" }
+    ],
+    core: "maker of poems",
+    ety: "Greek poietes = maker, author, from poiein = make, create.",
+    mem: "poet 是“语言的制造者”：用词造画面，用节奏造情绪，用句子造一个世界。",
+    cmp: "poet writes poems; writer is broader; lyricist writes song words; bard is older/literary for poet-singer.",
+    read: "把 poet 记成 maker，会更容易理解 poetic creation, poetic imagination。",
+    one_en: "A poet is a maker who shapes feeling and thought into words.",
+    one_cn: "poet 是把情感和思想塑造成文字的人。",
+    hook: "poet = maker of words."
+  },
+  {
+    word: "soul",
+    core_en: "soul = the inner life of a person; spirit, deepest self, or moral feeling",
+    core_cn: "soul 的核心不是只背“灵魂”，而是“一个人最里面的生命感、精神和自我”。",
+    etymology_en: "soul comes from Old English sawol or sawel, with related Germanic forms. Its deeper origin is uncertain. Historically it referred to the spiritual or animating principle of a person, distinct from the body.",
+    etymology_cn: "soul 来自古英语 sawol / sawel，日耳曼语族中有相关形式，但更深来源不完全确定。它长期指人的“使生命成为生命的内在原则”，也就是身体之外或身体深处的精神生命。",
+    memory_cn: "记 soul，不要只想宗教里的灵魂，也要想“一个人最里面的东西”：勇气、善良、痛苦、热爱、良心。body 是身体，soul 是让这个身体有温度、有信念、有故事的内在生命。",
+    extension_cn: "soul music 是灵魂乐，强调深情和真实表达；the soul of a city 是城市的灵魂，指它最核心的气质；bare one's soul 是袒露心灵。",
+    example_en: "The old song seemed to touch the soul of everyone in the room.",
+    example_cn: "那首老歌仿佛触动了房间里每个人的心灵深处。",
+    components: [
+      { part: "soul", en: "inner life, spirit; old Germanic word", cn: "内在生命、精神；古老日耳曼词" }
+    ],
+    core: "inner life / spirit / deepest self",
+    ety: "Old English sawol/sawel; Germanic relatives; deeper origin uncertain.",
+    mem: "soul 是身体里最深的“我”：良心、情感、信念和生命感。",
+    cmp: "soul often suggests deep inner life; spirit can mean energy, courage, or ghost; mind stresses thinking.",
+    read: "soul 的抽象用法很多：the soul of a nation, soul music, a kind soul。",
+    one_en: "The soul is the deepest inner life that makes a person more than a body.",
+    one_cn: "soul 是让人不只是身体的那层最深内在生命。",
+    hook: "body 有形，soul 有魂。"
+  },
+  {
+    word: "alive",
+    core_en: "alive = in life; living, active, full of life or awareness",
+    core_cn: "alive 的核心是“在生命状态中”，所以既可指活着，也可指有活力、有感觉。 ",
+    etymology_en: "alive developed from Old English on life, literally in life. The a- here reflects a reduced form of on/in, and life is the noun life. So alive means being in the state of life.",
+    etymology_cn: "alive 来自古英语 on life，字面就是“在生命中”。这里的 a- 可理解为古代 on/in 的弱化形式，life 就是生命。所以 alive 的底层意思非常直观：处在 life 里面。",
+    memory_cn: "记 alive，直接记成 a + life：人在 life 里面，所以是 alive。后来它也可以说地方、记忆、眼神、讨论“活起来”，不是死板存在，而是充满活动和感受。",
+    extension_cn: "stay alive 是活下去；come alive 是活跃起来；keep hope alive 是让希望继续存在；alive to danger 是意识到危险。",
+    example_en: "After the music started, the quiet street suddenly came alive.",
+    example_cn: "音乐响起后，安静的街道突然活跃起来。",
+    components: [
+      { part: "a-", en: "from on/in, in a state", cn: "来自 on/in，处于某种状态" },
+      { part: "life", en: "life", cn: "生命" }
+    ],
+    core: "in life / living / active",
+    ety: "Old English on life = in life; a- is a reduced form of on/in.",
+    mem: "alive 就是“在 life 里面”：人活着，街道活起来，希望还活着。",
+    cmp: "alive usually follows nouns or linking verbs; living can come before nouns: living things, not usually alive things.",
+    read: "alive 不只等于 not dead，还常表示 vivid, active, aware。",
+    one_en: "Alive means being in life, not merely existing as a dead form.",
+    one_cn: "alive 是处在生命和活力之中。",
+    hook: "a-live = in life."
+  },
+  {
+    word: "exert",
+    core_en: "exert = to put forth effort, force, power, or influence",
+    core_cn: "exert 的核心不是普通“用”，而是“把力量向外拿出来、施加出去”。",
+    etymology_en: "exert comes from Latin exertus or exsertus, from exserere, to thrust out or put forth. It is built from ex- meaning out and serere meaning to join, link, or arrange; in this verb the practical image is drawing out or thrusting out power.",
+    etymology_cn: "exert 来自拉丁语 exertus / exsertus，源自动词 exserere，意思是“伸出、拿出、推出”。ex- 是 out“向外”，serere 有“连接、排列、放置”的意思；在 exert 里，最该记的是把力量从里面拿出来并施加出去。",
+    memory_cn: "记 exert，可以想象一个人把身体里的力气推出去：exert effort 是用力，exert pressure 是施压，exert influence 是施加影响。力量本来在你这里，现在被你向外释放到事情上。",
+    extension_cn: "exert oneself 是努力、使劲；exert control 是施加控制；exert influence over someone 是对某人产生影响。",
+    example_en: "The company tried to exert pressure on the committee.",
+    example_cn: "这家公司试图向委员会施加压力。",
+    components: [
+      { part: "ex-", en: "out", cn: "向外" },
+      { part: "exserere", en: "to thrust out, put forth", cn: "伸出、推出、拿出" }
+    ],
+    core: "put force outward",
+    ety: "Latin exserere/exertus = thrust out, put forth; ex- out + serere arrange/join, with exact development partly technical.",
+    mem: "exert 是把内部力量向外推出：用力、施压、施加影响。",
+    cmp: "use is broad; exert stresses applying effort, power, pressure, or influence; exercise power is close but more formal/legal.",
+    read: "常见宾语是 effort, pressure, influence, control, force。",
+    one_en: "To exert is to put inner force outward onto something.",
+    one_cn: "exert 就是把内在力量向外施加到某事上。",
+    hook: "ex- out：力量推出去。"
+  },
+  {
+    word: "pioneer",
+    core_en: "pioneer = a person who goes first and opens a way for others",
+    core_cn: "pioneer 的核心不是简单“先进的人”，而是“先走到前面、开路的人”。",
+    etymology_en: "pioneer comes from Old French pionnier, a foot soldier or digger, related to peon and ultimately to Latin pedonem, foot soldier, from pes, foot. The word moved from a low-ranking foot worker who prepared roads or trenches to a person who opens new territory or a new field.",
+    etymology_cn: "pioneer 来自古法语 pionnier，原指步兵、挖掘工、开路的人，和 peon 有关系，最终可追到拉丁语 pes“脚”。最早的画面不是高高在上的英雄，而是走在前面、用脚和工具开路的人。",
+    memory_cn: "记 pioneer，可以想象美国西进时期的拓荒者：不是已经住在城市里的人，而是先进入荒野、修路、搭屋、冒风险的人。后来这个词也用来指科学、技术、艺术上的先驱。",
+    extension_cn: "a pioneer in medicine 是医学先驱；pioneer research 是开创性研究；pioneer spirit 是拓荒精神。动词 pioneer 表示开创、率先开发。",
+    example_en: "She was a pioneer in computer science at a time when few women entered the field.",
+    example_cn: "在很少有女性进入计算机科学领域的年代，她是这一领域的先驱。",
+    components: [
+      { part: "pionnier", en: "foot soldier, digger, path maker", cn: "步兵、挖掘工、开路者" },
+      { part: "pes / ped-", en: "foot", cn: "脚" }
+    ],
+    core: "go first and open the way",
+    ety: "Old French pionnier = foot soldier/digger; related to peon; ultimately Latin pes/ped- = foot.",
+    mem: "pioneer 是“用脚先走出去的人”：先进入荒地，别人后来才有路可走。",
+    cmp: "pioneer opens a way; founder starts an institution; inventor creates a device; explorer travels to unknown places.",
+    read: "pioneer 强调 first + risk + path-making，不只是有名。",
+    one_en: "A pioneer goes first, takes the risk, and leaves a path behind.",
+    one_cn: "pioneer 是先冒险走出去，并为后来者留下路的人。",
+    hook: "先用脚开路，后来成为先驱。"
+  },
+  {
+    word: "punish",
+    core_en: "punish = to make someone suffer a penalty for wrongdoing",
+    core_cn: "punish 的核心是“因为错误而施加惩罚/代价”。",
+    etymology_en: "punish comes through Old French punir from Latin punire, to punish, from poena, penalty or punishment. Poena is also behind penalty and penal. The core idea is a cost imposed because of wrongdoing.",
+    etymology_cn: "punish 经由古法语 punir 来自拉丁语 punire“惩罚”，再往里是 poena“处罚、刑罚、代价”。penalty、penal 也和这条线有关。所以 punish 的底层不是“让人难受”而已，而是“因过错而付出代价”。",
+    memory_cn: "记 punish，要抓住 poena = penalty。一个行为越界后，规则把代价落到行为者身上，这就是 punish。家庭、学校、法律、比赛规则里都能看到这个逻辑。",
+    extension_cn: "punish a crime 是惩罚犯罪；punish someone for lying 是因撒谎而惩罚某人；punishing schedule 可形容非常折磨人的日程，不一定真有道德惩罚。",
+    example_en: "The law punishes companies that knowingly pollute rivers.",
+    example_cn: "法律会惩罚那些明知故犯、污染河流的公司。",
+    components: [
+      { part: "poena", en: "penalty, punishment", cn: "处罚、刑罚、代价" },
+      { part: "punire", en: "to punish", cn: "惩罚" }
+    ],
+    core: "impose a penalty for wrongdoing",
+    ety: "Old French punir < Latin punire < poena = penalty, punishment.",
+    mem: "punish = penalty 落到人身上：做错事，就付出规则规定的代价。",
+    cmp: "punish stresses penalty; discipline can mean train/correct; penalize is often rule-based in sports/law; avenge is revenge-based.",
+    read: "punish 后常接 someone for something；也可形容 punishing conditions = 极其艰苦。",
+    one_en: "To punish is to impose a penalty because a line was crossed.",
+    one_cn: "punish 是因为越界或犯错而让人承担代价。",
+    hook: "poena -> penalty -> punish."
+  },
+  {
+    word: "alike",
+    core_en: "alike = similar in appearance, nature, or manner; in the same way",
+    core_cn: "alike 的核心是“在同一种 likeness 里”，也就是相像、类似、同样地。",
+    etymology_en: "alike is formed from a- meaning on/in and like meaning similar or of the same form. Historically it means in like manner or in the same likeness.",
+    etymology_cn: "alike 由 a- 和 like 构成。a- 可理解为 on/in 的弱化形式，like 是“相似、同类、同样形态”。所以 alike 的词源画面是：处在相同的样子里。",
+    memory_cn: "记 alike，把它看成 a + like：两个东西都在 like 这个“相似形态”里。Twins look alike 是双胞胎看起来相像；They think alike 是他们思维方式相似。",
+    extension_cn: "look alike 是看起来相似；think alike 是想法相似；men and women alike 是男性和女性都一样，表示“同样地、无一例外”。",
+    example_en: "The two sisters look alike, but their personalities are very different.",
+    example_cn: "这两姐妹长得很像，但性格很不一样。",
+    components: [
+      { part: "a-", en: "in, on, in a state", cn: "处于……状态" },
+      { part: "like", en: "similar, having the same form", cn: "相似、同样形态" }
+    ],
+    core: "in the same likeness",
+    ety: "a- from on/in + like = similar; originally in like manner.",
+    mem: "alike 是“都在同一个 like 里”：看起来像，想法像，待遇也一样。",
+    cmp: "alike usually follows the things compared; similar often comes before nouns or with to; same is stronger than alike.",
+    read: "They are alike. They look alike. Students and teachers alike = 学生和老师都一样。",
+    one_en: "Alike means sharing the same likeness or being so in the same way.",
+    one_cn: "alike 是处在同一种相似状态里。",
+    hook: "a-like：在 like 里。"
+  },
+  {
+    word: "interference",
+    core_en: "interference = the act or effect of getting in between and disturbing a process",
+    core_cn: "interference 的核心是“插入中间造成的干扰、阻碍或相互影响”。",
+    etymology_en: "interference is built from interfere plus the noun suffix -ence. Interfere goes back to Old French entreferir, to strike each other or clash, from between plus strike. Interference is therefore the state, act, or result of such disruptive getting-between.",
+    etymology_cn: "interference = interfere + -ence。interfere 的底层是古法语 entreferir“互相撞击、冲突”，来自“between 在中间”加“strike 击打”。-ence 把动作变成名词，所以 interference 是“插入中间、发生冲突、造成干扰”这件事或结果。",
+    memory_cn: "记 interference，可以想象两条波本来各自传播，遇到一起后相互叠加，有的地方增强，有的地方抵消。物理里的 interference 是波的干涉；生活里的 interference 是别人插手，让原本过程被扰乱。",
+    extension_cn: "radio interference 是无线电干扰；political interference 是政治干预；interference pattern 是干涉图样；without interference 是不受干扰。",
+    example_en: "The experiment failed because of electrical interference from nearby equipment.",
+    example_cn: "实验失败了，因为附近设备产生了电磁干扰。",
+    components: [
+      { part: "interfere", en: "get between and disrupt", cn: "插入中间并打乱" },
+      { part: "-ence", en: "state, act, result", cn: "状态、行为、结果" }
+    ],
+    core: "disruptive getting-between",
+    ety: "interfere + -ence; interfere < Old French entreferir = strike each other, clash.",
+    mem: "interference 是“中间插进来的干扰”：人插手，信号被扰，波相互叠加。",
+    cmp: "interference is disruption; intervention may be helpful; interruption breaks continuity; obstruction blocks passage.",
+    read: "考试里常见 political interference, signal interference, external interference。",
+    one_en: "Interference is what happens when something gets between things and disrupts their course.",
+    one_cn: "interference 是某物插到中间后造成的干扰和混乱。",
+    hook: "interfere 的名词：中间撞出的干扰。"
+  }
+]);

@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "muscle",
+    core_en: "muscle = body tissue that contracts to produce movement; also strength or power",
+    core_cn: "muscle 的核心是“能收缩、发力、带动身体运动的组织”，也可引申为力量、实力。",
+    etymology_en: "From Latin musculus, literally 'little mouse', a diminutive of mus 'mouse'. Ancient observers thought a flexing muscle under the skin looked like a small mouse moving. The physical idea of contracting flesh later extends to power, force, and influence.",
+    etymology_cn: "muscle 来自拉丁语 musculus，字面意思是“小老鼠”，是 mus（老鼠）的小称形式。古人看到肌肉在皮肤下鼓起、滑动、收缩，觉得像一只小老鼠在皮下动。这个画面很生动：muscle 不是静态肉块，而是会收缩、鼓起、发力的运动组织。",
+    memory_cn: "记 muscle 时，想象你弯曲手臂，二头肌在皮肤下鼓起来，好像一只小动物拱了一下。它的核心是 contraction：收缩产生力量。后来 political muscle、financial muscle 就是把身体力量引申成政治、经济或组织实力。",
+    extension_cn: "常见搭配：build muscle 增肌；muscle strength 肌肉力量；pull a muscle 拉伤肌肉；political muscle 政治实力；muscular 肌肉发达的，也可指有力量的风格。",
+    example_en: "Regular exercise helps build muscle and improve balance.",
+    example_cn: "规律锻炼有助于增肌并改善平衡能力。",
+    components: [
+      { part: "mus", en: "mouse", cn: "老鼠" },
+      { part: "musculus", en: "little mouse; muscle", cn: "小老鼠；肌肉" }
+    ],
+    core: "contracting body tissue; strength",
+    ety: "Latin musculus = little mouse, from mus = mouse",
+    mem: "弯手臂时皮下像小老鼠一样鼓动：muscle。",
+    cmp: "muscle 是肌肉或实力；flesh 是肉体/肉；strength 是力量本身，不一定指组织。",
+    read: "muscle 在阅读中可抽象指实力，如 economic muscle，不是字面肌肉。",
+    one_en: "A muscle is living tissue that contracts like a small moving force under the skin.",
+    one_cn: "muscle 是会收缩发力的组织，词源画面像皮下小老鼠在动。",
+    hook: "musculus = little mouse"
+  },
+  {
+    word: "beat",
+    core_en: "beat = to strike repeatedly; to defeat; to make a regular rhythm",
+    core_cn: "beat 的核心是“反复击打”，由此引申为打败、节拍、心跳。",
+    etymology_en: "An old Germanic word from Old English beatan 'to beat, strike, dash against'. It is not a modern compound. The basic physical action is repeated striking; from there come beating an opponent, a heart beating, musical beats, and a police beat as a regular route.",
+    etymology_cn: "beat 来自古英语 beatan，意思是击打、敲打、撞击，是古老日耳曼词，不要硬拆。最底层动作是一下又一下打。打对手直到赢，是 beat someone；心脏一下下跳，是 heart beat；音乐里的强弱拍，也是 beat；记者或警察固定巡回范围也像规律重复路线。",
+    memory_cn: "记 beat 时，先听鼓声：boom, boom, boom。这个重复敲击感是所有意思的母体。拳头打是 beat，心脏跳是 beat，音乐节奏是 beat，比赛中把对方“打下去”就是 defeat 的意义线。",
+    extension_cn: "beat a team 击败一队；heart beat 心跳；beat the drum 敲鼓；beat around the bush 拐弯抹角；can't beat something 很难胜过/比不上；upbeat 乐观的。",
+    example_en: "Their team beat the defending champions by two points.",
+    example_cn: "他们队以两分优势击败了卫冕冠军。",
+    components: [
+      { part: "beat/beatan", en: "old Germanic verb meaning strike repeatedly", cn: "古日耳曼语中表示反复击打的动词" }
+    ],
+    core: "repeated striking; defeat; rhythm",
+    ety: "Old English beatan = strike, beat",
+    mem: "鼓声一下下敲：beat。",
+    cmp: "beat 强调击打或击败；hit 是一次打击；defeat 更正式地表示战胜。",
+    read: "beat 可作动词、名词；heart beat/beat of music 是节奏，不是击败。",
+    one_en: "Beat begins with repeated striking and grows into rhythm and victory.",
+    one_cn: "beat 从一下下击打，长出心跳、节拍和击败。",
+    hook: "repeated strike"
+  },
+  {
+    word: "peak",
+    core_en: "peak = the pointed top or highest point of a mountain, level, process, or performance",
+    core_cn: "peak 的核心是“尖起来的最高点”，可以是山峰，也可以是数量、状态或表现的顶峰。",
+    etymology_en: "Probably related to words meaning a pointed object or projection; the deeper origin is not fully secure. In modern English the stable image is a sharp or pointed summit. It extends naturally to the highest point of activity, performance, demand, or emotion.",
+    etymology_cn: "peak 的更深来源不完全确定，通常和“尖的突出物、尖顶”这类词义有关。现代核心很稳定：山上最尖最高的顶点。后来任何曲线、过程或能力达到最高处，都可以叫 peak：traffic peak 高峰，peak performance 巅峰表现。",
+    memory_cn: "记 peak 时，想象一条曲线慢慢上升，到最顶端形成一个尖尖的山峰，然后下降。这个最高尖点就是 peak。它不只是 mountain peak，也可以是疫情高峰、需求高峰、人生巅峰。",
+    extension_cn: "mountain peak 山峰；at its peak 在巅峰时；peak season 旺季；peak hours 高峰时段；peak performance 最佳表现；peak 作动词可表示达到最高点。",
+    example_en: "Electricity demand usually peaks on very hot afternoons.",
+    example_cn: "用电需求通常在非常炎热的下午达到高峰。",
+    components: [
+      { part: "peak", en: "pointed top; deeper origin uncertain", cn: "尖顶、最高点；更深来源不确定" }
+    ],
+    core: "pointed highest point",
+    ety: "probably from a pointed-top word family; origin not fully secure",
+    mem: "曲线顶端尖起来的最高点：peak。",
+    cmp: "peak 强调尖形最高点或高峰时刻；summit 更正式，可指山顶或峰会；top 更普通。",
+    read: "peak season/hours/demand 常表示数量最高的时期，不要只译成山峰。",
+    one_en: "A peak is the sharp highest point of a place or process.",
+    one_cn: "peak 是山、曲线、表现或需求到达的尖顶。",
+    hook: "pointed highest point"
+  },
+  {
+    word: "arm",
+    core_en: "arm = the upper limb from shoulder to hand; also a weapon or branch-like projecting part",
+    core_cn: "arm 的核心是“从主体伸出去的肢体/长臂”，也可指武器、部门、支臂。",
+    etymology_en: "As 'limb', arm is an old Germanic word from Old English earm. As 'weapon', arm comes through French from Latin arma 'weapons'. The two meanings meet in the idea of power extending outward from the body or state.",
+    etymology_cn: "arm 有两条重要词源线。表示“手臂”时来自古英语 earm，是古老日耳曼词；表示“武器、武装”时来自拉丁语 arma（武器），经法语进入英语。两条线在现代语感里汇合：arm 是身体向外伸出的力量，也可以是国家/组织向外施力的武装。",
+    memory_cn: "记 arm 时，先看身体：肩膀伸出去到手，是 arm。再看士兵：手里拿武器，to arm someone 是给他武装。再看组织结构：the research arm of a company 像公司身体伸出去的一条手臂，负责某一功能。",
+    extension_cn: "left arm 左臂；in one's arms 在怀里；arms 武器；armed forces 武装部队；arm someone with 给某人配备；the long arm of the law 法律的长臂；branch/arm 分支机构。",
+    example_en: "The charity's local arm provides food and medical support.",
+    example_cn: "这个慈善机构的地方分支提供食物和医疗支持。",
+    components: [
+      { part: "arm/earm", en: "old Germanic word for upper limb", cn: "古日耳曼语中表示手臂的词" },
+      { part: "arma", en: "Latin for weapons", cn: "拉丁语中表示武器" }
+    ],
+    core: "projecting limb; weapon power",
+    ety: "limb from Old English earm; weapon sense from Latin arma",
+    mem: "身体伸出去的是手臂，国家伸出去的是武装或机构臂。",
+    cmp: "arm 是整条手臂；hand 是手；weapon 是具体武器，arms 可泛指武器装备。",
+    read: "arms race 是军备竞赛；arm of an organization 是分支，不是身体手臂。",
+    one_en: "Arm is an outward extension of body, power, or organization.",
+    one_cn: "arm 是身体、力量或组织向外伸出的那一条。",
+    hook: "limb and arms"
+  },
+  {
+    word: "shrink",
+    core_en: "shrink = to become smaller, shorter, less, or to draw back from fear",
+    core_cn: "shrink 的核心是“向内收缩变小”，也可指因害怕而退缩。",
+    etymology_en: "From Old English scrincan 'to contract, shrivel, draw back'. It is an old Germanic word. The physical image is tightening inward or becoming smaller; psychologically it becomes shrinking from danger, responsibility, or attention.",
+    etymology_cn: "shrink 来自古英语 scrincan，意思是收缩、皱缩、退缩。核心动作是向内缩：衣服洗后变小，市场规模变小，身体因寒冷缩起来，人因恐惧从任务或危险前退缩。",
+    memory_cn: "想象一件毛衣热水洗后缩小，纤维都往里收；再想象一个人听到挑战后肩膀一缩往后退。shrink 的核心就是 inward contraction：尺寸、数量、勇气都往里缩。",
+    extension_cn: "shrink in the wash 洗后缩水；shrink from responsibility 逃避责任；market shrinks 市场萎缩；shrinkage 收缩、损耗；shrunken 缩小的、干瘪的。",
+    example_en: "The company had to cut costs as its market began to shrink.",
+    example_cn: "随着市场开始萎缩，公司不得不削减成本。",
+    components: [
+      { part: "shrink/scrincan", en: "to contract, shrivel, draw back", cn: "收缩、皱缩、退缩" }
+    ],
+    core: "contract inward or become smaller",
+    ety: "Old English scrincan = contract, draw back",
+    mem: "热水里的毛衣往里缩，人害怕时也往后缩：shrink。",
+    cmp: "shrink 强调收缩变小；reduce 可人为减少；contract 更正式，也可指收缩或合同。",
+    read: "shrink from doing 是“畏缩不敢做/逃避”，不是物理变小。",
+    one_en: "To shrink is to pull inward and become smaller.",
+    one_cn: "shrink 是尺寸、数量或勇气向内缩。",
+    hook: "contract inward"
+  },
+  {
+    word: "transition",
+    core_en: "transition = a passage or change from one state, place, stage, or system to another",
+    core_cn: "transition 的核心是“从一个状态走到另一个状态的过渡”。",
+    etymology_en: "From Latin transitio, from transire: trans- 'across, beyond' + ire 'to go'. The literal idea is going across. Transition is the crossing process between old and new states.",
+    etymology_cn: "transition 来自拉丁语 transitio，源头 transire：trans-（穿过、到另一边）+ ire（走）。所以 transition 的底层画面是跨过一段中间地带：从旧阶段走向新阶段，从学生到职场，从计划经济到市场经济，从一种能源系统到另一种能源系统。",
+    memory_cn: "想象一座桥连接两岸：左岸是旧状态，右岸是新状态，中间过桥的过程就是 transition。它不是瞬间跳变，而是带有适应、调整、风险和连接的过渡过程。",
+    extension_cn: "transition period 过渡期；energy transition 能源转型；make the transition to 转向……；transitional 过渡性的；transit 同源，强调通过、运输。",
+    example_en: "The transition from school to work can be difficult for many graduates.",
+    example_cn: "从学校到工作的过渡对许多毕业生来说可能很困难。",
+    components: [
+      { part: "trans-", en: "across, beyond", cn: "穿过、到另一边" },
+      { part: "ire/it", en: "to go", cn: "走" },
+      { part: "-ion", en: "noun suffix", cn: "名词后缀" }
+    ],
+    core: "going across into a new state",
+    ety: "Latin transire = go across",
+    mem: "从旧岸走过桥到新岸：transition。",
+    cmp: "transition 强调过渡过程；change 更宽泛；transformation 强调深度改造。",
+    read: "transition to/from 是高频搭配，注意它常暗含一个中间调整阶段。",
+    one_en: "Transition is the crossing from one state to another.",
+    one_cn: "transition 是从旧状态跨到新状态的中间过程。",
+    hook: "trans + ire = go across"
+  },
+  {
+    word: "excellent",
+    core_en: "excellent = standing out above others in quality or performance",
+    core_cn: "excellent 的核心是“高出一般水平而突出”，所以是优秀的、卓越的。",
+    etymology_en: "From Latin excellere 'to rise, be eminent, surpass', from ex- 'out, up' + a root related to celsus 'high'. Excellent originally means rising above or surpassing others.",
+    etymology_cn: "excellent 来自拉丁语 excellere，意思是高出、突出、胜过；ex- 有向外/向上之感，celsus 一类词根表示高。它的词源画面不是普通 good，而是从一群水平线里向上凸出来，高出别人一截。",
+    memory_cn: "记 excellent 时，想象一排柱子大多一样高，只有一根明显高出一截。那根高出来的柱子就是 excellent。考试、作品、服务、品质都可以 excellent，因为它们不是刚刚合格，而是明显超过标准。",
+    extension_cn: "excellent performance 出色表现；excellent quality 优良品质；excellence 卓越；excel at 擅长、胜过；Excellency 阁下，来自“高位/卓越”敬称。",
+    example_en: "She received an award for her excellent research.",
+    example_cn: "她因出色的研究获得了奖项。",
+    components: [
+      { part: "ex-", en: "out, upward", cn: "向外、向上" },
+      { part: "cell/celsus", en: "high, rise above", cn: "高、升出" },
+      { part: "-ent", en: "adjective suffix", cn: "形容词后缀" }
+    ],
+    core: "surpassing, standing high above",
+    ety: "Latin excellere = rise above, surpass",
+    mem: "一排柱子里高出一截的那根：excellent。",
+    cmp: "excellent 比 good 强，强调明显高质量；outstanding 更强调从群体中突出；superb 更带赞叹语气。",
+    read: "excel at/in 与 excellent 同族，表示在某方面胜出、擅长。",
+    one_en: "Excellent means rising above the ordinary level.",
+    one_cn: "excellent 是高出一般水平、明显胜出的好。",
+    hook: "excellere = rise above"
+  },
+  {
+    word: "delete",
+    core_en: "delete = to remove written, printed, or digital content",
+    core_cn: "delete 的核心是“把文字、记录或数据划掉/移除”。",
+    etymology_en: "From Latin delere 'to destroy, wipe out, erase'. The word moved naturally from erasing written marks to removing digital files, lines, records, or messages.",
+    etymology_cn: "delete 来自拉丁语 delere，意思是毁掉、擦除、抹去。早期可以想成把文字从蜡板、纸面或记录中抹掉；现代电脑里 delete 文件、删除消息，本质还是把某条记录从可见或可用状态中移除。",
+    memory_cn: "想象老师拿红笔把一句话划掉，或者你按下键盘上的 Delete 键，一段文字消失。delete 的动作不是修改，而是 remove from the record：让它不再保留在文本、列表或系统里。",
+    extension_cn: "delete a file 删除文件；delete a message 删除消息；delete a paragraph 删除段落；deletion 删除、缺失；undelete 恢复删除；deleted data 已删除数据。",
+    example_en: "Please delete the duplicate rows before sending the spreadsheet.",
+    example_cn: "发送表格前请删除重复的行。",
+    components: [
+      { part: "delere", en: "to destroy, erase, wipe out", cn: "毁掉、擦除、抹去" }
+    ],
+    core: "erase or remove from record",
+    ety: "Latin delere = wipe out, erase",
+    mem: "红笔划掉，Delete 键一按，记录消失：delete。",
+    cmp: "delete 强调删除内容或数据；remove 更宽泛；erase 强调擦除痕迹。",
+    read: "delete 在技术语境中常指移除数据项，不一定物理销毁底层数据。",
+    one_en: "To delete is to erase something from a text, list, or system.",
+    one_cn: "delete 是把内容从记录里抹掉或移除。",
+    hook: "delere = erase"
+  },
+  {
+    word: "racial",
+    core_en: "racial = relating to race, ancestry, or socially defined groups based on physical descent",
+    core_cn: "racial 的核心是“与种族/族群血统分类有关”，常用于社会、历史、歧视和身份语境。",
+    etymology_en: "From race + -ial. Race entered English through French/Italian forms such as razza, with deeper origin uncertain and debated. In modern use, racial refers to race as a social and historical category, not a precise biological essence.",
+    etymology_cn: "racial 来自 race + -ial。race 经法语/意大利语一类形式进入英语，更深来源有争议，不宜硬拆。现代 racial 的重点不是精确生物学分类，而是社会历史中围绕肤色、血统、族群身份形成的分类、权力关系、偏见和制度问题。",
+    memory_cn: "记 racial 时，不要把它当成中性的“品种”。想象历史中人们按肤色、血统、外貌把人群贴标签，并据此分配权利、机会甚至压迫。racial issue、racial equality、racial discrimination 都是在谈这种社会分类带来的现实后果。",
+    extension_cn: "racial discrimination 种族歧视；racial equality 种族平等；racial identity 种族身份；racial prejudice 种族偏见；racism 种族主义；race 更广，racial 是形容词。",
+    example_en: "The law was designed to prevent racial discrimination in housing.",
+    example_cn: "这项法律旨在防止住房领域的种族歧视。",
+    components: [
+      { part: "race", en: "social category linked to ancestry and physical traits; deeper origin debated", cn: "与血统和身体特征相关的社会分类；更深词源有争议" },
+      { part: "-ial", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "relating to race as a social category",
+    ety: "race + -ial; race's deeper origin uncertain",
+    mem: "人群被按血统和外貌贴标签后产生的社会问题：racial。",
+    cmp: "racial 强调种族；ethnic 强调族裔、文化、语言和共同传统；national 强调国籍。",
+    read: "racial 通常出现在 discrimination, equality, identity, tension 等社会议题词旁。",
+    one_en: "Racial means connected with race as a historical and social category.",
+    one_cn: "racial 是和种族身份、分类及其社会后果有关。",
+    hook: "race + relating to"
+  },
+  {
+    word: "puzzle",
+    core_en: "puzzle = something that makes the mind work to fit pieces or facts together; to confuse",
+    core_cn: "puzzle 的核心是“让人把碎片拼起来的问题”，所以是谜题，也可表示使困惑。",
+    etymology_en: "The deeper origin of puzzle is uncertain; it appears in early modern English with senses of bewilderment and a difficult problem. The modern core is a problem made of pieces, clues, or facts that must be fitted together.",
+    etymology_cn: "puzzle 的更深词源不确定，早期英语中已表示困惑、难题。现代核心非常好记：它像拼图一样，给你碎片、线索、矛盾事实，让大脑尝试把它们拼成一个合理整体。拼不上时，你就 feel puzzled。",
+    memory_cn: "记 puzzle 时，想象桌上一堆拼图碎片。每片都有一点图案，但单独看不完整。你必须旋转、比较、试错，直到整体图像出现。阅读里的 puzzle 也是这样：科学谜题、侦探谜题、社会问题，都要求把线索拼起来。",
+    extension_cn: "jigsaw puzzle 拼图；solve a puzzle 解谜；puzzle over 苦苦思索；be puzzled by 对……困惑；puzzling 令人困惑的；puzzlement 困惑。",
+    example_en: "Researchers are still trying to solve the puzzle of how the disease spreads.",
+    example_cn: "研究人员仍在试图解开这种疾病如何传播的谜题。",
+    components: [
+      { part: "puzzle", en: "origin uncertain; difficult problem or bewilderment", cn: "词源不确定；难题、困惑" }
+    ],
+    core: "problem of fitting clues together; confusion",
+    ety: "origin uncertain; early modern English difficult-problem sense",
+    mem: "一堆碎片拼不起来时，大脑就被 puzzle 住了。",
+    cmp: "puzzle 强调需要拼线索的难题；problem 更宽泛；mystery 强调未知和神秘。",
+    read: "puzzle 作动词是“使困惑”；puzzle over 是“反复思索”。",
+    one_en: "A puzzle makes the mind fit scattered pieces into a whole.",
+    one_cn: "puzzle 是让大脑把碎片拼成整体的难题。",
+    hook: "pieces to fit"
+  }
+]);

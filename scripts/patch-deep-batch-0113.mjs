@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "radio",
+    core_en: "radio = communication by sending signals through invisible rays or waves",
+    core_cn: "radio 的核心是“用看不见的电磁波把声音/信息发出去”。",
+    etymology_en: "From Latin radius, meaning 'ray, spoke of a wheel'. In modern science radio came from electromagnetic radiation: energy radiating outward in waves.",
+    etymology_cn: "radio 的词源来自拉丁语 radius，意思是“光线、射线、轮辐”。轮辐从中心向外发散，光线也向外射出。现代 radio 来自 radiation（辐射、发射）的科学语境，指电磁波像射线一样向外传播，用来传递声音和信息。",
+    memory_cn: "记 radio 时不要只想“收音机”这个盒子。真正的画面是：一个发射塔把看不见的波一圈圈向外发射，你的设备把这些波接收并还原成声音。收音机只是 radio 技术的一个接收终端。",
+    extension_cn: "radio 可指无线电技术、无线电广播、收音机，也可作动词表示“用无线电发送”。radiation, radius, radiate 都共享“从中心向外射出”的图像。",
+    example_en: "The news was broadcast on the radio across the country.",
+    example_cn: "这条新闻通过广播传遍全国。",
+    components: [
+      { part: "radi-", en: "ray; beam; radiate outward", cn: "射线；光束；向外发散" },
+      { part: "-o", en: "modern technical noun ending", cn: "现代技术名词结尾" }
+    ],
+    core: "radio = information carried by radiating waves.",
+    ety: "Latin radius = ray/spoke. radio 的根不是“声音”，而是“发射出去的波”。",
+    mem: "发射塔向外放出看不见的射线，radio 就在这些波里传声。",
+    cmp: "radio 强调无线电波传播；broadcast 强调向公众播送；wireless 强调没有线缆；audio 只强调声音。",
+    read: "阅读中 radio 不一定是收音机，可能是无线电通信、广播产业或无线频段。",
+    one_en: "Radio is sound or information transmitted by electromagnetic waves.",
+    one_cn: "radio 是通过向外发射的电磁波传递声音或信息。",
+    hook: "radius 是射线，radio 是用射出去的波传声。"
+  },
+  {
+    word: "vocabulary",
+    core_en: "vocabulary = the collection of words a person, language, or field uses",
+    core_cn: "vocabulary 的核心是“可被叫出口、使用的一组词”。",
+    etymology_en: "From Medieval Latin vocabularium, from Latin vocabulum 'a name, word', from vocare 'to call', from vox 'voice'.",
+    etymology_cn: "vocabulary 来自中古拉丁语 vocabularium，源头是 vocabulum（名称、词），再往前是 vocare（呼叫、命名）和 vox（声音、嗓音）。所以 vocabulary 的底层不是“单词表”这么死，而是一个人或领域能“叫得出来、用得出来”的词的集合。",
+    memory_cn: "记 vocabulary 时想象大脑里有一个“可调用词库”。你看到事物能不能叫出它的名字，写作时能不能调用合适的词，这些都属于 vocabulary 的范围。",
+    extension_cn: "vocabulary 可指个人词汇量、某语言的词汇系统、某学科的术语表，也可指艺术/音乐/建筑中的表达语言，如 visual vocabulary（视觉语汇）。",
+    example_en: "Reading widely is one of the best ways to expand your vocabulary.",
+    example_cn: "广泛阅读是扩大词汇量的最好方法之一。",
+    components: [
+      { part: "voc / vox", en: "voice; call; word", cn: "声音；呼叫；词" },
+      { part: "-abulary", en: "collection/place of words in historical form", cn: "历史形式中表示词的集合或清单" }
+    ],
+    core: "vocabulary = a stock of callable words.",
+    ety: "Latin vocare = to call, vox = voice. 和 vocal, vocation, advocate 同族。",
+    mem: "vocabulary 是你脑子里能随时“叫出来”的词库。",
+    cmp: "vocabulary 强调词的集合；word 强调单个词；lexicon 更学术，指词汇系统或专业词库；terminology 偏专业术语。",
+    read: "考研阅读里 vocabulary 常和 language, learning, technical, cultural 搭配，未必只指背单词。",
+    one_en: "Vocabulary is the set of words used or known by a person, language, or field.",
+    one_cn: "vocabulary 是一个人、语言或领域能调用的一整套词。",
+    hook: "voc 是 call，vocabulary 是能叫出来的词库。"
+  },
+  {
+    word: "hunt",
+    core_en: "hunt = to search actively in order to catch, find, or pursue",
+    core_cn: "hunt 的核心是“主动追踪并捕获/找到”。",
+    etymology_en: "From Old English huntian, meaning 'to chase game, pursue', a native Germanic hunting word.",
+    etymology_cn: "hunt 来自古英语 huntian，意思是追猎、猎取，是英语本族日耳曼词。最早的具体画面是猎人追踪动物，但核心动作不是“动物”本身，而是追踪、寻找、逼近、捕获。",
+    memory_cn: "记 hunt 时想象猎人看脚印、听动静、慢慢接近目标。后来这个动作扩大到 job hunt（找工作）、hunt for evidence（寻找证据）、hunt down a criminal（追捕罪犯）。",
+    extension_cn: "hunt 可以作动词，也可以作名词。headhunt 表示猎头挖人；treasure hunt 表示寻宝；witch hunt 表示政治或社会语境中的“猎巫式追查”，常含贬义。",
+    example_en: "Scientists are hunting for new ways to treat the disease.",
+    example_cn: "科学家正在寻找治疗这种疾病的新方法。",
+    components: [
+      { part: "hunt", en: "native Germanic root for chase and pursuit", cn: "英语本族词，表示追逐、追踪、猎取" }
+    ],
+    core: "hunt = pursue by searching.",
+    ety: "Old English huntian = chase game. 不要硬拆，它是基础动作词。",
+    mem: "看见目标线索，一路追过去：hunt。",
+    cmp: "hunt 强调带目标的追寻；search 强调寻找动作；seek 更正式；chase 强调追赶移动对象。",
+    read: "hunt for 后接目标，常可译为“寻找”；hunt down 强调追到并抓住。",
+    one_en: "To hunt is to search and pursue until you find or catch something.",
+    one_cn: "hunt 是带着目标一路追踪、寻找，直到找到或抓住。",
+    hook: "hunt 不只是打猎，是追踪目标。"
+  },
+  {
+    word: "clock",
+    core_en: "clock = a device that marks time, originally by striking a bell",
+    core_cn: "clock 的核心是“报时的装置”，最早和钟声有关。",
+    etymology_en: "From Middle Dutch or Old Northern French clocke/cloque, meaning 'bell', ultimately related to Medieval Latin clocca 'bell'. Mechanical clocks were named for the bells that struck the hours.",
+    etymology_cn: "clock 来自中古荷兰语或古北法语 clocke / cloque，意思是“钟、铃”，深层和中古拉丁语 clocca（钟）有关。早期机械钟最醒目的功能是敲钟报时，所以 clock 原本更像“会敲响报时的钟”，后来才泛指时钟。",
+    memory_cn: "记 clock 时不要先想电子屏，而是想教堂塔楼上的大钟：整点一到，钟声响起，人们根据声音知道时间。clock 的词源核心是“钟声标记时间”。",
+    extension_cn: "clock 作动词可表示“记录时间/速度”，如 clock a record time；around the clock 表示昼夜不停；biological clock 是生物钟。",
+    example_en: "The old clock in the town square strikes every hour.",
+    example_cn: "镇广场上的老钟每小时敲响一次。",
+    components: [
+      { part: "clock / clocca", en: "bell; time-marking bell", cn: "钟；报时的钟声" }
+    ],
+    core: "clock = a bell-based time marker turned time device.",
+    ety: "clock 最早和 bell 有关，不是抽象的 time 本身。",
+    mem: "塔楼大钟一响，人们知道时间。",
+    cmp: "clock 通常指挂钟、座钟、计时装置；watch 是戴在身上的表；timer 是倒计时/计时器。",
+    read: "clock 作动词时常表示“计时、达到某速度/成绩”，不是“时钟”。",
+    one_en: "A clock is a device for measuring and showing time, historically by striking bells.",
+    one_cn: "clock 原本是用钟声报时的装置，后来泛指时钟。",
+    hook: "clock 的老祖宗是敲钟的 bell。"
+  },
+  {
+    word: "assume",
+    core_en: "assume = to take something up as true, a role, or responsibility",
+    core_cn: "assume 的核心是“把某事拿到自己这里来”：拿来当真，拿来承担，拿来扮演。",
+    etymology_en: "From Latin assumere, from ad- 'to' + sumere 'to take'. The root meaning is 'to take to oneself'.",
+    etymology_cn: "assume 来自拉丁语 assumere：ad- = 向、到，sumere = 拿、取。词源核心是“拿到自己这里来”。所以 assume 可以表示“假设”（把一个观点先拿来当真），也可以表示“承担职责”（把责任拿到自己身上），还可以表示“呈现某种样子/身份”。",
+    memory_cn: "记 assume 时想象你把一件外套披到自己身上：assume a role 是披上角色；assume responsibility 是把责任扛过来；assume that... 是先把某个前提拿来当作真的。",
+    extension_cn: "考研阅读里 assume 很常见，不一定总译为“假设”。assume office 是就职；assume responsibility 是承担责任；assume importance 是变得重要。",
+    example_en: "We cannot simply assume that the old method will still work.",
+    example_cn: "我们不能简单假设旧方法仍然有效。",
+    components: [
+      { part: "as-/ad-", en: "to; toward", cn: "向；到" },
+      { part: "sume", en: "to take", cn: "拿；取" }
+    ],
+    core: "assume = take to oneself.",
+    ety: "Latin assumere = take up/to oneself. 和 consume, resume, presume 的 sume 同源。",
+    mem: "把前提、责任或角色拿到自己身上：assume。",
+    cmp: "assume 偏未证实地拿来当真；suppose 可表示推测；presume 带有根据或冒昧；take on 强调承担。",
+    read: "看到 assume，先判断是“假设”还是“承担/呈现/获得某状态”。",
+    one_en: "To assume is to take something as true, or take on a role or duty.",
+    one_cn: "assume 是把前提当真、把角色披上、把责任承担起来。",
+    hook: "ad + sume = take to yourself。"
+  },
+  {
+    word: "invite",
+    core_en: "invite = to call someone in or encourage them to come/join",
+    core_cn: "invite 的核心是“把人召唤过来、请进来”。",
+    etymology_en: "From Latin invitare, meaning 'to invite, summon, entertain'. The exact deeper origin is uncertain, but the historical sense is calling or asking someone to come.",
+    etymology_cn: "invite 来自拉丁语 invitare，意思是邀请、召唤、款待。更深层来源并不完全确定，所以不要硬拆成 in + vite 来背。它的可靠核心是：向某人发出请求或召唤，让对方来、加入、参与。",
+    memory_cn: "记 invite 时想象你打开门，对外面的人说：Come in. 这个动作可以是邀请朋友来家里，也可以是邀请专家参加会议，还可以抽象为 invite criticism（招致批评），像某种行为“把批评请来了”。",
+    extension_cn: "invite 的名词是 invitation。be invited to do something 表示被邀请做某事。invite trouble / invite criticism 表示“招致麻烦/批评”，不是礼貌邀请，而是行为引来了后果。",
+    example_en: "They invited several scientists to speak at the conference.",
+    example_cn: "他们邀请了几位科学家在会议上发言。",
+    components: [
+      { part: "invit-", en: "invite; summon; ask to come", cn: "邀请；召唤；请来" }
+    ],
+    core: "invite = ask or call someone to come in.",
+    ety: "Latin invitare = invite/summon. 深层来源不宜硬拆，按历史核心记“请来”。",
+    mem: "开门说 come in，就是 invite。",
+    cmp: "invite 强调邀请；ask 可泛指请求；summon 更正式或带命令；attract 是吸引而非直接邀请。",
+    read: "invite + 抽象名词时常译为“招致”，如 invite criticism/trouble/risk。",
+    one_en: "To invite is to ask someone to come, join, or take part.",
+    one_cn: "invite 是发出请求，把人请来、请进、请加入。",
+    hook: "打开门把人请进来：invite。"
+  },
+  {
+    word: "collect",
+    core_en: "collect = to gather separate things together",
+    core_cn: "collect 的核心是“把分散的东西收拢到一起”。",
+    etymology_en: "From Latin colligere, past participle collectus, from com- 'together' + legere 'to gather, choose, read'.",
+    etymology_cn: "collect 来自拉丁语 colligere / collectus：com- = 一起，legere = 收集、选择、拾取，也可发展为 read（阅读）。词源画面是把散落的东西一件件挑起来，放到一起。",
+    memory_cn: "记 collect 时想象在地上捡贝壳：一个、两个、三个，最后放进同一个篮子。collect stamps 是集邮，collect data 是收集数据，collect oneself 是把分散的情绪收回来、镇定下来。",
+    extension_cn: "collection 是收藏品或集合；collector 是收藏者/收集器。collect 还可表示“领取、收款”，因为也是把钱或物拿到一起。",
+    example_en: "The researchers collected data from more than 2,000 students.",
+    example_cn: "研究人员从两千多名学生那里收集了数据。",
+    components: [
+      { part: "col-/com-", en: "together", cn: "共同；到一起" },
+      { part: "lect / leg", en: "to gather; choose; read", cn: "收集；选择；阅读" }
+    ],
+    core: "collect = gather together.",
+    ety: "Latin colligere = gather together. lect/leg 这组根也在 select, elect, lecture 中出现。",
+    mem: "把散落的贝壳捡进同一个篮子：collect。",
+    cmp: "collect 强调收集到一起；gather 更口语广泛；accumulate 强调逐渐累积；assemble 强调组装/集合成整体。",
+    read: "collect data/information/evidence 在阅读中非常高频，表示为研究或论证收集材料。",
+    one_en: "To collect is to bring separate things together into one place or set.",
+    one_cn: "collect 是把分散的人、物、信息或情绪收拢到一起。",
+    hook: "com + lect = gather together。"
+  },
+  {
+    word: "campaign",
+    core_en: "campaign = an organized series of actions aimed at a goal",
+    core_cn: "campaign 的核心是“为一个目标展开的一整套行动”。",
+    etymology_en: "From French campagne 'open country, field', from Late Latin campania, from Latin campus 'field'. The military sense was an army's operations in the field, later extended to politics and public action.",
+    etymology_cn: "campaign 来自法语 campagne，意思是开阔乡野、战场，源头是拉丁语 campus（田野、场地）。最早的 campaign 是军队在野外战场上进行的一系列军事行动。后来这个“为了目标在战场上持续推进”的画面，扩展到政治竞选、公益运动、广告活动等。",
+    memory_cn: "记 campaign 时想象一支军队不是打一枪就结束，而是在一片战场上连续部署、推进、攻守。总统竞选 campaign、环保 campaign、营销 campaign，都像一场有组织、有阶段、有目标的战役。",
+    extension_cn: "campaign 可作名词“战役、运动、竞选活动”，也可作动词“参加运动/竞选”。考研中常见 public health campaign, election campaign, advertising campaign。",
+    example_en: "The government launched a campaign to reduce plastic waste.",
+    example_cn: "政府发起了一场减少塑料废弃物的运动。",
+    components: [
+      { part: "camp", en: "field; open ground", cn: "田野；场地；战场" },
+      { part: "-aign", en: "historical French ending", cn: "法语历史词尾，无需单独硬拆" }
+    ],
+    core: "campaign = field operations toward a goal.",
+    ety: "Latin campus = field. 从军事“野外作战”扩展到政治、公益、营销行动。",
+    mem: "campaign 是围绕目标打的一场长期战役。",
+    cmp: "campaign 强调组织化系列行动；movement 强调社会运动；operation 偏具体行动；battle/war 更军事。",
+    read: "campaign 前面的修饰词决定领域：election, health, advertising, military, awareness。",
+    one_en: "A campaign is an organized set of actions carried out to achieve a goal.",
+    one_cn: "campaign 是像战役一样围绕目标连续推进的一组行动。",
+    hook: "camp 是战场，campaign 是在战场上推进的一整套行动。"
+  },
+  {
+    word: "native",
+    core_en: "native = belonging by birth or origin",
+    core_cn: "native 的核心是“因出生/起源而属于这里”。",
+    etymology_en: "From Latin nativus, 'born, innate, natural', from nasci 'to be born'.",
+    etymology_cn: "native 来自拉丁语 nativus，意思是出生的、天生的、自然的，源自动词 nasci（出生）。所以 native 的真实核心不是简单“本地”，而是“从出生或起源上就属于某地/某状态”。",
+    memory_cn: "记 native 时想象一个人的出生地标签：native language 是从小出生环境里自然获得的语言；native plants 是原生于某地的植物；native ability 是天生能力。",
+    extension_cn: "native 可作形容词和名词。native speaker 是母语者；native to 表示原产于、原属于。注意在涉及原住民时 Native 要注意语境和尊重表达，如 Native American。",
+    example_en: "English is not his native language, but he speaks it fluently.",
+    example_cn: "英语不是他的母语，但他说得很流利。",
+    components: [
+      { part: "nat", en: "born; birth", cn: "出生；诞生" },
+      { part: "-ive", en: "adjective suffix", cn: "形容词后缀，表示具有……性质" }
+    ],
+    core: "native = born into / originating from.",
+    ety: "Latin nasci/nativus = born. 和 nation, nature, innate 同源或相关。",
+    mem: "出生时就带来的归属：native。",
+    cmp: "native 强调出生或原产；local 强调当地；indigenous 强调土著/原生且常带历史政治语境；innate 强调天生内在。",
+    read: "native to 后常接地区，表示某物原产于某地；native language 是母语。",
+    one_en: "Native means connected with a place or quality by birth or origin.",
+    one_cn: "native 是从出生、起源上就属于某地或具有某性质。",
+    hook: "nat = born，native = born there。"
+  },
+  {
+    word: "interesting",
+    core_en: "interesting = able to hold attention because it draws you into it",
+    core_cn: "interesting 的核心是“能把你的注意力拉进去”。",
+    etymology_en: "From interest + -ing. Interest comes through French from Latin interesse, 'to be between, to concern, to make a difference', from inter- 'between' + esse 'to be'.",
+    etymology_cn: "interesting 来自 interest + -ing。interest 的深层来自拉丁语 interesse：inter- = 在……之间，esse = 存在。原意有“处在其间、与某事有关、产生利害关系”的意思。后来发展为“让人关心、让人投入注意”的心理状态。interesting 就是“具有让人产生兴趣的性质”。",
+    memory_cn: "记 interesting 时想象你本来站在外面，但某件事把你拉到它和结果之间：你开始关心、想知道、愿意继续看。它不是单纯“好玩”，而是能让你的注意力停留并参与进去。",
+    extension_cn: "interesting 可用于人、书、观点、发现、问题。interesting question 往往不是“有趣好笑”，而是“值得关注、值得思考”。",
+    example_en: "The article raises an interesting question about the future of work.",
+    example_cn: "这篇文章提出了一个关于工作未来的有意思、值得思考的问题。",
+    components: [
+      { part: "inter-", en: "between; among", cn: "在……之间" },
+      { part: "esse / est", en: "to be", cn: "存在；是" },
+      { part: "-ing", en: "having the quality of causing", cn: "具有引发某种感受的性质" }
+    ],
+    core: "interesting = drawing attention and concern.",
+    ety: "interest < Latin interesse = be between / concern. interesting 是“让你关心起来”的。",
+    mem: "一件事把你拉进它的问题里，你就觉得 interesting。",
+    cmp: "interesting 强调引人注意；funny 偏好笑；fun 偏好玩；fascinating 更强，表示非常吸引人。",
+    read: "学术阅读中 interesting 常译为“值得关注的/有启发的”，不一定是轻松娱乐的有趣。",
+    one_en: "Interesting means able to attract and hold your attention.",
+    one_cn: "interesting 是能把你的注意力拉进去、让你愿意继续看的。",
+    hook: "interesse 是“与我有关”，interesting 就让我关心。"
+  }
+]);

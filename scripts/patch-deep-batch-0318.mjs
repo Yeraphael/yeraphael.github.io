@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "tedious",
+    core_en: "tedious = long, slow, and boring because it repeats or takes too much effort",
+    core_cn: "tedious 的核心不是普通无聊，而是“又长又慢、反复拖人耐心”。",
+    etymology_en: "tedious comes from tedium, from Latin taedium, weariness, disgust, or boredom. The older feeling is not just lack of fun, but mental fatigue caused by something drawn-out, repetitive, or tiresome. A tedious task wears down attention by making the mind endure sameness for too long.",
+    etymology_cn: "tedious 来自 tedium“厌烦、冗长乏味”，源头是拉丁语 taedium“疲倦、厌烦、厌恶”。所以 tedious 的真实感觉不是单纯 boring，而是 boring + long + tiring：事情拖得长、重复多、细节碎，让人的注意力被一点点磨掉。tedious work 是繁琐乏味的工作；tedious explanation 是冗长无聊的解释；tedious process 是漫长费神的过程。",
+    memory_cn: "记 tedious，想一张巨长表格让你一格一格核对，内容不难，但重复到让脑子发木。",
+    extension_cn: "boring 泛指无聊；tedious 更强调冗长、重复、耗耐心。monotonous 强调单调不变；tiresome 强调令人疲惫；dull 强调缺乏亮点。",
+    example_en: "Checking every number by hand was a tedious job.",
+    example_cn: "手工核对每个数字是一项繁琐乏味的工作。",
+    components: [
+      { part: "taedium", en: "weariness, boredom, disgust", cn: "疲倦、厌烦、厌恶" },
+      { part: "-ous", en: "full of", cn: "充满……的" }
+    ],
+    core: "wearisomely boring",
+    ety: "Latin taedium = weariness/boredom; tedious is boredom that wears the mind down.",
+    mem: "tedious 是无聊拖成长线，耐心被慢慢磨掉。",
+    cmp: "tedious is long and wearisome; boring is general; monotonous is repetitive; tiresome is exhausting.",
+    read: "tedious 常修饰 task, process, job, detail, explanation，通常带“耗时间耗耐心”。",
+    one_en: "Tedious means boring because something is long, slow, or repetitive.",
+    one_cn: "tedious 是冗长乏味的、繁琐耗人的。",
+    hook: "tedious = boredom stretched until it tires you."
+  },
+  {
+    word: "crazy",
+    core_en: "crazy = mentally disturbed, wildly unreasonable, or extremely enthusiastic",
+    core_cn: "crazy 的核心是“正常结构裂开了，行为或情绪失控”。",
+    etymology_en: "crazy comes from craze, which originally meant to crack, shatter, or become flawed. Its deeper origin is uncertain, but the old physical image is a cracked vessel or broken surface. From cracked objects came the metaphor of a cracked mind, then wild behavior, extreme enthusiasm, or intense liking.",
+    etymology_cn: "crazy 来自 craze，早期意思是“裂开、破碎、出现裂纹”。更深来源不确定，不要硬拆成拉丁词根。它最早的画面是一个器物裂了、结构不稳了。后来这种 cracked 的感觉转到心理和行为上：a crazy idea 是荒唐想法；go crazy 是失控、发疯；crazy about music 是极其热爱音乐。现代口语里 crazy 不一定真指精神疾病，常表示“离谱、疯狂、极度”。",
+    memory_cn: "记 crazy，想一只杯子裂出纹路：外形还在，但内部稳定性坏了。行为、想法或热情“裂出常规”，就是 crazy。",
+    extension_cn: "mad 在英式英语里也可指疯狂或生气；insane 更强更正式；wild 强调不受控制；crazy about 表示非常喜欢。注意涉及真实精神疾病时，crazy 可能不够礼貌或不专业。",
+    example_en: "It was crazy to drive through the storm.",
+    example_cn: "开车穿过暴风雨太疯狂了。",
+    components: [
+      { part: "craze", en: "to crack, shatter; origin uncertain", cn: "裂开、破碎；来源不确定" },
+      { part: "-y", en: "having the quality of", cn: "有……性质的" }
+    ],
+    core: "cracked out of normal control",
+    ety: "craze once meant crack or shatter; crazy moved from cracked objects to unsettled minds and wild behavior.",
+    mem: "crazy 是常规裂开：想法、情绪、行为都跑出稳定结构。",
+    cmp: "crazy is informal wild/unreasonable; insane is stronger; enthusiastic is positive excitement; irrational means not logical.",
+    read: "crazy 可表示荒唐、失控、极喜欢：crazy idea, go crazy, crazy about。",
+    one_en: "Crazy means wildly unreasonable, uncontrolled, or extremely enthusiastic.",
+    one_cn: "crazy 是疯狂的、荒唐的，也可指极其着迷的。",
+    hook: "crazy = cracked away from normal."
+  },
+  {
+    word: "invade",
+    core_en: "invade = to enter a place forcefully, especially to attack, occupy, or intrude",
+    core_cn: "invade 的核心是“强行进入别人的空间”。",
+    etymology_en: "invade comes from Latin invadere, to go into or attack, from in-, into, and vadere, to go. The literal motion is entering into a territory. Because the entry is forceful or unwanted, invade came to mean attack a country, spread into an area, or intrude into privacy or personal space.",
+    etymology_cn: "invade 来自拉丁语 invadere“进入、攻击”，由 in-“进入” + vadere“走、前进”构成。它的核心动作是 go into，但不是礼貌进入，而是强行、不受欢迎地进入。armies invade a country 是军队入侵国家；tourists invaded the town 是游客大量涌入；invade someone's privacy 是侵犯隐私。重点是 boundary crossed without permission。",
+    memory_cn: "记 invade，想一支军队越过边境线：in = into，vade = go，走进去了，但这是强行进入。",
+    extension_cn: "invasion 是入侵；invader 是入侵者。enter 是中性进入；intrude 是打扰式闯入；occupy 是占领；invade 可用于军事、疾病、物种、隐私等语境。",
+    example_en: "The army invaded the neighboring country at dawn.",
+    example_cn: "军队在黎明时入侵了邻国。",
+    components: [
+      { part: "in-", en: "into", cn: "进入" },
+      { part: "vadere/vade", en: "to go", cn: "走、前进" }
+    ],
+    core: "forceful entry",
+    ety: "Latin in + vadere = go into; invade means enter forcefully or without welcome.",
+    mem: "invade 是越界进入：空间、国家、隐私都被闯进来。",
+    cmp: "invade is forceful entry; enter is neutral; intrude is unwanted entry; attack focuses on violence.",
+    read: "invade 可接 country, territory, privacy, space, market, body。",
+    one_en: "To invade is to enter forcefully or intrude into someone else's space.",
+    one_cn: "invade 是入侵、侵略、侵扰，核心是强行越界。",
+    hook: "invade = go into where you are not allowed."
+  },
+  {
+    word: "yard",
+    core_en: "yard = an enclosed outdoor area, or a unit of length equal to three feet",
+    core_cn: "yard 的核心有两条：围起来的院地；以及三英尺长度单位。",
+    etymology_en: "yard has related Germanic roots but two main modern senses. The place sense comes from Old English geard, an enclosure, garden, or dwelling place, related to garden and guard through the idea of enclosing. The measurement sense comes from Old English gerd or gyrd, a rod or stick used as a measure. Both preserve a concrete old-world image: enclosed ground or measuring rod.",
+    etymology_cn: "yard 有两个常见义项，要分清。表示“院子、场地”的 yard 来自古英语 geard“围起来的地方、院落、住处”，和 garden、guard 在“围护、圈住”这个意象上有亲缘关系。表示“码”的 yard 则来自古英语 gerd / gyrd“杆、棍、量杆”，后来固定为三英尺。前者是 fenced/enclosed space，后者是 measuring stick。backyard 是后院；shipyard 是造船厂；three yards 是三码。",
+    memory_cn: "记 yard，想两个画面：一个是篱笆围起来的院子；一个是拿一根量杆量长度。",
+    extension_cn: "garden 更偏花园或菜园；yard 更偏房屋周围空地、作业场地或单位。courtyard 是建筑围合的院落；yardstick 是码尺，也引申为衡量标准。",
+    example_en: "The children were playing in the yard.",
+    example_cn: "孩子们在院子里玩。",
+    components: [
+      { part: "geard", en: "enclosure, yard, dwelling", cn: "围地、院落、住处" },
+      { part: "gerd/gyrd", en: "rod, measuring stick", cn: "杆、量杆" }
+    ],
+    core: "enclosed ground or measuring rod",
+    ety: "Old English geard gives enclosed yard; gerd/gyrd gives yard as a measuring rod/unit.",
+    mem: "yard 一边是被围起来的地，一边是拿杆量出来的码。",
+    cmp: "yard is outdoor area or unit; garden is planted area; court/courtyard is enclosed architectural space; meter is metric unit.",
+    read: "看搭配分义：backyard/shipyard 是场地；yards/yardstick 是长度和标准。",
+    one_en: "A yard is an enclosed outdoor area or a three-foot unit of length.",
+    one_cn: "yard 是院子、场地，也可指长度单位“码”。",
+    hook: "yard = fenced ground or measuring rod."
+  },
+  {
+    word: "alphabet",
+    core_en: "alphabet = the ordered set of letters used to write a language",
+    core_cn: "alphabet 的核心是“按顺序排列的一套字母”。",
+    etymology_en: "alphabet comes from Greek alpha and beta, the first two letters of the Greek alphabet. Greek letters themselves were adapted from earlier Phoenician writing. The word alphabet therefore literally names the whole letter system by its first two members, just as saying ABC can mean the basics or the letter set.",
+    etymology_cn: "alphabet 来自希腊语 alpha + beta，也就是希腊字母表的前两个字母。希腊字母又吸收、改造了更早的腓尼基字母系统。这个词的构造很像中文说“ABC”：用前几个字母代表整套字母系统。alphabet 不只是随便几个字母，而是一个语言书写所用的 ordered set of letters。alphabetical order 是按字母顺序；the Latin alphabet 是拉丁字母表。",
+    memory_cn: "记 alphabet，就想 alpha + beta = 字母表开头两个成员，用开头代表整套系统。",
+    extension_cn: "letter 是单个字母；alphabet 是整套字母表；character 更广，可包括符号、汉字、数字等。alphabet 也可引申为某领域的基础符号系统或入门知识。",
+    example_en: "Children learn the alphabet before they learn to read.",
+    example_cn: "孩子们在学习阅读前先学字母表。",
+    components: [
+      { part: "alpha", en: "first Greek letter", cn: "希腊字母第一个字母" },
+      { part: "beta", en: "second Greek letter", cn: "希腊字母第二个字母" }
+    ],
+    core: "ordered letter system",
+    ety: "Greek alpha + beta; the whole letter system named by its first two letters.",
+    mem: "alphabet 就是 alpha beta 开头的一整套字母秩序。",
+    cmp: "alphabet is the whole set; letter is one symbol; character is broader; script is a writing system.",
+    read: "alphabet 常和 learn, Latin, Greek, phonetic, alphabetical order 搭配。",
+    one_en: "An alphabet is the ordered set of letters used for writing a language.",
+    one_cn: "alphabet 是字母表，一套按顺序排列的书写字母。",
+    hook: "alphabet = alpha plus beta standing for all letters."
+  },
+  {
+    word: "heaven",
+    core_en: "heaven = the sky, or a divine/perfect place of blessed existence",
+    core_cn: "heaven 的核心从“高处的天空”引申为“神圣完美之境”。",
+    etymology_en: "heaven comes from Old English heofon, meaning sky, firmament, or abode of God. Its deeper Germanic origin is uncertain, so it should not be over-split. The movement of meaning is clear: the visible sky above became the imagined divine realm above, then any place or state of great happiness.",
+    etymology_cn: "heaven 来自古英语 heofon“天空、苍穹、上帝居所”。更深的日耳曼来源不完全确定，所以不要硬拆。它的语义路线很清楚：人抬头看到高处的 sky，于是把神圣、永恒、完美的领域想象在上方。后来 heaven 表示天堂，也可引申为极乐、完美之地：This place is heaven 是这里像天堂一样。heavens 还可指天空或感叹中的“天哪”。",
+    memory_cn: "记 heaven，想人类抬头望天：高处、光、神圣、安宁，逐渐变成天堂的想象。",
+    extension_cn: "sky 是物理天空；heaven 可是宗教天堂，也可比喻极乐之地。paradise 也指天堂/乐园，常带花园、理想之地的感觉；heaven 更强调上方神圣世界。",
+    example_en: "They believed that good souls would go to heaven.",
+    example_cn: "他们相信善良的灵魂会上天堂。",
+    components: [
+      { part: "heofon", en: "sky, heaven; deeper origin uncertain", cn: "天空、天堂；更深来源不确定" }
+    ],
+    core: "sky as divine realm",
+    ety: "Old English heofon = sky/heaven; heaven moved from the sky above to divine blessed existence.",
+    mem: "heaven 是抬头看到的高处天空，被想象成神圣完美之境。",
+    cmp: "heaven is sky/divine bliss; sky is physical; paradise is ideal blessed place; hell is opposite realm of suffering.",
+    read: "heaven 可宗教也可比喻：go to heaven, heavenly, heaven on earth。",
+    one_en: "Heaven is the sky or a divine place/state of perfect happiness.",
+    one_cn: "heaven 是天堂、天空，也可指极乐般的地方。",
+    hook: "heaven = the sky imagined as perfect divine space."
+  },
+  {
+    word: "hospitality",
+    core_en: "hospitality = friendly generous treatment of guests, visitors, or strangers",
+    core_cn: "hospitality 的核心是“把外来者当客人照顾”。",
+    etymology_en: "hospitality comes from Latin hospitalitas, friendliness to guests, from hospes, guest or host. Hospes is striking because it can mean both the person received and the person receiving. The same root family gives host, hospital, hostel, and hotel. The deep idea is caring for strangers or guests under a social bond.",
+    etymology_cn: "hospitality 来自拉丁语 hospitalitas“待客友好”，源头 hospes 很有意思：既可指“客人”，也可指“主人/接待者”。也就是说，古代待客关系是一种互相承认的社会纽带。host、hospital、hostel、hotel 都在这个词族里：host 接待客人，hospital 原本是接待病人和需要照顾者的地方，hotel/hostel 是给旅人住的地方。hospitality 就是对客人、访客、陌生人的友善接待和慷慨照顾。",
+    memory_cn: "记 hospitality，想古代旅人来到陌生城市，有人给他食物、住处和保护：这就是 hospes 关系。",
+    extension_cn: "hospitality industry 是酒店餐饮旅游接待业；hospitable 是好客的。kindness 是一般善意；hospitality 特指对 guests/visitors 的接待。",
+    example_en: "We were grateful for their warm hospitality.",
+    example_cn: "我们很感激他们热情的款待。",
+    components: [
+      { part: "hospes", en: "guest or host", cn: "客人或主人" },
+      { part: "-ity", en: "state or quality", cn: "状态或品质" }
+    ],
+    core: "guest-care generosity",
+    ety: "Latin hospes meant both guest and host; hospitality is the generous social care of guests.",
+    mem: "hospitality 是把陌生旅人变成受照顾的客人。",
+    cmp: "hospitality is generous treatment of guests; kindness is broader; service can be commercial; reception is the act of receiving.",
+    read: "hospitality 常与 warm, generous, industry, guest, visitor 搭配。",
+    one_en: "Hospitality is friendly and generous care for guests or visitors.",
+    one_cn: "hospitality 是好客、款待、接待客人的友善慷慨。",
+    hook: "hospitality = host and guest bound by care."
+  },
+  {
+    word: "pink",
+    core_en: "pink = a pale red color; also a flower name with a complex history",
+    core_cn: "pink 的核心是“浅红色”，但颜色义来自花名，不是简单词根可拆。",
+    etymology_en: "pink as a color comes from the name of the pink flower, a Dianthus. The flower name's deeper origin is uncertain. It may be connected with the verb pink, meaning to make small cuts or perforations, because the flower has notched petals, but this link is debated. The color meaning developed from the flower's typical pale red color.",
+    etymology_cn: "pink 表示颜色时，来源于一种叫 pink 的花（石竹属花）。这个花名更深来源不确定。有一种解释认为它可能和动词 pink“刺孔、剪出小切口”有关，因为这种花的花瓣边缘像被剪出齿状缺口；但这个联系并非绝对确定，要标记为 uncertain。后来人们用这种花常见的淡红色来命名颜色，于是 pink 成了“粉红色”。",
+    memory_cn: "记 pink，想一朵浅红色、花瓣边缘有细齿的小花：颜色名从花而来，不是抽象造出来的。",
+    extension_cn: "pink 可作名词、形容词、动词。pink slip 在美国语境中可指解雇通知；in the pink 表示身体很好。rose 更偏玫瑰色；pink 更通用粉红。",
+    example_en: "She wore a pale pink dress.",
+    example_cn: "她穿了一条浅粉色连衣裙。",
+    components: [
+      { part: "pink flower", en: "Dianthus flower; source of color name", cn: "石竹属花；颜色名来源" },
+      { part: "deeper origin", en: "uncertain; possibly linked to notched petals", cn: "更深来源不确定；可能与齿状花瓣有关" }
+    ],
+    core: "pale red from flower",
+    ety: "Color pink comes from the pink flower; deeper origin uncertain, possibly tied to notched petals.",
+    mem: "pink 是先有一朵粉红小花，再有粉红这个颜色名。",
+    cmp: "pink is pale red; rose is rosy/pinkish; red is stronger; blush is soft pink color or reddening.",
+    read: "pink 的习语要单独记：pink slip 解雇通知，in the pink 身体健康。",
+    one_en: "Pink is a pale red color named from a flower.",
+    one_cn: "pink 是粉红色，颜色名来自一种花。",
+    hook: "pink = a flower's pale red became a color."
+  },
+  {
+    word: "backward",
+    core_en: "backward = toward the back, in reverse, or less developed than expected",
+    core_cn: "backward 的核心是“朝后”，再引申为“倒退、落后”。",
+    etymology_en: "backward is built from back and -ward, a suffix meaning in the direction of. The literal sense is toward the back. From physical direction came time and progress metaphors: moving backward means reversing, and a backward region or method is viewed as behind expected development.",
+    etymology_cn: "backward 由 back“后面” + -ward“朝……方向”构成，字面就是 toward the back：向后。空间上是 walk backward 倒着走；顺序上是 count backward 倒数；发展上是 backward technology / backward area，表示落后于通常发展水平。它的核心不是天生差，而是被放在 progress 的时间轴上看成 behind。",
+    memory_cn: "记 backward，直接看词形：back + ward，方向箭头指向后面。",
+    extension_cn: "forward 是向前、进步；backward 是向后、落后。backwards 常作副词，英式更常见；backward 也可作形容词。注意形容人或地区 backward 可能带贬义。",
+    example_en: "She took a step backward.",
+    example_cn: "她向后退了一步。",
+    components: [
+      { part: "back", en: "rear, behind", cn: "后面、背后" },
+      { part: "-ward", en: "in the direction of", cn: "朝……方向" }
+    ],
+    core: "toward the back",
+    ety: "back + -ward = in the direction of the back; later reverse or less developed.",
+    mem: "backward 是箭头朝后：动作倒退，发展也可能落后。",
+    cmp: "backward means toward the back or underdeveloped; reverse means opposite direction; behind means at the back or late.",
+    read: "backward 可表示空间、顺序、发展；语境决定译成向后、倒着、落后。",
+    one_en: "Backward means toward the back, in reverse, or less developed.",
+    one_cn: "backward 是向后的、倒退的、落后的。",
+    hook: "backward = direction turned to the back."
+  },
+  {
+    word: "legitimate",
+    core_en: "legitimate = lawful, valid, acceptable, or born according to law",
+    core_cn: "legitimate 的核心是“符合规则或法律，所以被承认”。",
+    etymology_en: "legitimate comes from Medieval Latin legitimatus and Latin legitimus, lawful, from lex, legis, law. The root leg- here is law, not the leg of the body. A legitimate ruler, reason, claim, or child is recognized as valid under a rule system, whether legal, social, or logical.",
+    etymology_cn: "legitimate 来自拉丁语 legitimus“合法的、依法的”，源头是 lex / legis“法律”。注意这里的 leg- 不是身体的腿，而是 law 这条词源线。最早 legitimate 强调 legally recognized：合法婚生、合法继承、合法统治。现代扩展为“正当的、合理的、可被认可的”：legitimate concern 是合理担忧；legitimate claim 是正当要求；legitimate government 是合法政府。核心是 recognized by law, rule, or reason。",
+    memory_cn: "记 legitimate，抓 legis = law：被法律、规则或理性盖章认可，就是 legitimate。",
+    extension_cn: "legal 强调法律允许；legitimate 更广，可指法律上、道德上、逻辑上正当。valid 强调有效；lawful 偏正式合法；illegitimate 是非法的、不正当的或非婚生的。",
+    example_en: "The workers had a legitimate reason to complain.",
+    example_cn: "工人们有正当理由提出抱怨。",
+    components: [
+      { part: "lex/legis", en: "law", cn: "法律" },
+      { part: "-ate", en: "make or having the quality of", cn: "使成为、具有……性质" }
+    ],
+    core: "recognized by law or rule",
+    ety: "Latin lex/legis = law; legitimus = lawful; legitimate means recognized as valid by law or rules.",
+    mem: "legitimate 是被规则系统盖章：合法、正当、说得通。",
+    cmp: "legitimate is lawful/valid/acceptable; legal is specifically by law; valid is logically or officially effective; reasonable is sensible.",
+    read: "legitimate 常修饰 concern, claim, reason, authority, government, business。",
+    one_en: "Legitimate means lawful, valid, or properly accepted by rules or reason.",
+    one_cn: "legitimate 是合法的、正当的、合理有效的。",
+    hook: "legitimate = stamped by law or valid rules."
+  }
+]);

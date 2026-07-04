@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "regardless",
+    core_en: "regardless = without paying attention to a risk, cost, objection, or difference",
+    core_cn: "regardless 的核心是“不把某个因素纳入考虑”，所以是不顾、不管、无论如何。",
+    etymology_en: "From regard + -less. Regard comes from Old French regarder, from re- plus garder 'to watch, guard, look at'. The suffix -less means 'without'. So regardless literally means 'without regard', without looking at or taking account of something.",
+    etymology_cn: "regardless 是 regard + -less。regard 原本和“看、注意、照看”有关，来自古法语 regarder；-less 表示“没有”。所以 regardless 的词源画面是：某个风险、差异、反对意见摆在那里，但你不去看它、不把它算进去，继续行动。",
+    memory_cn: "想象路边有一块警示牌写着 Cost / Risk / Objection，但一个人低头继续往前走，没有回头看。这个“不看、不管、不纳入考虑”就是 regardless。它不是不知道，而是即使知道也不让它改变决定。",
+    extension_cn: "常见搭配：regardless of age/gender/cost 不论年龄、性别、成本；regardless of the consequences 不顾后果；regardless 单独用时常表示“即便如此、无论如何”。regard 表示关注、尊重、认为；regarding 表示关于。",
+    example_en: "The program is open to all students regardless of their background.",
+    example_cn: "这个项目向所有学生开放，不论他们的背景如何。",
+    components: [
+      { part: "regard", en: "to look at, consider, pay attention to", cn: "看待、考虑、关注" },
+      { part: "-less", en: "without", cn: "没有、不带……的" }
+    ],
+    core: "without regard; not taking into account",
+    ety: "regard + -less = without looking at or considering",
+    mem: "警示牌在旁边，但你不把它算进去：regardless。",
+    cmp: "regardless of 强调不受某因素影响；despite 强调虽然有阻碍但仍然发生。",
+    read: "看到 regardless of，后面通常是被排除在考虑之外的条件，不要漏译“无论/不管”。",
+    one_en: "Regardless means without letting that factor count.",
+    one_cn: "regardless 是不让某个因素影响判断或行动。",
+    hook: "regard + less = without regard"
+  },
+  {
+    word: "empty",
+    core_en: "empty = containing nothing, or lacking the thing that should give it substance",
+    core_cn: "empty 的核心是“里面没有该有的东西”，可指空容器，也可指空洞的言语、生活或感觉。",
+    etymology_en: "From Old English aemettig/emtig 'at leisure, unoccupied, empty'. It is an old Germanic word; the stable modern idea is absence of contents or occupation. From physical emptiness it extends to emotional or meaningful emptiness.",
+    etymology_cn: "empty 来自古英语 emtig 一类的词，早期有“空闲、未被占用、空的”之意。它的核心不是只有“空杯子”，而是某个空间、时间、话语或内心本该被东西填满，却没有内容、没有占用、没有实质。",
+    memory_cn: "记 empty 时，想象一个透明玻璃杯：杯壁还在，但里面没有水。然后把这个杯子换成房间、日程、承诺、人生感受：empty room 是没人，empty promise 是没实质，feel empty 是心里没有支撑感。",
+    extension_cn: "empty bottle 空瓶；empty street 空街道；empty words 空话；empty promise 空头承诺；empty-handed 空手的；emptiness 空虚、空旷；empty 作动词表示倒空、清空。",
+    example_en: "His speech sounded impressive, but many people felt it was empty of real solutions.",
+    example_cn: "他的演讲听起来很有气势，但很多人觉得里面没有真正的解决办法。",
+    components: [
+      { part: "empty/emtig", en: "unoccupied, containing nothing", cn: "未被占用、空的" }
+    ],
+    core: "nothing inside or no real substance",
+    ety: "Old English emtig/aemettig = unoccupied, empty",
+    mem: "杯子还在，里面没有水：empty。",
+    cmp: "empty 强调里面没有内容；vacant 强调位置、房间、职位无人占用；blank 强调表面没有文字或表情。",
+    read: "empty promise/empty words 是抽象高频，意思是“没有实际内容的承诺/话语”。",
+    one_en: "Empty means the container or form is there, but the substance is missing.",
+    one_cn: "empty 是外壳还在，里面却没有该有的内容。",
+    hook: "unoccupied inside"
+  },
+  {
+    word: "spring",
+    core_en: "spring = to leap or burst forth; also the season when life springs up",
+    core_cn: "spring 的核心是“突然弹出、涌出、冒出来”，春天是生命重新冒出来的季节。",
+    etymology_en: "An old Germanic word from Old English springan 'to leap, burst forth, rise'. The season name comes from plants springing from the ground after winter. The same core also gives a water spring and a metal spring.",
+    etymology_cn: "spring 来自古英语 springan，意思是跳起、迸发、涌出、升起。它不是先有“春天”再有“弹簧”，而是底层动作“突然冒出来”。泉水从地下涌出是 spring；人跳起来是 spring；弹簧弹回是 spring；春天万物从土地里冒出来，所以也叫 spring。",
+    memory_cn: "记 spring 时，把四个画面合成一个：小草从土里冒出，泉水从石缝涌出，猫突然跳起，弹簧被压后弹回。它们都不是慢慢摆在那里，而是有一种向外、向上、突然释放的力量。",
+    extension_cn: "spring up 突然出现；spring from 源于；hot spring 温泉；spring back 弹回；spring semester 春季学期；spring to mind 突然想到。",
+    example_en: "New businesses began to spring up around the station.",
+    example_cn: "车站周围开始涌现出新的商铺。",
+    components: [
+      { part: "spring/springan", en: "to leap, burst forth, rise", cn: "跳起、迸发、升起" }
+    ],
+    core: "burst forth or leap up",
+    ety: "Old English springan = leap or burst forth",
+    mem: "草、泉水、弹簧、身体都突然冒出来：spring。",
+    cmp: "spring 作为季节强调生命冒出；jump 只是跳；source 强调来源，spring 可指自然涌出的泉源。",
+    read: "spring up 在阅读中常指现象、机构、问题等“突然出现/涌现”。",
+    one_en: "Spring is the action of life or force bursting upward or outward.",
+    one_cn: "spring 的底层不是春天，而是突然向外冒出的力量。",
+    hook: "burst forth"
+  },
+  {
+    word: "valley",
+    core_en: "valley = a low stretch of land between hills or mountains, often with a river",
+    core_cn: "valley 的核心是“两边高、中间低的一条地形槽”，常有河流穿过。",
+    etymology_en: "From Old French valee, from Latin vallis 'valley'. The core image is a low place between higher lands. It is a landscape word that later appears in place names and metaphors such as a valley of trouble or decline.",
+    etymology_cn: "valley 来自古法语 valee，源头是拉丁语 vallis，意思就是山谷、谷地。它的画面非常稳定：两侧是山或丘陵，中间是一条低地，水、道路、村庄往往沿着低处延伸。",
+    memory_cn: "想象你站在山顶往下看：两边山坡像墙，中间一条绿色低地像通道，河流在底部弯曲。这条低下去、被高地夹住的空间就是 valley。硅谷 Silicon Valley 的 valley 也是地理低地名，后来变成科技产业象征。",
+    extension_cn: "river valley 河谷；mountain valley 山谷；Silicon Valley 硅谷；valley floor 谷底；valley of death 可指死亡谷，也可比喻创业或研发中最难熬的阶段。",
+    example_en: "A small river runs through the valley below the village.",
+    example_cn: "一条小河流过村庄下方的山谷。",
+    components: [
+      { part: "vallis", en: "valley", cn: "山谷、谷地" }
+    ],
+    core: "low land between higher land",
+    ety: "Latin vallis = valley",
+    mem: "两边山坡夹着中间低地：valley。",
+    cmp: "valley 是山谷低地；canyon 通常更深、更陡、更窄；plain 是平原，不一定夹在山间。",
+    read: "专有名词 Silicon Valley 不要直译成普通山谷，要理解为美国科技产业中心。",
+    one_en: "A valley is the low land held between hills or mountains.",
+    one_cn: "valley 是被高地夹住的低地。",
+    hook: "Latin vallis"
+  },
+  {
+    word: "clothing",
+    core_en: "clothing = clothes collectively; things used to cover and protect the body",
+    core_cn: "clothing 的核心是“覆盖身体的一类物品总称”，强调衣物整体。",
+    etymology_en: "From clothe + -ing. Clothe is from Old English clathian, related to cloth 'woven or felted material'. Clothing originally means the act of covering with cloth, then the garments used for that covering.",
+    etymology_cn: "clothing 来自 clothe + -ing。clothe 与 cloth 同源，cloth 是布、织物；clothe 是给身体穿上布料、覆盖身体。clothing 后来指所有用于穿着、覆盖、保暖、保护身体的衣物总称。",
+    memory_cn: "记 clothing 时，先看一块 cloth 布料。布被裁剪、缝合，穿到身体上，就从 cloth 变成 clothing。它不是某一件 shirt，而是一类“用于包裹身体的东西”。",
+    extension_cn: "warm clothing 保暖衣物；protective clothing 防护服；clothing industry 服装业；a piece/item of clothing 一件衣物；clothes 更口语，clothing 更正式或集合化。",
+    example_en: "Workers must wear protective clothing inside the laboratory.",
+    example_cn: "工人在实验室内必须穿防护服。",
+    components: [
+      { part: "cloth", en: "woven fabric", cn: "布、织物" },
+      { part: "clothe", en: "to cover with clothes", cn: "给……穿衣、覆盖身体" },
+      { part: "-ing", en: "noun-forming suffix", cn: "构成名词的后缀" }
+    ],
+    core: "body-covering garments collectively",
+    ety: "cloth -> clothe -> clothing",
+    mem: "布料被缝好并穿在身上：clothing。",
+    cmp: "clothing 是正式集合名词；clothes 更日常；cloth 是布料，不是衣服总称。",
+    read: "a clothing store 是服装店；a cloth store 更可能是布料店。",
+    one_en: "Clothing is cloth turned into coverings for the body.",
+    one_cn: "clothing 是布料变成的身体覆盖物总称。",
+    hook: "cloth becomes clothing"
+  },
+  {
+    word: "nice",
+    core_en: "nice = pleasant, kind, or agreeable; historically also precise or delicate",
+    core_cn: "nice 现在核心是“令人舒服、友好、不错”，但词史经历过“愚笨、挑剔、精细”等变化。",
+    etymology_en: "From Old French nice 'foolish, simple', from Latin nescius 'ignorant', from ne- 'not' + scire 'to know'. Over centuries the meaning shifted through foolish, shy, delicate, precise, agreeable, and finally pleasant/kind. This is a famous case of semantic drift.",
+    etymology_cn: "nice 的词史很有意思：它来自拉丁语 nescius，意思是“不知道、无知”，结构是 ne-（不）+ scire（知道）。进入中古英语后曾表示愚笨、无知；后来转为拘谨、挑剔、精细；再到“讲究、令人满意”；最后变成今天最常见的“好、友善、舒服”。",
+    memory_cn: "记 nice 不要只死背“好的”。它像一个人从“不懂事”变成“过分讲究”，再变成“细致得体”，最后变成“让人感觉舒服”。所以 nice 的现代语感很轻：nice weather、nice person、nice idea，都是顺眼、友好、不错。",
+    extension_cn: "nice weather 好天气；nice of you 你真好；nice to meet you 很高兴见到你；nice and easy 轻松地；nicety 细微之处、精确处，保留了“精细”这一旧义影子。",
+    example_en: "It was nice of her to help the new student find the classroom.",
+    example_cn: "她帮助新同学找到教室，真是很友善。",
+    components: [
+      { part: "ne-", en: "not", cn: "不" },
+      { part: "scire", en: "to know", cn: "知道" },
+      { part: "nescius", en: "ignorant, not knowing", cn: "无知的、不知道的" }
+    ],
+    core: "pleasant, kind, agreeable",
+    ety: "Latin nescius = not knowing; meaning shifted greatly",
+    mem: "从“不懂”到“讲究”，再到“让人舒服”：nice。",
+    cmp: "nice 语气轻而泛；kind 强调善良；pleasant 强调令人愉快；excellent 强调优秀程度高。",
+    read: "nice 在正式写作中有时太泛，阅读理解要根据名词判断是友好、愉快、精细还是不错。",
+    one_en: "Nice now means pleasant and kind, after a long journey from 'not knowing'.",
+    one_cn: "nice 今天是舒服友好，但词源起点竟是“不知道”。",
+    hook: "ne + scire = not know"
+  },
+  {
+    word: "universe",
+    core_en: "universe = all existing space, matter, energy, and everything considered as one whole",
+    core_cn: "universe 的核心是“万物被合成一个整体”，也就是宇宙、总体系。",
+    etymology_en: "From Latin universum 'all things, the whole world', from universus 'all together, turned into one', built from uni- 'one' + versus/vertere 'turned'. The literal image is everything turned into one whole.",
+    etymology_cn: "universe 来自拉丁语 universus / universum，意思是全体、整个世界。结构上 uni- 是 one，versus/vertere 是 turn。词源画面是：许多分散的东西被“转成一个整体”。所以 universe 不只是星空，而是空间、时间、物质、能量、规律一起构成的总整体。",
+    memory_cn: "想象无数星系、尘埃、光、时间、生命和规律像碎片一样旋转，最后在脑中合成一个巨大的“一”。这个 all turned into one 就是 universe。university 同源感也明显：许多学科聚在一个整体机构里。",
+    extension_cn: "the observable universe 可观测宇宙；parallel universe 平行宇宙；universal 普遍的、全体的；university 大学，同源于“整体、共同体”；universe of discourse 讨论范围。",
+    example_en: "Scientists are still trying to understand how the universe began.",
+    example_cn: "科学家仍在试图理解宇宙是如何开始的。",
+    components: [
+      { part: "uni-", en: "one", cn: "一" },
+      { part: "vers/vertere", en: "to turn", cn: "转、转向" }
+    ],
+    core: "everything turned into one whole",
+    ety: "Latin universus = all together, turned into one",
+    mem: "万物旋转合成一个整体：universe。",
+    cmp: "universe 指宇宙或完整体系；space 更偏空间/太空；cosmos 强调有秩序的宇宙整体。",
+    read: "universal 是同族词，意思是“普遍适用的”，不是“宇宙的”这么窄。",
+    one_en: "The universe is everything gathered into one whole.",
+    one_cn: "universe 是万物合成的一个总整体。",
+    hook: "uni + verse = turned into one"
+  },
+  {
+    word: "pursuit",
+    core_en: "pursuit = following after something in order to catch, obtain, or achieve it",
+    core_cn: "pursuit 的核心是“跟在目标后面追”，可以是追赶，也可以是追求目标。",
+    etymology_en: "From pursue, from Anglo-French pursuer, from Latin prosequi: pro- 'forward' + sequi 'to follow'. Pursuit is the act of following forward after a person, object, goal, truth, or happiness.",
+    etymology_cn: "pursuit 来自 pursue，源头可追到拉丁语 prosequi：pro-（向前）+ sequi（跟随）。所以 pursuit 的底层画面是：目标在前面，你沿着它的方向跟上去。警察追逃犯是 pursuit；人追求幸福、知识、事业，也是 pursuit。",
+    memory_cn: "想象一个脚印在前面，你沿着脚印往前跑。只要目标在前、你在后持续跟随，就叫 pursuit。抽象目标也会留下“脚印”：分数、真理、自由、财富、爱情，都可以被 pursued。",
+    extension_cn: "in pursuit of happiness 追求幸福；police pursuit 警方追捕；the pursuit of knowledge 对知识的追求；pursue a goal/career 追求目标/从事事业。",
+    example_en: "She moved to another city in pursuit of better opportunities.",
+    example_cn: "她搬到另一个城市去追求更好的机会。",
+    components: [
+      { part: "pro-/pur-", en: "forward", cn: "向前" },
+      { part: "suit/sequi", en: "to follow", cn: "跟随" }
+    ],
+    core: "following after a target",
+    ety: "Latin prosequi = follow forward",
+    mem: "目标在前，你沿着脚印追过去：pursuit。",
+    cmp: "pursuit 强调持续追随目标；search 强调寻找；quest 带更宏大、更艰难的追寻感。",
+    read: "in pursuit of 是高频结构，后面常接抽象目标：truth, happiness, profit, knowledge。",
+    one_en: "Pursuit is following after what you want to catch or achieve.",
+    one_cn: "pursuit 是沿着目标向前追。",
+    hook: "pro + sequi = follow forward"
+  },
+  {
+    word: "conscious",
+    core_en: "conscious = awake and aware; knowing what is happening or what one is doing",
+    core_cn: "conscious 的核心是“和自己一起知道”，也就是清醒、有意识、意识到。",
+    etymology_en: "From Latin conscius 'knowing with, aware', from con- 'with, together' + scire 'to know'. Conscious originally means sharing knowledge with oneself or others; modern use focuses on awareness, wakefulness, and deliberate attention.",
+    etymology_cn: "conscious 来自拉丁语 conscius：con-（一起、共同）+ scire（知道）。词源画面是“共同知道、内心知道”。一个 conscious person 是清醒的，知道外界发生什么；be conscious of a problem 是心里知道并意识到这个问题；conscious choice 是有意识做出的选择。",
+    memory_cn: "想象大脑里有一盏灯亮着：你不只是活着，而是知道自己在看、在想、在选择。这种“知道自己知道”的状态就是 conscious。昏迷 unconscious 则像灯灭了，外界信息进不来。",
+    extension_cn: "be conscious of 意识到；conscious decision 有意识的决定；health-conscious 注重健康的；self-conscious 害羞不自在/自我意识强；unconscious 无意识的、昏迷的。",
+    example_en: "He was conscious of the risks but decided to continue.",
+    example_cn: "他意识到了风险，但还是决定继续。",
+    components: [
+      { part: "con-", en: "with, together", cn: "共同、一起" },
+      { part: "sci/scire", en: "to know", cn: "知道" },
+      { part: "-ous", en: "adjective suffix", cn: "形容词后缀" }
+    ],
+    core: "aware and knowing",
+    ety: "Latin conscius = knowing with",
+    mem: "大脑里灯亮着，知道自己在知道：conscious。",
+    cmp: "conscious 强调清醒和意识到；aware 强调察觉；deliberate 强调有意为之。",
+    read: "be conscious of 后面常接风险、问题、差异；self-conscious 常是“不自在”，不是单纯“自我意识”。",
+    one_en: "Conscious means awake enough to know and notice.",
+    one_cn: "conscious 是清醒地知道、意识到。",
+    hook: "con + sci = know with"
+  },
+  {
+    word: "laugh",
+    core_en: "laugh = to make sounds and facial movements showing amusement, joy, or sometimes scorn",
+    core_cn: "laugh 的核心是“因好笑、快乐或嘲讽而发出笑声和表情反应”。",
+    etymology_en: "An old Germanic word from Old English hliehhan/hlaehhan 'to laugh'. It is not a modern compound. The sound shape has changed over time, but the core human action is ancient and stable.",
+    etymology_cn: "laugh 是古老日耳曼词，古英语形式如 hliehhan / hlaehhan，表示笑。它不是现代词根可拆词。这个词的稳定核心是人类面对幽默、轻松、惊讶、尴尬甚至轻蔑时发出的声音和脸部动作。",
+    memory_cn: "记 laugh 时，抓住声音和脸同时打开的画面：嘴角上扬，气息一阵阵出来。它可以是开心地笑 laugh with joy，也可以是嘲笑 laugh at someone。区别在介词：laugh with 更像一起笑，laugh at 常有对着别人笑、嘲笑的可能。",
+    extension_cn: "laugh at 嘲笑/因……发笑；laugh with 和……一起笑；burst out laughing 突然大笑；laughter 笑声；laughable 可笑的；no laughing matter 不是闹着玩的事。",
+    example_en: "The children began to laugh when the dog chased its own tail.",
+    example_cn: "狗追着自己的尾巴跑时，孩子们开始笑起来。",
+    components: [
+      { part: "laugh", en: "old Germanic word for the act of laughing", cn: "古日耳曼语中表示笑的词" }
+    ],
+    core: "make the sound and expression of amusement",
+    ety: "Old English hliehhan/hlaehhan = laugh",
+    mem: "嘴角上扬，气息一阵阵出来：laugh。",
+    cmp: "laugh 是笑出声；smile 是微笑，不一定有声音；giggle 是咯咯笑，常轻快或害羞。",
+    read: "laugh at someone 可能是嘲笑；laugh off 表示一笑置之、用笑来淡化问题。",
+    one_en: "To laugh is to let amusement come out as sound.",
+    one_cn: "laugh 是把好笑或轻蔑用笑声释放出来。",
+    hook: "ancient human sound"
+  }
+]);

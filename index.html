@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OxyWords</title>
+    <link rel="icon" type="image/png" href="./assets/logo-transparent.png" />
+    <link rel="stylesheet" href="./styles.css?v=20260703-17" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand-block">
+        <img class="brand-logo" src="./assets/logo-transparent.png" alt="OxyWords" />
+        <div class="brand-name">
+          <h1>OxyWords</h1>
+          <p class="eyebrow">NETEM Vocabulary Studio</p>
+        </div>
+      </div>
+      <nav class="mode-tabs" aria-label="学习模式">
+        <button class="tab active" data-view="study" title="背词">背词</button>
+        <button class="tab" data-view="quiz" title="测验">测验</button>
+        <button class="tab" data-view="browse" title="词表">词表</button>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <aside class="sidebar">
+        <section class="panel" aria-label="搜索与筛选">
+          <h2 class="panel-title">搜索与筛选</h2>
+          <label class="field-label" for="searchInput">查词</label>
+          <input id="searchInput" type="search" placeholder="输入单词或中文释义" />
+
+          <label class="field-label" for="categorySelect">分类</label>
+          <select id="categorySelect">
+            <option value="all">全部分类</option>
+          </select>
+
+          <label class="field-label" for="rangeSelect">频率范围</label>
+          <select id="rangeSelect">
+            <option value="500">前 500 高频</option>
+            <option value="1000">前 1000 高频</option>
+            <option value="2000">前 2000 高频</option>
+            <option value="all" selected>全部 5530 词</option>
+          </select>
+
+          <label class="field-label" for="statusSelect">学习状态</label>
+          <select id="statusSelect">
+            <option value="all">全部状态</option>
+            <option value="unlearned">未学习</option>
+            <option value="known">已掌握</option>
+            <option value="review">待复习</option>
+            <option value="hard">难词</option>
+          </select>
+
+          <label class="field-label" for="displayRuleSelect">显示规则</label>
+          <select id="displayRuleSelect">
+            <option value="ordered" selected>顺序</option>
+            <option value="random">乱序</option>
+          </select>
+
+          <div class="study-summary" aria-label="学习统计">
+            <div>
+              <span>已掌握</span>
+              <strong id="knownCount">0</strong>
+            </div>
+            <div>
+              <span>待复习</span>
+              <strong id="reviewCount">0</strong>
+            </div>
+            <div>
+              <span>难词</span>
+              <strong id="hardCount">0</strong>
+            </div>
+          </div>
+          <button id="resetBtn" class="reset-progress" type="button">重置记忆</button>
+        </section>
+      </aside>
+
+      <section class="workspace">
+        <section id="studyView" class="view active">
+          <div class="study-layout">
+            <article class="word-card">
+              <div class="card-topline">
+                <span id="rankBadge">#1</span>
+                <span id="categoryBadge">分类</span>
+              </div>
+              <h2 id="wordText">loading</h2>
+              <p id="variantText" class="variant"></p>
+              <div class="pronunciation-row">
+                <div id="phoneticList" class="phonetic-list"></div>
+                <div class="audio-actions" aria-label="发音操作">
+                  <button id="speakBtn" class="voice-icon-button" title="浏览器朗读当前单词" aria-label="浏览器朗读当前单词" type="button">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                      <path d="M4 9v6h4l5 4V5L8 9H4Z" />
+                      <path d="M16 8.2a5 5 0 0 1 0 7.6" />
+                      <path d="M18.8 5.5a9 9 0 0 1 0 13" />
+                    </svg>
+                  </button>
+                  <button id="audioBtn" class="voice-icon-button" title="播放词典音频" aria-label="播放词典音频" type="button">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                      <path d="M4 9v6h4l5 4V5L8 9H4Z" />
+                      <path d="M16 8.2a5 5 0 0 1 0 7.6" />
+                      <path d="M18.8 5.5a9 9 0 0 1 0 13" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="meaning-block">
+                <span>中文释义</span>
+                <div class="meaning-line">
+                  <span id="partOfSpeechText" class="pos-inline">--</span>
+                  <strong id="meaningText">加载中...</strong>
+                </div>
+              </div>
+
+              <section class="dictionary-details" aria-label="词典详情">
+                <div>
+                  <div class="detail-section">
+                    <div class="detail-title">
+                      <span>中文释义/翻译参考</span>
+                      <strong id="translationCount">0</strong>
+                    </div>
+                    <ol id="translationList" class="detail-list"></ol>
+                  </div>
+                </div>
+
+                <div class="detail-section memory-section">
+                  <div class="detail-title">
+                    <span>AI 词源记忆助手</span>
+                    <strong id="etymologySource">AI</strong>
+                  </div>
+                  <p id="coreMeaningEn" class="memory-en"></p>
+                  <p id="coreMeaningZh" class="memory-zh"></p>
+                  <div id="morphemeList" class="morpheme-list"></div>
+                  <p id="etymologyText" class="memory-text"></p>
+                  <p id="backgroundText" class="memory-text"></p>
+                  <p id="memoryHookText" class="memory-hook"></p>
+                  <div id="deepDiveSections" class="deep-dive-sections"></div>
+                  <div class="memory-examples">
+                    <div class="detail-title">
+                      <span>英文例句 + 中文翻译</span>
+                      <strong id="exampleCount">0</strong>
+                    </div>
+                    <ol id="exampleList" class="detail-list"></ol>
+                  </div>
+                </div>
+              </section>
+
+              <p id="statusNote" class="voice-status" aria-live="polite"></p>
+            </article>
+
+            <aside class="learning-panel">
+              <h2>学习判断</h2>
+              <p class="eyebrow">请选择你的掌握程度</p>
+              <div class="review-actions">
+                <button id="knownBtn" type="button">认识</button>
+                <button id="reviewBtn" type="button">模糊</button>
+                <button id="hardBtn" type="button">不认识</button>
+              </div>
+              <div class="mini-list">
+                <div>
+                  <button id="prevBtn" type="button">上一词</button>
+                </div>
+                <div>
+                  <button id="nextBtn" type="button">下一词</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section id="quizView" class="view">
+          <div class="quiz-layout">
+            <article class="quiz-panel">
+              <div class="quiz-head">
+                <div>
+                  <p class="eyebrow">Meaning Check</p>
+                  <h2>词义测验</h2>
+                  <h3 id="quizWord">word</h3>
+                </div>
+                <strong id="quizScore">0 / 0</strong>
+              </div>
+              <div id="quizOptions" class="quiz-options"></div>
+              <p id="quizFeedback" class="status-note"></p>
+              <button id="nextQuizBtn" class="primary" type="button">下一题</button>
+            </article>
+
+          </div>
+        </section>
+
+        <section id="browseView" class="view">
+          <article class="table-panel">
+            <div class="table-head">
+              <div>
+                <p class="eyebrow">Vocabulary Table</p>
+                <h2>考研高频词表</h2>
+                <p id="tableCountText" class="table-count">正在加载词表...</p>
+              </div>
+            </div>
+            <div class="word-table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>排名</th>
+                    <th>单词</th>
+                    <th>释义</th>
+                    <th>词频</th>
+                    <th>分类</th>
+                    <th>状态</th>
+                  </tr>
+                </thead>
+                <tbody id="wordTable"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js?v=20260703-17"></script>
+  </body>
+</html>

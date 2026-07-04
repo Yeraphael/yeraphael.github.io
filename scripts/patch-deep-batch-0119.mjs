@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "analysis",
+    core_en: "analysis = breaking something into parts to understand how it works",
+    core_cn: "analysis 的核心是“拆开来看”：把整体分解成部分，理解结构、原因和关系。",
+    etymology_en: "From Greek analysis, from ana- 'up, throughout, back' + lysis 'a loosening', from lyein 'to loosen, unbind'.",
+    etymology_cn: "analysis 来自希腊语 analysis：ana- 有向上、回溯、贯穿的感觉，lysis 来自 lyein，意思是松开、解开。词源画面是把一个绑在一起的整体解开，把各个部分摊开来看。所以 analysis 不是简单“评论”，而是拆解结构、找出原因、看清关系。",
+    memory_cn: "记 analysis 时想象一团打结的绳子：你不能只说它乱，而要把结一点点解开，看每根线从哪里来、连到哪里去。文章分析、数据分析、问题分析，本质都是把整体解开。",
+    extension_cn: "analysis 常见搭配有 data analysis, cost-benefit analysis, textual analysis。analyze 是动词；analyst 是分析师；analytical 是分析性的。注意 analysis 的复数是 analyses。",
+    example_en: "The analysis shows a strong link between sleep and memory.",
+    example_cn: "这项分析显示睡眠和记忆之间存在强联系。",
+    components: [
+      { part: "ana-", en: "up; back; throughout", cn: "向上；回溯；贯穿" },
+      { part: "lysis", en: "loosening; unbinding", cn: "松开；解开" }
+    ],
+    core: "analysis = unbind the whole into parts.",
+    ety: "Greek lyein = loosen. analysis 是把复杂整体解开来看。",
+    mem: "把一团结解开，每根线看清楚，就是 analysis。",
+    cmp: "analysis 强调分解理解；summary 强调概括；description 强调描述；evaluation 强调评价判断。",
+    read: "阅读中 analysis 往往指基于证据的拆解，不是主观感想。",
+    one_en: "Analysis is careful study by breaking a whole into parts.",
+    one_cn: "analysis 是把整体拆开，弄清部分、结构、原因和关系。",
+    hook: "analysis = 解开打结的整体。"
+  },
+  {
+    word: "outline",
+    core_en: "outline = the outer line of a shape, or a brief structured plan",
+    core_cn: "outline 的核心是“外面的线”：先画出轮廓，再扩展为提纲。",
+    etymology_en: "From out + line. Line comes from Latin linea 'linen thread, string, line', from linum 'flax'.",
+    etymology_cn: "outline 是 out + line。line 深层来自拉丁语 linea，原指亚麻线、细绳、线条，来自 linum（亚麻）。outline 就是物体外侧那条线。后来从“外轮廓”引申为文章、计划、演讲的基本线条，也就是提纲。",
+    memory_cn: "记 outline 时想象画素描：先不画细节，只用线勾出外形。写作文也是一样，先列 outline，把主要结构画出来，再填内容。",
+    extension_cn: "outline 可作名词“轮廓、提纲”，也可作动词“概述、勾勒”。in outline 表示大体上；outline a plan 表示概述计划。",
+    example_en: "Before writing the essay, she made a clear outline.",
+    example_cn: "写论文前，她列了一个清晰的提纲。",
+    components: [
+      { part: "out", en: "outside; outer", cn: "外面；外部" },
+      { part: "line", en: "line; thread; stroke", cn: "线；线条；细绳" }
+    ],
+    core: "outline = outer line, then basic structure.",
+    ety: "line < Latin linea = linen thread/line. outline 是外侧线条。",
+    mem: "先勾轮廓，不填细节：outline。",
+    cmp: "outline 是轮廓或提纲；summary 是摘要；draft 是草稿；framework 是框架。",
+    read: "outline 作动词时常译为“概述”，表示只给主线不展开细节。",
+    one_en: "An outline is the outer shape or the basic plan of something.",
+    one_cn: "outline 是外部轮廓，也可以是文章或计划的基本提纲。",
+    hook: "out + line：外面的线就是轮廓。"
+  },
+  {
+    word: "citizen",
+    core_en: "citizen = a member of a city or state with rights and duties",
+    core_cn: "citizen 的核心是“属于某个政治共同体的人”，有权利也有责任。",
+    etymology_en: "From Anglo-French citezein, from cite 'city', from Latin civitas 'city, citizenship, state', from civis 'citizen'.",
+    etymology_cn: "citizen 来自古法语/盎格鲁法语 citezein，和 city 同源，深层来自拉丁语 civitas（城市、国家、公民身份）和 civis（公民）。在古代城邦里，citizen 不是简单住在城里的人，而是这个共同体中享有权利、承担义务的成员。",
+    memory_cn: "记 citizen 时想象古希腊或罗马城邦广场：能参与公共事务、受法律保护、也要承担责任的人，才是 citizen。现代 citizen 是国家公民，也可扩展为 global citizen。",
+    extension_cn: "citizenship 是公民身份；civil, civic, civilization 都和 civ/city 这一组有关。citizen rights 是公民权利；senior citizen 是老年公民。",
+    example_en: "Every citizen has the right to vote under the law.",
+    example_cn: "每位公民依法享有投票权。",
+    components: [
+      { part: "civ / cit", en: "citizen; city; civic community", cn: "公民；城市；公共共同体" },
+      { part: "-zen", en: "historical person ending through French", cn: "经法语演变形成的人称词尾" }
+    ],
+    core: "citizen = member of a civic community.",
+    ety: "Latin civis/civitas = citizen/city-state. citizen 与 city、civil 同族。",
+    mem: "在城邦中有权利和义务的人，就是 citizen。",
+    cmp: "citizen 强调公民身份；resident 是居民；inhabitant 是居住者；national 强调国民/国籍。",
+    read: "citizen 在政治、法律、社会责任文本中常与 rights, duties, participation 搭配。",
+    one_en: "A citizen is a legal member of a state or civic community.",
+    one_cn: "citizen 是政治共同体中的合法成员，享有权利并承担责任。",
+    hook: "city 里的 civic member，就是 citizen。"
+  },
+  {
+    word: "code",
+    core_en: "code = a system of signs, rules, or instructions",
+    core_cn: "code 的核心是“成系统的规则/符号”：可以是法典、密码，也可以是代码。",
+    etymology_en: "From Latin codex, originally 'tree trunk, wooden tablet, book', later 'book of laws'. The sense expanded to any organized system of rules or symbols.",
+    etymology_cn: "code 来自拉丁语 codex。codex 原指树干、木板，后来指写在木板或册子上的书，再进一步指法典。因为法典是一套成文规则，code 后来扩展为任何系统化规则或符号：法律代码、道德准则、密码、计算机代码。",
+    memory_cn: "记 code 时想象古代木板上刻着一套规则：这就是 codex。现代程序代码也是一套机器能读懂的规则和指令；密码 code 是一套把信息转换成符号的规则。",
+    extension_cn: "code 可作名词和动词。civil code 是民法典；dress code 是着装规范；source code 是源代码；encode/decode 分别是编码和解码。",
+    example_en: "The software failed because there was an error in the code.",
+    example_cn: "软件失败是因为代码中有一个错误。",
+    components: [
+      { part: "cod / codex", en: "book; written tablet; system of laws", cn: "书册；书写木板；成文法典" },
+      { part: "code", en: "rule/sign/instruction system", cn: "规则、符号或指令系统" }
+    ],
+    core: "code = organized rule/sign system.",
+    ety: "Latin codex = wooden tablet/book/law book. 从法典到代码，核心是系统规则。",
+    mem: "木板上刻下规则，机器里写下指令，都是 code。",
+    cmp: "code 是规则或符号系统；law 是法律；program 是程序整体；cipher 更偏加密密码。",
+    read: "code 的中文要按语境：代码、法典、准则、密码、编码。",
+    one_en: "A code is an organized system of rules, signs, or instructions.",
+    one_cn: "code 是一套成系统的规则、符号或指令。",
+    hook: "codex 是法典，code 是任何成文/成系统的规则。"
+  },
+  {
+    word: "strength",
+    core_en: "strength = the quality of being strong in body, force, influence, or structure",
+    core_cn: "strength 的核心是“强的性质”：身体强、结构强、影响强、理由强。",
+    etymology_en: "From Old English strengthu, from strang 'strong' + -th noun suffix.",
+    etymology_cn: "strength 来自古英语 strengthu，由 strong（强的）加名词后缀 -th 形成。它表示“强这一性质或状态”。所以 strength 不只是肌肉力量，也可以是结构强度、经济实力、论证力度、性格长处。",
+    memory_cn: "记 strength 时把 strong 变成名词：strong 是强的，strength 是强度/力量/优势。a person's strengths 是这个人的强项；the strength of an argument 是论证的力度。",
+    extension_cn: "strengthen 是加强；strong 和 strength 是核心家族。注意 strength 可数时常表示“优点、长处”，不可数时多表示力量、强度。",
+    example_en: "One strength of the study is its large sample size.",
+    example_cn: "这项研究的一个优势是样本量大。",
+    components: [
+      { part: "streng / strong", en: "strong; powerful", cn: "强的；有力的" },
+      { part: "-th", en: "noun suffix for state or quality", cn: "名词后缀，表示状态或性质" }
+    ],
+    core: "strength = strongness.",
+    ety: "Old English strong + -th. 和 length, width, depth 这类性质名词构词类似。",
+    mem: "strong 的名词就是 strength。",
+    cmp: "strength 强调力量或优势；power 强调能力/权力；force 强调外加力量；advantage 强调有利条件。",
+    read: "strengths and weaknesses 是优点和弱点，不是体力强弱。",
+    one_en: "Strength is the quality, force, or advantage of being strong.",
+    one_cn: "strength 是强的状态，可指力量、强度、优势或长处。",
+    hook: "strong 变成名词，就是 strength。"
+  },
+  {
+    word: "display",
+    core_en: "display = to spread something out so it can be seen",
+    core_cn: "display 的核心是“展开给人看”。",
+    etymology_en: "From Old French despleier, from Latin displicare / displicare-like formation, from dis- 'apart, out' + plicare 'to fold'. The original image is unfolding.",
+    etymology_cn: "display 经古法语进入英语，深层与拉丁语 dis-（分开、向外）+ plicare（折叠）有关。词源画面是把折起来的东西展开，让别人看见。于是 display 可以表示陈列、展示、显示，也可以表示表现出某种情绪或能力。",
+    memory_cn: "记 display 时想象一块折叠的布被摊开，图案终于可见。商店 display 商品，屏幕 display 信息，人也可以 display courage 展现勇气。",
+    extension_cn: "display 可作动词和名词。display screen 是显示屏；on display 表示展出；display of emotion 是情绪流露。",
+    example_en: "The museum displays objects from ancient Egypt.",
+    example_cn: "博物馆展出古埃及文物。",
+    components: [
+      { part: "dis-", en: "apart; out", cn: "分开；向外" },
+      { part: "play / plic", en: "fold; unfold in historical root", cn: "折叠；展开" }
+    ],
+    core: "display = unfold into view.",
+    ety: "dis + plicare = unfold/spread out. display 不是 play 玩耍，而与 fold 相关。",
+    mem: "把折着的东西摊开给人看：display。",
+    cmp: "display 强调展示/显示；show 更普通；exhibit 偏正式展览；demonstrate 强调证明或演示。",
+    read: "display 后接 emotion/skill/behavior 时常译为“表现出、展现”。",
+    one_en: "To display is to show something openly by spreading or presenting it.",
+    one_cn: "display 是把原本收着的东西展开、呈现给人看。",
+    hook: "dis + fold：展开，就是 display。"
+  },
+  {
+    word: "advanced",
+    core_en: "advanced = moved forward to a higher, later, or more developed stage",
+    core_cn: "advanced 的核心是“已经向前推进到更高阶段”。",
+    etymology_en: "From advance + -ed. Advance comes through French from a sense of moving forward, related to Latin ab ante 'from before' or advancing toward the front.",
+    etymology_cn: "advanced 来自 advance + -ed。advance 的历史经法语进入英语，核心是向前移动、推进到前面。advanced 表示已经推进到较高、较晚、较复杂、较发达的阶段，所以可译为高级的、先进的、晚期的。",
+    memory_cn: "记 advanced 时想象一个进度条不断往前走：初级在前面一点，高级已经推进很远。advanced technology 是先进技术；advanced English 是高级英语；advanced cancer 是晚期癌症。",
+    extension_cn: "advanced 不总是褒义。advanced ideas 是先进思想，但 advanced disease 是晚期疾病。advance 作动词是推进，名词是进展或预付款。",
+    example_en: "The hospital uses advanced technology to diagnose diseases earlier.",
+    example_cn: "医院使用先进技术更早诊断疾病。",
+    components: [
+      { part: "advance", en: "move forward", cn: "向前推进" },
+      { part: "-ed", en: "having been moved into a state", cn: "已进入某状态的" }
+    ],
+    core: "advanced = moved forward in stage.",
+    ety: "advance = move forward. advanced 是已经推进到前面或更高阶段。",
+    mem: "进度条走得更远，就是 advanced。",
+    cmp: "advanced 强调阶段高/发展前；modern 强调现代；complex 强调复杂；senior 强调级别高。",
+    read: "advanced 要看对象：technology 是先进，course 是高级，disease 是晚期。",
+    one_en: "Advanced means developed or moved forward to a higher or later stage.",
+    one_cn: "advanced 是向前推进后达到更高级、更先进或更晚期的状态。",
+    hook: "advance 往前，advanced 已经走到前面。"
+  },
+  {
+    word: "son",
+    core_en: "son = a male child in relation to parents",
+    core_cn: "son 的核心是“相对于父母而言的男性孩子”。",
+    etymology_en: "From Old English sunu, from Proto-Germanic *sunuz, an ancient Indo-European kinship word.",
+    etymology_cn: "son 来自古英语 sunu，往前可追到原始日耳曼语 *sunuz，是非常古老的亲属称谓词。它本身就是基础家庭关系词，不适合硬拆。核心是从父母视角看，这个孩子是男性后代。",
+    memory_cn: "记 son 时把它放在 family tree 里：parent 的下一代，male child，就是 son。son 也可扩展为“某地之子、某传统培养出来的人”，如 a son of the soil。",
+    extension_cn: "son-in-law 是女婿；grandson 是孙子/外孙；stepson 是继子。Son 首字母大写在宗教文本中可能指圣子。",
+    example_en: "Their son is studying engineering at university.",
+    example_cn: "他们的儿子正在大学学习工程学。",
+    components: [
+      { part: "son / sunu", en: "ancient kinship word for male child", cn: "古老亲属词，表示男性孩子" }
+    ],
+    core: "son = male child of parents.",
+    ety: "Old English sunu = son. 基础亲属词，不要硬拆。",
+    mem: "家庭树里父母下一代的男孩，就是 son。",
+    cmp: "son 是儿子；daughter 是女儿；child 不分性别；boy 强调男孩年龄身份。",
+    read: "son of... 有时是字面儿子，有时表示某地/某群体孕育出来的人。",
+    one_en: "A son is a male child in relation to his parents.",
+    one_cn: "son 是相对于父母而言的男性孩子。",
+    hook: "family tree 里的 male child。"
+  },
+  {
+    word: "sun",
+    core_en: "sun = the star that gives earth light and heat",
+    core_cn: "sun 的核心是“给地球光和热的那颗恒星”。",
+    etymology_en: "From Old English sunne, from Proto-Germanic *sunnon, an ancient Indo-European word for the sun.",
+    etymology_cn: "sun 来自古英语 sunne，往前是原始日耳曼语 *sunnon，是非常古老的自然词。它指给地球带来光、热、白天、季节节律的恒星。",
+    memory_cn: "记 sun 时想象早晨太阳升起，世界从黑暗变亮、变暖。sun 不只是天体，也常象征生命、希望、中心和能量。",
+    extension_cn: "sunlight 是阳光；sunrise 是日出；sunset 是日落；solar 是拉丁来源的“太阳的”。under the sun 表示天下、世界上。",
+    example_en: "The sun rises in the east and sets in the west.",
+    example_cn: "太阳从东方升起，在西方落下。",
+    components: [
+      { part: "sun / sunne", en: "ancient word for the sun", cn: "古老自然词，表示太阳" }
+    ],
+    core: "sun = earth's light-and-heat star.",
+    ety: "Old English sunne = sun. 基础自然词，不要硬拆。",
+    mem: "太阳升起，光和热到来：sun。",
+    cmp: "sun 是太阳；star 是恒星总称；solar 是太阳的；sunshine 是阳光。",
+    read: "under the sun 是习语，表示“世界上、天下”。",
+    one_en: "The sun is the star that gives Earth light and heat.",
+    one_cn: "sun 是给地球带来光、热和昼夜节律的恒星。",
+    hook: "sun 是一天开始的光源。"
+  },
+  {
+    word: "whom",
+    core_en: "whom = the object form of who",
+    core_cn: "whom 的核心是“who 的宾格形式”，表示动作涉及的那个人。",
+    etymology_en: "From Old English hwam / hwom, dative form of hwa 'who'. It preserves an older case distinction between subject and object forms.",
+    etymology_cn: "whom 来自古英语 hwam / hwom，是 hwa（who）的与格/宾格形式。英语古代有更明显的格变化，who 用于主语，whom 用于宾语或介词后。现代口语里 whom 常被 who 替代，但正式写作中仍常见。",
+    memory_cn: "记 whom 时抓住“受动作影响的人”。Who called you? 是谁打给你，who 是主语。Whom did you call? 你打给谁，whom 是宾语。介词后也常用 whom：to whom, with whom。",
+    extension_cn: "whom 在正式英语、考试阅读、定语从句中常出现：the person whom I met。现代口语常说 who，但理解 whom 能帮你分析句子结构。",
+    example_en: "The professor whom I met yesterday gave an inspiring lecture.",
+    example_cn: "我昨天见到的那位教授做了一场很有启发的讲座。",
+    components: [
+      { part: "who / hwa", en: "who; which person", cn: "谁；哪个人" },
+      { part: "-m", en: "old object/dative case marker", cn: "古英语宾格/与格痕迹" }
+    ],
+    core: "whom = object who.",
+    ety: "Old English hwam = dative/object form of who. -m 保留了古老格变化痕迹。",
+    mem: "动作打到谁身上，正式英语用 whom。",
+    cmp: "who 多作主语；whom 作宾语或介词宾语；whose 表示谁的；which 指哪一个。",
+    read: "遇到 whom，找它在从句里是不是动词或介词的宾语，有助于拆长难句。",
+    one_en: "Whom is the formal object form of who.",
+    one_cn: "whom 是 who 的正式宾格形式，表示被动作涉及的那个人。",
+    hook: "who 做事，whom 被动作指向。"
+  }
+]);

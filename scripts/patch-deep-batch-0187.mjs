@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "flexible",
+    core_en: "flexible = able to bend without breaking; able to adapt when conditions change",
+    core_cn: "flexible 的核心是“能弯而不断”，引申为人、计划、制度能灵活调整。",
+    etymology_en: "From Latin flexibilis 'pliant, easily bent', from flectere 'to bend'. The physical image is bending rather than snapping. From materials it extends to schedules, minds, rules, and strategies that can change shape under pressure.",
+    etymology_cn: "flexible 来自拉丁语 flexibilis，意思是容易弯曲的，源头 flectere 表示弯曲。它的词源核心非常直观：受到压力时不是断掉，而是弯一下、调整形状。橡胶 flexible 是物理柔韧；flexible schedule 是时间安排能调整；flexible mind 是思维不僵硬。",
+    memory_cn: "记 flexible 时，想象一根竹子被风吹弯，却没有折断。僵硬的树枝可能 snapped，但竹子能 bend and return。学习、工作、计划中 flexible 就是这种能力：原则还在，但形状可变。",
+    extension_cn: "flexible working hours 弹性工作时间；flexible approach 灵活方法；flexibility 灵活性；flex 弯曲、展示肌肉；inflexible 僵化的、不灵活的。",
+    example_en: "A flexible schedule allows parents to balance work and family life.",
+    example_cn: "弹性时间安排让父母能够平衡工作和家庭生活。",
+    components: [
+      { part: "flect/flex", en: "to bend", cn: "弯曲" },
+      { part: "-ible", en: "able to be", cn: "能够……的" }
+    ],
+    core: "able to bend or adapt",
+    ety: "Latin flectere/flexibilis = bend, bendable",
+    mem: "竹子被风吹弯但不断：flexible。",
+    cmp: "flexible 强调可弯曲、可调整；adaptable 强调能适应环境；elastic 强调拉伸后回弹。",
+    read: "flexible 在管理、教育、工作制度中常指可调整，不是物理柔软。",
+    one_en: "Flexible means able to bend or adjust without breaking.",
+    one_cn: "flexible 是能弯、能变、但不断裂。",
+    hook: "flex = bend"
+  },
+  {
+    word: "cat",
+    core_en: "cat = a small domesticated feline, valued for hunting, companionship, and independence",
+    core_cn: "cat 的核心是“小型猫科动物”，家猫常与捕鼠、陪伴和独立性联系在一起。",
+    etymology_en: "From Old English catt, with parallels in Late Latin cattus and many European languages. The deeper origin is uncertain, possibly from a Near Eastern or North African source. It is not a modern compound. The word spread with the animal and its role around human settlements.",
+    etymology_cn: "cat 来自古英语 catt，并和晚期拉丁语 cattus 及许多欧洲语言形式相近；更深来源不完全确定，可能与近东或北非地区的词有关。这个词不是现代可拆词。猫随着农业、粮仓、城市生活传播，因为它们能捕鼠，也逐渐成为家庭伴侣。",
+    memory_cn: "记 cat 时，想象古代粮仓旁的一只猫：人储存谷物，老鼠来偷吃，猫在夜里守着粮食。后来猫从“捕鼠伙伴”变成“家中独立又亲近的动物”。cat 的文化气质常是 quiet, agile, independent。",
+    extension_cn: "domestic cat 家猫；wild cat 野猫/野生猫科动物；cat-like 像猫的；copycat 模仿者；let the cat out of the bag 泄露秘密。",
+    example_en: "The cat sat quietly by the window and watched the birds.",
+    example_cn: "那只猫安静地坐在窗边看鸟。",
+    components: [
+      { part: "cat/cattus", en: "old word for cat; deeper origin uncertain", cn: "表示猫的古老词；更深来源不确定" }
+    ],
+    core: "small feline companion/hunter",
+    ety: "Old English catt; related to Late Latin cattus; origin uncertain",
+    mem: "粮仓旁守夜捕鼠、动作轻巧独立的小猫：cat。",
+    cmp: "cat 指猫或猫科动物；kitten 是小猫；feline 更正式，指猫科的。",
+    read: "cat 在习语里很多，copycat 是模仿者，cat out of the bag 是秘密泄露。",
+    one_en: "A cat is the small agile feline that learned to live near humans.",
+    one_cn: "cat 是在人类住处附近捕鼠、陪伴又独立的小型猫科动物。",
+    hook: "old feline word"
+  },
+  {
+    word: "royal",
+    core_en: "royal = belonging to or suitable for a king, queen, or monarchy",
+    core_cn: "royal 的核心是“属于国王/王室的”，也可指庄重、盛大、尊贵。",
+    etymology_en: "From Old French roial/royal, from Latin regalis 'kingly', from rex 'king'. The English form comes through French, where the kingly idea is tied to rule, crown, court, and royal status.",
+    etymology_cn: "royal 经古法语 roial/royal 进入英语，深层来自拉丁语 rex（国王）和 regalis（国王的、王室的）。它的核心不是普通 rich，而是与 king/queen/crown/monarchy 这套王权体系相关。royal family 是王室，royal palace 是王宫，royal treatment 是像对王室一样优待。",
+    memory_cn: "记 royal 时，想象王冠、宫殿、仪仗队和王室徽章。royal 的气质来自 crown：正式、尊贵、与君主制度相连。royalty 既可指王室成员，也可指版税，后者是另一条“权利收益”发展。",
+    extension_cn: "royal family 王室；royal palace 王宫；royal approval 王室批准；royalty 王室/版税；royalist 保皇派；Royal Society 皇家学会。",
+    example_en: "The royal family attended the ceremony at the palace.",
+    example_cn: "王室成员出席了在宫殿举行的仪式。",
+    components: [
+      { part: "rex/reg", en: "king, rule", cn: "国王、统治" },
+      { part: "-al", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "kingly; of the crown",
+    ety: "Latin rex/regalis -> Old French royal = kingly",
+    mem: "看到王冠和宫殿，就进入 royal 语义场。",
+    cmp: "royal 强调王室；regal 强调王者般庄严；noble 强调贵族或高贵品质。",
+    read: "royal 不一定指富有，而是和 monarch/crown 体系相关。",
+    one_en: "Royal means of the king, queen, or crown.",
+    one_cn: "royal 是属于王室和王权体系的。",
+    hook: "rex = king"
+  },
+  {
+    word: "highlight",
+    core_en: "highlight = to make something stand out as especially bright or important",
+    core_cn: "highlight 的核心是“用高亮把重点凸显出来”，所以是强调、突出、最精彩部分。",
+    etymology_en: "A compound of high + light. Originally it refers to the brightest part in a picture or scene where light is strongest. From visual brightness it extends to emphasizing important information or selecting the best moments.",
+    etymology_cn: "highlight 是 high + light，原本可指图像或场景中光最亮的部分。视觉上，亮处会从背景里跳出来；阅读和表达中，highlight 就是把某一点用颜色、语气、位置或叙述方式凸显出来。名词 highlights 还可指精彩片段。",
+    memory_cn: "记 highlight 时，想象你用荧光笔划过一句话。整页文字都在，但被涂亮的那句立刻跳出来。节目 highlights 也是把比赛或事件中最亮、最值得看的瞬间剪出来。",
+    extension_cn: "highlight a problem 强调问题；highlight key points 标出重点；career highlight 职业生涯高光时刻；match highlights 比赛集锦；highlighter 荧光笔。",
+    example_en: "The report highlights the need for better teacher training.",
+    example_cn: "报告强调了加强教师培训的必要性。",
+    components: [
+      { part: "high", en: "high, raised, intense", cn: "高的、突出的、强的" },
+      { part: "light", en: "brightness", cn: "光、亮度" }
+    ],
+    core: "make bright or important enough to stand out",
+    ety: "high + light = brightest part",
+    mem: "荧光笔让一句话从整页里跳出来：highlight。",
+    cmp: "highlight 强调凸显重点；emphasize 强调加重语气或重要性；underline 可字面划线也可引申强调。",
+    read: "highlight 作名词可指最精彩/最重要部分，作动词是突出强调。",
+    one_en: "To highlight is to put high light on what matters.",
+    one_cn: "highlight 是把重要处打亮，让它从背景里凸出来。",
+    hook: "high + light"
+  },
+  {
+    word: "remark",
+    core_en: "remark = a spoken or written comment; to notice and say something about it",
+    core_cn: "remark 的核心是“重新标记/注意到并说出来”，所以是评论、话语、评价。",
+    etymology_en: "From French remarquer 'to mark, note, observe', from re- 'again, back' + marquer 'to mark'. A remark is something marked out by attention and then expressed as a comment.",
+    etymology_cn: "remark 来自法语 remarquer，意思是标记、注意、观察；re- 表示再次/回头，mark 表示做标记。它的词源画面是：你在一堆现象里注意到一点，像做了标记，然后把这个观察说出来。于是 remark 是评论、说法，也可作动词“评论、注意到”。",
+    memory_cn: "记 remark 时，想象你读文章时在旁边做一个小标记，然后写一句批注。这个从 notice 到 comment 的过程就是 remark。casual remark 是随口评论；critical remark 是批评性话语。",
+    extension_cn: "make a remark 发表评论；opening remarks 开场白；remark on/upon 评论；remarkable 值得注意的、显著的；remarkably 显著地。",
+    example_en: "Her remark about the budget changed the direction of the meeting.",
+    example_cn: "她关于预算的评论改变了会议方向。",
+    components: [
+      { part: "re-", en: "again, back", cn: "再次、回头" },
+      { part: "mark/marquer", en: "to mark, note", cn: "标记、注意" }
+    ],
+    core: "noted comment",
+    ety: "French remarquer = mark, note, observe",
+    mem: "先在心里做标记，再把观察说出来：remark。",
+    cmp: "remark 是评论或话语，常较短；comment 更普通；observation 更偏观察所得。",
+    read: "remarkable 与 remark 同族，表示“值得被标记注意的”，不是“可评论的”。",
+    one_en: "A remark is a noted thought turned into words.",
+    one_cn: "remark 是把注意到的一点说成评论。",
+    hook: "re + mark"
+  },
+  {
+    word: "comparison",
+    core_en: "comparison = the act of placing things together to judge similarities and differences",
+    core_cn: "comparison 的核心是“把东西放在一起看”，从而比较异同。",
+    etymology_en: "From compare, from Latin comparare 'to pair, match, liken', from com- 'together' + par 'equal'. Comparison means putting things together as a pair or set to see how they are alike or unlike.",
+    etymology_cn: "comparison 来自 compare，源于拉丁语 comparare：com-（一起）+ par（相等、匹配）。词源画面是把两个东西放到同一张桌上，像配对一样看它们是否相等、哪里相似、哪里不同。比较不是孤立看，而是 side by side。",
+    memory_cn: "记 comparison 时，想象两张照片并排摆放。单看一张你只知道它自己；并排后你才能看出大小、颜色、角度、优劣。comparison 的力量来自 together：放在一起才有比较。",
+    extension_cn: "make a comparison 作比较；in comparison with 与……相比；by comparison 相比之下；comparative 比较的；comparable 可比较的；incomparable 无与伦比的。",
+    example_en: "In comparison with last year, sales have improved significantly.",
+    example_cn: "与去年相比，销售额有了显著改善。",
+    components: [
+      { part: "com-", en: "together", cn: "一起" },
+      { part: "par", en: "equal, matching", cn: "相等、匹配" },
+      { part: "-ison", en: "noun-forming ending via French/Latin development", cn: "经法语/拉丁语发展而来的名词成分" }
+    ],
+    core: "placing together to judge likeness and difference",
+    ety: "Latin comparare = pair together, match",
+    mem: "两张照片并排放，差异立刻显现：comparison。",
+    cmp: "comparison 强调比较过程；contrast 更强调差异；analogy 强调相似关系。",
+    read: "by comparison 常引出对照结果；in comparison with/to 后接比较对象。",
+    one_en: "Comparison means seeing things side by side.",
+    one_cn: "comparison 是把东西并排放，比较相同与不同。",
+    hook: "com + par = match together"
+  },
+  {
+    word: "regulate",
+    core_en: "regulate = to control, adjust, or make something work according to rules or standards",
+    core_cn: "regulate 的核心是“按规则把事情调正”，所以是管理、调节、规范。",
+    etymology_en: "From Latin regula 'rule, straight piece of wood, ruler' and regulare 'to control by rule'. The root image is a ruler or straightedge used to make things straight. Regulate means bring behavior, flow, temperature, markets, or systems under a rule or proper measure.",
+    etymology_cn: "regulate 来自拉丁语 regula，原意是尺子、直尺、规则。词源画面是用一把尺把东西量直、调正。政府 regulate market 是用规则管理市场；身体 regulate temperature 是把温度调回合适范围；机器 regulate flow 是控制流量。",
+    memory_cn: "记 regulate 时，想象一把尺和一个阀门：尺子提供标准，阀门调节大小。regulate 不是随便控制，而是按照 rule/standard 把系统调到稳定、有序、合适。",
+    extension_cn: "regulate temperature 调节温度；regulate the market 监管市场；regulation 规章、监管；regulator 调节器/监管者；regular 规则的、定期的，同源于 regula。",
+    example_en: "The body regulates its temperature through sweating.",
+    example_cn: "身体通过出汗调节体温。",
+    components: [
+      { part: "regula/reg", en: "rule, ruler, straightedge", cn: "规则、尺子、直尺" },
+      { part: "-ate", en: "verb suffix", cn: "动词后缀" }
+    ],
+    core: "control by rule or standard",
+    ety: "Latin regula = rule/ruler",
+    mem: "用尺子定标准，用阀门调到合适范围：regulate。",
+    cmp: "regulate 强调按规则调控；control 更宽泛；adjust 强调调整，不一定有规则。",
+    read: "regulation 可指具体法规，也可指监管过程；regulate emissions 是管控排放。",
+    one_en: "To regulate is to make something follow a rule or proper measure.",
+    one_cn: "regulate 是按规则和标准把系统调正。",
+    hook: "regula = rule/ruler"
+  },
+  {
+    word: "contrary",
+    core_en: "contrary = opposite in direction, nature, or opinion",
+    core_cn: "contrary 的核心是“面对面顶着来”，所以是相反的、相违背的。",
+    etymology_en: "From Latin contrarius 'opposite, opposed', from contra 'against, opposite'. The image is one thing standing against another. Contrary views, evidence, or forces point in the opposite direction.",
+    etymology_cn: "contrary 来自拉丁语 contrarius，源头 contra 表示反对、相对、逆着。它的词源画面是两个箭头面对面顶着来：方向相反，意见相反，证据相反，性质相反。on the contrary 是“正相反”。",
+    memory_cn: "记 contrary 时，想象路上两个箭头一个向左一个向右，互相对着。你的观点往东，我的观点往西，这就是 contrary views。contrary evidence 是和原结论方向相反的证据。",
+    extension_cn: "on the contrary 正相反；contrary to popular belief 与普遍看法相反；contrary evidence 相反证据；contradict 反驳，同样有 contra 的反向感。",
+    example_en: "Contrary to expectations, the new policy reduced costs.",
+    example_cn: "与预期相反，新政策降低了成本。",
+    components: [
+      { part: "contra", en: "against, opposite", cn: "反对、相对、逆着" },
+      { part: "-ary", en: "relating to", cn: "与……有关的" }
+    ],
+    core: "opposite or against",
+    ety: "Latin contra/contrarius = opposite, opposed",
+    mem: "两个箭头面对面顶着来：contrary。",
+    cmp: "contrary 强调相反或相违；opposite 更普通；contradictory 强调互相矛盾。",
+    read: "on the contrary 是强转折，表示“不是这样，恰恰相反”。",
+    one_en: "Contrary means pointing against the expected direction.",
+    one_cn: "contrary 是和原方向、原观点正相反。",
+    hook: "contra = against"
+  },
+  {
+    word: "rush",
+    core_en: "rush = to move or act suddenly and quickly, often with pressure or urgency",
+    core_cn: "rush 的核心是“急速冲过去”，常带匆忙、压力或大量涌入感。",
+    etymology_en: "The deeper origin of rush is uncertain; it appears in English with the sense of driving forward or moving quickly. The modern core is sudden forceful speed: people rush, water rushes, deadlines create a rush, crowds rush in.",
+    etymology_cn: "rush 的更深词源不完全确定，但英语中稳定表示快速向前、猛冲。它的核心不是普通 fast，而是有一种 sudden + forceful 的冲劲：人赶时间 rush，水流 rush，顾客 rush into a store，工作 rush order 都带有急迫推动感。",
+    memory_cn: "记 rush 时，想象地铁门快关了，人群突然加速冲过去；或者山洪从峡谷里猛地涌下。rush 是速度加压力，不是悠闲地快。",
+    extension_cn: "rush hour 高峰时间；rush to do 急忙做；rush into 匆忙进入/草率开始；gold rush 淘金热；adrenaline rush 肾上腺素激增；no rush 不着急。",
+    example_en: "People rushed to the station when the rain began.",
+    example_cn: "雨开始下时，人们急忙冲向车站。",
+    components: [
+      { part: "rush", en: "move quickly and forcefully; deeper origin uncertain", cn: "快速有力地移动；更深来源不确定" }
+    ],
+    core: "sudden forceful speed",
+    ety: "origin uncertain; stable sense of quick forward movement",
+    mem: "地铁快关门，人群一下子冲过去：rush。",
+    cmp: "rush 强调急迫猛冲；hurry 强调赶时间；dash 强调短距离快速冲刺。",
+    read: "rush into a decision 常是贬义，表示草率决定。",
+    one_en: "Rush means speed under pressure.",
+    one_cn: "rush 是带压力和冲劲的快速行动。",
+    hook: "speed plus pressure"
+  },
+  {
+    word: "interact",
+    core_en: "interact = to act on each other; to communicate or influence one another",
+    core_cn: "interact 的核心是“彼此之间相互作用”，所以是互动、相互影响。",
+    etymology_en: "A modern formation from inter- 'between, among' + act 'do, act'. To interact is not one-way action; it means actions pass between two or more people, systems, chemicals, or forces.",
+    etymology_cn: "interact 是 inter-（在……之间、相互）+ act（行动）。它的核心不是单方面做事，而是 A 作用于 B，B 又回应或影响 A。人和人聊天是 interact；药物和身体 interact；软件模块之间也 interact。",
+    memory_cn: "记 interact 时，想象两个人互相传球：一个人扔出去，另一个接住再传回。球在两者之间来回，动作互相影响，这就是 inter + act。单向 broadcast 不是互动，来回响应才是 interact。",
+    extension_cn: "interact with 与……互动/相互作用；social interaction 社会互动；drug interaction 药物相互作用；interactive 互动的；interaction effect 交互作用。",
+    example_en: "Children learn language by interacting with people around them.",
+    example_cn: "儿童通过与周围的人互动来学习语言。",
+    components: [
+      { part: "inter-", en: "between, among, mutually", cn: "在……之间、相互" },
+      { part: "act", en: "to do, act", cn: "做、行动" }
+    ],
+    core: "act between and influence each other",
+    ety: "inter- + act = act between",
+    mem: "两个人来回传球，动作在彼此之间发生：interact。",
+    cmp: "interact 强调相互作用；communicate 强调交流信息；respond 强调回应一方。",
+    read: "interact with 可用于人、系统、药物、变量，不只指社交聊天。",
+    one_en: "To interact is to act between and affect each other.",
+    one_cn: "interact 是行动在双方之间来回发生并相互影响。",
+    hook: "inter + act"
+  }
+]);

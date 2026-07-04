@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "contemporary",
+    core_en: "contemporary = belonging to the same time period; also modern or current.",
+    core_cn: "contemporary 的核心是“同一个时间里存在”。它可以是同时代的，也可以指当代的、现代的。",
+    etymology_en: "contemporary comes from Latin contemporarius: con- meaning together and tempus/tempor- meaning time. Literally it means with the same time. From people or works sharing a period, it developed the sense of present-day or modern.",
+    etymology_cn: "contemporary 来自拉丁语 contemporarius：con- 表示“一起、共同”，tempus/tempor- 表示“时间”。字面就是“在同一时间里”。所以 Shakespeare and Cervantes were contemporaries，是他们生活在同一时代；contemporary art 则是“当代艺术”，即与我们这个时代同在的艺术。",
+    memory_cn: "记 contemporary，可以想象时间轴上两个人站在同一段横线上。只要共享同一个时代窗口，就是 contemporary。它不是一定认识彼此，而是时间重叠。",
+    extension_cn: "contemporary society 当代社会；contemporary literature 当代文学；a contemporary of Newton 与牛顿同时代的人；contemporaries 同时代人。",
+    example_en: "Contemporary readers often interpret the novel differently from readers in the author's own century.",
+    example_cn: "当代读者对这部小说的理解，常常不同于作者所在世纪的读者。",
+    components: [
+      { part: "con-", en: "together, with", cn: "一起、共同、同在" },
+      { part: "tempus / tempor-", en: "time", cn: "时间" },
+      { part: "-ary", en: "related to or characterized by", cn: "与……有关的、具有……性质的" }
+    ],
+    core: "with the same time",
+    ety: "Latin con + temporarius: sharing time; later present-day.",
+    mem: "contemporary = con 一起 + tempor 时间：同在一个时间段。",
+    cmp: "contemporary 可指同时代或当代；modern 更强调现代性或近现代；current 强调当前正在发生；simultaneous 强调同时发生，时间点更精确。",
+    read: "阅读里 contemporary history/art/society 通常是“当代”；a contemporary of someone 是“某人的同时代人”。",
+    one_en: "contemporary = sharing the same time, especially the present age.",
+    one_cn: "contemporary = 同在一个时代，或属于当代。",
+    hook: "tempor 是时间，contemporary 就是和你同一时间。"
+  },
+  {
+    word: "prevail",
+    core_en: "prevail = to become stronger, win out, or be widespread.",
+    core_cn: "prevail 的核心是“力量占上风”。可以是获胜、占优势，也可以是某种观念/风气流行。",
+    etymology_en: "prevail comes from Latin praevalere: prae- meaning before or superior and valere meaning to be strong or be worth. The root val- appears in value, valid, and valiant. To prevail is to be stronger than alternatives or opposition.",
+    etymology_cn: "prevail 来自拉丁语 praevalere：prae- 表示“在前、优先、占上”，valere 表示“强、有力量、有价值”。val- 这一族还出现在 value、valid、valiant 中。prevail 的词源画面是：多种力量竞争，其中一方力量更强，站到前面并占上风。",
+    memory_cn: "记 prevail，可以想象拔河比赛中一边慢慢把另一边拉过去。truth prevailed 是真相最终占上风；a custom prevails 是某种习俗在社会中普遍占据主导。",
+    extension_cn: "prevail over sth 战胜/压倒某物；prevailing view 主流观点；prevailing wind 盛行风；prevalent 流行的、普遍的；prevalence 流行程度。",
+    example_en: "After years of debate, the view that children need more sleep finally prevailed.",
+    example_cn: "经过多年争论，儿童需要更多睡眠这一观点终于占了上风。",
+    components: [
+      { part: "prae-", en: "before, superior, in front", cn: "在前、优先、占上" },
+      { part: "valere / val-", en: "to be strong, be worth", cn: "有力量、有价值" }
+    ],
+    core: "be strong enough to win or spread",
+    ety: "Latin praevalere = be stronger, have superior force.",
+    mem: "prevail = val 力量站到前面，压过其他力量。",
+    cmp: "prevail 强调占上风或流行；win 强调赢；dominate 强调支配；spread 强调传播；exist 强调存在但不一定占优势。",
+    read: "阅读中 prevailing view/attitude 是主流观点/态度；prevail over 是战胜。注意 prevail 不只是“流行”，还有“压过反对力量”。",
+    one_en: "prevail = have enough force to win out or become common.",
+    one_cn: "prevail = 力量足够强，于是占上风或流行开来。",
+    hook: "val 是强，prevail 是强到站在前面。"
+  },
+  {
+    word: "trick",
+    core_en: "trick = a clever act, device, or method that deceives, surprises, or solves something.",
+    core_cn: "trick 的核心是“巧妙转一下”。它可以是诡计、恶作剧，也可以是技巧、窍门。",
+    etymology_en: "trick likely comes from Old French trique or related forms meaning a deceitful act, dodge, or device; the deeper origin is uncertain. The secure historical sense is a crafty or deceptive device. Modern English also uses it positively for a clever technique.",
+    etymology_cn: "trick 的来源并不完全确定，通常联系到古法语中表示“诡计、伎俩、巧妙手段”的形式。不要硬拆词根。它的稳定核心是 craftiness：通过一个巧妙动作或安排，让事情转向你想要的结果。这个结果可以是骗别人，也可以是解决问题的窍门。",
+    memory_cn: "记 trick，可以想象魔术师手腕一转，观众看到的结果和真实过程不一样。dirty trick 是阴招；card trick 是纸牌魔术；the trick is to... 则是“诀窍在于……”。",
+    extension_cn: "trick sb into doing sth 哄骗某人做某事；trick question 陷阱题；tricky 棘手的/狡猾的；trick or treat 万圣节讨糖；trick of the trade 行业诀窍。",
+    example_en: "The trick is to ask a simple question before the argument becomes too abstract.",
+    example_cn: "诀窍是在论证变得过于抽象之前，先提出一个简单问题。",
+    components: [
+      { part: "trick", en: "crafty device or deceptive act; deeper origin uncertain", cn: "巧妙手段或欺骗动作；更深来源不确定" }
+    ],
+    core: "crafty device or clever turn",
+    ety: "Origin uncertain; remember the stable sense of a crafty device, later also a useful technique.",
+    mem: "trick = 手腕一转，让结果变样；坏时是诡计，好时是诀窍。",
+    cmp: "trick 可正可负；deception 强调欺骗；skill 强调技能；technique 强调方法；prank 强调恶作剧；strategy 强调策略。",
+    read: "阅读里 trick is to... 往往是“诀窍是”；trick someone into... 才是“欺骗某人”。语境决定褒贬。",
+    one_en: "trick = a crafty turn that deceives, surprises, or solves.",
+    one_cn: "trick = 巧妙一转，可成诡计，也可成诀窍。",
+    hook: "trick 词源不稳，记魔术手腕：一转就变。"
+  },
+  {
+    word: "cautious",
+    core_en: "cautious = careful to avoid danger, mistakes, or risk.",
+    core_cn: "cautious 的核心是“提前看见风险，于是小心行动”。它是谨慎，不是胆小。",
+    etymology_en: "cautious comes from caution, from Latin cautio, from cavere, to beware or be on guard. The same root appears in caveat. The deep image is watching out before harm happens.",
+    etymology_cn: "cautious 来自 caution，源头是拉丁语 cautio，来自动词 cavere“当心、防备、警惕”。同根词 caveat 表示警告、限制说明。cautious 的词源画面是：危险还没发生，但你已经看到可能的坑，于是放慢、检查、留余地。",
+    memory_cn: "记 cautious，可以想象夜里过冰面，每一步先试探。cautious investor 不是不投资，而是先看风险；cautious optimism 是谨慎乐观，说明有希望但不盲目。",
+    extension_cn: "be cautious about sth 对某事谨慎；cautious approach 谨慎做法；caution 警惕/提醒；cautionary tale 警示故事；caveat 注意事项、保留条件。",
+    example_en: "The researchers were cautious about drawing conclusions from such a small sample.",
+    example_cn: "样本如此之小，研究者对得出结论保持谨慎。",
+    components: [
+      { part: "cavere / caut-", en: "to beware, guard against", cn: "当心、防备、警惕" },
+      { part: "-ous", en: "full of or characterized by", cn: "充满……的、具有……特征的" }
+    ],
+    core: "guarding against risk before acting",
+    ety: "Latin cavere -> cautio: beware; cautious is full of caution.",
+    mem: "cautious = 先看坑，再迈步。",
+    cmp: "cautious 强调谨慎防风险；careful 更普通；prudent 强调审慎明智；wary 强调警觉怀疑；timid 强调胆小。",
+    read: "阅读里 cautious 常修饰 approach, optimism, response, interpretation，说明作者不否定，但不愿过度断言。",
+    one_en: "cautious = careful because possible danger has been noticed.",
+    one_cn: "cautious = 看见潜在风险，所以谨慎行事。",
+    hook: "caution 的根是 beware；cautious 是提前防备。"
+  },
+  {
+    word: "convert",
+    core_en: "convert = to turn something from one form, use, belief, or system into another.",
+    core_cn: "convert 的核心是“转向另一个形态/用途/信念系统”。它不是简单移动，而是性质或归属发生转换。",
+    etymology_en: "convert comes from Latin convertere: con- together or completely and vertere, to turn. The literal image is turning around or turning fully into another state. It is used for religion, units, energy, buildings, data, and opinions.",
+    etymology_cn: "convert 来自拉丁语 convertere：con- 有“一起、完全”的加强感，vertere 是“转”。字面就是“转过去、转成另一种状态”。所以 convert 可指改宗、改变观点、单位换算、能量转换、建筑改造、文件格式转换。",
+    memory_cn: "记 convert，可以想象一个箭头从 A 转到 B：warehouse converted into apartments 仓库转成公寓；convert dollars into yuan 美元换成人民币；convert to Buddhism 改信佛教。",
+    extension_cn: "convert A into/to B 把 A 转换成 B；convertible 可转换的；conversion 转换/皈依；currency conversion 货币换算；energy conversion 能量转换。",
+    example_en: "The city converted an old factory into a public library.",
+    example_cn: "这座城市把一座旧工厂改造成公共图书馆。",
+    components: [
+      { part: "con-", en: "together, completely", cn: "一起、完全、加强" },
+      { part: "vertere / vert", en: "to turn", cn: "转向、转动" }
+    ],
+    core: "turn into another state",
+    ety: "Latin convertere = turn around, turn completely.",
+    mem: "convert = vert 转，把 A 转成 B。",
+    cmp: "convert 强调转换形态/信仰/用途；change 更普通；transform 强调深刻变化；translate 可指语言或形式转换；adapt 强调改造以适应。",
+    read: "阅读里 convert 常见于 energy, currency, data, buildings, beliefs。抓住“从一个系统转到另一个系统”。",
+    one_en: "convert = turn something into another form or system.",
+    one_cn: "convert = 把某物转成另一种形态、用途或信念系统。",
+    hook: "vert 是转，convert 就是彻底转过去。"
+  },
+  {
+    word: "curious",
+    core_en: "curious = eager to know, learn, or investigate; also strange or unusual.",
+    core_cn: "curious 的核心是“心里关切，于是想探究”。它可以是好奇的，也可以指奇特得让人想问。",
+    etymology_en: "curious comes from Latin curiosus, careful, inquisitive, or meddlesome, from cura, care. The original idea is being full of care or concern about something, which became careful inquiry and then desire to know.",
+    etymology_cn: "curious 来自拉丁语 curiosus，意思包括“仔细的、爱探究的、过分关心的”，源头 cura“关心、照料”。所以 curious 的底层不是八卦，而是“对某事放不下心/有兴趣，于是想弄明白”。如果某物 strange，也会激起这种探究欲，因此 curious 也可表示“奇特的”。",
+    memory_cn: "记 curious，可以想象一个孩子盯着钟表拆开看：他 care about how it works，所以想知道。curious about science 是对科学好奇；a curious smell 是奇怪气味，让人想找原因。",
+    extension_cn: "be curious about sth 对某事好奇；curiosity 好奇心；curious case 奇特案例；curiously 奇怪地/好奇地。curiosity killed the cat 是“好奇害死猫”。",
+    example_en: "A curious student asks not only what happened, but why it happened.",
+    example_cn: "一个好奇的学生不仅问发生了什么，还会问为什么发生。",
+    components: [
+      { part: "cura", en: "care, concern", cn: "关心、照料、挂念" },
+      { part: "-ous", en: "full of or characterized by", cn: "充满……的、具有……特征的" }
+    ],
+    core: "care-driven desire to know",
+    ety: "Latin curiosus from cura: careful concern becomes inquiry and curiosity.",
+    mem: "curious = care 到想弄明白。",
+    cmp: "curious 强调想知道；interested 强调有兴趣；inquisitive 强调爱问，可能过度；strange 是奇怪的，不一定有人想探究；nosy 是爱管闲事，贬义。",
+    read: "阅读里 curious 可能表示“好奇的”，也可能表示“奇怪的”。a curious fact/case 常是“奇特的事实/案例”。",
+    one_en: "curious = caring enough to want to know more.",
+    one_cn: "curious = 心里挂念并想弄明白。",
+    hook: "curious 来自 cura 关心：关心，所以好奇。"
+  },
+  {
+    word: "bury",
+    core_en: "bury = to put something under the ground or cover it deeply.",
+    core_cn: "bury 的核心是“埋到下面，让它被覆盖”。可以埋葬、掩埋，也可把情绪/信息压下去。",
+    etymology_en: "bury comes from Old English byrgan, to bury, from a Germanic source. It is related to burial. The deeper origin is not a secure classical split. The physical image is placing a body or object under earth, then extended to concealment or suppression.",
+    etymology_cn: "bury 来自古英语 byrgan“埋葬、掩埋”，属于日耳曼来源，和 burial“葬礼、埋葬”同族。更深处不应硬拆。它的基本画面是把尸体或物体放到土下，让土覆盖；后来引申为 bury the truth 掩盖真相，bury feelings 压抑情绪，be buried in work 埋头工作。",
+    memory_cn: "记 bury，可以想象一把土一把土盖上去。东西还在，但被覆盖到看不见。真相被 bury，不是消失，而是被压在表层下面。",
+    extension_cn: "bury one's head in the sand 逃避现实；be buried in work 埋头工作；burial 埋葬；buried treasure 埋藏的宝藏。",
+    example_en: "The report accused officials of trying to bury evidence of the pollution.",
+    example_cn: "报告指责官员试图掩盖污染证据。",
+    components: [
+      { part: "byrgan / bury", en: "Old English: to bury, cover with earth", cn: "古英语：埋葬、用土覆盖" }
+    ],
+    core: "cover under earth or conceal deeply",
+    ety: "Old English byrgan: bury; no secure classical root split.",
+    mem: "bury = 土盖上去，东西还在但看不见。",
+    cmp: "bury 强调埋入或掩盖；hide 强调隐藏；cover 强调覆盖；conceal 更正式，强调隐瞒；inter 专指埋葬，较正式。",
+    read: "阅读里 bury 常是比喻：bury evidence, bury feelings, buried in data。要理解为“压到表层以下”。",
+    one_en: "bury = cover something so deeply that it disappears from view.",
+    one_cn: "bury = 把东西深深盖住，使其从表面消失。",
+    hook: "bury 的画面是一层土盖住一层真相。"
+  },
+  {
+    word: "drought",
+    core_en: "drought = a long period with too little rain or water.",
+    core_cn: "drought 的核心是“长期缺水造成的干旱”。它不是普通天气热，而是水分供应不足。",
+    etymology_en: "drought comes from Old English drugath/drugoth, dryness, from a Germanic root related to dry. The spelling developed irregularly, but the meaning is stable: dryness over time severe enough to affect land, crops, and people.",
+    etymology_cn: "drought 来自古英语 drugath/drugoth“干燥、旱”，与 dry 的日耳曼词族有关。拼写后来变化较复杂，不要按现代字母硬拆。它的核心是持续性 dryness：降水长期不足，土壤、河流、农作物和人类用水都受到影响。",
+    memory_cn: "记 drought，可以想象河床开裂、庄稼枯黄。hot day 只是热，drought 是长期没有足够水。它的危险在于持续时间和系统影响。",
+    extension_cn: "severe drought 严重干旱；drought-resistant crops 抗旱作物；drought conditions 干旱状况；drought relief 旱灾救援。",
+    example_en: "The drought forced farmers to choose between saving crops and saving water.",
+    example_cn: "干旱迫使农民在保庄稼和节水之间做选择。",
+    components: [
+      { part: "drugath / drought", en: "Old English: dryness, dry condition", cn: "古英语：干燥、干旱状态" },
+      { part: "dry family", en: "Germanic dryness root, spelling developed irregularly", cn: "日耳曼 dry 相关词族，拼写演变不规则" }
+    ],
+    core: "prolonged damaging dryness",
+    ety: "Old English dryness word related to dry; modern drought means long water shortage.",
+    mem: "drought = dry 持续太久，土地和生活都裂开。",
+    cmp: "drought 强调长期缺雨缺水；dryness 是干燥状态；famine 是饥荒，可能由 drought 导致；heat wave 是热浪，不一定缺水；desertification 是荒漠化过程。",
+    read: "阅读里 drought 常与 agriculture, climate change, water management, migration 搭配。重点是系统性缺水。",
+    one_en: "drought = a long damaging shortage of rain or water.",
+    one_cn: "drought = 长期缺雨缺水造成的干旱。",
+    hook: "drought 是 dry 不是一天，而是持续到土地开裂。"
+  },
+  {
+    word: "pool",
+    core_en: "pool = a small body of still water, or a shared supply of resources.",
+    core_cn: "pool 的核心是“聚在一处的东西”。先是水聚成池，后引申为资金、人力、信息等资源池。",
+    etymology_en: "pool comes from Old English pol, meaning a small body of water, from a Germanic source. The resource sense developed from the idea of things gathered into one common place or fund.",
+    etymology_cn: "pool 来自古英语 pol，意思是“小水池、一汪水”，属于日耳曼来源。它的引申很自然：水聚在一个坑里是 pool；钱、人、数据、风险聚在一起，也可以是 pool。核心是 gathering：分散的东西集中到一个共同容器中。",
+    memory_cn: "记 pool，可以想象雨水在地面低处汇成一汪。后来把这个画面搬到抽象领域：talent pool 人才池，car pool 拼车，data pool 数据池，risk pool 风险池。",
+    extension_cn: "swimming pool 游泳池；pool resources 集中资源；talent pool 人才库；carpool 拼车；pool of candidates 候选人池。",
+    example_en: "Several small schools pooled their resources to hire a shared science teacher.",
+    example_cn: "几所小学校集中资源，共同聘请一名科学教师。",
+    components: [
+      { part: "pol / pool", en: "Old English: small body of water", cn: "古英语：小水池、一汪水" }
+    ],
+    core: "things gathered into one place",
+    ety: "Old English pool of water; abstract resource pool from shared gathering.",
+    mem: "pool = 水聚成池，资源也能聚成池。",
+    cmp: "pool 是小水池或资源池；pond 是较大的池塘；lake 更大；fund 是资金池；reservoir 是水库或储备。",
+    read: "阅读里 pool 经常作动词：pool resources/data/funds = 集中资源/数据/资金。",
+    one_en: "pool = a gathered body of water or shared resources.",
+    one_cn: "pool = 聚在一处的一汪水，或集中起来的资源。",
+    hook: "pool 的抽象义就是把资源像水一样汇到池里。"
+  },
+  {
+    word: "assure",
+    core_en: "assure = to make someone feel certain, safe, or confident by giving a promise or guarantee.",
+    core_cn: "assure 的核心是“让对方稳住、确信”。它强调对人说出保证，使其安心。",
+    etymology_en: "assure comes from Old French assurer, from a- and seur/sur, sure, ultimately from Latin securus, free from care: se- without and cura, care. The deep idea is removing worry and making someone secure in mind.",
+    etymology_cn: "assure 来自古法语 assurer，核心是 sure“确定、安全”，更深可追到拉丁语 securus“无忧的、安全的”：se- 表示“没有、离开”，cura 表示“关心、忧虑”。所以 assure 的底层不是单纯 tell，而是通过保证、承诺、证据让对方从担心中出来，变得确定和安心。",
+    memory_cn: "记 assure，可以想象医生对病人说：I assure you, the test is safe. 这句话的目的不是传递普通信息，而是消除不安，让对方心里稳住。",
+    extension_cn: "assure sb that... 向某人保证；assure sb of sth 使某人确信；insurance/assurance 在历史上也与安全保证有关；self-assured 自信的。",
+    example_en: "The engineer assured residents that the bridge had passed every safety test.",
+    example_cn: "工程师向居民保证，这座桥已经通过所有安全测试。",
+    components: [
+      { part: "securus / sure", en: "free from care, safe, certain", cn: "无忧的、安全的、确定的" },
+      { part: "cura", en: "care, worry, concern", cn: "关心、忧虑" },
+      { part: "a-/as-", en: "toward or into a state", cn: "使进入某状态" }
+    ],
+    core: "make someone sure",
+    ety: "Old French assurer from sure/security: remove care and make certain.",
+    mem: "assure = 让人 sure，把担心拿掉。",
+    cmp: "assure 强调让人确信/安心；ensure 强调确保事情发生；insure 强调保险；guarantee 强调担保结果；convince 强调说服相信。",
+    read: "考研里 assure/ensure/insure 容易混。assure 后面常接人：assure someone；ensure 接结果：ensure success；insure 接保险对象。",
+    one_en: "assure = make someone sure and free from worry.",
+    one_cn: "assure = 通过保证让某人确信并安心。",
+    hook: "assure 的 sure 很关键：让人 sure。"
+  }
+]);

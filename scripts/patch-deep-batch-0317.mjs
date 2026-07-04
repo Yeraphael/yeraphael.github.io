@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "intervene",
+    core_en: "intervene = to come between people, events, or forces in order to change or stop what is happening",
+    core_cn: "intervene 的核心是“走到中间插手，让事情改变方向”。",
+    etymology_en: "intervene comes from Latin intervenire, to come between, from inter-, between, and venire, to come. The original picture is very physical: someone comes into the space between two sides. From that came the modern meanings of interfering, mediating, interrupting, or taking action in a situation.",
+    etymology_cn: "intervene 来自拉丁语 intervenire“来到中间、介入”，由 inter-“在……之间” + venire“来”构成。它的底层画面是：两个人、两股力量或一串事件正在推进，第三方走到中间。于是 intervene 可以是医生及时介入治疗，可以是政府干预市场，可以是老师阻止争吵，也可以是 an intervening period“中间隔着的一段时间”。重点不是旁观，而是 come between and affect the course。",
+    memory_cn: "记 intervene，想两个人快要打起来，老师走到他们中间：inter = between，vene = come，走到中间就是 intervene。",
+    extension_cn: "intervention 是干预、介入；intervene in 常接 conflict, dispute, crisis, market。interfere 更常带负面“乱插手”；mediate 强调调停；intervene 可中性，也可带强制干预感。",
+    example_en: "The police intervened before the argument became violent.",
+    example_cn: "争吵升级为暴力之前，警方介入了。",
+    components: [
+      { part: "inter-", en: "between", cn: "在……之间" },
+      { part: "venire/vene", en: "to come", cn: "来" }
+    ],
+    core: "come between",
+    ety: "Latin inter + venire = come between; intervene means step into the middle of a situation.",
+    mem: "intervene 是走到中间，把原本的发展挡住或改道。",
+    cmp: "intervene is come between to affect events; interfere is often unwanted intervention; mediate is intervene to reconcile.",
+    read: "intervene 常接 in；也可作不及物动词，表示某事在中间发生或打断。",
+    one_en: "To intervene is to come between and affect what happens.",
+    one_cn: "intervene 是介入、干预，核心是来到中间改变局势。",
+    hook: "intervene = come into the between-space."
+  },
+  {
+    word: "luggage",
+    core_en: "luggage = bags and cases carried when travelling",
+    core_cn: "luggage 的核心是“旅行中拖、拉、搬的行李”。",
+    etymology_en: "luggage comes from lug, to drag or carry with effort, plus -age. Lug is of uncertain origin, but its sound and use suggest heavy pulling or hauling. Luggage originally meant what has to be lugged along; modern English uses it for suitcases, bags, and travel belongings.",
+    etymology_cn: "luggage 来自 lug“拖、拉、费力搬运” + -age“集合物、相关物”。lug 的更深来源不确定，所以不要硬拆成某个古典词根；但它的声音和用法都很有重量感：lug a heavy box 是费劲地拖箱子。luggage 原本就是“那些你旅行时必须 lug along 的东西”。所以它不是单个包，而是旅行行李的总称，通常不可数。British English 常用 luggage，American English 也常说 baggage。",
+    memory_cn: "记 luggage，想你在机场拖着沉重箱子走，轮子还坏了：这些要被 lug 的东西就是 luggage。",
+    extension_cn: "baggage 和 luggage 接近，但 baggage 还可引申为心理包袱、历史负担。suitcase 是具体手提箱；luggage 是集合名词，一般说 much luggage，而不是 many luggages。",
+    example_en: "Her luggage was lost during the flight.",
+    example_cn: "她的行李在航班途中丢失了。",
+    components: [
+      { part: "lug", en: "to drag or carry heavily; origin uncertain", cn: "费力拖、搬；来源不确定" },
+      { part: "-age", en: "collection or related things", cn: "集合物、相关物" }
+    ],
+    core: "things lugged while travelling",
+    ety: "lug = drag/carry heavily; luggage is the travel stuff you have to lug.",
+    mem: "luggage 是机场里被你拖着走的一堆东西。",
+    cmp: "luggage is travel bags collectively; suitcase is one case; baggage can mean luggage or emotional burden.",
+    read: "luggage 通常不可数：a piece of luggage, not a luggage。",
+    one_en: "Luggage is the bags and cases you carry when travelling.",
+    one_cn: "luggage 是旅行行李，核心是一路拖搬的东西。",
+    hook: "luggage = what you lug along."
+  },
+  {
+    word: "seal",
+    core_en: "seal = to close tightly, or a mark/device that proves authority or authenticity",
+    core_cn: "seal 的核心是“封住，并用印记证明它被封过”。",
+    etymology_en: "seal has two main histories. The noun meaning stamp or official mark comes from Old French seel, from Latin sigillum, a small sign, from signum, sign. The animal seal is a different word from Old English seolh. The verb seal developed from the official mark: to fasten or close something with a seal, then more generally to close tightly.",
+    etymology_cn: "seal 有两条主要词源线。表示“印章、封印、密封”的 seal 来自古法语 seel，更早是拉丁语 sigillum“小标记、小印章”，源头 signum“标记”。古代封信或文件时，会用蜡封住，再盖上印记，表示没有被拆开，也证明权威来源。后来 seal 扩展为“密封、封住”：seal a bottle 密封瓶子；seal a deal 最终敲定交易。表示“海豹”的 seal 是另一条线，来自古英语 seolh，不要和“封印”硬连在一起。",
+    memory_cn: "记 seal，想一封古代信件：蜡把信封住，印章留下权威标记。封住 + 证明，就是 seal。",
+    extension_cn: "seal off 是封锁；sealed container 是密封容器；official seal 是公章；seal of approval 是认可标志。注意 seal 也可名词“海豹”，那是同形异源词。",
+    example_en: "Make sure the lid is sealed tightly.",
+    example_cn: "确保盖子密封严实。",
+    components: [
+      { part: "sigillum", en: "small sign, seal", cn: "小标记、小印章" },
+      { part: "signum", en: "sign, mark", cn: "标记、符号" }
+    ],
+    core: "close with a mark",
+    ety: "Latin sigillum/signum gives the seal as official mark; the animal seal is from a separate Old English source.",
+    mem: "seal 是蜡封和印章合一：封住东西，也留下证明。",
+    cmp: "seal means close tightly or mark officially; close is broader; stamp marks; lock secures with a lock.",
+    read: "看到 seal 先分语境：密封/印章/确定，还是动物海豹。",
+    one_en: "To seal is to close tightly; a seal can also be an official mark.",
+    one_cn: "seal 是密封、封印、印章，也另指海豹。",
+    hook: "seal = closed and marked as official."
+  },
+  {
+    word: "shout",
+    core_en: "shout = to say something very loudly",
+    core_cn: "shout 的核心是“把声音大力抛出去”。",
+    etymology_en: "shout is of uncertain origin, probably related to Middle English shouten or schouten, a loud cry word. It is not a neat Latin or Greek root word, so the safest memory is sound-based: a sudden strong vocal burst. It can express warning, anger, joy, command, or distance.",
+    etymology_cn: "shout 的来源不很确定，和中古英语 shouten / schouten 一类表示“大声叫喊”的词有关。它不是一个适合硬拆的拉丁希腊词根词，所以最好按声音和动作记：人把声音突然、用力地推出去。shout for help 是大声呼救；shout at someone 是冲某人大喊；shout with joy 是高兴地喊。核心是 loud voice projected outward。",
+    memory_cn: "记 shout，想远处有人听不见，你把声音从胸口往外推，喊到空气里。",
+    extension_cn: "shout at 通常是对人吼；shout to 是朝某人喊话，不一定生气。yell 更尖锐、更情绪化；cry out 可指突然喊出；scream 更尖、更恐惧或痛苦。",
+    example_en: "He had to shout over the noise of the crowd.",
+    example_cn: "他不得不盖过人群的噪声大声喊。",
+    components: [
+      { part: "shout", en: "loud cry; deeper origin uncertain", cn: "大声喊；更深来源不确定" }
+    ],
+    core: "loud projected voice",
+    ety: "Origin uncertain; likely an expressive Germanic/English loud-cry word.",
+    mem: "shout 是把声音用力扔出去，让远处或吵闹中也能听见。",
+    cmp: "shout is loud speech; yell is often sharper or angrier; scream is high and intense; call can be neutral.",
+    read: "区分 shout at someone 和 shout to someone：前者更像吼，后者更像喊话。",
+    one_en: "To shout is to speak or cry out very loudly.",
+    one_cn: "shout 是大声喊叫、呼喊。",
+    hook: "shout = throw your voice outward."
+  },
+  {
+    word: "dwell",
+    core_en: "dwell = to live in a place, or to remain mentally on something",
+    core_cn: "dwell 的核心是“停留在那里，不离开”。",
+    etymology_en: "dwell comes from Old English dwellan, which originally meant to lead astray, delay, or hinder. Over time the sense shifted from delaying or staying to remaining in a place, then living there. The mental phrase dwell on keeps the old staying idea: your mind stays too long on a subject.",
+    etymology_cn: "dwell 来自古英语 dwellan，早期意思包括“使迷失、拖延、阻碍”。后来语义从 delay / stay 逐渐转向“停留、居住”。所以 dwell 的核心不是豪华住宅，而是 remain：身体长期停留在某地，就是居住；思想停留在某事上，就是 dwell on。dwell in the mountains 是住在山里；dwell on past failures 是老想着过去的失败。",
+    memory_cn: "记 dwell，想一个人停在某个地方不走：身体停久了是居住，脑子停久了是纠结。",
+    extension_cn: "live 是最普通的生活/居住；reside 更正式；inhabit 强调占据并居住；dwell 更文学或正式。dwell on 常带负面，表示过度纠结。",
+    example_en: "They dwell in a small village near the coast.",
+    example_cn: "他们居住在海边的一个小村庄里。",
+    components: [
+      { part: "dwellan", en: "to delay, hinder, lead astray", cn: "拖延、阻碍、使迷失" },
+      { part: "dwell", en: "to stay, live, remain", cn: "停留、居住、萦绕" }
+    ],
+    core: "remain in place",
+    ety: "Old English dwellan shifted from delay/hinder to stay/remain/live.",
+    mem: "dwell 是停住不走：人停在地方，心停在事情上。",
+    cmp: "dwell is formal/literary live; reside is formal; live is common; dwell on means keep thinking about.",
+    read: "dwell on/upon 是阅读高频短语，表示老是想着、详述。",
+    one_en: "To dwell is to live somewhere or keep the mind fixed on something.",
+    one_cn: "dwell 是居住，也可指心思停留在某事上。",
+    hook: "dwell = stay there, physically or mentally."
+  },
+  {
+    word: "inspiration",
+    core_en: "inspiration = a sudden helpful idea or influence, originally a breathing-in of spirit",
+    core_cn: "inspiration 的核心是“像吸入一口气一样，灵感进入心里”。",
+    etymology_en: "inspiration comes from Latin inspirare, to breathe into, from in-, into, and spirare, to breathe. In religious language it meant divine influence breathed into a person. Later it broadened to any creative impulse, motivating influence, or sudden idea. The breathing root also appears in spirit, respiration, and expire.",
+    etymology_cn: "inspiration 来自拉丁语 inspirare“吹入、吸入、把气息注入”，由 in-“进入” + spirare“呼吸”构成。古代和宗教语境里，inspiration 像是神圣气息被吹进人的心灵，使人说出、写出或创造出某种东西。现代它扩展为灵感、启发、鼓舞：a source of inspiration 是灵感来源；creative inspiration 是创作灵感；inspire someone 是激励某人。它的画面不是硬想出来，而是 something breathes life into the mind。",
+    memory_cn: "记 inspiration，抓 spir = breathe。灵感像一口气被吸进来，原本沉闷的脑子突然活了。",
+    extension_cn: "inspire 是激励、启发；spirit 是精神；respiration 是呼吸；expire 是呼出最后一口气、到期。motivation 是动机；inspiration 更像点亮想法或精神的气息。",
+    example_en: "Nature has always been a source of inspiration for artists.",
+    example_cn: "自然一直是艺术家的灵感来源。",
+    components: [
+      { part: "in-", en: "into", cn: "进入" },
+      { part: "spirare/spir", en: "to breathe", cn: "呼吸" },
+      { part: "-ation", en: "action or result", cn: "行为或结果" }
+    ],
+    core: "breath of creative life",
+    ety: "Latin inspirare = breathe into; inspiration is an idea or force breathed into the mind.",
+    mem: "inspiration 是吸进精神的一口气：脑子被吹亮了。",
+    cmp: "inspiration is creative or motivating influence; motivation drives action; idea is broader; stimulus triggers response.",
+    read: "inspiration 可指灵感、鼓舞的人或事，也有宗教中的神启意味。",
+    one_en: "Inspiration is a creative or motivating breath-like influence or idea.",
+    one_cn: "inspiration 是灵感、启发、鼓舞，核心是把精神气息注入心里。",
+    hook: "inspiration = breath entering the mind."
+  },
+  {
+    word: "merge",
+    core_en: "merge = to combine so that separate things become one",
+    core_cn: "merge 的核心是“边界消失，几个东西并成一个”。",
+    etymology_en: "merge comes from Latin mergere, to dip, plunge, or sink. The literal image is one thing sinking into another, losing its separate outline. In modern use, companies merge, lanes merge, files merge, and identities or sounds merge into one whole.",
+    etymology_cn: "merge 来自拉丁语 mergere“浸入、没入、沉下去”。它的原始画面不是拼接积木，而是一个东西沉入另一个东西里，边界开始消失。后来 merge 引申为“合并、融合”：two companies merged 两家公司合并；traffic lanes merge 车道汇合；merge files 合并文件；colors merge 颜色融合。核心是 separate outlines become one。",
+    memory_cn: "记 merge，想两滴水靠近后融合成一滴：你还能知道来源，但边界已经没了。",
+    extension_cn: "combine 是一般合并；merge 更强调融合成整体。integrate 强调整合进系统；blend 强调混合得自然；unite 强调联合。技术里 merge 常指代码分支或数据合并。",
+    example_en: "The two banks agreed to merge next year.",
+    example_cn: "这两家银行同意明年合并。",
+    components: [
+      { part: "mergere", en: "to dip, plunge, sink", cn: "浸入、没入、沉下去" },
+      { part: "merge", en: "combine into one", cn: "合并成一体" }
+    ],
+    core: "become one",
+    ety: "Latin mergere = sink/plunge; merge means separate things sink into one whole.",
+    mem: "merge 是两滴水合成一滴，边界被吞掉。",
+    cmp: "merge combines into one; combine is broader; integrate organizes into a system; blend mixes smoothly.",
+    read: "merge 常见于 company, traffic, data, file, identity, sound。",
+    one_en: "To merge is to combine separate things into one.",
+    one_cn: "merge 是合并、融合，让分开的东西成为一个整体。",
+    hook: "merge = sink together into one."
+  },
+  {
+    word: "shine",
+    core_en: "shine = to give out or reflect light, or to perform brilliantly",
+    core_cn: "shine 的核心是“发光”，引申为“表现出光彩”。",
+    etymology_en: "shine comes from Old English scinan, to shed light or be bright, from a Germanic root for shining. The literal meaning is light coming from or reflecting off something. The abstract meaning follows naturally: a person shines when their ability or character becomes bright and noticeable.",
+    etymology_cn: "shine 来自古英语 scinan“发光、明亮”，属于日耳曼语中表示光亮的词族。它的基本画面很直接：太阳发光、灯发光、金属反光。后来 shine 引申为“表现出色、显露光彩”：She shines in math 不是她真的发光，而是她的能力像光一样显眼。shine through 还可指品质、感情透出来。",
+    memory_cn: "记 shine，想暗处突然有光：物体发亮，人也可以因为能力、善意、勇气而发亮。",
+    extension_cn: "shiny 是闪亮的；sunshine 是阳光；outshine 是胜过、比……更出色。glow 更偏柔和发光；sparkle 是闪烁；shine 更广。",
+    example_en: "The morning sun shone through the window.",
+    example_cn: "清晨的阳光透过窗户照了进来。",
+    components: [
+      { part: "scinan", en: "to shine, give light", cn: "发光、照耀" },
+      { part: "shine", en: "emit or show brightness", cn: "发出或显出光亮" }
+    ],
+    core: "give light",
+    ety: "Old English scinan = shine; the word extends from physical light to visible excellence.",
+    mem: "shine 是发光，也可以是人的能力被看见。",
+    cmp: "shine gives or reflects light; glow is softer; sparkle flashes; excel means perform very well without light image.",
+    read: "shine 可作不规则动词：shone 用于发光，shined 常用于擦亮；美式中也有交叉。",
+    one_en: "To shine is to give light or stand out brightly.",
+    one_cn: "shine 是发光、照耀，也可指表现出色。",
+    hook: "shine = light made visible."
+  },
+  {
+    word: "yell",
+    core_en: "yell = to cry out loudly, often with emotion",
+    core_cn: "yell 的核心是“情绪冲出来的大声喊叫”。",
+    etymology_en: "yell comes from Old English giellan or gyllan, to yell or sound loudly. It is a native Germanic loud-sound word. Compared with shout, yell often feels sharper, more emotional, or more uncontrolled, though the two can overlap.",
+    etymology_cn: "yell 来自古英语 giellan / gyllan“大声喊、发出响声”，是英语本族日耳曼词。它没有复杂的拉丁拆解，重点在声音感：尖、响、情绪强。yell at someone 是冲某人吼；yell in pain 是痛得大叫；fans yelled with excitement 是粉丝兴奋地喊。和 shout 相比，yell 更常带愤怒、痛苦、兴奋等情绪冲击。",
+    memory_cn: "记 yell，想情绪先爆出来，声音跟着冲出来：不是平静喊话，而是带情绪的大叫。",
+    extension_cn: "yell at 通常有责骂感；yell for help 是大声求救。shout 更普通；scream 更尖锐强烈；roar 更低沉或群体巨大声。",
+    example_en: "The coach yelled instructions from the sideline.",
+    example_cn: "教练在边线大声喊出指令。",
+    components: [
+      { part: "giellan/gyllan", en: "to yell, sound loudly", cn: "大喊、发出响声" }
+    ],
+    core: "emotional loud cry",
+    ety: "Old English giellan/gyllan = yell; a native loud-sound word.",
+    mem: "yell 是情绪带着声音冲出去。",
+    cmp: "yell is loud and emotional; shout is broader; scream is higher and more intense; call can be neutral.",
+    read: "yell at someone 通常是吼人；yell to someone 可能只是朝某人喊。",
+    one_en: "To yell is to cry out loudly, often with strong emotion.",
+    one_cn: "yell 是大喊、吼叫，常带强烈情绪。",
+    hook: "yell = emotion thrown out as sound."
+  },
+  {
+    word: "fraud",
+    core_en: "fraud = deception intended to gain something unfairly, or a person who deceives",
+    core_cn: "fraud 的核心是“用欺骗手段骗取利益”。",
+    etymology_en: "fraud comes through Old French from Latin fraus, fraudis, meaning deceit, injury, or trickery. The old legal and moral core is harm done through deception. In modern English fraud can mean the crime of dishonest gain, a deceptive scheme, or a person pretending to be something they are not.",
+    etymology_cn: "fraud 来自古法语，源头是拉丁语 fraus / fraudis“欺骗、诡计、损害”。它的核心不是普通说错，而是 deliberate deception for unfair gain：有意制造假象，让别人相信，从而骗钱、骗身份、骗资格或骗信任。tax fraud 是税务欺诈；identity fraud 是身份欺诈；a fraud 也可指“骗子、冒牌货”。fraud 的法律感和道德谴责感都很强。",
+    memory_cn: "记 fraud，想一份看似正式的假文件：外表像真，目的却是骗取利益。",
+    extension_cn: "deception 是欺骗本身；fraud 更强调违法或严重不诚实并获利。scam 是骗局，较口语；fake 是假的；forgery 是伪造文件、签名、货币等。",
+    example_en: "The company was accused of accounting fraud.",
+    example_cn: "这家公司被指控会计欺诈。",
+    components: [
+      { part: "fraus/fraudis", en: "deceit, trickery, harm", cn: "欺骗、诡计、损害" }
+    ],
+    core: "deception for gain",
+    ety: "Latin fraus/fraudis = deceit or trickery; fraud is harmful deception for unfair gain.",
+    mem: "fraud 是披着真实外衣的骗局，目标是骗取利益。",
+    cmp: "fraud is serious deceit for gain; scam is a scheme; deception is broader; forgery is making false documents or signatures.",
+    read: "fraud 常出现在 legal, financial, tax, accounting, identity 语境中。",
+    one_en: "Fraud is deliberate deception used to gain something unfairly.",
+    one_cn: "fraud 是欺诈、骗局，也可指骗子或冒牌货。",
+    hook: "fraud = falsehood used for unfair gain."
+  }
+]);

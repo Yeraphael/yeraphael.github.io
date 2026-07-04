@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "bridge",
+    core_en: "bridge = a structure or connection that carries people, ideas, or things across a gap",
+    core_cn: "bridge 的核心不是只记“桥”，而是“跨过间隔、把两边连起来的东西”。",
+    etymology_en: "From Old English brycg 'bridge', from a Germanic word for a structure laid across water, a road, or a gap. The older root is not securely explained, so the safe memory is the concrete image: something built across a separation so movement becomes possible.",
+    etymology_cn: "bridge 来自古英语 brycg，意思就是桥，属于日耳曼语传统。更深词源并不十分确定，所以不要硬拆成现代部件。最可靠的核心画面是：河流、峡谷、道路或人与人之间有一条 gap，bridge 被架在中间，让原本分开的两边可以通行、交流、连接。",
+    memory_cn: "记 bridge 时，先想一条河把两岸隔开。桥不是岸本身，而是跨在中间的连接结构。于是 bridge 也可以引申为 bridge the gap 弥合差距，bridge cultures 连接文化，bridge theory and practice 连接理论与实践。",
+    extension_cn: "bridge over a river 横跨河流的桥；bridge the gap 弥合差距；a bridge between cultures 文化之间的桥梁；bridge loan 过桥贷款；bridging course 衔接课程。计算机和通信里 bridge 也可指连接网络的设备或机制。",
+    example_en: "Education can serve as a bridge between rural communities and new economic opportunities.",
+    example_cn: "教育可以成为连接乡村社区和新经济机会的桥梁。",
+    components: [
+      { part: "bridge", en: "Old English/Germanic word for a structure across a gap", cn: "古英语/日耳曼语中跨越间隔的结构" }
+    ],
+    core: "connection across a gap",
+    ety: "bridge < Old English brycg = bridge. Deeper origin is uncertain; keep the concrete image of a structure laid across separation.",
+    mem: "两岸之间有 gap，bridge 架过去，让人和事能通起来。",
+    cmp: "bridge 强调跨越间隔的连接；link 更泛指联系；connection 是连接关系；crossing 可指过河点或交叉处，不一定是桥。",
+    read: "阅读中 bridge 经常是抽象动词：bridge a gap/divide = 弥合差距；bridge theory and practice = 连接理论和实践。",
+    one_en: "A bridge lets movement happen across a gap.",
+    one_cn: "bridge 是跨过间隔、把两边接通的结构或方法。",
+    hook: "across a gap"
+  },
+  {
+    word: "grass",
+    core_en: "grass = low green plants with narrow leaves that cover fields, lawns, and pastures",
+    core_cn: "grass 的核心是“贴地生长、成片覆盖地面的窄叶绿色植物”，也就是草。",
+    etymology_en: "From Old English græs/gærs 'grass, herb', from Proto-Germanic *grasam. It is related to older Germanic words for growing vegetation; the exact deeper origin is not fully secure. The stable image is green growth that covers the ground.",
+    etymology_cn: "grass 来自古英语 græs / gærs，源自原始日耳曼语 *grasam，指草、草本植物。更深来源没有必要硬拆，但它和“生长的绿色植物”这一日耳曼语画面相关。grass 不是一棵树那种高大植物，而是低矮、窄叶、常常成片铺在地面上的绿色覆盖。",
+    memory_cn: "记 grass 时，想象操场、草坪、牧场：不是一株单独的植物，而是一层绿色地毯。牛羊吃 grass，人坐在 grass 上，城市公园铺 grass，生态文章里也会用 grassland 草原。",
+    extension_cn: "green grass 绿草；grassland 草原；lawn grass 草坪草；grass roots 草根、基层；grass-roots movement 基层运动；the grass is greener 另一边看起来更好。grass 也可在口语中有其他特殊含义，考试里主要掌握植物义和 grass-roots。",
+    example_en: "After the rain, the dry field was soon covered with fresh grass.",
+    example_cn: "雨后，干枯的田地很快长满了新草。",
+    components: [
+      { part: "grass", en: "old Germanic word for low green vegetation", cn: "古日耳曼语中低矮绿色植被" }
+    ],
+    core: "green ground-covering vegetation",
+    ety: "grass < Old English græs/gærs < Proto-Germanic *grasam. The safe core is low green growth covering land.",
+    mem: "把地面铺成绿色地毯的窄叶植物，就是 grass。",
+    cmp: "grass 是草；lawn 是修剪过的草坪区域；weed 是杂草；herb 是草本植物或香草；grassland 是草原生态区域。",
+    read: "grass-roots/grassroots 是阅读高频引申，指社会基层，因为草根在地面最底层。",
+    one_en: "Grass is the low green cover of fields, lawns, and pastures.",
+    one_cn: "grass 是贴地成片生长的绿色覆盖。",
+    hook: "green ground cover"
+  },
+  {
+    word: "slave",
+    core_en: "slave = a person legally or forcibly treated as property and made to work without freedom",
+    core_cn: "slave 的核心是“被剥夺自由、被当作财产支配的人”，也就是奴隶。",
+    etymology_en: "From Old French esclave, Medieval Latin sclavus, originally 'Slav'. In the early medieval period many Slavic people were captured and sold in European slave markets, so the ethnic name Slav became a word for an enslaved person. This history is important but should be handled carefully: the modern word names a condition of unfreedom, not an ethnicity.",
+    etymology_cn: "slave 来自古法语 esclave，深层是中世纪拉丁语 sclavus，最初与 Slav（斯拉夫人）有关。中世纪早期欧洲奴隶贸易中，许多斯拉夫人被俘虏并贩卖，于是民族名 Slav 在西欧语言中逐渐变成“奴隶”的词。这不是说现代 slave 指某个民族，而是说明这个词背后有真实的欧洲历史创伤：人被剥夺自由、变成他人的财产。",
+    memory_cn: "记 slave 时，不要只背“奴隶”两个字，要看到一个人失去自主权：劳动、身体、迁徙和生活都被别人控制。美国历史里的 slavery 尤其指跨大西洋奴隶贸易和种植园制度，这是理解 slave, slavery, abolition 的重要背景。",
+    extension_cn: "slave trade 奴隶贸易；slavery 奴隶制；enslave 使成奴隶；abolish slavery 废除奴隶制；a slave to fashion 被时尚支配的人；work like a slave 拼命工作。比喻义要注意语气，正式写作中避免轻率使用。",
+    example_en: "The abolitionists argued that no human being should be treated as a slave.",
+    example_cn: "废奴主义者主张，任何人都不应被当作奴隶对待。",
+    components: [
+      { part: "Slav/sclavus", en: "historical ethnic name that became associated with enslaved people in medieval Europe", cn: "中世纪欧洲语境中由斯拉夫人名称转化出的奴隶称呼" }
+    ],
+    core: "person deprived of freedom and treated as property",
+    ety: "slave < Old French esclave < Medieval Latin sclavus, originally Slav, because many Slavs were enslaved in medieval Europe.",
+    mem: "slave 的词源背后是历史上真实的人口掠夺：人被当成财产买卖，失去自由。",
+    cmp: "slave 指奴隶；servant 是仆人，不等于奴隶；worker 是劳动者；captive 是俘虏，可能但不一定成为奴隶。",
+    read: "阅读中 slave/slavery 常连接 abolition, civil rights, colonialism, labor, race。美国历史语境尤其敏感而重要。",
+    one_en: "A slave is a human being forced into unfreedom and treated as property.",
+    one_cn: "slave 是被剥夺自由并被当作财产支配的人。",
+    hook: "Slav history -> slavery"
+  },
+  {
+    word: "privilege",
+    core_en: "privilege = a special right, advantage, or permission given to a person or group",
+    core_cn: "privilege 的核心是“只给某些人的特殊权利或优势”，也就是特权、优先权。",
+    etymology_en: "From Old French privilege, from Latin privilegium 'law applying to one person', from privus 'private, individual' + lex/leg- 'law'. The original idea is a private law or special legal treatment, then any special advantage not available to everyone.",
+    etymology_cn: "privilege 来自古法语 privilege，深层是拉丁语 privilegium：privus（私人的、个别的）+ lex / leg-（法律）。原始画面是“只适用于某个人或某群人的法律 / 特别待遇”。所以 privilege 不只是“好处”，而是带有排他性：别人没有，你有。",
+    memory_cn: "记 privilege 时，想象一扇普通人不能进的门，只有拿特殊通行证的人能进去。这张通行证就是 privilege。它可以是法律权利、社会优势、会员权限，也可以是现代讨论中的阶层、性别、种族等结构性优势。",
+    extension_cn: "special privilege 特权；legal privilege 法律特权；privileged class 特权阶层；access privilege 访问权限；it is a privilege to... 很荣幸能……；underprivileged 弱势的、贫困的。注意 privilege 可中性也可带批判意味。",
+    example_en: "Access to high-quality education should be a right, not a privilege.",
+    example_cn: "接受高质量教育应当是一项权利，而不是一种特权。",
+    components: [
+      { part: "privus", en: "private, individual", cn: "私人的、个别的" },
+      { part: "lex/leg-", en: "law", cn: "法律" }
+    ],
+    core: "private/special right",
+    ety: "privilege < Latin privilegium = a law for a private person, from privus private + lex law.",
+    mem: "一条法律或通行证只给少数人开门：privilege。",
+    cmp: "privilege 是特殊权利/优势；right 更强调普遍应有的权利；advantage 是优势，不一定制度化；permission 是许可。",
+    read: "privilege 在社会议题中常指结构性优势；在礼貌表达中 it is a privilege to do sth = 做某事很荣幸。",
+    one_en: "Privilege is a private or special right not shared by everyone.",
+    one_cn: "privilege 是只给某些人的特殊权利或优势。",
+    hook: "private law"
+  },
+  {
+    word: "restore",
+    core_en: "restore = to bring something back to a former condition, place, owner, or strength",
+    core_cn: "restore 的核心是“把东西放回原来的状态 / 位置 / 所属”，所以是恢复、归还、修复。",
+    etymology_en: "From Old French restorer, from Latin restaurare 'to renew, rebuild, restore'. It is related to re- 'again/back' and a root associated with standing or setting up. The practical image is making something stand again or return to its former order.",
+    etymology_cn: "restore 来自古法语 restorer，深层是拉丁语 restaurare，意思是更新、重建、恢复。可以把它理解为 re-（再次、回去）+ 与“站立 / 建立”相关的词源线：让倒下、损坏、失去秩序的东西重新站起来，回到原本应有的状态。",
+    memory_cn: "记 restore 时，想象一座旧教堂被火烧坏，工匠按原貌修复；或者电脑系统崩溃后 restore backup 恢复备份。restore 不只是 repair 修一下，而是强调“回到原状态”。",
+    extension_cn: "restore order 恢复秩序；restore confidence 恢复信心；restore a building 修复建筑；restore data 恢复数据；restore rights 恢复权利；restoration 修复、复辟、恢复。历史里的 Restoration 可指王政复辟。",
+    example_en: "The museum spent ten years restoring the damaged painting.",
+    example_cn: "博物馆花了十年修复这幅受损的画。",
+    components: [
+      { part: "re-", en: "again, back", cn: "再次、回到" },
+      { part: "restaurare", en: "to renew, rebuild, restore", cn: "更新、重建、恢复" }
+    ],
+    core: "bring back to former state",
+    ety: "restore < Latin restaurare = renew/rebuild/restore, with the re- sense of again/back and the image of setting something up again.",
+    mem: "坏掉的建筑、秩序、信心、数据，被重新放回原来的样子：restore。",
+    cmp: "restore 强调恢复原状；repair 强调修理损坏；recover 可指恢复健康或找回；return 强调回来/归还；renew 强调更新。",
+    read: "restore 常搭配 order, confidence, balance, rights, building, data。重点看“恢复到以前的状态”。",
+    one_en: "To restore is to bring something back to its former condition or place.",
+    one_cn: "restore 是把失去、损坏或混乱的东西带回原状。",
+    hook: "back to former state"
+  },
+  {
+    word: "upset",
+    core_en: "upset = to disturb, overturn, or make someone unhappy",
+    core_cn: "upset 的核心是“把原来的稳定状态弄翻、弄乱”，所以可表示打翻、扰乱、使难过。",
+    etymology_en: "From up + set. The older physical sense is to set up or overturn, with the image of something being tipped out of its normal position. From physical overturning came emotional disturbance and disruption of plans or expectations.",
+    etymology_cn: "upset 是 up + set 形成的词。早期有“竖起、翻倒、使倾覆”的物理画面：原本平稳放着的东西被弄翻了。后来这个“失去平衡”的画面进入心理和计划层面：心情被打乱是 upset，安排被扰乱也是 upset，比赛爆冷也是 upset。",
+    memory_cn: "记 upset 时，想象桌上的杯子被碰倒，水洒得到处都是。杯子失去平衡是物理 upset；心情被一句话弄乱是 emotional upset；强队被弱队击败，是结果秩序被翻倒。",
+    extension_cn: "feel upset 感到难过；upset the plan 打乱计划；stomach upset 胃部不适；an election upset 选举爆冷；upset victory 爆冷胜利；upsetting 令人不安的。upset 作形容词时重音常在前，作动词语境看句子。",
+    example_en: "The sudden change in schedule upset many students.",
+    example_cn: "日程的突然改变打乱了许多学生的安排，也让他们不安。",
+    components: [
+      { part: "up", en: "upward or out of normal position", cn: "向上、离开正常位置" },
+      { part: "set", en: "put, place, fix", cn: "放置、安置、固定" }
+    ],
+    core: "overturn stable order",
+    ety: "upset = up + set. The physical image is something set out of position or overturned, then mental or social disturbance.",
+    mem: "杯子被碰翻，稳定状态被打乱：这就是 upset 的所有义项核心。",
+    cmp: "upset 可指难过或扰乱；sad 只偏悲伤；disturb 偏打扰/扰乱；overturn 更物理或制度性推翻；disrupt 强调中断流程。",
+    read: "阅读里 upset 不一定是“沮丧”，也可能是 upset the balance/order/plan = 打破平衡或秩序。",
+    one_en: "Upset means a stable state has been tipped out of order.",
+    one_cn: "upset 是稳定状态被翻倒、打乱，所以人会难过，计划会乱。",
+    hook: "set out of position"
+  },
+  {
+    word: "counterpart",
+    core_en: "counterpart = a person or thing that has the same role or position as another in a different place or system",
+    core_cn: "counterpart 的核心是“在另一边对应的那一位 / 那个部分”，所以是对应的人或物。",
+    etymology_en: "From counter- 'corresponding, opposite' + part. In older legal and document use, a counterpart could be a duplicate or corresponding part of a document. The modern sense is a matching role on the other side: one part corresponds to another part.",
+    etymology_cn: "counterpart 来自 counter-（相对的、对应的）+ part（部分）。早期在法律和文件语境里，counterpart 可以指对应副本或相配的一份文件。现代最常见意思是：不同国家、组织、系统中承担同样角色的人或物。比如中国部长的 American counterpart，就是美国那边职责相当的人。",
+    memory_cn: "记 counterpart 时，想象一张左右对照表：左边是中国公司 CEO，右边是美国公司 CEO；左边是英国财政大臣，右边是美国财政部长。两边位置不同，但功能对应，这个“另一边的对应项”就是 counterpart。",
+    extension_cn: "foreign counterpart 外国同行；American counterpart 美国对应官员/同行；male/female counterpart 男性/女性对应者；counterpart funding 配套资金；counterpart in another country 另一国家的对应人员。常用于政治、外交、机构比较。",
+    example_en: "The minister met his French counterpart to discuss climate policy.",
+    example_cn: "这位部长会见了法国对应官员，讨论气候政策。",
+    components: [
+      { part: "counter-", en: "opposite, corresponding", cn: "相对的、对应的" },
+      { part: "part", en: "a portion, role, or share", cn: "部分、角色、份额" }
+    ],
+    core: "corresponding part/person",
+    ety: "counterpart = counter- corresponding/opposite + part. It is the matching part on the other side.",
+    mem: "左右两栏对照，另一边和你职责相当的那一项：counterpart。",
+    cmp: "counterpart 强调对应角色；colleague 是同事；peer 是同辈/同级；equivalent 是等价物，更抽象。",
+    read: "counterpart 常出现在国际比较和组织对照中，翻译成“对应方/同行/职能相当者”比死译“对等物”自然。",
+    one_en: "A counterpart is the matching role or part on the other side.",
+    one_cn: "counterpart 是另一系统里和它对应的人或物。",
+    hook: "corresponding part"
+  },
+  {
+    word: "accelerate",
+    core_en: "accelerate = to make something move, happen, or develop faster",
+    core_cn: "accelerate 的核心是“让速度变快”，可指运动、进程、增长、变化加速。",
+    etymology_en: "From Latin accelerare 'to hasten', from ad- 'to, toward' + celer 'swift, quick'. The root celer also appears in celerity. Accelerate is literally to move toward quickness.",
+    etymology_cn: "accelerate 来自拉丁语 accelerare，意思是使加快、催促。结构是 ad-（朝向）+ celer（快的、迅速的）。所以它的词源核心非常直观：把某事推向 faster / quicker 的状态。现代可用于汽车加速，也可用于经济增长、技术变化、衰老、气候变化等抽象过程。",
+    memory_cn: "记 accelerate 时，想象脚踩油门，车速表指针往上走。然后把这个画面搬到抽象世界：technology accelerates change，policy accelerates reform，warming accelerates ice loss。",
+    extension_cn: "accelerate growth 加速增长；accelerate the process 加快进程；accelerate innovation 加速创新；acceleration 加速度、加速；accelerator 加速器、孵化器；decelerate 减速。物理里 acceleration 是速度变化率。",
+    example_en: "New technology can accelerate the spread of information.",
+    example_cn: "新技术可以加速信息传播。",
+    components: [
+      { part: "ad-/ac-", en: "to, toward", cn: "朝向、使趋于" },
+      { part: "celer", en: "swift, quick", cn: "快的、迅速的" }
+    ],
+    core: "make quicker",
+    ety: "accelerate < Latin accelerare = hasten, from ad- toward + celer swift. Literally, push toward speed.",
+    mem: "脚踩油门，把车、进程、变化都推向更快：accelerate。",
+    cmp: "accelerate 强调加快速度；speed up 更口语；hasten 偏促使某事更早发生；expedite 偏正式地加快流程。",
+    read: "阅读中 accelerate 常带中性或负面后果，要看对象：accelerate innovation 是好，accelerate climate change 是坏。",
+    one_en: "To accelerate is to push something toward greater speed.",
+    one_cn: "accelerate 是把事情推向更快的速度。",
+    hook: "ad + celer = toward quickness"
+  },
+  {
+    word: "era",
+    core_en: "era = a long period of history marked by a particular feature, event, or way of life",
+    core_cn: "era 的核心是“被某个特征标记出来的一段历史时间”，也就是时代、纪元。",
+    etymology_en: "From Late Latin aera/era 'an era, fixed point in time, number used for chronology'. Its earlier origin is debated, possibly connected with Latin aes 'copper, money, counters' in reckoning, but this is not fully secure. The practical meaning is a time span counted or recognized from a defining point.",
+    etymology_cn: "era 来自晚期拉丁语 aera / era，指纪年、时代、时间计算中的固定起点。更早来源有争议，有说法把它和拉丁语 aes（铜、钱、计数用物）联系起来，但不必硬记。最稳的理解是：历史被某个标志性起点或特征切成一段，这一段就叫 era。",
+    memory_cn: "记 era 时，想象历史书上的分段标题：the Victorian era 维多利亚时代，the digital era 数字时代，the post-war era 战后时代。era 不是一天两天，而是有共同特征的一整段时间。",
+    extension_cn: "modern era 现代时代；digital era 数字时代；post-war era 战后时代；Victorian era 维多利亚时代；a new era 新时代；era of globalization 全球化时代。常用于历史、科技、社会变迁文章。",
+    example_en: "The invention of the internet marked the beginning of a new era in communication.",
+    example_cn: "互联网的发明标志着传播新时代的开始。",
+    components: [
+      { part: "era/aera", en: "chronological period or fixed point for reckoning time", cn: "纪年时段或时间计算起点" }
+    ],
+    core: "marked historical period",
+    ety: "era < Late Latin aera/era = chronological reckoning or period; deeper origin debated, so remember a time span defined by a marker.",
+    mem: "历史像书一样分章，每一章有自己的标志和气质，这一章就是 era。",
+    cmp: "era 强调有特征的历史时期；age 也指时代但可更宽泛或文化感更强；period 更中性；epoch 更正式、宏大。",
+    read: "era 常和 new, modern, digital, post-war, industrial 搭配，表示社会进入了某种新阶段。",
+    one_en: "An era is a chapter of history marked by a defining feature.",
+    one_cn: "era 是被某个特征划出来的一章历史时间。",
+    hook: "history chapter"
+  },
+  {
+    word: "false",
+    core_en: "false = not true, not real, or not faithful to what is correct",
+    core_cn: "false 的核心是“偏离真实或正确”，所以是假的、错误的、不真实的。",
+    etymology_en: "From Old French fals, from Latin falsus 'deceived, erroneous, false', past participle of fallere 'to deceive, disappoint, escape notice'. The root image is deception or failure of truth: something leads you away from what is real.",
+    etymology_cn: "false 来自古法语 fals，深层是拉丁语 falsus，意思是被欺骗的、错误的、假的，是 fallere（欺骗、使失望、逃过注意）的过去分词。词源核心是“让人离开真实”：false statement 是不真实陈述，false hope 是会落空的希望，false alarm 是并无真实危险的警报。",
+    memory_cn: "记 false 时，想象路牌把你指向错误方向。它不一定总是主观撒谎，也可能只是事实不成立、外表像真的但不是。false teeth 假牙，false assumption 错误假设，false friend 语言学习中的假朋友。",
+    extension_cn: "false information 虚假信息；false belief 错误信念；false alarm 虚惊；false hope 虚假的希望；false teeth 假牙；falsify 篡改、伪造；falsehood 谎言、虚假。注意 false 和 wrong 都可译“错”，但 false 更强调不真实。",
+    example_en: "The theory was based on a false assumption about human behavior.",
+    example_cn: "这个理论建立在一个关于人类行为的错误假设之上。",
+    components: [
+      { part: "fallere", en: "to deceive, disappoint, escape notice", cn: "欺骗、使失望、逃过注意" },
+      { part: "falsus", en: "deceived, erroneous, false", cn: "被欺骗的、错误的、假的" }
+    ],
+    core: "away from truth",
+    ety: "false < Latin falsus < fallere = deceive. The word names what misleads away from truth or reality.",
+    mem: "看起来像真的，却把你带离真实：false。",
+    cmp: "false 强调不真实；wrong 强调不正确；fake 强调伪造或冒充；artificial 强调人造，不一定假；mistaken 强调误以为。",
+    read: "阅读中 false 常修饰 assumption, belief, impression, claim, alarm。false alarm 是虚惊，不是错误闹钟。",
+    one_en: "False means misleadingly away from truth or reality.",
+    one_cn: "false 是偏离真实、会误导人的假或错。",
+    hook: "fallere = deceive"
+  }
+]);

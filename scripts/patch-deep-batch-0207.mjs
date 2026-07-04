@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "onto",
+    core_en: "onto = moving to a position on the surface of something, or becoming directed toward a target.",
+    core_cn: "onto 的核心是“到……上面去；贴到某个面/目标上”。它不是静止的 on，而是带有方向感的“上去、接上、对准”。",
+    etymology_en: "onto is a later compound of on + to. On gives the idea of contact, support, or position; to gives movement toward a goal. Together they express motion into contact: to a place on something. The form became common in modern English; older English often wrote on to as two words.",
+    etymology_cn: "onto 不是古老单词，而是 on + to 合成出来的现代介词/副词。on 表示“在上、接触、依附”，to 表示“朝向、到达”。合起来就是“朝某个表面/目标移动，并最终落到它上面”。所以 onto 的画面感比 on 更强：on 是已经在上面，onto 是正在上去。",
+    memory_cn: "记 onto 时，不要只背“在……上”。你要想象一个人跳到桌子上：He jumped onto the table. 这个 jump 说明原来不在桌上，动作完成后才“到桌面上”。onto 的精髓就是“方向 + 接触”。",
+    extension_cn: "onto 还可表示“意识到、发现、盯上”。比如 The police are onto him. 不是警察站到他身上，而是“警察已经把注意力对准他、发现他的线索”。这种引申仍然来自“to a target”的方向感。",
+    example_en: "The cat leapt onto the wall and disappeared into the garden.",
+    example_cn: "那只猫跳到墙上，然后消失在花园里。",
+    components: [
+      { part: "on", en: "in contact with or supported by a surface", cn: "在表面上；接触、依附" },
+      { part: "to", en: "toward and reaching a goal", cn: "朝向并到达某个目标" }
+    ],
+    core: "movement toward contact with a surface or target",
+    ety: "on + to: not a hidden classical root, but a transparent English compound.",
+    mem: "把球扔到屋顶上：it goes to the roof and ends on it. 这就是 onto。",
+    cmp: "on 是静态位置：The book is on the desk. onto 是动态到达：Put the book onto the desk. on to 可分开写，常表示继续做某事，如 move on to the next topic；onto 更像一个整体介词。",
+    read: "阅读里看到 onto，要先判断是否有动作方向。如果动词是 jump, climb, put, load, transfer，onto 多半是“到……上面”。如果是 be onto someone/something，则常是“发现、盯上、掌握线索”。",
+    one_en: "onto = to a point where something is on or directed at a target.",
+    one_cn: "onto = 朝某处去，并落到/对准那个目标。",
+    hook: "on 是在上面，to 是朝过去；onto 就是“朝过去并贴上去”。"
+  },
+  {
+    word: "proud",
+    core_en: "proud = feeling dignity, satisfaction, or high self-regard.",
+    core_cn: "proud 的核心是“把自己或某件事看得高、有价值”。它可以是正面的自豪，也可以是负面的骄傲自大。",
+    etymology_en: "proud came through Old French prud/prod, meaning brave, valiant, excellent, and is connected with Late Latin prode/prodesse, useful or advantageous. In English the meaning moved between noble self-worth and excessive self-importance. That double edge remains today.",
+    etymology_cn: "proud 来自古法语 prud/prod，原义接近 brave, valiant, excellent，即勇敢、优秀、有价值。更深处常联系到拉丁语 prodesse/prode，表示“有用、有益”。进入英语后，它一方面保留“值得尊敬、值得自豪”，另一方面发展出“自视过高、傲慢”。所以 proud 天生有两面：可以是健康的尊严，也可以是膨胀的自我。",
+    memory_cn: "记 proud 不要只记“骄傲”。你要记成“心里把某件事举高”。父母说 I am proud of you，是把你的努力看得很高，是自豪。别人说 too proud to apologize，是把自己的面子抬得太高，不肯低头，就是傲慢。",
+    extension_cn: "proud 常和 of 连用：be proud of one's work/family/country。也可以修饰姿态：a proud look, a proud tradition。负面语境里，proud 接近 arrogant，但 proud 更强调自尊或自视很高，arrogant 更强调冒犯别人、看不起别人。",
+    example_en: "She was proud of the long hours she had spent rebuilding the old school.",
+    example_cn: "她为自己花了那么多时间重建那所旧学校而自豪。",
+    components: [
+      { part: "proud", en: "historically linked with worth, excellence, and high spirit", cn: "历史上和价值、优秀、高昂精神有关" }
+    ],
+    core: "a raised sense of worth",
+    ety: "Old French prud/prod: brave, excellent; later English kept both dignity and over-high self-regard.",
+    mem: "心里有一座台子：把成就放上去是自豪，把自己放得太高就是傲慢。",
+    cmp: "proud 可褒可贬；arrogant 基本贬义，强调盛气凌人；vain 强调爱慕虚荣、在意外表或赞美；dignified 强调有尊严但不一定自夸。",
+    read: "考研阅读里 proud 的情感色彩要看搭配。proud of sacrifice, achievement, heritage 通常褒义；too proud, proud refusal, proud contempt 往往转向贬义。",
+    one_en: "proud = holding someone or something high in one’s sense of worth.",
+    one_cn: "proud = 心里把某人/某事看得高；高得合适是自豪，高过头是傲慢。",
+    hook: "proud 的高度感：自豪是把价值举高，傲慢是把自己举太高。"
+  },
+  {
+    word: "relieve",
+    core_en: "relieve = to lift a burden, pain, pressure, duty, or need from someone.",
+    core_cn: "relieve 的核心是“把压在身上的东西抬走”。可以是缓解疼痛、减轻压力、解除职务，也可以是救济困境。",
+    etymology_en: "relieve comes from Old French relever, from Latin relevare: re- meaning again/back/up and levare meaning to lift, make light. The root lev- is the same family as levity and elevate. The deep image is lifting something heavy so that it becomes lighter.",
+    etymology_cn: "relieve 来自古法语 relever，源头是拉丁语 relevare。re- 有“再、回、向上”的感觉，levare 表示“举起、使变轻”，和 elevate、levity 里的 lev 同源。词源画面很清楚：某人被重物、痛苦、责任、贫困压住，relieve 就是把那份重量抬起来，让人轻一点。",
+    memory_cn: "你可以把 relieve 想成“把背包从肩上拿下来”。疼痛是一个重包，压力是一个重包，职责也是一个重包。The medicine relieved the pain = 药把疼痛这只重包拿走了一部分。",
+    extension_cn: "relieve sb of sth 很常见，既可表示“减轻某人的负担”，也可委婉表示“解除某人的职务”：He was relieved of his post. 名词 relief 既是“缓解”，也是“救济、救援”。relief work 就是灾后救济工作。",
+    example_en: "A short rest relieved the pressure in his chest, but it did not solve the illness.",
+    example_cn: "短暂休息缓解了他的胸口压力，但并没有解决疾病本身。",
+    components: [
+      { part: "re-", en: "again, back, upward, or away in Latin-derived words", cn: "拉丁来源词中常有再、回、向上、离开的感觉" },
+      { part: "levare / lev-", en: "to lift; to make light", cn: "举起；使变轻" }
+    ],
+    core: "lift away a burden",
+    ety: "Latin relevare = lift up, lighten; not merely feel better, but become less loaded.",
+    mem: "relieve = re + lev：把重量 levitate 一样抬起来，压力就轻了。",
+    cmp: "relieve 强调减轻负担；release 强调放开、释放；rescue 强调从危险中救出；comfort 强调安慰情绪，不一定真正减轻现实负担。",
+    read: "阅读里 relieve 的宾语很关键：pain, pressure, stress, burden 是缓解；poverty, victims 是救济；a person of duty/post 是解除职责。",
+    one_en: "relieve = lift away what weighs someone down.",
+    one_cn: "relieve = 把压住人的痛苦、压力、责任或困境抬走一点。",
+    hook: "lev 是轻，relieve 就是让人重新变轻。"
+  },
+  {
+    word: "tobacco",
+    core_en: "tobacco = a plant whose dried leaves are smoked, chewed, or processed for nicotine products.",
+    core_cn: "tobacco 的核心是“烟草植物及其干叶制品”。它不是单纯“香烟”，而是香烟、雪茄、烟斗等背后的植物材料。",
+    etymology_en: "tobacco entered European languages after contact with the Americas. Spanish tabaco was used for the plant or for smoking-related objects in Caribbean contexts; the deeper Indigenous source is debated, often linked to Taíno or related Caribbean terms. The exact path is not fully secure.",
+    etymology_cn: "tobacco 是典型的“新大陆词”。欧洲人到达美洲后接触到烟草和吸烟习俗，西班牙语 tabaco 进入欧洲语言，再进入英语。更深来源一般联系加勒比地区原住民语言，常说与 Taíno 等语言有关，但具体最初是指植物、烟卷，还是吸烟工具，学界并不完全一致。所以这里要记清：它不是拉丁/希腊词根词，而是殖民接触中进入英语的美洲物产词。",
+    memory_cn: "记 tobacco，可以联想到哥伦布之后的“哥伦布大交换”：土豆、玉米、番茄、可可、烟草等从美洲进入旧世界。tobacco 这个词本身就带着美洲原住民文化、欧洲殖民贸易和后来全球烟草产业的历史影子。",
+    extension_cn: "tobacco 指植物或烟草原料；cigarette 是卷烟，cigar 是雪茄，pipe tobacco 是烟斗烟丝。tobacco industry 是烟草行业，tobacco control 是控烟政策。考研阅读里它常和 health risks, addiction, regulation, advertising, taxes 等公共健康话题同现。",
+    example_en: "The report examined how tobacco advertising shaped public attitudes toward smoking.",
+    example_cn: "这份报告研究了烟草广告如何塑造公众对吸烟的态度。",
+    components: [
+      { part: "tobacco", en: "from Spanish tabaco, probably via Caribbean Indigenous contact; exact origin debated", cn: "来自西班牙语 tabaco，可能经加勒比原住民语言接触而来；深层来源有争议" }
+    ],
+    core: "the plant and dried leaves behind smoking products",
+    ety: "A contact-era American word, not a classical European root word.",
+    mem: "看到 tobacco，想“美洲作物进入全球贸易”：一片叶子改变了消费、税收、广告和公共健康。",
+    cmp: "tobacco 是原料/植物；cigarette 是产品；nicotine 是成瘾性化学物质；smoking 是行为。",
+    read: "阅读中 tobacco 很少只是植物学词，更多是公共健康、企业责任、广告监管、税收政策和成瘾问题的入口。",
+    one_en: "tobacco = the New World plant whose leaves became a global smoking product.",
+    one_cn: "tobacco = 从美洲走向全球的烟草植物和烟草原料。",
+    hook: "tobacco 不是一根烟，而是一片美洲叶子进入全球历史。"
+  },
+  {
+    word: "construct",
+    core_en: "construct = to build by putting parts together in an ordered way.",
+    core_cn: "construct 的核心是“把材料/要素按结构搭起来”。可以建房子，也可以构建理论、身份、意义。",
+    etymology_en: "construct comes from Latin construere: con- meaning together and struere meaning to pile, arrange, build. The root struere also appears in structure, instruction, destruction, and infrastructure. The original image is arranging pieces into a built form.",
+    etymology_cn: "construct 来自拉丁语 construere。con- 表示 together“在一起”，struere 表示 pile up, arrange, build“堆放、排列、建造”。同根词有 structure 结构、instruct 教导、destroy/destruction 破坏、infrastructure 基础设施。construct 的词源画面是：把一块块材料有秩序地堆叠、排列，最后形成一个结构。",
+    memory_cn: "不要只记 construct = 建造。它更像“搭结构”。建筑工人 construct a bridge，是把钢筋、水泥、桥墩组合成桥；学者 construct a theory，是把概念、证据、逻辑组合成理论。材料不同，本质一样：把零散部件组织成整体。",
+    extension_cn: "construct 作名词时常指“概念建构、理论构造物”：a social construct 社会建构物，比如某些身份、规范、角色不是自然固定的，而是社会共同塑造出来的。constructed identity 表示被文化、制度、语言塑造出的身份。",
+    example_en: "The researchers constructed a model to explain how social trust develops.",
+    example_cn: "研究者构建了一个模型，用来解释社会信任如何形成。",
+    components: [
+      { part: "con-", en: "together", cn: "共同、一起" },
+      { part: "struere / struct-", en: "to pile up, arrange, build", cn: "堆叠、排列、建造" }
+    ],
+    core: "build a structure from arranged parts",
+    ety: "Latin construere = pile together, build together.",
+    mem: "construct = con + struct：把东西一起搭成 structure。",
+    cmp: "build 最普通；construct 更正式，强调结构性和有计划地搭建；create 强调创造新事物，不一定有结构搭建；establish 强调建立制度、关系或事实。",
+    read: "考研里 construct 常用于抽象对象：construct a model, argument, identity, meaning。看到它要把“盖楼”的画面迁移到“搭理论/搭意义”。",
+    one_en: "construct = arrange parts into a meaningful structure.",
+    one_cn: "construct = 把零散要素搭成有结构的整体。",
+    hook: "struct 是结构，construct 就是把结构搭起来。"
+  },
+  {
+    word: "encounter",
+    core_en: "encounter = to meet or face someone or something, often unexpectedly or with difficulty.",
+    core_cn: "encounter 的核心是“迎面碰上”。可以是偶遇某人，也可以是遭遇问题、困难、反对。",
+    etymology_en: "encounter comes through Old French encontrer, from en- and contre/counter, meaning against or opposite. The deep image is coming face to face with something from the opposite direction. That is why encounter can feel accidental, confrontational, or challenging.",
+    etymology_cn: "encounter 来自古法语 encontrer，核心与 contre/counter“相对、反对、迎面”有关。en- 加上 counter 的方向感，构成“迎面对上”的画面。一个人从这边走，另一个人或一件事从对面来，双方撞到一起，这就是 encounter。所以它既能表示“偶然遇见”，也能表示“遭遇困难/阻力”。",
+    memory_cn: "记 encounter，要想象两条路上的人迎面相遇。meet 可以很普通、很安排；encounter 往往带一点“没料到”或“有阻力”的感觉。We encountered a problem 不是我们约了一个问题见面，而是问题迎面挡住了我们。",
+    extension_cn: "encounter 作名词也常见：a chance encounter 偶遇；a brief encounter 短暂相遇；an encounter with prejudice 遭遇偏见。学术阅读里 encounter 还可表示文化、文明、群体之间的接触。",
+    example_en: "During the field trip, the students encountered evidence that challenged their original theory.",
+    example_cn: "实地考察中，学生们遇到了挑战其原有理论的证据。",
+    components: [
+      { part: "en-", en: "in, into, or cause to be in", cn: "进入、处于、使进入某状态" },
+      { part: "counter / contre", en: "against, opposite, facing", cn: "相对、反向、迎面" }
+    ],
+    core: "come face to face with",
+    ety: "Old French encontrer: to meet against, to run into from the opposite side.",
+    mem: "en-counter：进入 counter 的位置，和东西迎面对上。",
+    cmp: "meet 中性，可计划也可偶然；encounter 常更书面，强调意外、困难或迎面遭遇；confront 更强，强调正面面对冲突；come across 偏口语，表示偶然发现。",
+    read: "阅读中 encounter 的宾语决定语气：encounter difficulties/resistance/problems 是遭遇；encounter people/cultures/evidence 是遇见或接触。",
+    one_en: "encounter = come face to face with someone or something.",
+    one_cn: "encounter = 迎面碰上，常带意外或困难感。",
+    hook: "counter 是对面；encounter 就是和对面的东西撞上。"
+  },
+  {
+    word: "overwhelm",
+    core_en: "overwhelm = to cover, defeat, or affect someone so strongly that they cannot resist or cope.",
+    core_cn: "overwhelm 的核心是“力量从上方/四面压过来，把人盖住、淹没、压垮”。",
+    etymology_en: "overwhelm is formed from over + whelm. Whelm is an old verb meaning to overturn, cover, or submerge; its deeper origin is Germanic and related forms are not always transparent in modern English. Over intensifies the covering or toppling. The original physical image is being covered by a wave, flood, or weight.",
+    etymology_cn: "overwhelm = over + whelm。over 表示“在上方、超过、压过”，whelm 是一个现在不常单独用的古老动词，意思是“翻覆、覆盖、淹没”，更深层属于日耳曼语背景，细节不宜硬拆。合起来的画面就是：一个大浪、一股重量或一支强大力量从上面压过去，把人完全盖住。后来从物理淹没引申为情绪压垮、任务太多、优势压倒。",
+    memory_cn: "记 overwhelm，最好的画面是海浪盖过头顶。邮件太多、压力太大、感动太强、军队太强，都像一阵浪把你盖住。I was overwhelmed by work = 工作量像浪一样把我淹没。",
+    extension_cn: "overwhelming 表示“压倒性的、巨大的”：overwhelming evidence 压倒性证据；an overwhelming majority 压倒性多数；overwhelmed 表示“被压得承受不了”，也可表示“感动得不知所措”。",
+    example_en: "New students can feel overwhelmed when every course demands a different way of thinking.",
+    example_cn: "新生在每门课程都要求不同思维方式时，可能会感到不知所措。",
+    components: [
+      { part: "over-", en: "above, beyond, excessively", cn: "在上、超过、过度" },
+      { part: "whelm", en: "to cover, overturn, or submerge; old Germanic verb", cn: "覆盖、翻覆、淹没；古老日耳曼动词" }
+    ],
+    core: "cover or crush by too much force",
+    ety: "over + whelm: a force goes over and covers completely.",
+    mem: "overwhelm = over 的大浪 whelm 过来，人被盖住。",
+    cmp: "overwhelm 强调超出承受能力；defeat 强调打败；flood 强调大量涌入；stress 强调压力状态，不一定达到压垮。",
+    read: "阅读里 overwhelm 常和 evidence, majority, pressure, emotion, workload, force 搭配。判断是“压倒性优势”还是“心理承受不了”，看主语和宾语。",
+    one_en: "overwhelm = cover someone with more force or feeling than they can handle.",
+    one_cn: "overwhelm = 力量/情绪/任务太多，像浪一样把人盖住。",
+    hook: "一股 over 的浪 whelm 过头顶，就是 overwhelm。"
+  },
+  {
+    word: "sponsor",
+    core_en: "sponsor = a person or organization that supports, funds, or formally takes responsibility for someone or something.",
+    core_cn: "sponsor 的核心是“站出来承诺支持”。可以是赞助资金，也可以是担保、发起、承担责任。",
+    etymology_en: "sponsor comes from Latin sponsor, from spondere, to pledge or promise solemnly. The same promise-root appears in respond, correspond, and spouse. The older idea is not merely paying money, but making a formal pledge on someone’s behalf.",
+    etymology_cn: "sponsor 来自拉丁语 sponsor，源头是 spondere，意思是“郑重承诺、保证”。这个词根还出现在 respond、correspond、spouse 等词的历史链条里。sponsor 最初的核心不是“给钱”这么窄，而是“我出面承诺支持/担保”。现代赞助商给活动出钱，本质上也是用资源为它背书、承担一部分责任。",
+    memory_cn: "记 sponsor 时，想象一个人站到台前说：这个项目我来支持。学校活动的 sponsor 出钱，移民/奖学金里的 sponsor 可能担保，议案的 sponsor 是发起人。形式不同，核心都是“承诺支持并把名字挂上去”。",
+    extension_cn: "sponsor a bill 是“发起一项法案”，不是给法案打广告；corporate sponsor 是企业赞助商；sponsorship 是赞助关系或资助。被赞助者可以说 be sponsored by...",
+    example_en: "The museum found a local company to sponsor its education program.",
+    example_cn: "博物馆找到一家本地公司赞助它的教育项目。",
+    components: [
+      { part: "spondere / spons-", en: "to pledge, promise solemnly", cn: "郑重承诺、担保" },
+      { part: "-or", en: "person or agent", cn: "行为者、承担者" }
+    ],
+    core: "one who pledges support",
+    ety: "Latin spondere = promise; sponsor = the person who promises support or responsibility.",
+    mem: "sponsor 不是只撒钱，而是站出来说“我承诺支持”。",
+    cmp: "sponsor 强调资助/担保/发起；supporter 更宽泛，可以只是支持者；donor 强调捐赠者；patron 常有长期资助艺术、学术或机构的意味。",
+    read: "看到 sponsor 要注意场景：商业活动里是赞助，法律政治里可译为发起，移民或申请场景里常是担保人。",
+    one_en: "sponsor = someone who formally promises support, money, or responsibility.",
+    one_cn: "sponsor = 出面承诺支持的人或机构。",
+    hook: "spons- 是承诺；sponsor 就是把承诺落到钱、名义或责任上。"
+  },
+  {
+    word: "truck",
+    core_en: "truck = a motor vehicle designed to carry goods, loads, or equipment.",
+    core_cn: "truck 的核心是“运货的车辆”。重点不是车好不好看，而是承载、运输、搬运。",
+    etymology_en: "truck has more than one historical strand. The vehicle sense developed from earlier meanings connected with small wheels, rollers, or carts, probably from Greek trokhos, wheel, through Latin and French forms. A separate older sense meant barter or exchange. For the modern word, the useful memory is wheels used for carrying loads.",
+    etymology_cn: "truck 的历史有几条线。现代“卡车”义来自更早“小轮、滚轮、推车”一类意思，常追到希腊语 trokhos“轮子”，经过拉丁/法语路径进入英语。另有一个较老的 truck 表示“交换、物物交易”，和卡车义不是今天记忆的主线。作为考研词，最有效的词源画面是：轮子下面托着货物移动。",
+    memory_cn: "记 truck，不要只记“卡车”这个中文标签。你要看到一组大轮子承托货物：家具、矿石、食品、设备都被装上去，从一个地方运到另一个地方。truck 的本质是 load + wheels。",
+    extension_cn: "truck 在美式英语中最常指卡车；英式英语常用 lorry。pickup truck 是皮卡；truck driver 是卡车司机；trucking industry 是货运行业。作动词 truck 可表示“用卡车运输”。",
+    example_en: "The factory uses electric trucks to move parts between buildings.",
+    example_cn: "工厂使用电动卡车在厂房之间运输零件。",
+    components: [
+      { part: "trokhos / truck", en: "wheel or wheeled carrying device in the vehicle line; exact historical path is complex", cn: "车辆义中和轮子、带轮搬运装置有关；历史路径较复杂" }
+    ],
+    core: "wheeled vehicle for carrying loads",
+    ety: "Remember the wheel/load line; avoid mixing it with the separate barter sense.",
+    mem: "truck = 大轮子托着货物走。",
+    cmp: "truck 美式常用；lorry 英式常用；van 通常是厢式小货车或面包车；trailer 是拖车/挂车部分；pickup 是带开放货斗的小型卡车。",
+    read: "阅读里 truck 常进入物流、供应链、能源、交通安全、劳工问题。不要把 truck 误解成普通 car，它承担的是货运功能。",
+    one_en: "truck = a wheeled vehicle built to carry loads.",
+    one_cn: "truck = 用轮子承载并运输货物的车。",
+    hook: "想 truck，就想 load on wheels。"
+  },
+  {
+    word: "equip",
+    core_en: "equip = to provide someone or something with the tools, knowledge, or resources needed for a task.",
+    core_cn: "equip 的核心是“配齐做事所需的装备/能力”。不只是给设备，也可以是让人具备知识、技能、心理准备。",
+    etymology_en: "equip came through French équiper, probably from Old Norse skipa, to arrange, fit out a ship, related to ship. The historical path is not perfectly simple, but the practical image is fitting out a vessel or person with everything needed before a journey or task.",
+    etymology_cn: "equip 经由法语 équiper 进入英语，常追到古诺尔斯语 skipa，意思与“安排、配备船只”有关，并和 ship 的历史背景有联系。细节路径不宜硬说成简单词根拆分，但记忆画面很强：船出海前要装好帆、绳索、食物、工具和人手，这叫 equip。后来扩展为给人、机构、实验室、军队、学生配备完成任务所需的一切。",
+    memory_cn: "记 equip，可以想象出海前的船。空船不能远航，必须把地图、食物、工具、武器、人员都配齐。A school equips students for life = 学校不是给学生一把螺丝刀，而是给他们面对生活的知识和能力。",
+    extension_cn: "equip sb with sth 表示“给某人配备某物”；equip sb for sth 表示“使某人为某事做好准备”。equipment 是不可数名词，表示设备、装备。well-equipped 表示装备完善的，也可形容人能力准备充分。",
+    example_en: "The course equips students with the skills they need to read academic articles critically.",
+    example_cn: "这门课程让学生具备批判性阅读学术文章所需的技能。",
+    components: [
+      { part: "equip", en: "via French; probably from a Norse verb connected with fitting out or arranging a ship", cn: "经法语而来，可能源于与配备船只、安排有关的古诺尔斯语动词" }
+    ],
+    core: "fit out with what is needed",
+    ety: "Think of fitting out a ship before a voyage; deeper path is complex but the image is secure.",
+    mem: "equip = 出发前把该带的都配齐。",
+    cmp: "equip 强调配备所需工具/能力；provide 强调提供；supply 强调供应物资；prepare 强调准备状态，不一定给具体装备。",
+    read: "考研中 equip 很常抽象化：education equips people with skills; technology equips researchers with tools。注意 with 和 for 的搭配。",
+    one_en: "equip = fit someone or something out for a task.",
+    one_cn: "equip = 把完成任务需要的东西和能力配齐。",
+    hook: "一艘船出海前被配齐，这就是 equip 的原始画面。"
+  }
+]);

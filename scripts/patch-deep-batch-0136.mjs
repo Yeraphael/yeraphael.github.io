@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "interpret",
+    core_en: "interpret = to explain meaning across words, signs, languages, or situations",
+    core_cn: "interpret 的核心是“把意义讲通”：解释文本、理解信号，也可以在两种语言之间口译。",
+    etymology_en: "From Latin interpretari, 'to explain, expound, translate', from interpres, 'agent, negotiator, explainer, translator'. The deeper formation is uncertain, but the historical core is someone who stands between sides and makes meaning understood.",
+    etymology_cn: "interpret 来自拉丁语 interpretari，意思是解释、阐明、翻译，名词 interpres 可指中介、谈判者、解释者、翻译者。更深构词细节有争议，不要硬拆成确定词根。可靠核心是“站在两边之间让意思通起来”：站在两种语言之间是口译，站在文本和读者之间是解释，站在数据和结论之间是解读。",
+    memory_cn: "记 interpret 时想象一个口译员站在两个人中间：一边说中文，一边说英文，他把意义传过去。interpret a poem 是解释诗；interpret data 是解读数据；interpret silence as anger 是把沉默理解为愤怒。",
+    extension_cn: "interpret 可作解释、理解、口译。translate 更偏书面或一般翻译；interpret 更强调现场口译或意义解读。interpretation 是解释、理解、演绎；interpreter 是口译员或解释器。阅读中 interpret evidence/data/results 很常见，不是翻译，而是解读。",
+    example_en: "Different readers may interpret the same story in different ways.",
+    example_cn: "不同读者可能会以不同方式解读同一个故事。",
+    components: [
+      { part: "interpres", en: "explainer; mediator; translator", cn: "解释者；中介；翻译者" },
+      { part: "interpretari", en: "explain; translate; expound", cn: "解释；翻译；阐明" }
+    ],
+    core: "interpret = make meaning understood.",
+    ety: "Latin interpretari = explain/translate；核心是站在中间把意义讲通。",
+    mem: "口译员站在两种语言中间，帮意义过桥。",
+    cmp: "interpret 强调解读/口译；translate 偏翻译；explain 是解释；understand 是理解。",
+    read: "interpret data/evidence 是解读；interpret for someone 是为某人口译；interpret as 是理解为。",
+    one_en: "To interpret is to explain or carry meaning from signs, words, data, or one language to another.",
+    one_cn: "interpret 是把文本、数据、信号或语言里的意义解释清楚、传达过去。",
+    hook: "interpret 像意义的中间人：让两边听懂。"
+  },
+  {
+    word: "lawyer",
+    core_en: "lawyer = a person trained to work with law and legal cases",
+    core_cn: "lawyer 的核心是“以法律为职业的人”：懂法律、处理案件、为当事人提供法律服务。",
+    etymology_en: "From law + -yer/-er. Law comes from Old English lagu, from Old Norse lag, 'something laid down, fixed rule', from leggja, 'to lay'. A lawyer is one who deals professionally with rules laid down by society.",
+    etymology_cn: "lawyer 来自 law + 表示人的后缀。law 来自古英语 lagu，并受古诺尔斯语 lag 影响，原义是“被放下、被确立的东西”，也就是社会放在那里必须遵守的规则。lawyer 就是专门处理这些“被确立规则”的人：解释法律、准备文件、出庭辩护、给法律建议。",
+    memory_cn: "记 lawyer 时想象社会把规则像石板一样 laid down 放在地上，所有人都要按它走。lawyer 就是熟悉这些规则路径的人。criminal lawyer 是刑事律师；corporate lawyer 是公司律师；lawyer for the defendant 是被告律师。",
+    extension_cn: "lawyer 是通称；attorney 在美国常指有资格代表客户行事的律师；barrister/solicitor 是英国等法系中的细分。legal 是法律的；lawful 是合法的；lawsuit 是诉讼。lawyer 不等于 judge，律师代表或服务当事人，法官裁判案件。",
+    example_en: "The family hired a lawyer to protect their legal rights.",
+    example_cn: "这家人聘请了一位律师来保护他们的合法权利。",
+    components: [
+      { part: "law / lag", en: "rule laid down", cn: "被确立下来的规则" },
+      { part: "-yer / -er", en: "person concerned with", cn: "从事……的人" }
+    ],
+    core: "lawyer = law worker.",
+    ety: "law 的老核心是 laid-down rule；lawyer 是专业处理这些规则的人。",
+    mem: "法律像铺好的规则路，lawyer 知道怎么走。",
+    cmp: "lawyer 律师通称；judge 法官；attorney 美式律师/代理人；legal advisor 法律顾问。",
+    read: "hire/consult a lawyer 是请律师；lawyer for sb 是某人的律师；legal rights 是法律权利。",
+    one_en: "A lawyer is a trained professional who advises, represents, or acts through the law.",
+    one_cn: "lawyer 是受过训练、用法律规则为人提供建议和代理的人。",
+    hook: "law 是 laid-down rules，lawyer 是规则专家。"
+  },
+  {
+    word: "nowadays",
+    core_en: "nowadays = in the present time, compared with the past",
+    core_cn: "nowadays 的核心是“现在这些日子里”：和过去相比的当今、现今。",
+    etymology_en: "A compound of now + a-days. The older expression now a days meant 'in these days now'.",
+    etymology_cn: "nowadays 是 now + a-days 合成的副词，老形式 now a days 字面就是“现在这些日子里”。它强调当前时代、当今社会，常带有和过去对比的意味：以前怎样，现在怎样。",
+    memory_cn: "记 nowadays 时想象日历翻到今天这一段时间：not just this second, but these present days。Nowadays, people shop online = 现如今人们网购；Nowadays, children face new pressures = 当今孩子面对新压力。",
+    extension_cn: "nowadays 多用于一般现在时，谈当前普遍情况。now 更强调此刻；today 可指今天或当今；these days 和 nowadays 接近，更口语。写作中 nowadays 可放句首，用逗号连接后文。",
+    example_en: "Nowadays, many people work from home several days a week.",
+    example_cn: "如今，许多人每周有几天在家办公。",
+    components: [
+      { part: "now", en: "at the present time", cn: "现在" },
+      { part: "days", en: "period of time; present days", cn: "日子；时期" }
+    ],
+    core: "nowadays = these present days.",
+    ety: "now + days，现代这些日子里。",
+    mem: "把日历翻到当今这一段：nowadays。",
+    cmp: "now 此刻；nowadays 当今；today 可今天也可当今；these days 更口语。",
+    read: "Nowadays 常用于今昔对比，后面多接一般现在时描述普遍现象。",
+    one_en: "Nowadays means in the present period of time, especially compared with earlier times.",
+    one_cn: "nowadays 是和过去相比的现今、当今这些日子。",
+    hook: "now + days：现在这些日子。"
+  },
+  {
+    word: "priority",
+    core_en: "priority = the state of coming before others in importance, time, or attention",
+    core_cn: "priority 的核心是“排在前面”：时间更早、重要性更高、处理顺序更优先。",
+    etymology_en: "From prior + -ity. Prior comes from Latin prior, 'former, earlier, previous, superior'. Priority is the condition of being earlier or more important.",
+    etymology_cn: "priority 来自 prior + -ity。prior 源自拉丁语 prior，意思是更早的、在前的、先前的，也可有更重要、更高级的感觉。priority 就是“处在前面这个状态”：先处理、先考虑、先得到资源。它不是普通 important，而是 important enough to come first。",
+    memory_cn: "记 priority 时想象任务清单上有一个项目被放到第一位并标红：先做它。top priority 是最高优先事项；give priority to education 是优先考虑教育；priority seat 是优先座。",
+    extension_cn: "prior to 表示在……之前；prioritize 是确定优先顺序；prioritization 是优先级排序。priority 可指时间上的优先权，也可指重要性上的优先事项。urgent 强调紧急，priority 强调排序靠前；important 强调重要但不一定先做。",
+    example_en: "Public health should be a top priority for every government.",
+    example_cn: "公共卫生应当是每个政府的最高优先事项。",
+    components: [
+      { part: "prior", en: "earlier; before; former", cn: "更早；在前；先前" },
+      { part: "-ity", en: "state or quality", cn: "状态；性质" }
+    ],
+    core: "priority = first-place importance.",
+    ety: "Latin prior = before/earlier；priority 是排在前面、优先处理的状态。",
+    mem: "清单第一位红色标记：这就是 priority。",
+    cmp: "priority 优先事项；importance 重要性；urgency 紧急性；preference 偏好。",
+    read: "top priority 最高优先级；give priority to 优先考虑；prior to 是在……之前。",
+    one_en: "Priority means being placed before others because of time, right, or importance.",
+    one_cn: "priority 是因为更早、更重要或更有权利而被放在前面。",
+    hook: "prior = before：priority 就是先做它。"
+  },
+  {
+    word: "military",
+    core_en: "military = related to soldiers, armies, and organized warfare",
+    core_cn: "military 的核心是“士兵和军队相关的”：军事的，军队的，也可作军方。",
+    etymology_en: "From Latin militaris, 'of soldiers or war', from miles, militis, 'soldier'.",
+    etymology_cn: "military 来自拉丁语 militaris，意思是士兵的、战争的，源头 miles/militis 是士兵。它的核心不是笼统的“力量”，而是组织化的士兵、军队、战争体系：military service 是兵役，military power 是军事实力，the military 是军方或军队。",
+    memory_cn: "记 military 时想象士兵按编制训练、行军、作战。military base 是军事基地；military training 是军事训练；military intervention 是军事干预；military technology 是军事技术。",
+    extension_cn: "military 可作形容词，也可作名词 the military。army 更具体指陆军或军队；military 是更广泛的军事体系，包括陆海空等。civilian 是平民的，与 military 相对。militant 是好战的、激进的，不等于 military。",
+    example_en: "The country increased military spending after the conflict.",
+    example_cn: "冲突之后，该国增加了军事开支。",
+    components: [
+      { part: "miles / milit-", en: "soldier", cn: "士兵" },
+      { part: "-ary", en: "related to", cn: "与……有关的" }
+    ],
+    core: "military = soldier/army-related.",
+    ety: "Latin miles = soldier；military 是士兵、军队和战争体系相关的。",
+    mem: "看到 military，就看到成建制的士兵和军队。",
+    cmp: "military 军事的/军队；army 陆军/军队；civilian 平民；militant 好战激进。",
+    read: "the military 是军方；military service 是兵役；military intervention 是军事干预。",
+    one_en: "Military means connected with soldiers, armed forces, or organized war.",
+    one_cn: "military 是与士兵、军队、武装力量和战争组织有关的。",
+    hook: "milit = soldier：military 就是士兵体系。"
+  },
+  {
+    word: "cope",
+    core_en: "cope = to manage and survive a difficult situation",
+    core_cn: "cope 的核心是“顶住并处理”：面对压力、困难或问题时设法应对。",
+    etymology_en: "From Old French couper/coper in the sense 'to strike, encounter', related to a noun cope meaning a blow or encounter; the deeper history is uncertain. The modern sense is managing an encounter with difficulty.",
+    etymology_cn: "cope 的来源较复杂，更深词源并不完全确定。它经古法语进入英语，早期有相遇、对抗、交锋的意味，可联想到遇到一击或一次冲突。现代 cope 的可靠核心是“面对困难并处理得下去”：不一定完美解决，但能撑住、能应付。",
+    memory_cn: "记 cope 时想象海浪打来，你不一定能让浪消失，但能站稳、调整呼吸、继续前进。cope with stress 是应对压力；cope with change 是应对变化；fail to cope 是应付不过来。",
+    extension_cn: "cope 常和 with 搭配：cope with problems/stress/loss。deal with 更宽泛，可处理任何事；handle 强调掌控处理；manage 强调设法做到；cope 更强调困难、压力下的承受和应对。",
+    example_en: "Many students find it hard to cope with exam pressure.",
+    example_cn: "许多学生发现很难应对考试压力。",
+    components: [
+      { part: "cope", en: "encounter and manage difficulty", cn: "面对并处理困难" }
+    ],
+    core: "cope = manage under pressure.",
+    ety: "来源有争议；历史上有相遇/交锋感，现代核心是顶住困难并应对。",
+    mem: "浪打过来，你站稳并继续走，这就是 cope。",
+    cmp: "cope with 强调困难中应对；deal with 处理；handle 掌控；solve 解决。",
+    read: "cope with stress/change/loss 是固定搭配；cope 不一定表示彻底解决。",
+    one_en: "To cope is to manage, endure, and function despite difficulty or pressure.",
+    one_cn: "cope 是在压力和困难中撑住并设法处理。",
+    hook: "cope 不是消灭海浪，而是在浪里站稳。"
+  },
+  {
+    word: "propose",
+    core_en: "propose = to put an idea, plan, name, or marriage offer forward",
+    core_cn: "propose 的核心是“把想法放到前面”：提出建议、提名，也可求婚。",
+    etymology_en: "From Old French proposer, from Latin proponere, from pro- 'forward, before' + ponere 'to put, place'.",
+    etymology_cn: "propose 来自拉丁语 proponere：pro- 是向前、在前，ponere 是放置。词源画面就是把某个东西放到大家面前让人考虑：把计划放出来是提议，把人名放出来是提名，把婚姻请求放到对方面前是求婚。",
+    memory_cn: "记 propose 时想象会议桌上有人把一张方案纸推到前面：Here is my proposal。propose a solution 是提出解决方案；propose changes 是建议修改；propose someone for a position 是提名某人；propose to someone 是向某人求婚。",
+    extension_cn: "proposal 是提案、建议或求婚；proposition 是命题、主张，也可指提议；purpose 虽然长得像，但另有“目标”线。suggest 更轻；propose 更正式，像把方案提交讨论；nominate 更明确是提名。",
+    example_en: "The committee proposed a new plan to reduce waste.",
+    example_cn: "委员会提出了一项减少浪费的新计划。",
+    components: [
+      { part: "pro-", en: "forward; before", cn: "向前；在前" },
+      { part: "ponere / pose", en: "put; place", cn: "放置" }
+    ],
+    core: "propose = put forward.",
+    ety: "pro + ponere，把东西放到前面，所以是提出、提名、求婚。",
+    mem: "把方案推到会议桌前方：propose。",
+    cmp: "propose 正式提出；suggest 建议较轻；offer 提供；nominate 提名。",
+    read: "propose a plan/solution 是提出；propose to sb 是求婚；proposal 是提案/求婚。",
+    one_en: "To propose is to put an idea, plan, person, or offer forward for consideration.",
+    one_cn: "propose 是把计划、想法、人选或婚姻请求放到对方面前。",
+    hook: "pro + pose：放到前面。"
+  },
+  {
+    word: "relative",
+    core_en: "relative = connected by relation, or considered in comparison with something else",
+    core_cn: "relative 的核心是“有关系的”：亲属是血缘关系，比较义是相对关系。",
+    etymology_en: "From Latin relativus, from relatus, past participle of referre, 'to carry back, refer, relate', from re- 'back' + ferre 'carry'.",
+    etymology_cn: "relative 来自拉丁语 relativus，深层和 refer/relation 同族，来自 re-（回、再）+ ferre（带、携带）。核心是把一件事带回到另一件事上，看它们之间的关系。作为名词，relative 是与你有家庭关系的人；作为形容词，relative 表示相对的，即意义或大小要放到另一个参照物里比较。",
+    memory_cn: "记 relative 时画两点之间的一条线。你和 cousin 之间有血缘线，所以他是 your relative；a relative advantage 是相对优势，要和别人比才成立；relative poverty 是相对贫困，要放在社会收入水平里看。",
+    extension_cn: "relation 是关系；relative 亲戚/相对的；relatively 是相对地、比较而言。absolute 是绝对的，与 relative 相对。考研阅读中 relative importance/value/income 常表示相对于其他因素或标准而言，不是“亲戚重要性”。",
+    example_en: "The value of money is relative to prices and living costs.",
+    example_cn: "金钱的价值与物价和生活成本相关，是相对的。",
+    components: [
+      { part: "re-", en: "back", cn: "回；再" },
+      { part: "ferre / lat", en: "carry; bring", cn: "带；携带" },
+      { part: "-ive", en: "having the nature of", cn: "具有……性质的" }
+    ],
+    core: "relative = relation-based.",
+    ety: "re + ferre，把一物带回另一物参照，所以是关系和相对。",
+    mem: "relative 就是一条关系线：连亲戚，也连比较对象。",
+    cmp: "relative 相对/亲戚；absolute 绝对；relation 关系；comparative 比较的。",
+    read: "relative to 表示相对于；a relative 是亲戚；relatively speaking 是相对而言。",
+    one_en: "Relative means based on relation or comparison, and a relative is a family relation.",
+    one_cn: "relative 是基于关系和比较的相对，也可指有亲属关系的人。",
+    hook: "relative 画的是关系线。"
+  },
+  {
+    word: "sex",
+    core_en: "sex = biological category, sexual activity, or the traits connected with reproduction",
+    core_cn: "sex 的核心是“生物性别与繁殖相关特征”：可指性别，也可指性行为。",
+    etymology_en: "From Latin sexus, 'sex, gender, division into male and female'. The deeper origin is debated; a traditional link to secare 'to cut/divide' is possible but uncertain.",
+    etymology_cn: "sex 来自拉丁语 sexus，意思是性别、男女之分。更深来源有争议，传统上有人把它和 secare（切开、分开）联系起来，理解为把生物分成雄性和雌性，但这不是绝对确定的结论。可靠核心是：sex 指与生物性别、繁殖系统和性行为有关的范畴。",
+    memory_cn: "记 sex 时不要只想到“性行为”。在阅读和社会科学里，sex 常指 biological sex，即生物性别；gender 更偏社会性别角色和身份。sex education 是性教育；sex differences 是性别差异；safe sex 是安全性行为。",
+    extension_cn: "sex 可指生物性别、性行为、性相关特征。male/female 更具体；gender 常用于社会文化身份；sexual 是性的；sexuality 是性取向、性特质或性意识。考研阅读里要根据 biological, social, health, education 等语境判断。",
+    example_en: "Researchers studied differences in health risks by age and sex.",
+    example_cn: "研究人员按年龄和生物性别研究健康风险差异。",
+    components: [
+      { part: "sexus", en: "sex; male/female division", cn: "性别；男女之分" },
+      { part: "secare (uncertain link)", en: "cut; divide", cn: "切开；分开（深层联系不确定）" }
+    ],
+    core: "sex = biological sex/reproductive category.",
+    ety: "Latin sexus = sex/gender division；更深是否来自“分开”有争议，应标记不确定。",
+    mem: "sex 首先是生物性别的分类，再扩展到性行为和性相关议题。",
+    cmp: "sex 偏生物性别/性行为；gender 偏社会性别；sexual 性的；sexuality 性特质/性取向。",
+    read: "by sex 常指按生物性别；sex education 是性教育；不要一律狭义译成性行为。",
+    one_en: "Sex refers to biological male/female categories and, by extension, sexual activity or traits.",
+    one_cn: "sex 指生物性别及与繁殖和性行为相关的内容。",
+    hook: "sexus 是男女之分：先记性别，再看语境是否指性行为。"
+  },
+  {
+    word: "pull",
+    core_en: "pull = to draw something toward oneself or in a chosen direction",
+    core_cn: "pull 的核心是“向自己或某方向拉”：用力牵引，也可引申为吸引力、影响力。",
+    etymology_en: "From Old English pullian, 'to pluck, draw, tug'. The deeper origin is uncertain, but the stable sense is drawing by force.",
+    etymology_cn: "pull 来自古英语 pullian，意思是拔、拉、拖、拽。更深来源并不确定，不要硬拆。它的稳定核心是用力把东西朝某个方向带过来：拉门、拉绳、拔草、拉开距离，也可抽象为吸引、影响、撤出。",
+    memory_cn: "记 pull 时想象双手抓住绳子往后用力。pull the door open 是把门拉开；pull a tooth 是拔牙；pull people together 是把人凝聚起来；economic pull 是经济吸引力。",
+    extension_cn: "pull 和 push 是反义：pull 向自己拉，push 向外推。pull out 可表示拔出、退出；pull off 可表示成功完成难事；pull through 可表示渡过难关。pull 也可作名词表示拉力、吸引力或影响力。",
+    example_en: "The child pulled his mother's hand and pointed at the window.",
+    example_cn: "孩子拉着妈妈的手，指向窗户。",
+    components: [
+      { part: "pullian", en: "pluck; draw; tug", cn: "拔；拉；拖拽" }
+    ],
+    core: "pull = draw by force.",
+    ety: "Old English pullian = pluck/draw/tug；核心是用力牵引。",
+    mem: "抓住绳子往自己这边拽，就是 pull。",
+    cmp: "pull 拉；push 推；drag 拖拽较重；draw 可拉也可吸引，更正式。",
+    read: "pull out 退出/拔出；pull off 成功做到；pull through 渡过难关。",
+    one_en: "To pull is to draw something toward oneself or along a direction with force.",
+    one_cn: "pull 是用力把东西朝自己或某个方向拉过来。",
+    hook: "pull 是抓住绳子往回拽。"
+  }
+]);

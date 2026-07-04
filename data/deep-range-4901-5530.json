@@ -1,0 +1,3782 @@
+[
+  {
+    "rank": 4901,
+    "word": "saint",
+    "meaning": "圣人",
+    "variants": ""
+  },
+  {
+    "rank": 4902,
+    "word": "sceptical",
+    "meaning": "怀疑的",
+    "variants": "skeptical"
+  },
+  {
+    "rank": 4903,
+    "word": "seventeen",
+    "meaning": "十七",
+    "variants": ""
+  },
+  {
+    "rank": 4904,
+    "word": "shiver",
+    "meaning": "发抖、哆嗦",
+    "variants": ""
+  },
+  {
+    "rank": 4905,
+    "word": "smuggle",
+    "meaning": "走私",
+    "variants": ""
+  },
+  {
+    "rank": 4906,
+    "word": "sneeze",
+    "meaning": "喷嚏",
+    "variants": ""
+  },
+  {
+    "rank": 4907,
+    "word": "sour",
+    "meaning": "酸的",
+    "variants": ""
+  },
+  {
+    "rank": 4908,
+    "word": "specimen",
+    "meaning": "标本",
+    "variants": ""
+  },
+  {
+    "rank": 4909,
+    "word": "spoon",
+    "meaning": "勺子",
+    "variants": ""
+  },
+  {
+    "rank": 4910,
+    "word": "stagnant",
+    "meaning": "停滞的",
+    "variants": ""
+  },
+  {
+    "rank": 4911,
+    "word": "stitch",
+    "meaning": "针脚、缝补",
+    "variants": ""
+  },
+  {
+    "rank": 4912,
+    "word": "stoop",
+    "meaning": "弯腰",
+    "variants": ""
+  },
+  {
+    "rank": 4913,
+    "word": "submarine",
+    "meaning": "潜水艇",
+    "variants": ""
+  },
+  {
+    "rank": 4914,
+    "word": "subtract",
+    "meaning": "减去",
+    "variants": ""
+  },
+  {
+    "rank": 4915,
+    "word": "suffice",
+    "meaning": "足够",
+    "variants": ""
+  },
+  {
+    "rank": 4916,
+    "word": "thrust",
+    "meaning": "推力",
+    "variants": ""
+  },
+  {
+    "rank": 4917,
+    "word": "torment",
+    "meaning": "折磨",
+    "variants": ""
+  },
+  {
+    "rank": 4918,
+    "word": "torrent",
+    "meaning": "激流",
+    "variants": ""
+  },
+  {
+    "rank": 4919,
+    "word": "trunk",
+    "meaning": "树干",
+    "variants": ""
+  },
+  {
+    "rank": 4920,
+    "word": "vicinity",
+    "meaning": "邻近",
+    "variants": ""
+  },
+  {
+    "rank": 4921,
+    "word": "violet",
+    "meaning": "紫色、紫罗兰",
+    "variants": ""
+  },
+  {
+    "rank": 4922,
+    "word": "wagon",
+    "meaning": "货车",
+    "variants": ""
+  },
+  {
+    "rank": 4923,
+    "word": "yawn",
+    "meaning": "呵欠",
+    "variants": ""
+  },
+  {
+    "rank": 4924,
+    "word": "fume",
+    "meaning": "烟",
+    "variants": ""
+  },
+  {
+    "rank": 4925,
+    "word": "parachute",
+    "meaning": "降落伞",
+    "variants": ""
+  },
+  {
+    "rank": 4926,
+    "word": "superfluous",
+    "meaning": "多余的",
+    "variants": ""
+  },
+  {
+    "rank": 4927,
+    "word": "turbine",
+    "meaning": "涡轮",
+    "variants": ""
+  },
+  {
+    "rank": 4928,
+    "word": "aerial",
+    "meaning": "天线",
+    "variants": "erial"
+  },
+  {
+    "rank": 4929,
+    "word": "brow",
+    "meaning": "眉毛",
+    "variants": ""
+  },
+  {
+    "rank": 4930,
+    "word": "defer",
+    "meaning": "推迟",
+    "variants": ""
+  },
+  {
+    "rank": 4931,
+    "word": "flare",
+    "meaning": "爆发、闪光",
+    "variants": ""
+  },
+  {
+    "rank": 4932,
+    "word": "humiliate",
+    "meaning": "使丢脸",
+    "variants": ""
+  },
+  {
+    "rank": 4933,
+    "word": "jealous",
+    "meaning": "嫉妒的",
+    "variants": ""
+  },
+  {
+    "rank": 4934,
+    "word": "massacre",
+    "meaning": "大屠杀",
+    "variants": ""
+  },
+  {
+    "rank": 4935,
+    "word": "monotonous",
+    "meaning": "单调的",
+    "variants": ""
+  },
+  {
+    "rank": 4936,
+    "word": "rejoice",
+    "meaning": "高兴",
+    "variants": ""
+  },
+  {
+    "rank": 4937,
+    "word": "sly",
+    "meaning": "狡猾的",
+    "variants": ""
+  },
+  {
+    "rank": 4938,
+    "word": "speciality",
+    "meaning": "专长",
+    "variants": ""
+  },
+  {
+    "rank": 4939,
+    "word": "strawberry",
+    "meaning": "草莓",
+    "variants": ""
+  },
+  {
+    "rank": 4940,
+    "word": "synthesis",
+    "meaning": "合成",
+    "variants": ""
+  },
+  {
+    "rank": 4941,
+    "word": "throne",
+    "meaning": "王位",
+    "variants": ""
+  },
+  {
+    "rank": 4942,
+    "word": "vanity",
+    "meaning": "虚荣心",
+    "variants": ""
+  },
+  {
+    "rank": 4943,
+    "word": "velocity",
+    "meaning": "速度",
+    "variants": ""
+  },
+  {
+    "rank": 4944,
+    "word": "wedge",
+    "meaning": "楔子",
+    "variants": ""
+  },
+  {
+    "rank": 4945,
+    "word": "allegiance",
+    "meaning": "效忠",
+    "variants": ""
+  },
+  {
+    "rank": 4946,
+    "word": "bronze",
+    "meaning": "青铜",
+    "variants": ""
+  },
+  {
+    "rank": 4947,
+    "word": "chalk",
+    "meaning": "粉笔",
+    "variants": ""
+  },
+  {
+    "rank": 4948,
+    "word": "commemorate",
+    "meaning": "纪念",
+    "variants": ""
+  },
+  {
+    "rank": 4949,
+    "word": "dumb",
+    "meaning": "愚蠢的",
+    "variants": ""
+  },
+  {
+    "rank": 4950,
+    "word": "elapse",
+    "meaning": "逝去",
+    "variants": ""
+  },
+  {
+    "rank": 4951,
+    "word": "generator",
+    "meaning": "发电机",
+    "variants": ""
+  },
+  {
+    "rank": 4952,
+    "word": "ham",
+    "meaning": "火腿",
+    "variants": ""
+  },
+  {
+    "rank": 4953,
+    "word": "hedge",
+    "meaning": "树篱、篱笆",
+    "variants": ""
+  },
+  {
+    "rank": 4954,
+    "word": "idiom",
+    "meaning": "成语",
+    "variants": ""
+  },
+  {
+    "rank": 4955,
+    "word": "moisture",
+    "meaning": "水分",
+    "variants": ""
+  },
+  {
+    "rank": 4956,
+    "word": "mortal",
+    "meaning": "凡人、致命的",
+    "variants": ""
+  },
+  {
+    "rank": 4957,
+    "word": "orphan",
+    "meaning": "孤儿",
+    "variants": ""
+  },
+  {
+    "rank": 4958,
+    "word": "overhaul",
+    "meaning": "彻底检查、革新",
+    "variants": ""
+  },
+  {
+    "rank": 4959,
+    "word": "plateau",
+    "meaning": "高原",
+    "variants": ""
+  },
+  {
+    "rank": 4960,
+    "word": "pork",
+    "meaning": "猪肉",
+    "variants": ""
+  },
+  {
+    "rank": 4961,
+    "word": "propagate",
+    "meaning": "传播",
+    "variants": ""
+  },
+  {
+    "rank": 4962,
+    "word": "puff",
+    "meaning": "粉扑、膨胀、一阵",
+    "variants": ""
+  },
+  {
+    "rank": 4963,
+    "word": "reciprocal",
+    "meaning": "互惠、相互",
+    "variants": ""
+  },
+  {
+    "rank": 4964,
+    "word": "retrospect",
+    "meaning": "回顾",
+    "variants": ""
+  },
+  {
+    "rank": 4965,
+    "word": "rib",
+    "meaning": "肋骨",
+    "variants": ""
+  },
+  {
+    "rank": 4966,
+    "word": "tan",
+    "meaning": "棕褐色、晒黑",
+    "variants": ""
+  },
+  {
+    "rank": 4967,
+    "word": "aggregate",
+    "meaning": "集料",
+    "variants": ""
+  },
+  {
+    "rank": 4968,
+    "word": "anyhow",
+    "meaning": "无论如何",
+    "variants": ""
+  },
+  {
+    "rank": 4969,
+    "word": "arch",
+    "meaning": "拱",
+    "variants": ""
+  },
+  {
+    "rank": 4970,
+    "word": "avail",
+    "meaning": "利益、有利于",
+    "variants": ""
+  },
+  {
+    "rank": 4971,
+    "word": "balcony",
+    "meaning": "阳台",
+    "variants": ""
+  },
+  {
+    "rank": 4972,
+    "word": "barbecue",
+    "meaning": "烧烤",
+    "variants": ""
+  },
+  {
+    "rank": 4973,
+    "word": "belly",
+    "meaning": "腹部",
+    "variants": ""
+  },
+  {
+    "rank": 4974,
+    "word": "benevolent",
+    "meaning": "仁慈的",
+    "variants": ""
+  },
+  {
+    "rank": 4975,
+    "word": "beware",
+    "meaning": "小心",
+    "variants": ""
+  },
+  {
+    "rank": 4976,
+    "word": "blush",
+    "meaning": "脸红",
+    "variants": ""
+  },
+  {
+    "rank": 4977,
+    "word": "born",
+    "meaning": "出生的",
+    "variants": ""
+  },
+  {
+    "rank": 4978,
+    "word": "bulletin",
+    "meaning": "公报",
+    "variants": ""
+  },
+  {
+    "rank": 4979,
+    "word": "centimetre",
+    "meaning": "厘米",
+    "variants": "centimeter"
+  },
+  {
+    "rank": 4980,
+    "word": "circus",
+    "meaning": "马戏团",
+    "variants": ""
+  },
+  {
+    "rank": 4981,
+    "word": "clasp",
+    "meaning": "钩、扣子",
+    "variants": ""
+  },
+  {
+    "rank": 4982,
+    "word": "climax",
+    "meaning": "高潮",
+    "variants": ""
+  },
+  {
+    "rank": 4983,
+    "word": "commence",
+    "meaning": "开始",
+    "variants": ""
+  },
+  {
+    "rank": 4984,
+    "word": "decree",
+    "meaning": "法令、颁布",
+    "variants": ""
+  },
+  {
+    "rank": 4985,
+    "word": "dilute",
+    "meaning": "稀释",
+    "variants": ""
+  },
+  {
+    "rank": 4986,
+    "word": "disappoint",
+    "meaning": "失望",
+    "variants": ""
+  },
+  {
+    "rank": 4987,
+    "word": "discreet",
+    "meaning": "谨慎的",
+    "variants": ""
+  },
+  {
+    "rank": 4988,
+    "word": "dissipate",
+    "meaning": "消散",
+    "variants": ""
+  },
+  {
+    "rank": 4989,
+    "word": "dynasty",
+    "meaning": "王朝",
+    "variants": ""
+  },
+  {
+    "rank": 4990,
+    "word": "edible",
+    "meaning": "可食用的、食品",
+    "variants": ""
+  },
+  {
+    "rank": 4991,
+    "word": "elastic",
+    "meaning": "有弹性的",
+    "variants": ""
+  },
+  {
+    "rank": 4992,
+    "word": "escalate",
+    "meaning": "升级",
+    "variants": ""
+  },
+  {
+    "rank": 4993,
+    "word": "escort",
+    "meaning": "护送",
+    "variants": ""
+  },
+  {
+    "rank": 4994,
+    "word": "exceedingly",
+    "meaning": "极度地、非常",
+    "variants": ""
+  },
+  {
+    "rank": 4995,
+    "word": "excite",
+    "meaning": "刺激、激起",
+    "variants": ""
+  },
+  {
+    "rank": 4996,
+    "word": "exquisite",
+    "meaning": "精致的",
+    "variants": ""
+  },
+  {
+    "rank": 4997,
+    "word": "fairy",
+    "meaning": "仙女",
+    "variants": ""
+  },
+  {
+    "rank": 4998,
+    "word": "feast",
+    "meaning": "宴会",
+    "variants": ""
+  },
+  {
+    "rank": 4999,
+    "word": "fist",
+    "meaning": "拳头",
+    "variants": ""
+  },
+  {
+    "rank": 5000,
+    "word": "fortnight",
+    "meaning": "两星期",
+    "variants": ""
+  },
+  {
+    "rank": 5001,
+    "word": "furious",
+    "meaning": "狂怒的",
+    "variants": ""
+  },
+  {
+    "rank": 5002,
+    "word": "gauge",
+    "meaning": "测量",
+    "variants": "gage"
+  },
+  {
+    "rank": 5003,
+    "word": "gorgeous",
+    "meaning": "华丽的",
+    "variants": ""
+  },
+  {
+    "rank": 5004,
+    "word": "greeting",
+    "meaning": "问候",
+    "variants": ""
+  },
+  {
+    "rank": 5005,
+    "word": "grind",
+    "meaning": "磨",
+    "variants": ""
+  },
+  {
+    "rank": 5006,
+    "word": "guitar",
+    "meaning": "吉他",
+    "variants": ""
+  },
+  {
+    "rank": 5007,
+    "word": "handbook",
+    "meaning": "手册",
+    "variants": ""
+  },
+  {
+    "rank": 5008,
+    "word": "headmaster",
+    "meaning": "校长",
+    "variants": ""
+  },
+  {
+    "rank": 5009,
+    "word": "herald",
+    "meaning": "先驱",
+    "variants": ""
+  },
+  {
+    "rank": 5010,
+    "word": "herb",
+    "meaning": "药草",
+    "variants": ""
+  },
+  {
+    "rank": 5011,
+    "word": "hoist",
+    "meaning": "升起、起重机",
+    "variants": ""
+  },
+  {
+    "rank": 5012,
+    "word": "hose",
+    "meaning": "水管",
+    "variants": ""
+  },
+  {
+    "rank": 5013,
+    "word": "humidity",
+    "meaning": "湿度",
+    "variants": ""
+  },
+  {
+    "rank": 5014,
+    "word": "hurl",
+    "meaning": "用力投掷、丢下",
+    "variants": ""
+  },
+  {
+    "rank": 5015,
+    "word": "icon",
+    "meaning": "偶像、图标",
+    "variants": ""
+  },
+  {
+    "rank": 5016,
+    "word": "intelligible",
+    "meaning": "可理解的",
+    "variants": ""
+  },
+  {
+    "rank": 5017,
+    "word": "lad",
+    "meaning": "小伙子",
+    "variants": ""
+  },
+  {
+    "rank": 5018,
+    "word": "liner",
+    "meaning": "班轮",
+    "variants": ""
+  },
+  {
+    "rank": 5019,
+    "word": "locker",
+    "meaning": "储物柜",
+    "variants": ""
+  },
+  {
+    "rank": 5020,
+    "word": "lubricate",
+    "meaning": "润滑",
+    "variants": ""
+  },
+  {
+    "rank": 5021,
+    "word": "marble",
+    "meaning": "大理石",
+    "variants": ""
+  },
+  {
+    "rank": 5022,
+    "word": "mat",
+    "meaning": "垫子",
+    "variants": ""
+  },
+  {
+    "rank": 5023,
+    "word": "me",
+    "meaning": "我",
+    "variants": ""
+  },
+  {
+    "rank": 5024,
+    "word": "melody",
+    "meaning": "旋律",
+    "variants": ""
+  },
+  {
+    "rank": 5025,
+    "word": "merry",
+    "meaning": "愉快的",
+    "variants": ""
+  },
+  {
+    "rank": 5026,
+    "word": "nineteen",
+    "meaning": "十九",
+    "variants": ""
+  },
+  {
+    "rank": 5027,
+    "word": "notwithstanding",
+    "meaning": "尽管",
+    "variants": ""
+  },
+  {
+    "rank": 5028,
+    "word": "onion",
+    "meaning": "洋葱",
+    "variants": ""
+  },
+  {
+    "rank": 5029,
+    "word": "orchard",
+    "meaning": "果园",
+    "variants": ""
+  },
+  {
+    "rank": 5030,
+    "word": "oval",
+    "meaning": "椭圆",
+    "variants": ""
+  },
+  {
+    "rank": 5031,
+    "word": "overthrow",
+    "meaning": "推翻",
+    "variants": ""
+  },
+  {
+    "rank": 5032,
+    "word": "owl",
+    "meaning": "猫头鹰",
+    "variants": ""
+  },
+  {
+    "rank": 5033,
+    "word": "paradigm",
+    "meaning": "范例",
+    "variants": ""
+  },
+  {
+    "rank": 5034,
+    "word": "paste",
+    "meaning": "粘贴",
+    "variants": ""
+  },
+  {
+    "rank": 5035,
+    "word": "peach",
+    "meaning": "桃子、桃树",
+    "variants": ""
+  },
+  {
+    "rank": 5036,
+    "word": "pedal",
+    "meaning": "踏板",
+    "variants": ""
+  },
+  {
+    "rank": 5037,
+    "word": "pendulum",
+    "meaning": "钟摆",
+    "variants": ""
+  },
+  {
+    "rank": 5038,
+    "word": "peninsula",
+    "meaning": "半岛",
+    "variants": ""
+  },
+  {
+    "rank": 5039,
+    "word": "petition",
+    "meaning": "请愿",
+    "variants": ""
+  },
+  {
+    "rank": 5040,
+    "word": "pirate",
+    "meaning": "海盗",
+    "variants": ""
+  },
+  {
+    "rank": 5041,
+    "word": "plantation",
+    "meaning": "种植园",
+    "variants": ""
+  },
+  {
+    "rank": 5042,
+    "word": "pond",
+    "meaning": "池塘",
+    "variants": ""
+  },
+  {
+    "rank": 5043,
+    "word": "postage",
+    "meaning": "邮费",
+    "variants": ""
+  },
+  {
+    "rank": 5044,
+    "word": "recede",
+    "meaning": "后退",
+    "variants": ""
+  },
+  {
+    "rank": 5045,
+    "word": "reed",
+    "meaning": "芦苇",
+    "variants": ""
+  },
+  {
+    "rank": 5046,
+    "word": "saddle",
+    "meaning": "鞍",
+    "variants": ""
+  },
+  {
+    "rank": 5047,
+    "word": "salvation",
+    "meaning": "拯救",
+    "variants": ""
+  },
+  {
+    "rank": 5048,
+    "word": "saucer",
+    "meaning": "碟子",
+    "variants": ""
+  },
+  {
+    "rank": 5049,
+    "word": "sausage",
+    "meaning": "香肠",
+    "variants": ""
+  },
+  {
+    "rank": 5050,
+    "word": "scar",
+    "meaning": "疤痕",
+    "variants": ""
+  },
+  {
+    "rank": 5051,
+    "word": "scramble",
+    "meaning": "争夺",
+    "variants": ""
+  },
+  {
+    "rank": 5052,
+    "word": "shaft",
+    "meaning": "轴",
+    "variants": ""
+  },
+  {
+    "rank": 5053,
+    "word": "shear",
+    "meaning": "剪",
+    "variants": ""
+  },
+  {
+    "rank": 5054,
+    "word": "skilful",
+    "meaning": "熟练的、巧妙的",
+    "variants": "skillful"
+  },
+  {
+    "rank": 5055,
+    "word": "slam",
+    "meaning": "满贯",
+    "variants": ""
+  },
+  {
+    "rank": 5056,
+    "word": "solo",
+    "meaning": "独奏",
+    "variants": ""
+  },
+  {
+    "rank": 5057,
+    "word": "spade",
+    "meaning": "铁锹、铲",
+    "variants": ""
+  },
+  {
+    "rank": 5058,
+    "word": "sparkle",
+    "meaning": "闪耀",
+    "variants": ""
+  },
+  {
+    "rank": 5059,
+    "word": "stagnate",
+    "meaning": "停滞不前",
+    "variants": ""
+  },
+  {
+    "rank": 5060,
+    "word": "stun",
+    "meaning": "震惊",
+    "variants": ""
+  },
+  {
+    "rank": 5061,
+    "word": "tariff",
+    "meaning": "关税",
+    "variants": ""
+  },
+  {
+    "rank": 5062,
+    "word": "thermal",
+    "meaning": "热量的、热的",
+    "variants": ""
+  },
+  {
+    "rank": 5063,
+    "word": "timid",
+    "meaning": "胆怯的",
+    "variants": ""
+  },
+  {
+    "rank": 5064,
+    "word": "twinkle",
+    "meaning": "闪烁",
+    "variants": ""
+  },
+  {
+    "rank": 5065,
+    "word": "unload",
+    "meaning": "卸下、卸货",
+    "variants": ""
+  },
+  {
+    "rank": 5066,
+    "word": "veil",
+    "meaning": "面纱",
+    "variants": ""
+  },
+  {
+    "rank": 5067,
+    "word": "volleyball",
+    "meaning": "排球",
+    "variants": ""
+  },
+  {
+    "rank": 5068,
+    "word": "warranty",
+    "meaning": "保修期",
+    "variants": ""
+  },
+  {
+    "rank": 5069,
+    "word": "waterproof",
+    "meaning": "防水材料",
+    "variants": ""
+  },
+  {
+    "rank": 5070,
+    "word": "whisky",
+    "meaning": "威士忌酒",
+    "variants": "whiskey"
+  },
+  {
+    "rank": 5071,
+    "word": "wholesome",
+    "meaning": "有益健康的",
+    "variants": ""
+  },
+  {
+    "rank": 5072,
+    "word": "amaze",
+    "meaning": "吃惊、惊讶",
+    "variants": ""
+  },
+  {
+    "rank": 5073,
+    "word": "bait",
+    "meaning": "饵",
+    "variants": ""
+  },
+  {
+    "rank": 5074,
+    "word": "coil",
+    "meaning": "圈、线圈",
+    "variants": ""
+  },
+  {
+    "rank": 5075,
+    "word": "enquiry",
+    "meaning": "咨询",
+    "variants": ""
+  },
+  {
+    "rank": 5076,
+    "word": "hypocrisy",
+    "meaning": "伪善",
+    "variants": ""
+  },
+  {
+    "rank": 5077,
+    "word": "interface",
+    "meaning": "接口",
+    "variants": ""
+  },
+  {
+    "rank": 5078,
+    "word": "invert",
+    "meaning": "颠倒、反转",
+    "variants": ""
+  },
+  {
+    "rank": 5079,
+    "word": "lumber",
+    "meaning": "木材",
+    "variants": ""
+  },
+  {
+    "rank": 5080,
+    "word": "madam",
+    "meaning": "夫人",
+    "variants": ""
+  },
+  {
+    "rank": 5081,
+    "word": "adjective",
+    "meaning": "形容词",
+    "variants": ""
+  },
+  {
+    "rank": 5082,
+    "word": "alloy",
+    "meaning": "合金",
+    "variants": ""
+  },
+  {
+    "rank": 5083,
+    "word": "bearing",
+    "meaning": "轴承",
+    "variants": ""
+  },
+  {
+    "rank": 5084,
+    "word": "bewilder",
+    "meaning": "使迷惑",
+    "variants": ""
+  },
+  {
+    "rank": 5085,
+    "word": "bloody",
+    "meaning": "血腥的",
+    "variants": ""
+  },
+  {
+    "rank": 5086,
+    "word": "centigrade",
+    "meaning": "百分度的",
+    "variants": ""
+  },
+  {
+    "rank": 5087,
+    "word": "choir",
+    "meaning": "唱诗班",
+    "variants": ""
+  },
+  {
+    "rank": 5088,
+    "word": "clap",
+    "meaning": "击掌、拍手",
+    "variants": ""
+  },
+  {
+    "rank": 5089,
+    "word": "cloak",
+    "meaning": "隐匿、外衣、遮掩",
+    "variants": ""
+  },
+  {
+    "rank": 5090,
+    "word": "comb",
+    "meaning": "梳子",
+    "variants": ""
+  },
+  {
+    "rank": 5091,
+    "word": "debut",
+    "meaning": "初次登场",
+    "variants": ""
+  },
+  {
+    "rank": 5092,
+    "word": "dwelling",
+    "meaning": "住宅",
+    "variants": ""
+  },
+  {
+    "rank": 5093,
+    "word": "harden",
+    "meaning": "硬化",
+    "variants": ""
+  },
+  {
+    "rank": 5094,
+    "word": "inhale",
+    "meaning": "吸入",
+    "variants": ""
+  },
+  {
+    "rank": 5095,
+    "word": "mourn",
+    "meaning": "哀悼",
+    "variants": "morn"
+  },
+  {
+    "rank": 5096,
+    "word": "necessitate",
+    "meaning": "迫使",
+    "variants": ""
+  },
+  {
+    "rank": 5097,
+    "word": "obstruct",
+    "meaning": "妨碍",
+    "variants": ""
+  },
+  {
+    "rank": 5098,
+    "word": "oxide",
+    "meaning": "氧化物",
+    "variants": ""
+  },
+  {
+    "rank": 5099,
+    "word": "panorama",
+    "meaning": "全景",
+    "variants": ""
+  },
+  {
+    "rank": 5100,
+    "word": "rake",
+    "meaning": "耙子",
+    "variants": ""
+  },
+  {
+    "rank": 5101,
+    "word": "repertoire",
+    "meaning": "全部节目",
+    "variants": ""
+  },
+  {
+    "rank": 5102,
+    "word": "rose",
+    "meaning": "玫瑰",
+    "variants": ""
+  },
+  {
+    "rank": 5103,
+    "word": "spiral",
+    "meaning": "螺旋",
+    "variants": ""
+  },
+  {
+    "rank": 5104,
+    "word": "staircase",
+    "meaning": "楼梯",
+    "variants": ""
+  },
+  {
+    "rank": 5105,
+    "word": "triangle",
+    "meaning": "三角形",
+    "variants": ""
+  },
+  {
+    "rank": 5106,
+    "word": "adjacent",
+    "meaning": "邻近的",
+    "variants": ""
+  },
+  {
+    "rank": 5107,
+    "word": "antenna",
+    "meaning": "天线",
+    "variants": ""
+  },
+  {
+    "rank": 5108,
+    "word": "approximate",
+    "meaning": "接近",
+    "variants": ""
+  },
+  {
+    "rank": 5109,
+    "word": "arena",
+    "meaning": "竞技场",
+    "variants": ""
+  },
+  {
+    "rank": 5110,
+    "word": "artery",
+    "meaning": "动脉",
+    "variants": ""
+  },
+  {
+    "rank": 5111,
+    "word": "auditorium",
+    "meaning": "礼堂",
+    "variants": ""
+  },
+  {
+    "rank": 5112,
+    "word": "autumn",
+    "meaning": "秋天",
+    "variants": ""
+  },
+  {
+    "rank": 5113,
+    "word": "bandage",
+    "meaning": "绷带",
+    "variants": ""
+  },
+  {
+    "rank": 5114,
+    "word": "bark",
+    "meaning": "树皮",
+    "variants": ""
+  },
+  {
+    "rank": 5115,
+    "word": "best",
+    "meaning": "最、最好的",
+    "variants": ""
+  },
+  {
+    "rank": 5116,
+    "word": "bibliography",
+    "meaning": "参考书目",
+    "variants": ""
+  },
+  {
+    "rank": 5117,
+    "word": "blossom",
+    "meaning": "花",
+    "variants": ""
+  },
+  {
+    "rank": 5118,
+    "word": "camel",
+    "meaning": "骆驼",
+    "variants": ""
+  },
+  {
+    "rank": 5119,
+    "word": "cannon",
+    "meaning": "大炮",
+    "variants": ""
+  },
+  {
+    "rank": 5120,
+    "word": "capsule",
+    "meaning": "胶囊",
+    "variants": ""
+  },
+  {
+    "rank": 5121,
+    "word": "cardinal",
+    "meaning": "基本的",
+    "variants": ""
+  },
+  {
+    "rank": 5122,
+    "word": "clergy",
+    "meaning": "神职人员",
+    "variants": ""
+  },
+  {
+    "rank": 5123,
+    "word": "clutch",
+    "meaning": "抓住、离合器",
+    "variants": ""
+  },
+  {
+    "rank": 5124,
+    "word": "cohesive",
+    "meaning": "团结的、粘性的",
+    "variants": ""
+  },
+  {
+    "rank": 5125,
+    "word": "configuration",
+    "meaning": "构造",
+    "variants": ""
+  },
+  {
+    "rank": 5126,
+    "word": "contagious",
+    "meaning": "传染性的",
+    "variants": ""
+  },
+  {
+    "rank": 5127,
+    "word": "crow",
+    "meaning": "乌鸦",
+    "variants": ""
+  },
+  {
+    "rank": 5128,
+    "word": "damp",
+    "meaning": "潮湿",
+    "variants": ""
+  },
+  {
+    "rank": 5129,
+    "word": "denounce",
+    "meaning": "谴责",
+    "variants": ""
+  },
+  {
+    "rank": 5130,
+    "word": "deplore",
+    "meaning": "谴责",
+    "variants": ""
+  },
+  {
+    "rank": 5131,
+    "word": "depress",
+    "meaning": "降低",
+    "variants": ""
+  },
+  {
+    "rank": 5132,
+    "word": "disc",
+    "meaning": "圆盘",
+    "variants": ""
+  },
+  {
+    "rank": 5133,
+    "word": "distil",
+    "meaning": "蒸馏",
+    "variants": "distill"
+  },
+  {
+    "rank": 5134,
+    "word": "dragon",
+    "meaning": "龙",
+    "variants": ""
+  },
+  {
+    "rank": 5135,
+    "word": "dusk",
+    "meaning": "黄昏",
+    "variants": ""
+  },
+  {
+    "rank": 5136,
+    "word": "emphasise",
+    "meaning": "着重",
+    "variants": "emphasize"
+  },
+  {
+    "rank": 5137,
+    "word": "exterior",
+    "meaning": "外部",
+    "variants": ""
+  },
+  {
+    "rank": 5138,
+    "word": "fabricate",
+    "meaning": "制造",
+    "variants": ""
+  },
+  {
+    "rank": 5139,
+    "word": "fellowship",
+    "meaning": "奖学金、友谊",
+    "variants": ""
+  },
+  {
+    "rank": 5140,
+    "word": "foam",
+    "meaning": "泡沫",
+    "variants": ""
+  },
+  {
+    "rank": 5141,
+    "word": "footstep",
+    "meaning": "脚步",
+    "variants": ""
+  },
+  {
+    "rank": 5142,
+    "word": "freelance",
+    "meaning": "自由职业者",
+    "variants": ""
+  },
+  {
+    "rank": 5143,
+    "word": "goat",
+    "meaning": "山羊",
+    "variants": ""
+  },
+  {
+    "rank": 5144,
+    "word": "goose",
+    "meaning": "鹅",
+    "variants": ""
+  },
+  {
+    "rank": 5145,
+    "word": "gown",
+    "meaning": "长袍",
+    "variants": ""
+  },
+  {
+    "rank": 5146,
+    "word": "gymnasium",
+    "meaning": "体育馆",
+    "variants": ""
+  },
+  {
+    "rank": 5147,
+    "word": "hay",
+    "meaning": "干草",
+    "variants": ""
+  },
+  {
+    "rank": 5148,
+    "word": "intersection",
+    "meaning": "十字路口",
+    "variants": ""
+  },
+  {
+    "rank": 5149,
+    "word": "inverse",
+    "meaning": "相反的、倒数",
+    "variants": ""
+  },
+  {
+    "rank": 5150,
+    "word": "isle",
+    "meaning": "岛",
+    "variants": ""
+  },
+  {
+    "rank": 5151,
+    "word": "jolly",
+    "meaning": "非常、快乐的",
+    "variants": ""
+  },
+  {
+    "rank": 5152,
+    "word": "judicial",
+    "meaning": "公正的、司法的",
+    "variants": ""
+  },
+  {
+    "rank": 5153,
+    "word": "lace",
+    "meaning": "花边",
+    "variants": ""
+  },
+  {
+    "rank": 5154,
+    "word": "lavatory",
+    "meaning": "厕所",
+    "variants": ""
+  },
+  {
+    "rank": 5155,
+    "word": "lick",
+    "meaning": "舔",
+    "variants": ""
+  },
+  {
+    "rank": 5156,
+    "word": "maiden",
+    "meaning": "少女",
+    "variants": ""
+  },
+  {
+    "rank": 5157,
+    "word": "malignant",
+    "meaning": "恶性的",
+    "variants": ""
+  },
+  {
+    "rank": 5158,
+    "word": "missile",
+    "meaning": "导弹",
+    "variants": ""
+  },
+  {
+    "rank": 5159,
+    "word": "module",
+    "meaning": "模块",
+    "variants": ""
+  },
+  {
+    "rank": 5160,
+    "word": "numb",
+    "meaning": "麻木的",
+    "variants": ""
+  },
+  {
+    "rank": 5161,
+    "word": "nylon",
+    "meaning": "尼龙",
+    "variants": ""
+  },
+  {
+    "rank": 5162,
+    "word": "obstruction",
+    "meaning": "障碍",
+    "variants": ""
+  },
+  {
+    "rank": 5163,
+    "word": "opaque",
+    "meaning": "不透明的",
+    "variants": ""
+  },
+  {
+    "rank": 5164,
+    "word": "outing",
+    "meaning": "郊游",
+    "variants": ""
+  },
+  {
+    "rank": 5165,
+    "word": "ox",
+    "meaning": "牛",
+    "variants": ""
+  },
+  {
+    "rank": 5166,
+    "word": "pathetic",
+    "meaning": "可怜的",
+    "variants": ""
+  },
+  {
+    "rank": 5167,
+    "word": "patriotic",
+    "meaning": "爱国的",
+    "variants": ""
+  },
+  {
+    "rank": 5168,
+    "word": "pebble",
+    "meaning": "鹅卵石",
+    "variants": ""
+  },
+  {
+    "rank": 5169,
+    "word": "peel",
+    "meaning": "果皮",
+    "variants": ""
+  },
+  {
+    "rank": 5170,
+    "word": "perfume",
+    "meaning": "香水",
+    "variants": ""
+  },
+  {
+    "rank": 5171,
+    "word": "pneumonia",
+    "meaning": "肺炎",
+    "variants": ""
+  },
+  {
+    "rank": 5172,
+    "word": "recollect",
+    "meaning": "回忆",
+    "variants": ""
+  },
+  {
+    "rank": 5173,
+    "word": "retort",
+    "meaning": "反驳",
+    "variants": ""
+  },
+  {
+    "rank": 5174,
+    "word": "royalty",
+    "meaning": "版税",
+    "variants": ""
+  },
+  {
+    "rank": 5175,
+    "word": "saw",
+    "meaning": "锯",
+    "variants": ""
+  },
+  {
+    "rank": 5176,
+    "word": "scout",
+    "meaning": "侦察",
+    "variants": ""
+  },
+  {
+    "rank": 5177,
+    "word": "sew",
+    "meaning": "缝",
+    "variants": ""
+  },
+  {
+    "rank": 5178,
+    "word": "shampoo",
+    "meaning": "洗头",
+    "variants": ""
+  },
+  {
+    "rank": 5179,
+    "word": "shepherd",
+    "meaning": "牧羊",
+    "variants": ""
+  },
+  {
+    "rank": 5180,
+    "word": "siren",
+    "meaning": "警报器、汽笛",
+    "variants": ""
+  },
+  {
+    "rank": 5181,
+    "word": "skull",
+    "meaning": "头骨",
+    "variants": ""
+  },
+  {
+    "rank": 5182,
+    "word": "slaughter",
+    "meaning": "屠杀",
+    "variants": ""
+  },
+  {
+    "rank": 5183,
+    "word": "sophomore",
+    "meaning": "第二年的",
+    "variants": ""
+  },
+  {
+    "rank": 5184,
+    "word": "spicy",
+    "meaning": "辛辣的",
+    "variants": ""
+  },
+  {
+    "rank": 5185,
+    "word": "stab",
+    "meaning": "刺、刺伤",
+    "variants": ""
+  },
+  {
+    "rank": 5186,
+    "word": "stationery",
+    "meaning": "文具",
+    "variants": ""
+  },
+  {
+    "rank": 5187,
+    "word": "stipulate",
+    "meaning": "规定",
+    "variants": ""
+  },
+  {
+    "rank": 5188,
+    "word": "sunset",
+    "meaning": "日落",
+    "variants": ""
+  },
+  {
+    "rank": 5189,
+    "word": "thereafter",
+    "meaning": "其后",
+    "variants": ""
+  },
+  {
+    "rank": 5190,
+    "word": "trench",
+    "meaning": "沟",
+    "variants": ""
+  },
+  {
+    "rank": 5191,
+    "word": "ultraviolet",
+    "meaning": "紫外线",
+    "variants": ""
+  },
+  {
+    "rank": 5192,
+    "word": "unanimous",
+    "meaning": "全体一致的",
+    "variants": ""
+  },
+  {
+    "rank": 5193,
+    "word": "voltage",
+    "meaning": "电压",
+    "variants": ""
+  },
+  {
+    "rank": 5194,
+    "word": "width",
+    "meaning": "宽度",
+    "variants": ""
+  },
+  {
+    "rank": 5195,
+    "word": "zip",
+    "meaning": "拉链、尖啸声",
+    "variants": ""
+  },
+  {
+    "rank": 5196,
+    "word": "abdomen",
+    "meaning": "腹部",
+    "variants": ""
+  },
+  {
+    "rank": 5197,
+    "word": "agitate",
+    "meaning": "煽动、晃动",
+    "variants": ""
+  },
+  {
+    "rank": 5198,
+    "word": "amiable",
+    "meaning": "亲切的",
+    "variants": ""
+  },
+  {
+    "rank": 5199,
+    "word": "bribe",
+    "meaning": "贿赂",
+    "variants": ""
+  },
+  {
+    "rank": 5200,
+    "word": "composite",
+    "meaning": "复合材料",
+    "variants": ""
+  },
+  {
+    "rank": 5201,
+    "word": "comrade",
+    "meaning": "同志",
+    "variants": ""
+  },
+  {
+    "rank": 5202,
+    "word": "contingent",
+    "meaning": "代表团",
+    "variants": ""
+  },
+  {
+    "rank": 5203,
+    "word": "culprit",
+    "meaning": "罪犯",
+    "variants": ""
+  },
+  {
+    "rank": 5204,
+    "word": "giggle",
+    "meaning": "咯咯地笑",
+    "variants": ""
+  },
+  {
+    "rank": 5205,
+    "word": "interim",
+    "meaning": "临时的",
+    "variants": ""
+  },
+  {
+    "rank": 5206,
+    "word": "lame",
+    "meaning": "痛的",
+    "variants": ""
+  },
+  {
+    "rank": 5207,
+    "word": "minimise",
+    "meaning": "尽量减少",
+    "variants": "minimize"
+  },
+  {
+    "rank": 5208,
+    "word": "paddle",
+    "meaning": "桨",
+    "variants": ""
+  },
+  {
+    "rank": 5209,
+    "word": "pea",
+    "meaning": "豌豆",
+    "variants": ""
+  },
+  {
+    "rank": 5210,
+    "word": "physiology",
+    "meaning": "生理学",
+    "variants": ""
+  },
+  {
+    "rank": 5211,
+    "word": "plaster",
+    "meaning": "石膏",
+    "variants": ""
+  },
+  {
+    "rank": 5212,
+    "word": "preposition",
+    "meaning": "介词",
+    "variants": ""
+  },
+  {
+    "rank": 5213,
+    "word": "radioactive",
+    "meaning": "放射性的",
+    "variants": ""
+  },
+  {
+    "rank": 5214,
+    "word": "ruthless",
+    "meaning": "无情的",
+    "variants": ""
+  },
+  {
+    "rank": 5215,
+    "word": "watt",
+    "meaning": "瓦特",
+    "variants": ""
+  },
+  {
+    "rank": 5216,
+    "word": "adore",
+    "meaning": "热爱、爱慕",
+    "variants": ""
+  },
+  {
+    "rank": 5217,
+    "word": "esthetic",
+    "meaning": "美学",
+    "variants": "aesthetic, esthetical, aesthetical"
+  },
+  {
+    "rank": 5218,
+    "word": "anguish",
+    "meaning": "痛苦",
+    "variants": ""
+  },
+  {
+    "rank": 5219,
+    "word": "appal",
+    "meaning": "吓坏、惊骇",
+    "variants": "appall"
+  },
+  {
+    "rank": 5220,
+    "word": "appendix",
+    "meaning": "附录",
+    "variants": ""
+  },
+  {
+    "rank": 5221,
+    "word": "assassinate",
+    "meaning": "暗杀",
+    "variants": ""
+  },
+  {
+    "rank": 5222,
+    "word": "ax",
+    "meaning": "斧子、削减",
+    "variants": "axe"
+  },
+  {
+    "rank": 5223,
+    "word": "badminton",
+    "meaning": "羽毛球",
+    "variants": ""
+  },
+  {
+    "rank": 5224,
+    "word": "batch",
+    "meaning": "一批",
+    "variants": ""
+  },
+  {
+    "rank": 5225,
+    "word": "blackboard",
+    "meaning": "黑板",
+    "variants": ""
+  },
+  {
+    "rank": 5226,
+    "word": "blade",
+    "meaning": "叶片",
+    "variants": ""
+  },
+  {
+    "rank": 5227,
+    "word": "brevity",
+    "meaning": "简洁",
+    "variants": ""
+  },
+  {
+    "rank": 5228,
+    "word": "buffet",
+    "meaning": "自助餐",
+    "variants": ""
+  },
+  {
+    "rank": 5229,
+    "word": "cellar",
+    "meaning": "地窖",
+    "variants": ""
+  },
+  {
+    "rank": 5230,
+    "word": "cemetery",
+    "meaning": "墓地",
+    "variants": ""
+  },
+  {
+    "rank": 5231,
+    "word": "coarse",
+    "meaning": "粗糙的",
+    "variants": ""
+  },
+  {
+    "rank": 5232,
+    "word": "comet",
+    "meaning": "彗星",
+    "variants": ""
+  },
+  {
+    "rank": 5233,
+    "word": "cordial",
+    "meaning": "热忱的、诚恳的",
+    "variants": ""
+  },
+  {
+    "rank": 5234,
+    "word": "cosy",
+    "meaning": "相互勾结的、亲切友好的",
+    "variants": "cozy"
+  },
+  {
+    "rank": 5235,
+    "word": "darling",
+    "meaning": "亲爱的",
+    "variants": ""
+  },
+  {
+    "rank": 5236,
+    "word": "deduct",
+    "meaning": "扣除",
+    "variants": ""
+  },
+  {
+    "rank": 5237,
+    "word": "degenerate",
+    "meaning": "退化",
+    "variants": ""
+  },
+  {
+    "rank": 5238,
+    "word": "dew",
+    "meaning": "露水",
+    "variants": ""
+  },
+  {
+    "rank": 5239,
+    "word": "discrete",
+    "meaning": "不连续的",
+    "variants": ""
+  },
+  {
+    "rank": 5240,
+    "word": "drip",
+    "meaning": "滴",
+    "variants": ""
+  },
+  {
+    "rank": 5241,
+    "word": "eclipse",
+    "meaning": "丧失、形成日或月食",
+    "variants": ""
+  },
+  {
+    "rank": 5242,
+    "word": "electrician",
+    "meaning": "电工",
+    "variants": ""
+  },
+  {
+    "rank": 5243,
+    "word": "electron",
+    "meaning": "电子",
+    "variants": ""
+  },
+  {
+    "rank": 5244,
+    "word": "encyclopedia",
+    "meaning": "百科全书",
+    "variants": "encyclopaedia"
+  },
+  {
+    "rank": 5245,
+    "word": "enquire",
+    "meaning": "询问",
+    "variants": ""
+  },
+  {
+    "rank": 5246,
+    "word": "equator",
+    "meaning": "赤道",
+    "variants": ""
+  },
+  {
+    "rank": 5247,
+    "word": "forehead",
+    "meaning": "前额",
+    "variants": ""
+  },
+  {
+    "rank": 5248,
+    "word": "fright",
+    "meaning": "惊恐",
+    "variants": ""
+  },
+  {
+    "rank": 5249,
+    "word": "fringe",
+    "meaning": "边缘",
+    "variants": ""
+  },
+  {
+    "rank": 5250,
+    "word": "gang",
+    "meaning": "一伙",
+    "variants": ""
+  },
+  {
+    "rank": 5251,
+    "word": "garlic",
+    "meaning": "大蒜",
+    "variants": ""
+  },
+  {
+    "rank": 5252,
+    "word": "generalise",
+    "meaning": "概括",
+    "variants": "generalize"
+  },
+  {
+    "rank": 5253,
+    "word": "graceful",
+    "meaning": "优雅的",
+    "variants": ""
+  },
+  {
+    "rank": 5254,
+    "word": "harassment",
+    "meaning": "骚扰",
+    "variants": ""
+  },
+  {
+    "rank": 5255,
+    "word": "henceforth",
+    "meaning": "今后",
+    "variants": ""
+  },
+  {
+    "rank": 5256,
+    "word": "idiot",
+    "meaning": "白痴",
+    "variants": ""
+  },
+  {
+    "rank": 5257,
+    "word": "inaugurate",
+    "meaning": "开创、开始",
+    "variants": ""
+  },
+  {
+    "rank": 5258,
+    "word": "intercourse",
+    "meaning": "性交",
+    "variants": "intercorse"
+  },
+  {
+    "rank": 5259,
+    "word": "ivory",
+    "meaning": "象牙",
+    "variants": ""
+  },
+  {
+    "rank": 5260,
+    "word": "kettle",
+    "meaning": "水壶",
+    "variants": ""
+  },
+  {
+    "rank": 5261,
+    "word": "kite",
+    "meaning": "风筝",
+    "variants": ""
+  },
+  {
+    "rank": 5262,
+    "word": "knob",
+    "meaning": "旋钮",
+    "variants": ""
+  },
+  {
+    "rank": 5263,
+    "word": "lantern",
+    "meaning": "灯笼",
+    "variants": ""
+  },
+  {
+    "rank": 5264,
+    "word": "lid",
+    "meaning": "盖子",
+    "variants": ""
+  },
+  {
+    "rank": 5265,
+    "word": "longitude",
+    "meaning": "经度",
+    "variants": ""
+  },
+  {
+    "rank": 5266,
+    "word": "lyric",
+    "meaning": "抒情诗",
+    "variants": ""
+  },
+  {
+    "rank": 5267,
+    "word": "manoeuvre",
+    "meaning": "操纵、策略",
+    "variants": "maneuver"
+  },
+  {
+    "rank": 5268,
+    "word": "melon",
+    "meaning": "甜瓜",
+    "variants": ""
+  },
+  {
+    "rank": 5269,
+    "word": "microphone",
+    "meaning": "麦克风",
+    "variants": ""
+  },
+  {
+    "rank": 5270,
+    "word": "militant",
+    "meaning": "激进分子",
+    "variants": ""
+  },
+  {
+    "rank": 5271,
+    "word": "mist",
+    "meaning": "雾",
+    "variants": ""
+  },
+  {
+    "rank": 5272,
+    "word": "mosaic",
+    "meaning": "马赛克",
+    "variants": ""
+  },
+  {
+    "rank": 5273,
+    "word": "mosquito",
+    "meaning": "蚊子",
+    "variants": ""
+  },
+  {
+    "rank": 5274,
+    "word": "mushroom",
+    "meaning": "蘑菇",
+    "variants": ""
+  },
+  {
+    "rank": 5275,
+    "word": "mutter",
+    "meaning": "咕哝、抱怨",
+    "variants": ""
+  },
+  {
+    "rank": 5276,
+    "word": "napkin",
+    "meaning": "餐巾",
+    "variants": ""
+  },
+  {
+    "rank": 5277,
+    "word": "nephew",
+    "meaning": "侄子",
+    "variants": ""
+  },
+  {
+    "rank": 5278,
+    "word": "noodle",
+    "meaning": "面条",
+    "variants": ""
+  },
+  {
+    "rank": 5279,
+    "word": "nostalgic",
+    "meaning": "怀旧的",
+    "variants": ""
+  },
+  {
+    "rank": 5280,
+    "word": "oath",
+    "meaning": "誓言",
+    "variants": ""
+  },
+  {
+    "rank": 5281,
+    "word": "obsolete",
+    "meaning": "过时的",
+    "variants": ""
+  },
+  {
+    "rank": 5282,
+    "word": "overhear",
+    "meaning": "偷听",
+    "variants": ""
+  },
+  {
+    "rank": 5283,
+    "word": "paralyse",
+    "meaning": "瘫痪",
+    "variants": "paralyze"
+  },
+  {
+    "rank": 5284,
+    "word": "passerby",
+    "meaning": "过路人",
+    "variants": ""
+  },
+  {
+    "rank": 5285,
+    "word": "paw",
+    "meaning": "爪子",
+    "variants": ""
+  },
+  {
+    "rank": 5286,
+    "word": "peanut",
+    "meaning": "花生",
+    "variants": ""
+  },
+  {
+    "rank": 5287,
+    "word": "pillow",
+    "meaning": "枕、枕头",
+    "variants": ""
+  },
+  {
+    "rank": 5288,
+    "word": "porcelain",
+    "meaning": "瓷",
+    "variants": ""
+  },
+  {
+    "rank": 5289,
+    "word": "radiant",
+    "meaning": "辐射的、发光的",
+    "variants": ""
+  },
+  {
+    "rank": 5290,
+    "word": "redeem",
+    "meaning": "赎回",
+    "variants": ""
+  },
+  {
+    "rank": 5291,
+    "word": "reel",
+    "meaning": "卷",
+    "variants": ""
+  },
+  {
+    "rank": 5292,
+    "word": "relish",
+    "meaning": "喜欢、享受",
+    "variants": ""
+  },
+  {
+    "rank": 5293,
+    "word": "remainder",
+    "meaning": "剩余物、廉价出售",
+    "variants": ""
+  },
+  {
+    "rank": 5294,
+    "word": "riddle",
+    "meaning": "谜",
+    "variants": ""
+  },
+  {
+    "rank": 5295,
+    "word": "salient",
+    "meaning": "突出的、显著的",
+    "variants": ""
+  },
+  {
+    "rank": 5296,
+    "word": "sane",
+    "meaning": "心智健全的",
+    "variants": ""
+  },
+  {
+    "rank": 5297,
+    "word": "seam",
+    "meaning": "缝",
+    "variants": ""
+  },
+  {
+    "rank": 5298,
+    "word": "shutter",
+    "meaning": "快门",
+    "variants": ""
+  },
+  {
+    "rank": 5299,
+    "word": "siege",
+    "meaning": "围攻",
+    "variants": ""
+  },
+  {
+    "rank": 5300,
+    "word": "slipper",
+    "meaning": "拖鞋",
+    "variants": ""
+  },
+  {
+    "rank": 5301,
+    "word": "snobbish",
+    "meaning": "势利的",
+    "variants": ""
+  },
+  {
+    "rank": 5302,
+    "word": "sprout",
+    "meaning": "芽",
+    "variants": ""
+  },
+  {
+    "rank": 5303,
+    "word": "stagger",
+    "meaning": "蹒跚",
+    "variants": ""
+  },
+  {
+    "rank": 5304,
+    "word": "static",
+    "meaning": "静态的、静电",
+    "variants": ""
+  },
+  {
+    "rank": 5305,
+    "word": "stool",
+    "meaning": "凳子",
+    "variants": ""
+  },
+  {
+    "rank": 5306,
+    "word": "streamline",
+    "meaning": "简化",
+    "variants": ""
+  },
+  {
+    "rank": 5307,
+    "word": "summarise",
+    "meaning": "概括",
+    "variants": "summarize"
+  },
+  {
+    "rank": 5308,
+    "word": "supersonic",
+    "meaning": "超声波",
+    "variants": ""
+  },
+  {
+    "rank": 5309,
+    "word": "swan",
+    "meaning": "天鹅",
+    "variants": ""
+  },
+  {
+    "rank": 5310,
+    "word": "symmetry",
+    "meaning": "匀称",
+    "variants": ""
+  },
+  {
+    "rank": 5311,
+    "word": "tempo",
+    "meaning": "节奏",
+    "variants": ""
+  },
+  {
+    "rank": 5312,
+    "word": "temporal",
+    "meaning": "暂时的",
+    "variants": ""
+  },
+  {
+    "rank": 5313,
+    "word": "tiresome",
+    "meaning": "讨厌的",
+    "variants": ""
+  },
+  {
+    "rank": 5314,
+    "word": "trifle",
+    "meaning": "琐事、浪费",
+    "variants": ""
+  },
+  {
+    "rank": 5315,
+    "word": "tub",
+    "meaning": "浴盆、桶",
+    "variants": ""
+  },
+  {
+    "rank": 5316,
+    "word": "understanding",
+    "meaning": "理解",
+    "variants": ""
+  },
+  {
+    "rank": 5317,
+    "word": "valve",
+    "meaning": "阀门",
+    "variants": ""
+  },
+  {
+    "rank": 5318,
+    "word": "variance",
+    "meaning": "变化",
+    "variants": ""
+  },
+  {
+    "rank": 5319,
+    "word": "vase",
+    "meaning": "花瓶",
+    "variants": ""
+  },
+  {
+    "rank": 5320,
+    "word": "vest",
+    "meaning": "背心",
+    "variants": ""
+  },
+  {
+    "rank": 5321,
+    "word": "vibrate",
+    "meaning": "颤动",
+    "variants": ""
+  },
+  {
+    "rank": 5322,
+    "word": "volatile",
+    "meaning": "不稳定的、挥发物",
+    "variants": ""
+  },
+  {
+    "rank": 5323,
+    "word": "volt",
+    "meaning": "伏特",
+    "variants": ""
+  },
+  {
+    "rank": 5324,
+    "word": "waterfall",
+    "meaning": "瀑布",
+    "variants": ""
+  },
+  {
+    "rank": 5325,
+    "word": "wax",
+    "meaning": "蜡",
+    "variants": ""
+  },
+  {
+    "rank": 5326,
+    "word": "whirl",
+    "meaning": "旋转、回旋",
+    "variants": ""
+  },
+  {
+    "rank": 5327,
+    "word": "witch",
+    "meaning": "女巫",
+    "variants": ""
+  },
+  {
+    "rank": 5328,
+    "word": "wool",
+    "meaning": "羊毛",
+    "variants": ""
+  },
+  {
+    "rank": 5329,
+    "word": "wrench",
+    "meaning": "猛扭、痛苦",
+    "variants": ""
+  },
+  {
+    "rank": 5330,
+    "word": "wrinkle",
+    "meaning": "皱纹",
+    "variants": ""
+  },
+  {
+    "rank": 5331,
+    "word": "according to",
+    "meaning": "据所说、根据",
+    "variants": ""
+  },
+  {
+    "rank": 5332,
+    "word": "accustom",
+    "meaning": "习惯",
+    "variants": ""
+  },
+  {
+    "rank": 5333,
+    "word": "adverb",
+    "meaning": "副词",
+    "variants": ""
+  },
+  {
+    "rank": 5334,
+    "word": "air conditioning",
+    "meaning": "空调",
+    "variants": ""
+  },
+  {
+    "rank": 5335,
+    "word": "albeit",
+    "meaning": "虽然",
+    "variants": ""
+  },
+  {
+    "rank": 5336,
+    "word": "analog",
+    "meaning": "模拟的",
+    "variants": "analogue"
+  },
+  {
+    "rank": 5337,
+    "word": "apologise",
+    "meaning": "道歉",
+    "variants": "apologize"
+  },
+  {
+    "rank": 5338,
+    "word": "April",
+    "meaning": "四月",
+    "variants": ""
+  },
+  {
+    "rank": 5339,
+    "word": "archeology",
+    "meaning": "考古学",
+    "variants": "archaeology"
+  },
+  {
+    "rank": 5340,
+    "word": "artefact",
+    "meaning": "人工制品",
+    "variants": "artifact"
+  },
+  {
+    "rank": 5341,
+    "word": "August",
+    "meaning": "八月",
+    "variants": ""
+  },
+  {
+    "rank": 5342,
+    "word": "aural",
+    "meaning": "听觉的",
+    "variants": ""
+  },
+  {
+    "rank": 5343,
+    "word": "Bible",
+    "meaning": "圣经",
+    "variants": ""
+  },
+  {
+    "rank": 5344,
+    "word": "botany",
+    "meaning": "植物",
+    "variants": ""
+  },
+  {
+    "rank": 5345,
+    "word": "bowel",
+    "meaning": "肠",
+    "variants": ""
+  },
+  {
+    "rank": 5346,
+    "word": "bowling",
+    "meaning": "保龄球",
+    "variants": ""
+  },
+  {
+    "rank": 5347,
+    "word": "brace",
+    "meaning": "支撑、支架",
+    "variants": ""
+  },
+  {
+    "rank": 5348,
+    "word": "brandy",
+    "meaning": "白兰地酒",
+    "variants": ""
+  },
+  {
+    "rank": 5349,
+    "word": "buffer",
+    "meaning": "缓冲",
+    "variants": ""
+  },
+  {
+    "rank": 5350,
+    "word": "cabbage",
+    "meaning": "卷心菜",
+    "variants": ""
+  },
+  {
+    "rank": 5351,
+    "word": "Catholic",
+    "meaning": "天主教徒、天主教的",
+    "variants": ""
+  },
+  {
+    "rank": 5352,
+    "word": "Christ",
+    "meaning": "基督",
+    "variants": ""
+  },
+  {
+    "rank": 5353,
+    "word": "Christian",
+    "meaning": "基督徒",
+    "variants": ""
+  },
+  {
+    "rank": 5354,
+    "word": "Christmas",
+    "meaning": "圣诞节",
+    "variants": ""
+  },
+  {
+    "rank": 5355,
+    "word": "cigaret",
+    "meaning": "香烟",
+    "variants": "cigarette"
+  },
+  {
+    "rank": 5356,
+    "word": "civilise",
+    "meaning": "使文明",
+    "variants": "civilize"
+  },
+  {
+    "rank": 5357,
+    "word": "clockwise",
+    "meaning": "顺时针方向地",
+    "variants": "clockwize"
+  },
+  {
+    "rank": 5358,
+    "word": "clothes",
+    "meaning": "衣服",
+    "variants": ""
+  },
+  {
+    "rank": 5359,
+    "word": "cock",
+    "meaning": "公鸡",
+    "variants": ""
+  },
+  {
+    "rank": 5360,
+    "word": "colonel",
+    "meaning": "上校",
+    "variants": ""
+  },
+  {
+    "rank": 5361,
+    "word": "communism",
+    "meaning": "共产主义",
+    "variants": ""
+  },
+  {
+    "rank": 5362,
+    "word": "concurrent",
+    "meaning": "同时发生的",
+    "variants": ""
+  },
+  {
+    "rank": 5363,
+    "word": "corrode",
+    "meaning": "腐蚀",
+    "variants": ""
+  },
+  {
+    "rank": 5364,
+    "word": "cradle",
+    "meaning": "摇篮",
+    "variants": ""
+  },
+  {
+    "rank": 5365,
+    "word": "cunning",
+    "meaning": "狡猾的",
+    "variants": ""
+  },
+  {
+    "rank": 5366,
+    "word": "cylinder",
+    "meaning": "汽缸、圆筒",
+    "variants": ""
+  },
+  {
+    "rank": 5367,
+    "word": "data",
+    "meaning": "数据",
+    "variants": ""
+  },
+  {
+    "rank": 5368,
+    "word": "daunting",
+    "meaning": "令人畏惧的",
+    "variants": ""
+  },
+  {
+    "rank": 5369,
+    "word": "deceit",
+    "meaning": "欺骗",
+    "variants": ""
+  },
+  {
+    "rank": 5370,
+    "word": "December",
+    "meaning": "十二月",
+    "variants": ""
+  },
+  {
+    "rank": 5371,
+    "word": "decimal",
+    "meaning": "小数",
+    "variants": ""
+  },
+  {
+    "rank": 5372,
+    "word": "desolate",
+    "meaning": "荒凉的",
+    "variants": ""
+  },
+  {
+    "rank": 5373,
+    "word": "despatch",
+    "meaning": "派遣",
+    "variants": ""
+  },
+  {
+    "rank": 5374,
+    "word": "dialog",
+    "meaning": "对话",
+    "variants": "dialogue"
+  },
+  {
+    "rank": 5375,
+    "word": "dove",
+    "meaning": "鸽子",
+    "variants": "dive"
+  },
+  {
+    "rank": 5376,
+    "word": "Easter",
+    "meaning": "复活节",
+    "variants": ""
+  },
+  {
+    "rank": 5377,
+    "word": "ebb",
+    "meaning": "退潮、落潮",
+    "variants": ""
+  },
+  {
+    "rank": 5378,
+    "word": "economics",
+    "meaning": "经济学",
+    "variants": ""
+  },
+  {
+    "rank": 5379,
+    "word": "embassy",
+    "meaning": "大使馆",
+    "variants": ""
+  },
+  {
+    "rank": 5380,
+    "word": "fable",
+    "meaning": "寓言",
+    "variants": ""
+  },
+  {
+    "rank": 5381,
+    "word": "farther",
+    "meaning": "更远的、更远地",
+    "variants": ""
+  },
+  {
+    "rank": 5382,
+    "word": "February",
+    "meaning": "二月",
+    "variants": ""
+  },
+  {
+    "rank": 5383,
+    "word": "following",
+    "meaning": "下列的、接着的",
+    "variants": ""
+  },
+  {
+    "rank": 5384,
+    "word": "fragrant",
+    "meaning": "馥郁的",
+    "variants": ""
+  },
+  {
+    "rank": 5385,
+    "word": "franchise",
+    "meaning": "特权、选举权",
+    "variants": "franchize"
+  },
+  {
+    "rank": 5386,
+    "word": "Friday",
+    "meaning": "星期五",
+    "variants": ""
+  },
+  {
+    "rank": 5387,
+    "word": "further",
+    "meaning": "更远的、促进",
+    "variants": ""
+  },
+  {
+    "rank": 5388,
+    "word": "gaol",
+    "meaning": "监狱",
+    "variants": "jail"
+  },
+  {
+    "rank": 5389,
+    "word": "gay",
+    "meaning": "同性恋的",
+    "variants": ""
+  },
+  {
+    "rank": 5390,
+    "word": "glamor",
+    "meaning": "魅力",
+    "variants": "glamour"
+  },
+  {
+    "rank": 5391,
+    "word": "goods",
+    "meaning": "货物",
+    "variants": ""
+  },
+  {
+    "rank": 5392,
+    "word": "grease",
+    "meaning": "油脂",
+    "variants": ""
+  },
+  {
+    "rank": 5393,
+    "word": "grown-up",
+    "meaning": "成年人",
+    "variants": ""
+  },
+  {
+    "rank": 5394,
+    "word": "headquarters",
+    "meaning": "总部、司令部",
+    "variants": ""
+  },
+  {
+    "rank": 5395,
+    "word": "him",
+    "meaning": "他",
+    "variants": ""
+  },
+  {
+    "rank": 5396,
+    "word": "horsepower",
+    "meaning": "马力",
+    "variants": ""
+  },
+  {
+    "rank": 5397,
+    "word": "hound",
+    "meaning": "猎狗",
+    "variants": ""
+  },
+  {
+    "rank": 5398,
+    "word": "howl",
+    "meaning": "嚎叫",
+    "variants": ""
+  },
+  {
+    "rank": 5399,
+    "word": "hysterical",
+    "meaning": "歇斯底里的",
+    "variants": ""
+  },
+  {
+    "rank": 5400,
+    "word": "ice cream",
+    "meaning": "冰淇淋",
+    "variants": ""
+  },
+  {
+    "rank": 5401,
+    "word": "inflict",
+    "meaning": "使遭受、折磨",
+    "variants": ""
+  },
+  {
+    "rank": 5402,
+    "word": "influenza",
+    "meaning": "流行性感冒",
+    "variants": ""
+  },
+  {
+    "rank": 5403,
+    "word": "infrared",
+    "meaning": "红外线的",
+    "variants": ""
+  },
+  {
+    "rank": 5404,
+    "word": "instalment",
+    "meaning": "分期付款",
+    "variants": "installment"
+  },
+  {
+    "rank": 5405,
+    "word": "Internet",
+    "meaning": "因特网",
+    "variants": ""
+  },
+  {
+    "rank": 5406,
+    "word": "invoke",
+    "meaning": "请求、援引",
+    "variants": ""
+  },
+  {
+    "rank": 5407,
+    "word": "January",
+    "meaning": "一月",
+    "variants": ""
+  },
+  {
+    "rank": 5408,
+    "word": "jug",
+    "meaning": "罐",
+    "variants": ""
+  },
+  {
+    "rank": 5409,
+    "word": "July",
+    "meaning": "七月",
+    "variants": ""
+  },
+  {
+    "rank": 5410,
+    "word": "June",
+    "meaning": "六月",
+    "variants": ""
+  },
+  {
+    "rank": 5411,
+    "word": "lash",
+    "meaning": "鞭打、抨击、睫毛",
+    "variants": ""
+  },
+  {
+    "rank": 5412,
+    "word": "Latin",
+    "meaning": "拉丁语、拉丁语的",
+    "variants": ""
+  },
+  {
+    "rank": 5413,
+    "word": "leading",
+    "meaning": "主要的、领导的",
+    "variants": ""
+  },
+  {
+    "rank": 5414,
+    "word": "left",
+    "meaning": "左边、向左",
+    "variants": ""
+  },
+  {
+    "rank": 5415,
+    "word": "linen",
+    "meaning": "亚麻布",
+    "variants": ""
+  },
+  {
+    "rank": 5416,
+    "word": "living",
+    "meaning": "生活",
+    "variants": ""
+  },
+  {
+    "rank": 5417,
+    "word": "living room",
+    "meaning": "客厅",
+    "variants": ""
+  },
+  {
+    "rank": 5418,
+    "word": "locomotive",
+    "meaning": "机车",
+    "variants": ""
+  },
+  {
+    "rank": 5419,
+    "word": "magistrate",
+    "meaning": "地方法官",
+    "variants": ""
+  },
+  {
+    "rank": 5420,
+    "word": "majesty",
+    "meaning": "威严",
+    "variants": ""
+  },
+  {
+    "rank": 5421,
+    "word": "March",
+    "meaning": "三月",
+    "variants": ""
+  },
+  {
+    "rank": 5422,
+    "word": "married",
+    "meaning": "已婚的、婚姻的",
+    "variants": ""
+  },
+  {
+    "rank": 5423,
+    "word": "Marxist",
+    "meaning": "马克思主义的",
+    "variants": ""
+  },
+  {
+    "rank": 5424,
+    "word": "mathematics",
+    "meaning": "数学",
+    "variants": ""
+  },
+  {
+    "rank": 5425,
+    "word": "May",
+    "meaning": "五月",
+    "variants": ""
+  },
+  {
+    "rank": 5426,
+    "word": "means",
+    "meaning": "手段",
+    "variants": ""
+  },
+  {
+    "rank": 5427,
+    "word": "media",
+    "meaning": "传播媒介",
+    "variants": ""
+  },
+  {
+    "rank": 5428,
+    "word": "millimetre",
+    "meaning": "毫米",
+    "variants": "millimeter"
+  },
+  {
+    "rank": 5429,
+    "word": "mischief",
+    "meaning": "恶作剧",
+    "variants": ""
+  },
+  {
+    "rank": 5430,
+    "word": "missing",
+    "meaning": "失踪的",
+    "variants": ""
+  },
+  {
+    "rank": 5431,
+    "word": "mistress",
+    "meaning": "情妇",
+    "variants": ""
+  },
+  {
+    "rank": 5432,
+    "word": "mob",
+    "meaning": "暴民",
+    "variants": ""
+  },
+  {
+    "rank": 5433,
+    "word": "mobilise",
+    "meaning": "动员",
+    "variants": "mobilize"
+  },
+  {
+    "rank": 5434,
+    "word": "modernisation",
+    "meaning": "现代化",
+    "variants": "modernization"
+  },
+  {
+    "rank": 5435,
+    "word": "Monday",
+    "meaning": "星期一",
+    "variants": ""
+  },
+  {
+    "rank": 5436,
+    "word": "mug",
+    "meaning": "杯",
+    "variants": ""
+  },
+  {
+    "rank": 5437,
+    "word": "naughty",
+    "meaning": "淘气的",
+    "variants": ""
+  },
+  {
+    "rank": 5438,
+    "word": "normalisation",
+    "meaning": "正常化",
+    "variants": "normalization"
+  },
+  {
+    "rank": 5439,
+    "word": "northwest",
+    "meaning": "西北",
+    "variants": ""
+  },
+  {
+    "rank": 5440,
+    "word": "November",
+    "meaning": "十一月",
+    "variants": ""
+  },
+  {
+    "rank": 5441,
+    "word": "oar",
+    "meaning": "桨",
+    "variants": ""
+  },
+  {
+    "rank": 5442,
+    "word": "o'clock",
+    "meaning": "点钟",
+    "variants": ""
+  },
+  {
+    "rank": 5443,
+    "word": "October",
+    "meaning": "十月",
+    "variants": ""
+  },
+  {
+    "rank": 5444,
+    "word": "odds",
+    "meaning": "可能性",
+    "variants": ""
+  },
+  {
+    "rank": 5445,
+    "word": "ought to",
+    "meaning": "应该",
+    "variants": ""
+  },
+  {
+    "rank": 5446,
+    "word": "outskirts",
+    "meaning": "郊区",
+    "variants": ""
+  },
+  {
+    "rank": 5447,
+    "word": "overt",
+    "meaning": "公开的、明显的",
+    "variants": ""
+  },
+  {
+    "rank": 5448,
+    "word": "owing to",
+    "meaning": "由于",
+    "variants": ""
+  },
+  {
+    "rank": 5449,
+    "word": "pants",
+    "meaning": "气喘吁吁",
+    "variants": ""
+  },
+  {
+    "rank": 5450,
+    "word": "parasite",
+    "meaning": "寄生虫",
+    "variants": ""
+  },
+  {
+    "rank": 5451,
+    "word": "peep",
+    "meaning": "偷看、窥视",
+    "variants": ""
+  },
+  {
+    "rank": 5452,
+    "word": "persecute",
+    "meaning": "迫害",
+    "variants": ""
+  },
+  {
+    "rank": 5453,
+    "word": "physics",
+    "meaning": "物理学",
+    "variants": ""
+  },
+  {
+    "rank": 5454,
+    "word": "pistol",
+    "meaning": "手枪",
+    "variants": ""
+  },
+  {
+    "rank": 5455,
+    "word": "plaintiff",
+    "meaning": "原告",
+    "variants": ""
+  },
+  {
+    "rank": 5456,
+    "word": "politics",
+    "meaning": "政治、政治学",
+    "variants": ""
+  },
+  {
+    "rank": 5457,
+    "word": "preceding",
+    "meaning": "在前的",
+    "variants": ""
+  },
+  {
+    "rank": 5458,
+    "word": "proceedings",
+    "meaning": "诉讼",
+    "variants": ""
+  },
+  {
+    "rank": 5459,
+    "word": "projector",
+    "meaning": "放映机",
+    "variants": ""
+  },
+  {
+    "rank": 5460,
+    "word": "promising",
+    "meaning": "有前途的",
+    "variants": "promizing"
+  },
+  {
+    "rank": 5461,
+    "word": "prophet",
+    "meaning": "先知",
+    "variants": ""
+  },
+  {
+    "rank": 5462,
+    "word": "provided",
+    "meaning": "提供的",
+    "variants": ""
+  },
+  {
+    "rank": 5463,
+    "word": "proximate",
+    "meaning": "最接近的",
+    "variants": ""
+  },
+  {
+    "rank": 5464,
+    "word": "qualitative",
+    "meaning": "质的、定性的",
+    "variants": ""
+  },
+  {
+    "rank": 5465,
+    "word": "quarantine",
+    "meaning": "检疫",
+    "variants": ""
+  },
+  {
+    "rank": 5466,
+    "word": "quart",
+    "meaning": "夸脱",
+    "variants": ""
+  },
+  {
+    "rank": 5467,
+    "word": "queer",
+    "meaning": "奇怪的、古怪的",
+    "variants": ""
+  },
+  {
+    "rank": 5468,
+    "word": "quilt",
+    "meaning": "被子",
+    "variants": ""
+  },
+  {
+    "rank": 5469,
+    "word": "quiver",
+    "meaning": "颤抖",
+    "variants": ""
+  },
+  {
+    "rank": 5470,
+    "word": "razor",
+    "meaning": "剃刀",
+    "variants": ""
+  },
+  {
+    "rank": 5471,
+    "word": "rectangle",
+    "meaning": "矩形",
+    "variants": ""
+  },
+  {
+    "rank": 5472,
+    "word": "regarding",
+    "meaning": "关于",
+    "variants": ""
+  },
+  {
+    "rank": 5473,
+    "word": "remains",
+    "meaning": "遗体",
+    "variants": ""
+  },
+  {
+    "rank": 5474,
+    "word": "reptile",
+    "meaning": "爬行动物",
+    "variants": ""
+  },
+  {
+    "rank": 5475,
+    "word": "resultant",
+    "meaning": "结果",
+    "variants": ""
+  },
+  {
+    "rank": 5476,
+    "word": "rim",
+    "meaning": "边",
+    "variants": ""
+  },
+  {
+    "rank": 5477,
+    "word": "salute",
+    "meaning": "致敬、敬礼",
+    "variants": ""
+  },
+  {
+    "rank": 5478,
+    "word": "Saturday",
+    "meaning": "星期六",
+    "variants": ""
+  },
+  {
+    "rank": 5479,
+    "word": "scissors",
+    "meaning": "剪刀",
+    "variants": ""
+  },
+  {
+    "rank": 5480,
+    "word": "September",
+    "meaning": "九月",
+    "variants": ""
+  },
+  {
+    "rank": 5481,
+    "word": "serial",
+    "meaning": "序列",
+    "variants": ""
+  },
+  {
+    "rank": 5482,
+    "word": "sniff",
+    "meaning": "嗅、闻",
+    "variants": ""
+  },
+  {
+    "rank": 5483,
+    "word": "so-called",
+    "meaning": "所谓的",
+    "variants": ""
+  },
+  {
+    "rank": 5484,
+    "word": "socialism",
+    "meaning": "社会主义",
+    "variants": ""
+  },
+  {
+    "rank": 5485,
+    "word": "soluble",
+    "meaning": "可解决的",
+    "variants": ""
+  },
+  {
+    "rank": 5486,
+    "word": "species",
+    "meaning": "种类",
+    "variants": ""
+  },
+  {
+    "rank": 5487,
+    "word": "spine",
+    "meaning": "脊柱",
+    "variants": ""
+  },
+  {
+    "rank": 5488,
+    "word": "sponge",
+    "meaning": "海绵",
+    "variants": ""
+  },
+  {
+    "rank": 5489,
+    "word": "sprinkle",
+    "meaning": "洒",
+    "variants": ""
+  },
+  {
+    "rank": 5490,
+    "word": "squirrel",
+    "meaning": "松鼠",
+    "variants": ""
+  },
+  {
+    "rank": 5491,
+    "word": "statistics",
+    "meaning": "统计",
+    "variants": ""
+  },
+  {
+    "rank": 5492,
+    "word": "sting",
+    "meaning": "刺",
+    "variants": ""
+  },
+  {
+    "rank": 5493,
+    "word": "stocking",
+    "meaning": "长筒袜",
+    "variants": ""
+  },
+  {
+    "rank": 5494,
+    "word": "strenuous",
+    "meaning": "繁重的、费力的",
+    "variants": ""
+  },
+  {
+    "rank": 5495,
+    "word": "strife",
+    "meaning": "冲突",
+    "variants": ""
+  },
+  {
+    "rank": 5496,
+    "word": "striking",
+    "meaning": "显著的",
+    "variants": ""
+  },
+  {
+    "rank": 5497,
+    "word": "sulphur",
+    "meaning": "硫",
+    "variants": "sulfur"
+  },
+  {
+    "rank": 5498,
+    "word": "Sunday",
+    "meaning": "星期日",
+    "variants": ""
+  },
+  {
+    "rank": 5499,
+    "word": "surroundings",
+    "meaning": "环境",
+    "variants": ""
+  },
+  {
+    "rank": 5500,
+    "word": "sympathise",
+    "meaning": "同情",
+    "variants": "sympathize"
+  },
+  {
+    "rank": 5501,
+    "word": "tanker",
+    "meaning": "油轮",
+    "variants": ""
+  },
+  {
+    "rank": 5502,
+    "word": "Thanksgiving",
+    "meaning": "感恩节",
+    "variants": ""
+  },
+  {
+    "rank": 5503,
+    "word": "them",
+    "meaning": "他们",
+    "variants": ""
+  },
+  {
+    "rank": 5504,
+    "word": "thigh",
+    "meaning": "大腿",
+    "variants": ""
+  },
+  {
+    "rank": 5505,
+    "word": "thorn",
+    "meaning": "刺",
+    "variants": ""
+  },
+  {
+    "rank": 5506,
+    "word": "Thursday",
+    "meaning": "星期四",
+    "variants": ""
+  },
+  {
+    "rank": 5507,
+    "word": "topic",
+    "meaning": "话题",
+    "variants": ""
+  },
+  {
+    "rank": 5508,
+    "word": "towel",
+    "meaning": "毛巾",
+    "variants": ""
+  },
+  {
+    "rank": 5509,
+    "word": "trousers",
+    "meaning": "裤子",
+    "variants": ""
+  },
+  {
+    "rank": 5510,
+    "word": "Tuesday",
+    "meaning": "星期二",
+    "variants": ""
+  },
+  {
+    "rank": 5511,
+    "word": "typhoon",
+    "meaning": "台风",
+    "variants": ""
+  },
+  {
+    "rank": 5512,
+    "word": "underlying",
+    "meaning": "潜在的",
+    "variants": ""
+  },
+  {
+    "rank": 5513,
+    "word": "up-to-date",
+    "meaning": "最新的",
+    "variants": ""
+  },
+  {
+    "rank": 5514,
+    "word": "us",
+    "meaning": "我们",
+    "variants": ""
+  },
+  {
+    "rank": 5515,
+    "word": "used",
+    "meaning": "二手的",
+    "variants": ""
+  },
+  {
+    "rank": 5516,
+    "word": "vein",
+    "meaning": "静脉",
+    "variants": ""
+  },
+  {
+    "rank": 5517,
+    "word": "velvet",
+    "meaning": "天鹅绒",
+    "variants": ""
+  },
+  {
+    "rank": 5518,
+    "word": "vinegar",
+    "meaning": "醋",
+    "variants": ""
+  },
+  {
+    "rank": 5519,
+    "word": "waken",
+    "meaning": "醒来、唤醒",
+    "variants": ""
+  },
+  {
+    "rank": 5520,
+    "word": "Wednesday",
+    "meaning": "星期三",
+    "variants": ""
+  },
+  {
+    "rank": 5521,
+    "word": "well-known",
+    "meaning": "众所周知的",
+    "variants": ""
+  },
+  {
+    "rank": 5522,
+    "word": "wicked",
+    "meaning": "邪恶的",
+    "variants": ""
+  },
+  {
+    "rank": 5523,
+    "word": "wink",
+    "meaning": "眨眼",
+    "variants": ""
+  },
+  {
+    "rank": 5524,
+    "word": "worse",
+    "meaning": "更坏、更坏的",
+    "variants": ""
+  },
+  {
+    "rank": 5525,
+    "word": "worst",
+    "meaning": "最坏、最坏的",
+    "variants": ""
+  },
+  {
+    "rank": 5526,
+    "word": "X-ray",
+    "meaning": "X射线",
+    "variants": ""
+  },
+  {
+    "rank": 5527,
+    "word": "yours",
+    "meaning": "你的",
+    "variants": ""
+  },
+  {
+    "rank": 5528,
+    "word": "yourselves",
+    "meaning": "你们自己",
+    "variants": ""
+  },
+  {
+    "rank": 5529,
+    "word": "zigzag",
+    "meaning": "曲折、之字形",
+    "variants": ""
+  },
+  {
+    "rank": 5530,
+    "word": "zoom",
+    "meaning": "飞驰、急剧上涨",
+    "variants": ""
+  }
+]

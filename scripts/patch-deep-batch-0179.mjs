@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "confront",
+    core_en: "confront = to stand face to face with a person, problem, fact, or danger",
+    core_cn: "confront 的核心是“正面对着”，所以是面对、直面、使面临。",
+    etymology_en: "From French confronter, from Medieval Latin confrontare: con- 'with, together' + frons/front- 'forehead, front'. The literal image is putting one front against another. From physical face-to-face position it extends to facing problems, evidence, enemies, or responsibilities.",
+    etymology_cn: "confront 来自中古拉丁语 confrontare：con-（一起、相对）+ front/frons（前额、正面）。词源画面是两个“正面”相对，额头对额头、脸对脸。于是 confront 不是远远讨论，而是把人、问题、事实、危险直接摆到面前，不再躲开。",
+    memory_cn: "记 confront 时，想象两个人站在走廊两端，最后面对面停下，中间没有遮挡。confront a problem 就是把问题拉到你面前；confront someone 是直接面对某人质问；be confronted with evidence 是证据被摆到你眼前。",
+    extension_cn: "常见搭配：confront a problem/crisis 直面问题/危机；confront someone about something 就某事质问某人；be confronted with 面临、面对；confrontation 对抗、冲突。",
+    example_en: "The report forced the company to confront the risks it had ignored for years.",
+    example_cn: "这份报告迫使公司直面多年来一直忽视的风险。",
+    components: [
+      { part: "con-", en: "with, together", cn: "共同、相对" },
+      { part: "front/frons", en: "forehead, front", cn: "前额、正面" }
+    ],
+    core: "stand face to face with",
+    ety: "con- + front = bring fronts together",
+    mem: "两个正面贴近相对，问题被摆到眼前：confront。",
+    cmp: "confront 强调正面面对；face 更普通；encounter 只是遇到，不一定有正面对抗感。",
+    read: "be confronted with 常译为“面临、面对”，后面多接 problem, evidence, choice, crisis。",
+    one_en: "To confront is to meet something front to front.",
+    one_cn: "confront 是和问题、事实或人正面对上。",
+    hook: "con + front = front to front"
+  },
+  {
+    word: "assumption",
+    core_en: "assumption = something taken as true before it has been proved",
+    core_cn: "assumption 的核心是“先把某事当成真的拿起来用”，也就是假定、设想。",
+    etymology_en: "From assume, from Latin assumere: ad- 'to' + sumere 'to take'. An assumption is something taken up mentally as a starting point. It may later be tested, confirmed, or rejected.",
+    etymology_cn: "assumption 来自 assume，而 assume 源于拉丁语 assumere：ad-（到、向）+ sumere（拿取、采用）。词源画面是：你先把一个想法“拿起来”，放进推理或计划里当起点，但它还不一定被证明。数学、经济、论文、生活判断里都离不开 assumption。",
+    memory_cn: "想象你搭积木前，先拿起一块底板，说“我们先假设地面是平的”。这个底板不一定永远正确，但后面的结构都暂时建在它上面。assumption 就是思考建筑的临时地基。",
+    extension_cn: "basic assumption 基本假设；under the assumption that 在……假设下；make an assumption 作出假定；challenge/question an assumption 质疑假设；assume 假定、承担、呈现。",
+    example_en: "The plan failed because it was based on the wrong assumption about demand.",
+    example_cn: "这个计划失败了，因为它建立在对需求的错误假设上。",
+    components: [
+      { part: "ad-/as-", en: "to, toward", cn: "到、向" },
+      { part: "sumere/sume", en: "to take", cn: "拿取、采用" },
+      { part: "-tion", en: "noun suffix", cn: "名词后缀" }
+    ],
+    core: "a taken starting belief",
+    ety: "Latin assumere = take up, take to oneself",
+    mem: "先拿起一块想法当推理地基：assumption。",
+    cmp: "assumption 是未经完全证明的假定；hypothesis 更偏可检验的科学假说；belief 是信念，不一定用于推理起点。",
+    read: "阅读中 attack an assumption 是批判论证根基；不要只译成“猜想”，要看它是否支撑整段逻辑。",
+    one_en: "An assumption is an idea taken as true for the moment.",
+    one_cn: "assumption 是先拿来当真的推理起点。",
+    hook: "assume = take up"
+  },
+  {
+    word: "equality",
+    core_en: "equality = the state of being equal in value, rights, status, amount, or treatment",
+    core_cn: "equality 的核心是“处在同等水平上”，可指数量相等，也可指权利、地位、机会平等。",
+    etymology_en: "From equal, from Latin aequalis 'even, level, equal', from aequus 'level, fair, just'. Equality therefore carries both mathematical sameness and moral fairness: people or things stand on the same level.",
+    etymology_cn: "equality 来自 equal，而 equal 源于拉丁语 aequus（平的、公平的、正直的）和 aequalis（相等的、同一水平的）。所以 equality 不只是数学等号，也有“站在同一水平面上”的社会和道德含义：平等权利、平等机会、平等待遇。",
+    memory_cn: "想象一把天平左右两边保持水平。数学里的 equality 是两边数值相等；社会里的 equality 是人不因性别、种族、阶层而被放在更低的位置。核心画面都是 level，同一水平线。",
+    extension_cn: "gender equality 性别平等；racial equality 种族平等；equality of opportunity 机会平等；equal rights 平等权利；equation 方程也和 equal 同族，表示两边相等。",
+    example_en: "The movement called for equality before the law.",
+    example_cn: "这场运动呼吁法律面前人人平等。",
+    components: [
+      { part: "aequus/equal", en: "level, fair, equal", cn: "水平的、公平的、相等的" },
+      { part: "-ity", en: "state or quality", cn: "状态、性质" }
+    ],
+    core: "state of equal level or fair sameness",
+    ety: "Latin aequus = level, fair",
+    mem: "天平两边保持同一水平：equality。",
+    cmp: "equality 强调相同权利/地位/待遇；equity 更强调根据差异进行公平分配以达到公正结果。",
+    read: "equality before the law 是固定政治法律表达，指法律面前人人平等。",
+    one_en: "Equality means standing on the same level.",
+    one_cn: "equality 是数量、地位或权利站在同一水平线上。",
+    hook: "aequus = level and fair"
+  },
+  {
+    word: "glass",
+    core_en: "glass = a hard transparent material; also a drinking container or reflective lens made from it",
+    core_cn: "glass 的核心是“透明、坚硬、可成形的材料”，也可指玻璃杯、镜片等玻璃制品。",
+    etymology_en: "An old Germanic word, Old English glaes, related to words for shining or amber-colored material. It is not a modern compound. The basic idea is the hard, often transparent substance made by melting sand and other materials.",
+    etymology_cn: "glass 是古老日耳曼词，古英语 glaes，可能和发光、闪亮或琥珀色材料的词族有关，但不是现代可拆词。它的现实画面是砂等材料高温熔化后形成的透明硬物。因为材料常被做成容器、窗、镜片，所以 glass 又能指玻璃杯、眼镜镜片等。",
+    memory_cn: "记 glass 时，先想一团沙子被火烧到融化，冷却后变成透明硬片。你透过它看世界，这是 window glass；你用它喝水，是 a glass of water；你戴在眼前，是 glasses。",
+    extension_cn: "a glass of water 一杯水；broken glass 碎玻璃；glass ceiling 玻璃天花板，指看不见但存在的晋升障碍；glasses 眼镜；greenhouse glass 温室玻璃。",
+    example_en: "The museum keeps the ancient vase behind thick glass.",
+    example_cn: "博物馆把这只古花瓶放在厚玻璃后面保存。",
+    components: [
+      { part: "glass/glaes", en: "old Germanic word for glass-like shiny material", cn: "古日耳曼语中表示玻璃或闪亮材料的词" }
+    ],
+    core: "hard transparent material and objects made of it",
+    ety: "Old English glaes = glass",
+    mem: "沙子被火熔成透明硬物：glass。",
+    cmp: "glass 是材料或玻璃杯；cup 泛指杯子，不一定是玻璃；mirror 是镜子，通常靠反射层工作。",
+    read: "glass ceiling 是抽象社会隐喻，不是实际玻璃天花板。",
+    one_en: "Glass is hard transparent material made useful by fire and shaping.",
+    one_cn: "glass 是被火塑成的透明硬材料。",
+    hook: "shining transparent material"
+  },
+  {
+    word: "entitle",
+    core_en: "entitle = to give a title, name, or legal right to something or someone",
+    core_cn: "entitle 的核心是“给一个 title”，这个 title 可以是题名，也可以是权利资格。",
+    etymology_en: "From en- 'make, put into' + title, from Latin titulus 'inscription, label, heading, claim'. To entitle a book is to give it a title; to entitle a person to something is to give a recognized claim or right.",
+    etymology_cn: "entitle 是 en-（使成为、给予）+ title。title 来自拉丁语 titulus，原指题字、标签、标题，也可指权利名分。于是 entitle 有两条自然路线：给书、文章、作品加标题；给某人一个合法或正式的“名分/资格”，使其有权得到某物。",
+    memory_cn: "想象你把一张标签贴到一本书封面上：This book is entitled... 这是题名。再想象有人拿到一张证书，上面写着 entitled to benefits，这个 title 变成了权利凭证。核心都是“给一个被承认的名分”。",
+    extension_cn: "be entitled to 有权享有；entitle a book 给书题名；entitlement 权利、资格，也可指福利资格；title 标题、称号、所有权。",
+    example_en: "All employees are entitled to paid annual leave.",
+    example_cn: "所有员工都有权享有带薪年假。",
+    components: [
+      { part: "en-", en: "to make or give", cn: "使成为、给予" },
+      { part: "title/titulus", en: "title, label, recognized claim", cn: "标题、标签、被承认的权利名分" }
+    ],
+    core: "give a title or right",
+    ety: "en- + title; Latin titulus = inscription or claim",
+    mem: "贴上标题，或发给权利证书：entitle。",
+    cmp: "entitle to 强调依法/按规则有资格；authorize 强调授权某人做事；name 强调命名。",
+    read: "be entitled to 在阅读中非常常见，通常是“有权获得”，不是“被命名为”。",
+    one_en: "To entitle is to give a recognized title or right.",
+    one_cn: "entitle 是给标题，也给正式权利资格。",
+    hook: "en + title = give a title/right"
+  },
+  {
+    word: "prompt",
+    core_en: "prompt = quick and ready; also a cue that pushes someone to act or answer",
+    core_cn: "prompt 的核心是“把东西向前推出”，所以可以是迅速的，也可以是提示、促使。",
+    etymology_en: "From Latin promptus 'brought forth, ready, evident', past participle of promere 'to bring forth', from pro- 'forward' + emere 'to take'. The idea is something brought out and ready, then a cue that brings out a response.",
+    etymology_cn: "prompt 来自拉丁语 promptus，意思是被拿出来的、准备好的、明显的；源头 promere 是 pro-（向前）+ emere（拿取）。所以 prompt 的底层动作是“往前拿出来”。人 prompt 是反应快、准备好；a prompt 是把答案、行动或记忆从你脑子里推出来的提示。",
+    memory_cn: "想象老师给你一个小提示，像把答案的线头往外拉了一下，你就接着说出来。prompt response 是立刻被推出的反应；writing prompt 是把写作想法推出脑海的引子。AI prompt 也是给模型的输入提示。",
+    extension_cn: "prompt reply 迅速回复；prompt action 迅速行动；prompt someone to do 促使某人做；writing prompt 写作提示；promptly 迅速地。",
+    example_en: "The accident prompted new discussions about road safety.",
+    example_cn: "这次事故促使人们重新讨论道路安全问题。",
+    components: [
+      { part: "pro-", en: "forward", cn: "向前" },
+      { part: "emere/promere", en: "to take, bring forth", cn: "拿取、拿出来" }
+    ],
+    core: "ready and brought forward; cue to act",
+    ety: "Latin promere/promptus = bring forth, ready",
+    mem: "提示像线头，把反应从脑子里拉出来：prompt。",
+    cmp: "prompt 作形容词强调迅速及时；quick 更普通；cue 更偏提示信号；prompt 可作动词表示促使。",
+    read: "prompt someone to do 是“促使某人做”，AI 场景里的 prompt 是输入提示，不只是“敏捷”。",
+    one_en: "Prompt means ready to come forward, or a cue that brings a response out.",
+    one_cn: "prompt 是迅速被拿出来，或把反应提示出来。",
+    hook: "pro + emere = bring forth"
+  },
+  {
+    word: "suspect",
+    core_en: "suspect = to think something may be true or someone may be guilty, often without proof",
+    core_cn: "suspect 的核心是“从下面偷偷看/暗中怀疑”，即没有完全证据但觉得可能是真的。",
+    etymology_en: "From Latin suspectus, past participle of suspicere: sub- 'from below, up' + specere 'to look'. The literal image is looking up from below, then looking at someone with mistrust. As a noun, a suspect is a person under suspicion.",
+    etymology_cn: "suspect 来自拉丁语 suspicere：sub-（从下面）+ specere（看）。词源画面像“从下往上窥看”，带着不完全信任、怀疑、警觉。现代英语里 suspect 作动词是怀疑某事可能真实；作名词是嫌疑人；作形容词是可疑的。",
+    memory_cn: "想象侦探躲在楼梯下往上看某人，心里说：有点不对劲，但还没证据。这就是 suspect。它不是 prove，而是 suspicion 的开始：眼睛先发现异样，证据还在路上。",
+    extension_cn: "suspect that 怀疑/觉得可能；suspect someone of doing 怀疑某人做了某事；a murder suspect 谋杀嫌疑人；suspicious 可疑的/多疑的；suspicion 怀疑。",
+    example_en: "Police suspect that the fire was started deliberately.",
+    example_cn: "警方怀疑这场火是有人故意点燃的。",
+    components: [
+      { part: "sub-/sus-", en: "from below", cn: "从下面" },
+      { part: "spect/specere", en: "to look", cn: "看" }
+    ],
+    core: "look with doubt; think possibly true",
+    ety: "Latin suspicere = look up from below",
+    mem: "侦探从楼梯下偷偷看，觉得不对劲：suspect。",
+    cmp: "suspect 强调怀疑可能为真；doubt 强调不相信或觉得未必为真；guess 只是猜。",
+    read: "suspect someone of doing 是固定结构；suspect 作名词重音常在前，动词重音常在后。",
+    one_en: "To suspect is to look at something with doubt before proof arrives.",
+    one_cn: "suspect 是证据未到之前的警觉怀疑。",
+    hook: "sub + spect = look from below"
+  },
+  {
+    word: "spirit",
+    core_en: "spirit = breath-like life force, inner character, mood, courage, or non-material being",
+    core_cn: "spirit 的核心是“像呼吸一样的生命气息”，引申为精神、气质、勇气、氛围或灵体。",
+    etymology_en: "From Latin spiritus 'breath, breathing, spirit', from spirare 'to breathe'. The earliest image is breath as the sign of life. From breath it expands to soul, courage, mood, attitude, and the animating principle of a group or text.",
+    etymology_cn: "spirit 来自拉丁语 spiritus，意思是呼吸、气息、精神，源头 spirare 是呼吸。古人很自然地把呼吸和生命联系起来：有气息就是活着，气息离开就是生命离开。于是 spirit 从“呼吸”扩展为灵魂、精神状态、勇气、时代氛围、文本主旨。",
+    memory_cn: "记 spirit 时，想象胸口一口气：这口气让人活着，也让人站起来继续做事。team spirit 是团队共同呼吸出来的气场；fighting spirit 是不放弃的那口气；the spirit of the law 是法律背后的生命意图。",
+    extension_cn: "team spirit 团队精神；in high spirits 情绪高昂；spirit of the age 时代精神；spiritual 精神的/宗教的；inspire 同源，原本有“把气息吹入”的画面。",
+    example_en: "The team showed great spirit even after losing the first game.",
+    example_cn: "即使输掉第一场比赛，团队仍表现出很强的斗志。",
+    components: [
+      { part: "spirare", en: "to breathe", cn: "呼吸" },
+      { part: "spiritus", en: "breath, spirit", cn: "气息、精神" }
+    ],
+    core: "breath-like inner life or mood",
+    ety: "Latin spiritus = breath, spirit",
+    mem: "胸口那口让人活着、撑着、振作的气：spirit。",
+    cmp: "spirit 强调内在气息、精神或氛围；soul 更偏灵魂和深层人格；mind 偏思维。",
+    read: "the spirit of... 常指背后的主旨/精神，不要机械译成鬼魂。",
+    one_en: "Spirit is the breath-like force that animates life, mood, and courage.",
+    one_cn: "spirit 是像呼吸一样支撑生命和斗志的精神气息。",
+    hook: "spirare = breathe"
+  },
+  {
+    word: "hero",
+    core_en: "hero = a person admired for courage, noble acts, or central importance in a story",
+    core_cn: "hero 的核心是“因勇气、行动或故事中心地位而被敬仰的人”。",
+    etymology_en: "From Greek heros 'hero, demi-god, protector', through Latin heros. In Greek culture heroes were often semi-divine figures or extraordinary humans remembered for great deeds. Modern hero can be a brave rescuer, admired model, or protagonist.",
+    etymology_cn: "hero 来自希腊语 heros，经拉丁语进入英语。在古希腊文化中，hero 常是半神或非凡人物，比如赫拉克勒斯这类做出伟大功绩、被后人纪念的人。现代 hero 既可以是救人的英雄，也可以是榜样、偶像，还可以是小说电影的男主角/主人公。",
+    memory_cn: "记 hero 时，不要只想“打仗的人”。想象一个人在关键时刻站出来，承担风险，保护别人，或者在故事里推动核心行动。hero 的光环来自 courage + deed + admiration：勇气、行动、被敬仰。",
+    extension_cn: "national hero 民族英雄；unsung hero 无名英雄；heroic 英勇的；heroine 女英雄/女主角；anti-hero 反英雄式主角；hero worship 英雄崇拜。",
+    example_en: "The firefighter became a local hero after rescuing the children.",
+    example_cn: "那名消防员救出孩子们后成了当地英雄。",
+    components: [
+      { part: "heros", en: "hero, protector, semi-divine figure", cn: "英雄、保护者、半神式人物" }
+    ],
+    core: "admired brave or central figure",
+    ety: "Greek heros = hero, demi-god, protector",
+    mem: "关键时刻站出来，被人记住和敬仰：hero。",
+    cmp: "hero 强调被敬仰的勇敢人物或主角；idol 强调崇拜对象；protagonist 强调故事主角，不一定英勇。",
+    read: "hero 在文学评论中常指主人公，不一定是道德意义上的英雄。",
+    one_en: "A hero is someone whose courage or central action makes people admire them.",
+    one_cn: "hero 是因勇气、行动或故事中心性被敬仰的人。",
+    hook: "Greek heroic figure"
+  },
+  {
+    word: "wild",
+    core_en: "wild = not controlled, not domesticated, or living/growing in nature",
+    core_cn: "wild 的核心是“不受人类驯养、管理或控制”，所以是野生的、狂放的、混乱的。",
+    etymology_en: "An old Germanic word from Old English wilde 'wild, untamed, uncultivated'. It is not a modern compound. The base contrast is with tame, cultivated, ordered, or controlled.",
+    etymology_cn: "wild 来自古英语 wilde，意思是野的、未驯服的、未开垦的，是古老日耳曼词，不要硬拆。它的核心对立面是 tame/cultivated/controlled：被人驯养、耕作、管理的是 tame 或 cultivated；不受控制、在自然状态中生长的就是 wild。",
+    memory_cn: "想象一片没有围栏的森林：动物自己奔跑，植物自己蔓延，风雨自己决定秩序。wild animal 是未驯养的动物；wild land 是未开垦的土地；wild behavior 是不受约束的行为；wild guess 是没有稳固依据的大胆猜测。",
+    extension_cn: "wild animals 野生动物；in the wild 在野外；wild idea 疯狂想法；wild guess 瞎猜/大胆猜测；wildly 极其、失控地；wilderness 荒野。",
+    example_en: "The researchers observed the animals in the wild rather than in a zoo.",
+    example_cn: "研究人员在野外而不是动物园中观察这些动物。",
+    components: [
+      { part: "wild/wilde", en: "untamed, uncultivated, uncontrolled", cn: "未驯服、未开垦、不受控制" }
+    ],
+    core: "untamed or uncontrolled",
+    ety: "Old English wilde = untamed, wild",
+    mem: "没有围栏、没有驯化、没有人控制的森林状态：wild。",
+    cmp: "wild 强调未驯服或失控；natural 强调自然属性，不一定混乱；savage 带凶猛或残暴色彩。",
+    read: "in the wild 是固定表达，指在自然环境中；wildly 可表示程度很大，如 wildly different。",
+    one_en: "Wild means outside tame human control.",
+    one_cn: "wild 是没有被驯服、管理或控制的自然状态。",
+    hook: "untamed"
+  }
+]);

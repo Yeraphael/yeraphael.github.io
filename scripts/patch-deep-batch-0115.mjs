@@ -1,0 +1,231 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "sort",
+    core_en: "sort = a kind, class, or the act of arranging things by kind",
+    core_cn: "sort 的核心是“按类别分出来”：既可以是种类，也可以是分类整理。",
+    etymology_en: "From Old French sorte, from Latin sors / sortem, meaning 'lot, fate, share, category'. The sense moved from one's assigned lot/share to a kind or class, then to arranging by class.",
+    etymology_cn: "sort 来自古法语 sorte，源头是拉丁语 sors / sortem，意思是抽签、命运、分到的一份。最初的画面是每个人被分到某一份、某一类；后来发展为“种类、类别”，再进一步变成动词“把东西按类别整理”。",
+    memory_cn: "记 sort 时想象桌上有一堆混在一起的卡片，你按颜色、大小、用途把它们分成几堆。每一堆是一种 sort，整理这个动作就是 sort。",
+    extension_cn: "sort of 可表示“有点、算是”；sort out 表示“整理清楚、解决”。computer science 里的 sort 是排序，把数据按规则排好。",
+    example_en: "We need to sort these documents by date before the meeting.",
+    example_cn: "开会前我们需要把这些文件按日期整理好。",
+    components: [
+      { part: "sort", en: "lot; share; kind; class", cn: "抽签分到的一份；种类；类别" }
+    ],
+    core: "sort = kind/class, or arrange into classes.",
+    ety: "Latin sors/sortem = lot/share/fate. 从“分到哪一份”到“属于哪一类”。",
+    mem: "一堆混乱卡片按类别分堆，就是 sort。",
+    cmp: "sort 和 kind/type 都可表示种类；sort 更口语，也常作动词分类；class 更正式；rank 是按等级排序。",
+    read: "sort out 在阅读中常表示解决复杂问题，不只是物理整理。",
+    one_en: "Sort means a type or the act of arranging things by type.",
+    one_cn: "sort 是种类，也是在混乱中按类别整理出来。",
+    hook: "被分到哪一份，就是哪一种 sort。"
+  },
+  {
+    word: "enhance",
+    core_en: "enhance = to raise the quality, value, or strength of something",
+    core_cn: "enhance 的核心是“往高处抬，让它更好更强”。",
+    etymology_en: "From Anglo-French enhauncer / Old French enhaucier, from en- 'make, put in' + haut 'high', ultimately from Latin altus 'high'.",
+    etymology_cn: "enhance 来自古法语 enhaucier / enhauncer，里面的 haut 表示“高”，深层和拉丁语 altus（高的）相关。en- 有“使成为、放入某状态”的作用。所以 enhance 的词源画面是“把某物往高处抬升”。",
+    memory_cn: "记 enhance 时想象把音量、亮度、清晰度、能力值往上推。enhance performance 是提高表现，enhance understanding 是加深理解，enhance value 是提升价值。",
+    extension_cn: "enhance 比 improve 更有“增强、提升效果”的感觉，常用于能力、质量、价值、体验、效果。enhancement 是提升、增强项。",
+    example_en: "Regular practice can enhance your ability to speak English fluently.",
+    example_cn: "规律练习可以增强你流利说英语的能力。",
+    components: [
+      { part: "en-", en: "make; put into a state", cn: "使成为；使进入某种状态" },
+      { part: "hance / haut", en: "high", cn: "高" }
+    ],
+    core: "enhance = make higher in quality or effect.",
+    ety: "Old French haut = high. enhance 本质是 raise higher。",
+    mem: "把能力条、亮度条、价值条往上推：enhance。",
+    cmp: "enhance 强调增强效果或质量；improve 泛指改善；increase 强调数量增加；strengthen 强调变强。",
+    read: "enhance 常接抽象好东西：efficiency, quality, value, ability, understanding。",
+    one_en: "To enhance is to make something better, stronger, or more valuable.",
+    one_cn: "enhance 是把质量、能力、价值或效果往上抬。",
+    hook: "enhance 里藏着 high：往高处提升。"
+  },
+  {
+    word: "round",
+    core_en: "round = curved like a circle, or moving through a complete cycle",
+    core_cn: "round 的核心是“绕成圆、形成一圈”。",
+    etymology_en: "From Old French rond, from Latin rotundus 'circular, round', related to rota 'wheel'.",
+    etymology_cn: "round 来自古法语 rond，源头是拉丁语 rotundus，意思是圆形的、圆润的，和 rota（轮子）有关。底层画面是轮子一样的圆形，以及围着一圈转完的循环。",
+    memory_cn: "记 round 时先想一个轮子：形状是圆的，运动是一圈一圈的。所以 round table 是圆桌，a round of talks 是一轮谈判，round the corner 是绕过拐角。",
+    extension_cn: "round 可作形容词“圆的”，名词“一轮”，动词“绕过/使成圆”，副词或介词“围绕”。round up 还可表示四舍五入或集合起来，取决于语境。",
+    example_en: "The two sides held another round of negotiations.",
+    example_cn: "双方又举行了一轮谈判。",
+    components: [
+      { part: "rot / round", en: "wheel; circular form", cn: "轮子；圆形" }
+    ],
+    core: "round = circular form or cycle.",
+    ety: "Latin rotundus = round, linked with rota = wheel. 从轮子的圆形理解所有引申。",
+    mem: "轮子是圆的，也一圈一圈转：round。",
+    cmp: "round 强调圆形或一轮；circular 更正式，强调圆形/循环；cycle 强调周期；around 强调在周围。",
+    read: "a round of... 通常译为“一轮……”，不要机械译成“圆的”。",
+    one_en: "Round means circular in shape or one complete stage in a series.",
+    one_cn: "round 是像轮子一样圆，也可以是一圈、一轮。",
+    hook: "round = wheel shape + one cycle。"
+  },
+  {
+    word: "connect",
+    core_en: "connect = to join things together so they relate or work as one",
+    core_cn: "connect 的核心是“把分开的东西系到一起”。",
+    etymology_en: "From Latin connectere, from com- 'together' + nectere 'to bind, tie'.",
+    etymology_cn: "connect 来自拉丁语 connectere：com- = 一起，nectere = 绑、系、连接。词源画面是用绳结把两个原本分开的东西绑在一起，于是形成联系、通路或关系。",
+    memory_cn: "记 connect 时想象把两根线接在一起，电流、信息、关系就能通过。connect ideas 是把观点联系起来，connect a printer 是连接打印机，connect with people 是和人建立联系。",
+    extension_cn: "connection 是联系、连接；connected 是相连的、有关系的。考研阅读里 connect 常用于因果、网络、人际和概念关系。",
+    example_en: "The bridge connects the old town with the new business district.",
+    example_cn: "这座桥连接老城区和新的商务区。",
+    components: [
+      { part: "con-/com-", en: "together", cn: "共同；在一起" },
+      { part: "nect", en: "to bind; tie", cn: "绑；系；连接" }
+    ],
+    core: "connect = bind together.",
+    ety: "Latin nectere = bind/tie. 和 nexus（联系、纽带）相关。",
+    mem: "两根线一接上，关系就通了：connect。",
+    cmp: "connect 强调建立联系；link 强调链接关系；join 强调合在一起；associate 强调联想或关联。",
+    read: "connect A with/to B 都表示把 A 与 B 联系起来，注意介词搭配和抽象关系。",
+    one_en: "To connect is to bind or link separate things together.",
+    one_cn: "connect 是把分开的事物系在一起，让它们发生联系。",
+    hook: "con + nect：一起绑住。"
+  },
+  {
+    word: "forward",
+    core_en: "forward = toward the front or toward future progress",
+    core_cn: "forward 的核心是“朝前面去”。",
+    etymology_en: "From Old English foreweard, from fore 'before, in front' + -weard 'toward, turned in the direction of'.",
+    etymology_cn: "forward 来自古英语 foreweard：fore = 前面、在先，-weard = 朝向某方向。词源核心非常直观：朝前方、面向前方。后来从空间的前方引申为时间上的未来和事情的发展推进。",
+    memory_cn: "记 forward 时想象身体面朝前走。move forward 是向前移动；look forward 是期待未来；put forward an idea 是把观点向前推出来；forward an email 是把邮件转发给下一个人。",
+    extension_cn: "forward 可作副词、形容词、动词。forward-looking 表示前瞻性的；from this day forward 表示从今天起往后。",
+    example_en: "The team needs to move forward after the failure.",
+    example_cn: "失败之后，团队需要继续向前推进。",
+    components: [
+      { part: "fore", en: "front; before", cn: "前面；在先" },
+      { part: "-ward", en: "toward; in the direction of", cn: "朝……方向" }
+    ],
+    core: "forward = toward the front.",
+    ety: "Old English foreweard = front-ward. 空间前方引申为未来和推进。",
+    mem: "身体朝前，事情往前推：forward。",
+    cmp: "forward 强调向前；ahead 强调在前方；forth 强调向外/向前发出；advance 更强调推进发展。",
+    read: "look forward to 中 to 是介词，后接名词或动名词；put forward 表示提出。",
+    one_en: "Forward means toward the front, toward the future, or onward in progress.",
+    one_cn: "forward 是朝前方、朝未来、朝推进方向走。",
+    hook: "fore + ward：朝前。"
+  },
+  {
+    word: "handle",
+    core_en: "handle = the part held by the hand, or to deal with something by control",
+    core_cn: "handle 的核心是“用手抓住并控制”。",
+    etymology_en: "From Old English handle, related to hand. The noun first meant something held by the hand; the verb developed from touching, managing, and controlling with the hands.",
+    etymology_cn: "handle 来自古英语 handle，和 hand（手）直接相关。名词最初是“用手握住的部分”，比如门把手、刀柄；动词从“用手拿、操控”引申为“处理、应对、管理”。",
+    memory_cn: "记 handle 时想象你握住锅柄或门把手：一旦握住，就能控制方向、打开关闭、避免烫伤。处理问题也是一样，你要先“抓得住”，才能控制局面。",
+    extension_cn: "handle 可表示把手、柄，也可表示处理事务、控制情绪、操作机器。handle pressure 是承受/应对压力；handle a case 是处理案件。",
+    example_en: "She handled the difficult situation with great patience.",
+    example_cn: "她非常耐心地处理了这个困难局面。",
+    components: [
+      { part: "hand", en: "hand; manual control", cn: "手；手动控制" },
+      { part: "-le", en: "instrumental/diminutive historical ending", cn: "历史词尾，可理解为工具或物件感" }
+    ],
+    core: "handle = hold by hand, then manage.",
+    ety: "Old English handle < hand. 从手握把手到处理事务。",
+    mem: "你能握住把手，就能控制它：handle。",
+    cmp: "handle 强调能应对/处理；deal with 更泛；manage 强调管理成功；operate 偏操作机器或系统。",
+    read: "handle 既可能是名词“把手”，也可能是动词“处理”，根据句子结构判断。",
+    one_en: "To handle is to hold, control, or deal with something.",
+    one_cn: "handle 是用手抓住并控制，抽象后就是处理和应对。",
+    hook: "hand 在里面：手能抓住，事就能处理。"
+  },
+  {
+    word: "debt",
+    core_en: "debt = something owed to another person",
+    core_cn: "debt 的核心是“欠着别人的东西”。",
+    etymology_en: "From Old French dete / dette, from Latin debitum 'thing owed', from debere 'to owe', from de- + habere 'to have'. The silent b was restored later from Latin spelling.",
+    etymology_cn: "debt 来自古法语 dete / dette，源头是拉丁语 debitum（所欠之物），源自动词 debere（欠）。debere 又可追到 de- + habere（拥有、持有）的结构，表示某物在义务上属于别人。英语 debt 里的 b 后来按拉丁拼写恢复，但不发音。",
+    memory_cn: "记 debt 时想象你手里拿着一笔钱，但账本上写着它该还给别人。debt 不只是钱，也可以是 moral debt（道义上的亏欠）、debt of gratitude（感激之债）。",
+    extension_cn: "debtor 是债务人，creditor 是债权人。in debt 表示负债；national debt 是国债；debt crisis 是债务危机。",
+    example_en: "Many students graduate with a large amount of debt.",
+    example_cn: "许多学生毕业时背负大量债务。",
+    components: [
+      { part: "deb / debt", en: "owe; thing owed", cn: "欠；所欠之物" },
+      { part: "silent b", en: "restored from Latin debitum, not pronounced", cn: "来自拉丁拼写恢复，不发音" }
+    ],
+    core: "debt = what is owed.",
+    ety: "Latin debitum = thing owed. debt 的 b 是拼写历史痕迹，读音不读。",
+    mem: "钱在你手里，但账本说它属于别人：debt。",
+    cmp: "debt 是债务；loan 是贷款；credit 可指信用或赊账；obligation 更泛指义务。",
+    read: "debt 可具体指钱，也可抽象指亏欠、责任或历史负担。",
+    one_en: "Debt is money or obligation that one person owes to another.",
+    one_cn: "debt 是你欠别人、最终需要偿还的东西。",
+    hook: "debt 的 b 不发音，但账本上的欠债不会消失。"
+  },
+  {
+    word: "diet",
+    core_en: "diet = the regular pattern of food a person or group eats",
+    core_cn: "diet 的核心是“日常生活方式中的饮食安排”。",
+    etymology_en: "From Old French diete and Medieval Latin dieta, from Greek diaita, meaning 'way of life, mode of living, diet', from diaitasthai 'to lead one's life'.",
+    etymology_cn: "diet 来自古法语 diete 和中古拉丁语 dieta，源头是希腊语 diaita，意思是生活方式、生活安排、饮食方式。它最初不只是“减肥餐”，而是整体生活方式中吃什么、怎么吃的一部分。",
+    memory_cn: "记 diet 时不要只想节食减肥。一个人的 diet 是他长期吃东西的模式：Mediterranean diet 是地中海饮食，balanced diet 是均衡饮食，poor diet 是不良饮食。",
+    extension_cn: "diet 作动词可表示节食，但名词 diet 更常指日常饮食结构。dietary 是饮食的，如 dietary habits。",
+    example_en: "A balanced diet is important for long-term health.",
+    example_cn: "均衡饮食对长期健康很重要。",
+    components: [
+      { part: "diet / diaita", en: "way of life; food pattern", cn: "生活方式；饮食模式" }
+    ],
+    core: "diet = regular food pattern as part of life.",
+    ety: "Greek diaita = way of life. diet 的核心比“节食”宽得多。",
+    mem: "每天怎么生活、怎么吃，组成你的 diet。",
+    cmp: "diet 强调日常饮食结构；meal 是一顿饭；food 是食物；nutrition 强调营养。",
+    read: "a diet high in sugar/fat 表示某种成分含量高的饮食，不一定是减肥食谱。",
+    one_en: "Diet is the regular food pattern of a person, group, or animal.",
+    one_cn: "diet 是一个人长期的饮食结构，不只是减肥节食。",
+    hook: "diet 原本是 way of life，吃法是生活方式的一部分。"
+  },
+  {
+    word: "connection",
+    core_en: "connection = a link or relationship that binds things together",
+    core_cn: "connection 的核心是“把事物绑在一起的联系”。",
+    etymology_en: "From connect + -ion. Connect comes from Latin connectere, from com- 'together' + nectere 'to bind, tie'.",
+    etymology_cn: "connection 来自 connect + -ion，而 connect 来自拉丁语 connectere：com- = 一起，nectere = 绑、系、连接。connection 就是“绑在一起之后形成的联系、关系、通路”。",
+    memory_cn: "记 connection 时想象两点之间拉了一根线：线可以是物理电缆，也可以是因果线、人际线、逻辑线、网络连接。只要这根线让两者不再孤立，就是 connection。",
+    extension_cn: "connection 可表示网络连接、人际关系、交通衔接、逻辑关联、因果关系。make a connection 表示建立联系；in connection with 表示与……有关。",
+    example_en: "The study found a connection between sleep quality and mental health.",
+    example_cn: "这项研究发现睡眠质量和心理健康之间存在联系。",
+    components: [
+      { part: "con-/com-", en: "together", cn: "一起" },
+      { part: "nect", en: "bind; tie", cn: "绑；系" },
+      { part: "-ion", en: "noun suffix for action/result", cn: "名词后缀，表示行为或结果" }
+    ],
+    core: "connection = the result of binding together.",
+    ety: "Latin connectere = bind together. connection 是 connect 的名词结果。",
+    mem: "两点之间有一根线，就是 connection。",
+    cmp: "connection 强调联系本身；relationship 更偏关系性质；link 可指链接或环节；association 偏联想、关联。",
+    read: "connection between A and B 常是阅读中因果或相关关系的信号。",
+    one_en: "A connection is a link or relationship between people, things, or ideas.",
+    one_cn: "connection 是把人、事物或观点连在一起的那条线。",
+    hook: "connect 的结果就是 connection。"
+  },
+  {
+    word: "color",
+    core_en: "color = the visible quality produced by light, or the character something gives",
+    core_cn: "color 的核心是“光呈现出来的外观色彩”。",
+    etymology_en: "From Latin color 'color, complexion, appearance', through Old French colour. It has long included both visible hue and outward appearance or character.",
+    etymology_cn: "color 来自拉丁语 color，经古法语 colour 进入英语，意思是颜色、肤色、外观。它的底层不仅是红黄蓝绿这些色相，也包含“外表呈现出来的样子”。因此后来可引申为特色、情绪色彩、立场影响。",
+    memory_cn: "记 color 时想象光照到物体后反射到眼睛里，你看到红色、蓝色、绿色。再往抽象走，a story with local color 是有地方特色的故事；color one's judgment 是让情绪或偏见给判断“染色”。",
+    extension_cn: "color 在美式拼写中无 u，英式是 colour。colorful 可指色彩丰富，也可指生动有趣。people of color 是现代社会身份表达，使用时注意语境。",
+    example_en: "The evening sky changed color as the sun went down.",
+    example_cn: "太阳落下时，傍晚的天空改变了颜色。",
+    components: [
+      { part: "color", en: "hue; appearance; complexion", cn: "颜色；外观；肤色" }
+    ],
+    core: "color = visible hue and outward tone.",
+    ety: "Latin color = color/appearance. 从可见色彩引申到特色和情绪色彩。",
+    mem: "光给物体染出的外观，就是 color。",
+    cmp: "color 是颜色或色彩感；hue 更技术地指色相；shade 指色度/阴影；tone 可指色调或语气。",
+    read: "color 作动词时常表示“影响、渲染、带偏”，如 emotions color judgment。",
+    one_en: "Color is the visible quality of light on things, and by extension their tone or character.",
+    one_cn: "color 是光呈现出的颜色，也可引申为特色、语气或偏见的染色。",
+    hook: "颜色是外观，外观也会给判断上色。"
+  }
+]);

@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "divorce",
+    core_en: "divorce = to legally end a marriage; more broadly, to separate things that were joined",
+    core_cn: "divorce 的核心是“把原本结合在一起的关系分开”，法律上是离婚，抽象上是断绝关系。",
+    etymology_en: "From Latin divortium 'separation, divorce', from divertere: di-/dis- 'apart' + vertere 'to turn'. The literal image is two people turning away in different directions. From marriage it extends to separating ideas, institutions, or practices that had been linked.",
+    etymology_cn: "divorce 来自拉丁语 divortium，源头 divertere：di-/dis- 表示分开，vertere 表示转向。词源画面很清楚：原本同路的两个人转向不同方向。婚姻里是法律离婚；思想、制度、理论里则是把原本绑定的东西切开。",
+    memory_cn: "记 divorce 时，不要只记“离婚”。想象两个人原本牵手往同一条路走，后来在路口背对背转身，各走一边。divorce religion from politics 就是把宗教和政治这两条原本缠在一起的线分开。",
+    extension_cn: "divorce from 与……分离；get divorced 离婚；divorce rate 离婚率；a divorce between theory and practice 理论与实践的脱节；divorced from reality 脱离现实。",
+    example_en: "The policy debate became divorced from the everyday needs of ordinary people.",
+    example_cn: "这场政策辩论变得脱离了普通人的日常需求。",
+    components: [
+      { part: "di-/dis-", en: "apart, away", cn: "分开、离开" },
+      { part: "vert/vertere", en: "to turn", cn: "转向" }
+    ],
+    core: "turn apart; legally or conceptually separate",
+    ety: "Latin divertere/divortium = turn apart, separation",
+    mem: "同路的人在路口转向两边：divorce。",
+    cmp: "divorce 强调原本结合关系的正式分离；separate 更宽泛；break up 更口语。",
+    read: "divorced from reality/context 常是“脱离现实/语境”，不是婚姻离婚。",
+    one_en: "Divorce is a turning apart of what had been joined.",
+    one_cn: "divorce 是原本连在一起的关系转向分开。",
+    hook: "di + vert = turn apart"
+  },
+  {
+    word: "dispute",
+    core_en: "dispute = a disagreement argued back and forth; to question or challenge a claim",
+    core_cn: "dispute 的核心是“双方把观点来回推打”，所以是争论、争端、质疑。",
+    etymology_en: "From Latin disputare 'to discuss, argue, examine', from dis- 'apart' + putare 'to reckon, consider, think'. The original scholarly sense was to examine different sides by reasoning; the modern sense often emphasizes disagreement and conflict.",
+    etymology_cn: "dispute 来自拉丁语 disputare：dis- 表示分开，putare 表示计算、思考、衡量。词源里有“把问题分开来推敲、辩论”的意思。后来 dispute 更偏双方意见相冲、争论不休，也可作动词表示质疑某个说法。",
+    memory_cn: "记 dispute 时，想象桌上一个问题被两个人从左右两边推来推去：你说证据不足，我说事实如此。它不是安静讨论 discussion，而是有 opposing claims 的争端。",
+    extension_cn: "labor dispute 劳资争端；territorial dispute 领土争端；dispute a claim 质疑主张；beyond dispute 无可争议；in dispute 存在争议。",
+    example_en: "The two countries are still in dispute over the border.",
+    example_cn: "两国仍在边界问题上存在争端。",
+    components: [
+      { part: "dis-", en: "apart, in different directions", cn: "分开、不同方向" },
+      { part: "putare/pute", en: "to reckon, consider, think", cn: "计算、思考、衡量" }
+    ],
+    core: "argue apart; challenge by reasoning",
+    ety: "Latin disputare = examine, argue",
+    mem: "一个问题被双方来回推敲、争抢：dispute。",
+    cmp: "dispute 比 argument 更正式，常指具体争端；debate 可更有组织；conflict 更强调冲突本身。",
+    read: "dispute 作动词常是“质疑/不承认”，如 dispute the evidence。",
+    one_en: "A dispute is a disagreement argued from different sides.",
+    one_cn: "dispute 是双方从不同立场来回争辩或质疑。",
+    hook: "dis + putare = think apart"
+  },
+  {
+    word: "accurate",
+    core_en: "accurate = carefully correct, exact, and free from error",
+    core_cn: "accurate 的核心是“经过仔细处理而对准事实”，所以是准确的、精确的。",
+    etymology_en: "From Latin accuratus 'done carefully', past participle of accurare 'to take care of', from ad- 'to' + cura 'care'. The older idea is not merely being right by chance, but being made correct through care and attention.",
+    etymology_cn: "accurate 来自拉丁语 accuratus，意思是仔细完成的，源头 accurare 是照料、认真处理；cura 表示关心、照管。它的词源核心不是“碰巧对了”，而是因为认真校准、核对、处理，所以结果和事实高度一致。",
+    memory_cn: "记 accurate 时，想象工程师拿着尺、水平仪和校准器，一点点调整到完全对齐。accurate answer 是算得细；accurate description 是描述贴合事实；accurate measurement 是测量误差小。",
+    extension_cn: "accurate data 准确数据；accurate measurement 精确测量；historically accurate 符合历史事实的；accuracy 准确性；inaccurate 不准确的。",
+    example_en: "The map is accurate enough for hikers to find the trail.",
+    example_cn: "这张地图足够准确，徒步者可以用它找到路线。",
+    components: [
+      { part: "ad-/ac-", en: "to, toward", cn: "朝向、趋向" },
+      { part: "cura/cur", en: "care", cn: "照料、用心" },
+      { part: "-ate", en: "adjective suffix", cn: "形容词后缀" }
+    ],
+    core: "carefully made correct",
+    ety: "Latin accurare/accuratus = do with care",
+    mem: "用尺和校准器一点点调到对准事实：accurate。",
+    cmp: "accurate 强调正确贴合事实；precise 强调细节粒度小；exact 强调完全无差。",
+    read: "accurate 和 precise 不完全同义：射击点集中但偏离靶心是 precise but not accurate。",
+    one_en: "Accurate means correct because care has aligned it with reality.",
+    one_cn: "accurate 是用心校准后和事实对齐。",
+    hook: "cura = care"
+  },
+  {
+    word: "brown",
+    core_en: "brown = the dark earthy color of soil, wood, bark, coffee, or roasted food",
+    core_cn: "brown 的核心是“土、木、烘烤后那种深暖色”，即棕色、褐色。",
+    etymology_en: "An old Germanic color word from Old English brun 'brown, dark, dusky'. It is not a modern compound. The color is associated with earth, bark, wood, hair, animals, and roasted or browned food.",
+    etymology_cn: "brown 来自古英语 brun，是古老日耳曼颜色词，表示棕色、暗色、深色。它不是现代可拆词。brown 的自然画面是泥土、树皮、木头、咖啡、可可、烤面包表面那种深暖色。",
+    memory_cn: "记 brown 时，把它放进自然和厨房：泥土是 brown，树干是 brown，咖啡是 brown，面包烤到焦香变 brown。它常带有 earthy、warm、roasted 的感觉。",
+    extension_cn: "brown hair 棕发；brown sugar 红糖/黄糖；brown bread 黑面包/全麦面包；brown the meat 把肉煎至褐色；brownfield 棕地，指曾开发使用过的土地。",
+    example_en: "Cook the onions until they turn golden brown.",
+    example_cn: "把洋葱炒到金褐色。",
+    components: [
+      { part: "brown/brun", en: "old Germanic color word for brown or dark", cn: "古日耳曼语中表示棕色或暗色的颜色词" }
+    ],
+    core: "earthy dark warm color",
+    ety: "Old English brun = brown, dark",
+    mem: "泥土、树皮、咖啡、烤面包的颜色：brown。",
+    cmp: "brown 是棕褐色；tan 更偏浅棕/晒黑色；dark 强调明度低，不限定色相。",
+    read: "brown 作动词在烹饪里是“煎/烤至褐色”，不是简单变脏。",
+    one_en: "Brown is the warm dark color of earth, wood, and roasting.",
+    one_cn: "brown 是土地、木头和烘烤食物的深暖色。",
+    hook: "earth and roast color"
+  },
+  {
+    word: "snow",
+    core_en: "snow = frozen white crystals falling from clouds and covering the ground",
+    core_cn: "snow 的核心是“云中落下的白色冰晶”，也可指雪状覆盖或大量涌来。",
+    etymology_en: "An old Germanic word from Old English snaw, related to wider Indo-European words for snow. It is not a modern compound. The concrete image is cold white crystalline precipitation.",
+    etymology_cn: "snow 来自古英语 snaw，是古老日耳曼词，与印欧语中表示雪的古老词族有关，不是现代拆词。它的核心画面是天空中落下的白色冰晶，覆盖地面，改变声音、光线和行动方式。",
+    memory_cn: "记 snow 时，想象世界被一层白色静音毯覆盖：雪花是 frozen crystals，地面是 white cover。动词 snow 可以表示下雪，也可说 be snowed under with work，被工作像大雪一样埋住。",
+    extension_cn: "heavy snow 大雪；snowflake 雪花；snowstorm 暴风雪；snow-covered 被雪覆盖的；be snowed under 忙得不可开交；snowball 滚雪球。",
+    example_en: "Fresh snow covered the fields overnight.",
+    example_cn: "一夜之间，新雪覆盖了田野。",
+    components: [
+      { part: "snow/snaw", en: "old Germanic word for snow", cn: "古日耳曼语中表示雪的词" }
+    ],
+    core: "falling frozen white crystals",
+    ety: "Old English snaw = snow",
+    mem: "白色冰晶从云里落下，给世界盖上静音毯：snow。",
+    cmp: "snow 是雪；ice 是冰；frost 是霜；sleet 是雨夹雪或冰粒。",
+    read: "snowed under 是比喻“被工作压得喘不过气”，不是只指被雪埋。",
+    one_en: "Snow is white frozen crystal falling from the sky.",
+    one_cn: "snow 是从天空落下并覆盖世界的白色冰晶。",
+    hook: "white frozen crystals"
+  },
+  {
+    word: "confirm",
+    core_en: "confirm = to make something firm by proving, approving, or strengthening it",
+    core_cn: "confirm 的核心是“把某事变得更稳固”，所以是确认、证实、批准。",
+    etymology_en: "From Latin confirmare: con- intensive/together + firmare 'to strengthen, make firm', from firmus 'strong, firm'. To confirm is to make a belief, arrangement, appointment, or status firm.",
+    etymology_cn: "confirm 来自拉丁语 confirmare：con- 加强语气，firmare 表示使稳固，firmus 是坚固的。词源画面是本来还摇晃的说法、安排、身份或判断，被证据、批准、回复加固，变成可以站住的东西。",
+    memory_cn: "记 confirm 时，想象一张桌子原本晃动，你拧紧螺丝，它就 firm 了。confirm a theory 是证据拧紧理论；confirm a booking 是回复让预约坐实；confirm someone's appointment 是正式批准职位。",
+    extension_cn: "confirm a reservation 确认预订；confirm a theory 证实理论；confirm the news 确认消息；confirmation 确认、证实；confirmed case 确诊病例。",
+    example_en: "The experiment confirmed the scientists' prediction.",
+    example_cn: "实验验证了科学家的预测。",
+    components: [
+      { part: "con-", en: "together, intensive", cn: "共同、加强" },
+      { part: "firm/firmus", en: "strong, firm", cn: "坚固的、稳固的" }
+    ],
+    core: "make firm or verified",
+    ety: "Latin confirmare = make firm, strengthen",
+    mem: "把晃动的桌子拧紧，让判断站稳：confirm。",
+    cmp: "confirm 强调证实或确认使其稳固；prove 更强调证明为真；verify 强调核实检查。",
+    read: "confirmed case 是“确诊病例”；confirm a booking 是“确认预订”，不是证明预订。",
+    one_en: "To confirm is to make something firm with evidence or approval.",
+    one_cn: "confirm 是用证据、回复或批准把事情坐实。",
+    hook: "firm = solid"
+  },
+  {
+    word: "raw",
+    core_en: "raw = not cooked, processed, refined, trained, or softened",
+    core_cn: "raw 的核心是“未经加工处理的原始状态”，可指生的、原始的、未经训练的、刺痛的。",
+    etymology_en: "An old Germanic word from Old English hreaw 'uncooked', related to raw flesh. It is not a modern compound. The core is untreated natural state, then extends to raw data, raw talent, raw emotion, and raw skin.",
+    etymology_cn: "raw 来自古英语 hreaw，原指未煮熟的、生的，是古老日耳曼词。它的核心不是单纯食物“生”，而是没有经过 cooking、processing、training、polishing 的原始状态。raw data 是未加工数据，raw talent 是未经训练但有潜力，raw emotion 是未加掩饰的情绪。",
+    memory_cn: "记 raw 时，想象一块刚切下来的生肉：没有烹饪、没有调味、没有修饰。然后把这个画面转到数据、人才、情绪、皮肤：都还没被加工、训练或保护。",
+    extension_cn: "raw meat 生肉；raw materials 原材料；raw data 原始数据；raw talent 原始天赋；raw emotion 强烈而未经掩饰的情绪；skin rubbed raw 皮肤擦破刺痛。",
+    example_en: "The report is based on raw data collected from thousands of users.",
+    example_cn: "这份报告基于从数千名用户那里收集的原始数据。",
+    components: [
+      { part: "raw/hreaw", en: "old Germanic word for uncooked", cn: "古日耳曼语中表示未煮熟的词" }
+    ],
+    core: "untreated, unprocessed state",
+    ety: "Old English hreaw = uncooked",
+    mem: "一块没有烹饪、调味、修饰的生肉：raw。",
+    cmp: "raw 强调未处理；fresh 强调新鲜；crude 强调粗糙原始，常带贬义。",
+    read: "raw data/materials 是考试高频，指未经整理加工的数据/原料。",
+    one_en: "Raw means still in its untreated original state.",
+    one_cn: "raw 是还没被加工、训练、修饰的原始状态。",
+    hook: "uncooked and untreated"
+  },
+  {
+    word: "unit",
+    core_en: "unit = one single thing considered as a whole, or a standard one used for counting and measuring",
+    core_cn: "unit 的核心是“作为一个整体的一”，所以是单位、单元、部件。",
+    etymology_en: "From Latin unus 'one', through forms related to unity. A unit is a one-thing: one member, one module, one lesson section, one apartment, or one standard measure used to count other things.",
+    etymology_cn: "unit 来自拉丁语 unus（一），与 unity、unite 同族。它的核心是“一个”。但这个 one 可以是一个计量标准、一个功能模块、一个学习单元、一个住宅单位、一个军队分队。重点是把某东西当作可识别、可计算、可组合的整体。",
+    memory_cn: "记 unit 时，想象积木：每一块都是一个 unit，可以单独数，也可以拼成更大结构。厘米是长度单位，课本一章是学习单元，空调室外机是设备单元，公寓一套也是 housing unit。",
+    extension_cn: "unit price 单价；unit of measurement 计量单位；teaching unit 教学单元；business unit 业务单元；unity 统一；unite 联合。",
+    example_en: "The course is divided into ten units.",
+    example_cn: "这门课程被分成十个单元。",
+    components: [
+      { part: "unus/unit", en: "one", cn: "一" }
+    ],
+    core: "one whole used for counting or structure",
+    ety: "Latin unus = one",
+    mem: "一块能单独数也能组合的积木：unit。",
+    cmp: "unit 强调一个可计量/可组合单元；piece 强调一块；module 强调功能模块。",
+    read: "unit 可跨学科：数学单位、课程单元、组织部门、住房单位。",
+    one_en: "A unit is one thing treated as a whole.",
+    one_cn: "unit 是被当成一个整体来计数或组合的“一”。",
+    hook: "unus = one"
+  },
+  {
+    word: "hang",
+    core_en: "hang = to suspend from above, or to remain in a dependent or unresolved position",
+    core_cn: "hang 的核心是“从上方悬着”，也可引申为悬而未决、逗留、取决于。",
+    etymology_en: "An old Germanic word from Old English hangian 'to hang, be suspended'. It is not a modern compound. The physical image is suspension from a point above; abstract uses include a decision hanging, clouds hanging, or responsibility hanging over someone.",
+    etymology_cn: "hang 来自古英语 hangian，表示悬挂、吊着，是古老日耳曼词。核心画面是某物依靠上方支点悬在空中：画挂在墙上，衣服挂在钩子上。抽象上，问题未解决像悬在半空；威胁 hang over someone 像悬在头顶。",
+    memory_cn: "记 hang 时，想象一盏灯从天花板垂下来，全部重量靠上面的钩子支撑。这个 suspended 状态就是 hang。hang out 是人“挂”在某个地方不走，变成闲逛、待着。",
+    extension_cn: "hang a picture 挂画；hang on 等一下/坚持；hang out 闲逛；hang over 笼罩、威胁；hang in the balance 悬而未决；hanging 悬挂的。",
+    example_en: "A large painting hangs above the fireplace.",
+    example_cn: "壁炉上方挂着一幅大画。",
+    components: [
+      { part: "hang/hangian", en: "old Germanic verb meaning be suspended", cn: "古日耳曼语中表示悬挂的动词" }
+    ],
+    core: "be suspended from above",
+    ety: "Old English hangian = hang, be suspended",
+    mem: "天花板上的钩子吊着一盏灯：hang。",
+    cmp: "hang 强调悬挂；suspend 更正式，也强调暂时中止；dangle 强调悬垂摇摆。",
+    read: "hang on 可是“等一下/坚持”；hang over 是“笼罩、威胁”，不是只在上方挂着。",
+    one_en: "To hang is to be held from above and left suspended.",
+    one_cn: "hang 是靠上方支点悬在空中。",
+    hook: "suspended"
+  },
+  {
+    word: "weigh",
+    core_en: "weigh = to measure weight; also to consider the importance or influence of something",
+    core_cn: "weigh 的核心是“称重量”，引申为“衡量分量、影响和利弊”。",
+    etymology_en: "From Old English wegan 'to carry, move, weigh', related to weight and way-like motion roots. The central practical image is using a scale to determine heaviness. From physical weight it extends to weighing evidence, options, risks, or influence.",
+    etymology_cn: "weigh 来自古英语 wegan，含有携带、移动、称重等意义，与 weight 同族。最直观画面是把东西放到秤上，看它有多重。后来这个动作变成思维隐喻：把证据、风险、利弊放到心理天平上，看哪边更有分量。",
+    memory_cn: "记 weigh 时，想象一架天平。左边放 benefit，右边放 cost；左边放 evidence，右边放 doubt。weigh the pros and cons 就是把正反两边都放上去称一称，不是随便想。",
+    extension_cn: "weigh a package 称包裹重量；weigh the evidence 权衡证据；weigh heavily on 压在心头/有重大影响；outweigh 超过、比……更重要；weight 重量、权重。",
+    example_en: "We need to weigh the benefits against the risks before deciding.",
+    example_cn: "我们需要在决定前权衡收益和风险。",
+    components: [
+      { part: "weigh/wegan", en: "to carry, move, weigh", cn: "携带、移动、称重" },
+      { part: "weight", en: "heaviness, importance", cn: "重量、分量、重要性" }
+    ],
+    core: "measure heaviness; judge importance",
+    ety: "Old English wegan = carry, move, weigh",
+    mem: "把利弊证据放上天平称分量：weigh。",
+    cmp: "weigh 强调衡量分量；measure 更宽泛测量；consider 强调思考，不一定有权衡轻重感。",
+    read: "weigh on someone 是“压在某人心上”；outweigh 是“比……更重要/更有分量”。",
+    one_en: "To weigh is to put something on a scale, literally or mentally.",
+    one_cn: "weigh 是在真实或心理天平上称分量。",
+    hook: "scale of weight"
+  }
+]);

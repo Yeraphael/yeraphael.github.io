@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "illness",
+    core_en: "illness = the state of being physically or mentally unwell",
+    core_cn: "illness 的核心是“身体或心理不舒服的状态”：不是某一个病名，而是生病、不健康这个状态。",
+    etymology_en: "From ill + -ness. Ill developed in English from a sense of bad, evil, or harmful to the modern sense of unwell. The suffix -ness turns an adjective into a state or condition.",
+    etymology_cn: "illness 来自 ill + -ness。ill 早期在英语里有坏的、有害的、不吉利的意思，后来逐渐专门指身体状况不好、病了。-ness 是名词后缀，表示某种状态或性质。所以 illness 不是“某个具体疾病”的名字，而是“处在 ill 状态中”：身体或心理出了问题、不健康。",
+    memory_cn: "记 illness 时不要只背“疾病”。你要想成一个人从正常状态滑到 ill 的状态：发烧、疼痛、虚弱、焦虑、抑郁，都可能进入 illness 这个大框。doctor treats illness 是医生治疗疾病；serious illness 是严重疾病；mental illness 是心理或精神疾病。",
+    extension_cn: "illness 比 disease 更日常、更强调人的患病状态；disease 更像医学上可命名、可分类的病。sickness 也可指生病，但还常指恶心、晕船、请病假等。ill health 是长期健康不好。考研阅读里 illness 常和 treatment, prevention, recovery, mental health 连用。",
+    example_en: "Regular exercise can reduce the risk of serious illness.",
+    example_cn: "规律运动可以降低患严重疾病的风险。",
+    components: [
+      { part: "ill", en: "bad; harmful; unwell", cn: "坏的；有害的；不舒服的" },
+      { part: "-ness", en: "state or condition", cn: "状态；性质" }
+    ],
+    core: "illness = state of being ill.",
+    ety: "ill 原有坏、有害之义，后来专指不健康；-ness 把形容词变成状态名词。",
+    mem: "人从 healthy 掉进 ill 的状态，就是 illness。",
+    cmp: "illness 强调患病状态；disease 强调医学疾病；sickness 更口语，也可指恶心或病假。",
+    read: "mental illness 不是“脑子坏了”，而是心理或精神健康问题；serious illness 强调病情严重。",
+    one_en: "Illness is the condition of being unwell in body or mind.",
+    one_cn: "illness 是身体或心理处于不健康、不舒服的状态。",
+    hook: "ill + ness：坏掉的健康状态。"
+  },
+  {
+    word: "altogether",
+    core_en: "altogether = all taken together, or completely",
+    core_cn: "altogether 的核心是“全部合在一起”：可以表示总共，也可以表示完全。",
+    etymology_en: "A compound of all + together. Together comes from Old English togædere, meaning 'in a group, in one body'. Altogether preserves the idea of everything gathered into one whole.",
+    etymology_cn: "altogether 是 all + together 形成的复合词。together 来自古英语 togædere，表示聚在一起、成为一组。altogether 的底层画面就是把所有部分放到一起看：一方面得到“总共、合计”，另一方面也可表示“完全、彻底”，即整个状态都如此。",
+    memory_cn: "记 altogether 时想象把桌上的账单一张张收拢，最后合成一个总数：Altogether, it cost 100 yuan. 也可以想象把某件事整个判断为一个整体：The plan is altogether different. 这个计划完全不同。",
+    extension_cn: "altogether 有两个高频义：1）总共、合计，相当于 in total；2）完全、全然，相当于 completely。注意不要和 all together 混淆。all together 是“大家/东西都在一起”，如 We sang all together；altogether 是一个副词，强调总量或程度。",
+    example_en: "Altogether, more than two hundred students joined the program.",
+    example_cn: "总共有两百多名学生参加了这个项目。",
+    components: [
+      { part: "all", en: "the whole amount", cn: "全部；整体" },
+      { part: "together", en: "gathered into one place or group", cn: "在一起；合在一起" }
+    ],
+    core: "altogether = all together as a whole.",
+    ety: "all + together，把所有部分合到一个整体里。",
+    mem: "把所有账单合起来，就是 altogether 的“总共”。",
+    cmp: "altogether = in total/completely；all together = everyone or everything together。",
+    read: "Altogether at 句首常表示“总计”；altogether different/impossible 常表示“完全”。",
+    one_en: "Altogether means in total, or completely when everything is considered as one whole.",
+    one_cn: "altogether 是把全部合起来看，所以表示总共或完全。",
+    hook: "all + together：全部合到一起。"
+  },
+  {
+    word: "welfare",
+    core_en: "welfare = well-being, especially supported by care or public help",
+    core_cn: "welfare 的核心是“过得好”：个人或群体的生活、健康、安全和基本保障。",
+    etymology_en: "From well + fare. Fare originally meant 'to go, travel, get along, or live'. Welfare therefore literally means 'faring well' or doing well in life.",
+    etymology_cn: "welfare 来自 well + fare。fare 在古英语里不只是“费用”，更早有行走、前进、生活、过日子的意思。well-fare 原本就是“走得好、过得好、生活状态好”。后来 welfare 发展为个人福祉、社会福利、公共救助等含义。",
+    memory_cn: "记 welfare 时不要只背“福利”。你要看到它的原始画面：一个人在人生路上 fare（走、过活），如果走得 well，就是 welfare。child welfare 是儿童福祉；social welfare 是社会福利；welfare system 是社会保障体系。",
+    extension_cn: "welfare 在英美语境里常有社会政策色彩，指国家或机构提供的基本生活保障。well-being 更宽泛，偏身心幸福；benefit 可指具体福利待遇；welfare 更强调公共关怀和弱势群体的生活保障。",
+    example_en: "The new policy aims to improve the welfare of low-income families.",
+    example_cn: "这项新政策旨在改善低收入家庭的福利和生活保障。",
+    components: [
+      { part: "well", en: "in a good condition", cn: "好；良好地" },
+      { part: "fare", en: "go; get along; live", cn: "前行；过活；生活状况" }
+    ],
+    core: "welfare = faring well.",
+    ety: "well + fare，原义是日子过得好、人生路走得顺。",
+    mem: "人生这条路 fare 得 well，就是 welfare。",
+    cmp: "welfare 强调福祉和公共保障；benefit 偏具体福利；well-being 偏整体身心状态。",
+    read: "social welfare 不是简单“好处”，而是社会保障和公共福利制度。",
+    one_en: "Welfare is the condition of living well, especially with social care or support.",
+    one_cn: "welfare 是让人过得下去、过得更好的福祉和保障。",
+    hook: "well + fare：日子走得好。"
+  },
+  {
+    word: "blood",
+    core_en: "blood = the red life-carrying fluid in the body",
+    core_cn: "blood 的核心是“身体里流动的生命液体”：血，也引申为血统、亲缘、生命力和暴力。",
+    etymology_en: "From Old English blod, with Germanic cognates. Its deeper Indo-European history is uncertain, but the word has long denoted the red fluid of life and injury.",
+    etymology_cn: "blood 来自古英语 blod，在日耳曼语族里有对应词。更深层的印欧来源并不十分确定，所以不要硬拆成某个现代词根。它从很早开始就指身体中的红色液体：受伤会流血，生命靠血循环维持，因此 blood 很自然地引申出生命、亲缘、家族、暴力和牺牲。",
+    memory_cn: "记 blood 时要抓住“流动的生命”。blood test 是验血；lose blood 是失血；blood pressure 是血压；blood relation 是血亲；royal blood 是王室血统；bloodshed 是流血冲突。",
+    extension_cn: "blood 的抽象义很重要：in one's blood 表示天生具有、骨子里有；new blood 表示新鲜力量；bad blood 表示积怨；blood ties 表示血缘关系。阅读里它经常连接医学、遗传、家庭、战争和社会冲突。",
+    example_en: "Doctors tested his blood to find the cause of the illness.",
+    example_cn: "医生检测了他的血液，以找出疾病原因。",
+    components: [
+      { part: "blood / blod", en: "blood; life fluid", cn: "血；生命液体" }
+    ],
+    core: "blood = life fluid.",
+    ety: "Old English blod；更深来源不确定，核心一直是血这种生命液体。",
+    mem: "身体里流动的红色生命线，就是 blood。",
+    cmp: "blood 指血液和血缘；bleed 是流血；bloody 可指血腥的，也可作英式加强语。",
+    read: "blood relation/ties 是血缘；bad blood 是积怨，不是真的坏血。",
+    one_en: "Blood is the red fluid of life, injury, kinship, and inherited identity.",
+    one_cn: "blood 是身体里的生命液体，也能表示血缘、血统和流血冲突。",
+    hook: "blood 是流动的生命，也能连成家族。"
+  },
+  {
+    word: "calorie",
+    core_en: "calorie = a unit for measuring heat or food energy",
+    core_cn: "calorie 的核心是“热量单位”：衡量热，也衡量食物能给身体多少能量。",
+    etymology_en: "From French calorie, formed from Latin calor 'heat' plus the scientific suffix -ie/-y. Calor comes from calere, 'to be warm or hot'.",
+    etymology_cn: "calorie 来自法语 calorie，词根是拉丁语 calor（热），再往前是 calere（温暖、发热）。它本来是热学单位，表示让水升温所需的热量。后来营养学把食物能量也用 calorie 来表示，所以我们说食物有多少卡路里，本质是在说它能释放多少能量。",
+    memory_cn: "记 calorie 时想象食物被身体这台炉子“烧”成热和能量。巧克力 calories 高，是因为它给身体的能量多；burn calories 是通过运动消耗能量。calorie 不是一种物质，而是能量计量单位。",
+    extension_cn: "日常食品标签里的 Calorie 常指 kilocalorie（大卡），技术上等于 1000 小卡。考研阅读不一定考单位细节，但要知道 low-calorie diet 是低热量饮食，calorie intake 是热量摄入，calorie consumption 是热量消耗。",
+    example_en: "Many people check food labels to control their calorie intake.",
+    example_cn: "许多人查看食品标签来控制热量摄入。",
+    components: [
+      { part: "calor", en: "heat", cn: "热" },
+      { part: "-ie / -y", en: "scientific noun ending", cn: "科学名词后缀" }
+    ],
+    core: "calorie = heat/energy unit.",
+    ety: "Latin calor = heat；calorie 原本是热量单位，后用于食物能量。",
+    mem: "食物进身体像进炉子，能烧出多少能量就是 calories。",
+    cmp: "calorie 衡量能量；nutrition 是营养；fat/protein/carbohydrate 是供能物质。",
+    read: "食品标签上的 Calorie 多指大卡；low-calorie 是低热量，不等于一定健康。",
+    one_en: "A calorie measures heat energy, especially the energy supplied by food.",
+    one_cn: "calorie 是热量和食物能量的计量单位。",
+    hook: "calor = heat：卡路里就是热量。"
+  },
+  {
+    word: "herself",
+    core_en: "herself = the female person as the object, or the female person alone/emphasized",
+    core_cn: "herself 的核心是“她本人”：可以作反身，也可以强调就是她自己。",
+    etymology_en: "From her + self. Self comes from Old English self/seolf, meaning one's own person or same identity.",
+    etymology_cn: "herself 由 her + self 组成。self 来自古英语 self/seolf，表示自己、本身、同一身份。herself 就是把动作或强调重新指回那个女性主体：她自己、她本人、她亲自。",
+    memory_cn: "记 herself 时看箭头：She hurt herself 是动作从 she 出发又回到她自己身上；She herself made the decision 是强调不是别人，是她本人做了决定；She lives by herself 是她独自生活。",
+    extension_cn: "herself 有三种常见用法：反身宾语，如 protect herself；强调同位语，如 the queen herself；独自，如 by herself。注意 herself 只用于女性单数；himself 是他自己；itself 是它自己；themselves 是他们/她们/它们自己。",
+    example_en: "She taught herself English by reading every day.",
+    example_cn: "她通过每天阅读自学英语。",
+    components: [
+      { part: "her", en: "female object or possessive pronoun", cn: "她；她的" },
+      { part: "self", en: "one's own person or identity", cn: "自己；本身" }
+    ],
+    core: "herself = her own self.",
+    ety: "her + self；self 是自己、本身、同一身份。",
+    mem: "箭头从 she 出发又回到 she，就是 herself。",
+    cmp: "herself 反身或强调女性本人；her 只是她/她的；by herself 表示独自。",
+    read: "She herself... 是强调；She did it herself 是亲自做；by herself 是独自。",
+    one_en: "Herself points back to a female subject or stresses that she personally did something.",
+    one_cn: "herself 把动作指回她本人，或强调就是她亲自、她自己。",
+    hook: "her + self：她本人。"
+  },
+  {
+    word: "intelligent",
+    core_en: "intelligent = able to understand, choose, and use knowledge well",
+    core_cn: "intelligent 的核心是“会理解、会判断、会选择”：不只是有知识，而是能把信息看懂并用对。",
+    etymology_en: "From Latin intelligere, 'to understand, perceive, discern', from inter- 'between' + legere 'choose, gather, read'. The older image is picking out meaning from among things.",
+    etymology_cn: "intelligent 来自拉丁语 intelligere，意思是理解、察觉、辨明。它常被解释为 inter-（在……之间）+ legere（选择、收集、阅读）。底层画面不是脑袋里堆很多知识，而是在许多信息之间挑出关键、读出意义、作出判断。",
+    memory_cn: "记 intelligent 时想象一个人在复杂信息中“挑线索”：看到数据、语言、行为后，能分辨哪些重要、哪些无关。intelligent student 是理解力强的学生；intelligent machine 是能处理信息并作出判断的机器。",
+    extension_cn: "intelligence 是智力、情报；artificial intelligence 是人工智能；intelligible 是可理解的。smart 偏机灵、反应快；clever 偏聪明有办法；intelligent 更正式，强调理解力、判断力和学习能力。",
+    example_en: "An intelligent reader can see the writer's hidden assumptions.",
+    example_cn: "有理解力的读者能看出作者隐藏的假设。",
+    components: [
+      { part: "inter-", en: "between; among", cn: "在……之间" },
+      { part: "legere", en: "choose; gather; read", cn: "选择；收集；阅读" },
+      { part: "-ent", en: "having the quality of", cn: "具有……性质的" }
+    ],
+    core: "intelligent = able to pick out meaning.",
+    ety: "inter + legere，在信息之间挑选、读出意义，就是理解力。",
+    mem: "聪明不是背得多，而是在复杂信息里挑出关键。",
+    cmp: "intelligent 正式强调理解判断；smart 偏机灵；clever 偏有办法；wise 偏有智慧。",
+    read: "intelligent design/AI/reader 都强调能理解结构、识别意义或作出判断。",
+    one_en: "Intelligent means able to understand, discern, and use information effectively.",
+    one_cn: "intelligent 是能在信息中看出意义并作出好判断的聪明。",
+    hook: "inter + legere：在一堆信息中挑出意义。"
+  },
+  {
+    word: "cite",
+    core_en: "cite = to call forward as evidence, authority, or an example",
+    core_cn: "cite 的核心是“叫出来作依据”：把某个来源、例子或证据拿出来支持说法。",
+    etymology_en: "From Latin citare, 'to summon, call, set in motion', frequentative of ciere 'to move, call forth'.",
+    etymology_cn: "cite 来自拉丁语 citare，意思是召唤、传唤、叫出来、使行动，深层与 ciere（推动、唤起）有关。现代 cite 的核心仍然是“把某个东西叫到面前”：在论文里叫出来源，在法庭上叫出判例，在论证里叫出例子，作为证据或权威。",
+    memory_cn: "记 cite 时想象法庭上律师说：我请这份文件出庭作证。学术写作里 cite a source 是引用来源；newspapers cite experts 是援引专家；police cite a driver 也可表示开罚单或传唤，因为都是把某人/某事正式叫出来处理。",
+    extension_cn: "citation 是引用、引文、传票或表彰；recite 是背诵，把话重新说出来；excite 原本有唤起、激发的影子。cite 不等于 quote：quote 是逐字引用原话，cite 可以只提到来源或例子。",
+    example_en: "The report cites several studies to support its conclusion.",
+    example_cn: "这份报告引用了几项研究来支持其结论。",
+    components: [
+      { part: "cit / citare", en: "call; summon; set in motion", cn: "召唤；叫出；推动" },
+      { part: "cite", en: "call forward as evidence", cn: "引用；援引为证" }
+    ],
+    core: "cite = call forth as evidence.",
+    ety: "Latin citare = summon/call. 引用就是把来源叫出来作证。",
+    mem: "论文里的 cite，就是请资料上庭作证。",
+    cmp: "cite 可援引来源或例子；quote 是逐字引用；refer to 是提到或参照。",
+    read: "cite evidence/studies/examples/cases 都是拿出来作为依据；citation 是引用信息。",
+    one_en: "To cite is to bring forward a source, example, or authority as support.",
+    one_cn: "cite 是把来源、例子或权威叫出来，为你的说法作证。",
+    hook: "cite 像在法庭上叫证人。"
+  },
+  {
+    word: "guide",
+    core_en: "guide = to lead someone along a path, or the person/book that helps lead",
+    core_cn: "guide 的核心是“带路”：可以是人带路，也可以是信息、原则或书本给方向。",
+    etymology_en: "From Old French guider, probably from a Germanic source related to a root meaning to look after, know, or show the way. The exact deeper origin is debated.",
+    etymology_cn: "guide 经古法语 guider 进入英语，更深来源通常认为可能来自日耳曼语，和照看、知道道路、带路有关，但细节有争议。可靠的记忆核心是：guide 一直围绕“知道路的人带别人走”。从真实道路扩展到学习指南、旅游指南、原则指导、人生引导。",
+    memory_cn: "记 guide 时想象陌生城市里的向导：他知道路、知道危险、知道该看什么，于是带你走。tour guide 是导游；user guide 是使用指南；guide students 是指导学生；guiding principle 是指导原则。",
+    extension_cn: "guide 既可作名词，也可作动词。guidance 是指导；guideline 是指导方针；guidebook 是指南书。lead 强调带领；guide 强调带着方向感和经验；direct 强调指挥或指示方向。",
+    example_en: "A good teacher guides students instead of simply giving answers.",
+    example_cn: "好老师会引导学生，而不是只给答案。",
+    components: [
+      { part: "guide", en: "lead; show the way", cn: "带路；指引" }
+    ],
+    core: "guide = show the way.",
+    ety: "Old French guider；更深来源有争议，但核心始终是带路、指路。",
+    mem: "在陌生地方知道路并带你走的人，就是 guide。",
+    cmp: "guide 强调有经验地指引；lead 强调带领；direct 强调命令或指示方向。",
+    read: "guide 可指人、书、原则或数据；guidelines 是行动边界和建议，不一定是法律。",
+    one_en: "A guide shows the way, either on a real path or through information and judgment.",
+    one_cn: "guide 是知道方向并帮你走对路的人、资料或原则。",
+    hook: "guide 就是带你走出陌生路。"
+  },
+  {
+    word: "household",
+    core_en: "household = the people and affairs held together in one home",
+    core_cn: "household 的核心是“一户人家”：住在同一个家里、共同生活和消费的单位。",
+    etymology_en: "From house + hold. Hold means 'keep, possess, maintain'. A household is what is held together within a house.",
+    etymology_cn: "household 来自 house + hold。house 是房子、家；hold 是持有、维持、使保持在一起。household 的原始画面不是一栋建筑本身，而是被一个 house 维系在一起的生活单位：家庭成员、家务、收入支出、消费和日常管理。",
+    memory_cn: "记 household 时想象一户家庭的门牌后面：有人住在一起、吃饭、用电、花钱、做家务。household income 是家庭收入；household goods 是家用品；household chores 是家务；average household 是平均家庭或住户。",
+    extension_cn: "household 可作名词“一户、家庭”，也可作形容词“家庭的、家用的”。family 更强调亲属关系；household 更强调共同居住和经济生活单位，所以没有血缘的人合住也可能算一个 household。",
+    example_en: "The survey measures the income and spending of each household.",
+    example_cn: "这项调查衡量每户家庭的收入和支出。",
+    components: [
+      { part: "house", en: "home; dwelling", cn: "房子；家" },
+      { part: "hold", en: "keep; maintain; contain", cn: "保持；维持；容纳" }
+    ],
+    core: "household = home-held unit.",
+    ety: "house + hold，被一个家维系在一起的生活单位。",
+    mem: "一扇门后面共同生活、消费、做家务的人，就是 household。",
+    cmp: "household 强调住户/经济生活单位；family 强调亲属；home 强调家的地方和情感。",
+    read: "household income/consumption/appliances 都是家庭层面的；household name 是家喻户晓的名字。",
+    one_en: "A household is a home-based unit of people, living, work, and spending.",
+    one_cn: "household 是同一个家中共同生活和消费的一户人家。",
+    hook: "house + hold：一个家 hold 住的一户人。"
+  }
+]);

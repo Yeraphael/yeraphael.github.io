@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "boat",
+    core_en: "boat = a small or medium vessel that carries people or goods on water",
+    core_cn: "boat 的核心是“在水面上承载人或物的小型/中型船”。",
+    etymology_en: "From Old English bat, from Proto-Germanic *baitaz. The deeper origin is uncertain, though it may be related to old words for a split or hollowed trunk. The safe historical image is a water-carrying vessel, smaller and more general than a ship.",
+    etymology_cn: "boat 来自古英语 bat，源自原始日耳曼语 *baitaz，更深来源不确定；有说法把它和劈开、挖空树干做独木舟的古老造船方式联系起来，但不能说死。最稳的核心画面是：一个能浮在水上、承载人或货物的 vessel。boat 通常比 ship 小，但日常里也可泛指船。",
+    memory_cn: "记 boat 时，想象一段树干被挖空，放到河上能载人过水。无论是木船、渔船、小艇，核心都是 floating carrier：水上的载体。",
+    extension_cn: "fishing boat 渔船；row boat 划艇；sailboat 帆船；boat trip 乘船旅行；miss the boat 错失机会；rock the boat 破坏稳定局面。",
+    example_en: "They crossed the lake in a small wooden boat.",
+    example_cn: "他们乘一艘小木船穿过湖面。",
+    components: [
+      { part: "boat/bat", en: "Old English/Germanic word for a water vessel; deeper origin uncertain", cn: "古英语/日耳曼语中的水上船只词，更深来源不确定" }
+    ],
+    core: "water-borne carrier",
+    ety: "boat < Old English bat < Proto-Germanic *baitaz; deeper origin uncertain. Remember a vessel that carries on water.",
+    mem: "水面上漂着一个能载人载物的容器：boat。",
+    cmp: "boat 通常是小船或泛指船；ship 通常更大、可远航；vessel 是正式的船只/容器；canoe 是独木舟；ferry 是渡船。",
+    read: "miss the boat 是错过机会；rock the boat 是扰乱现有稳定，不是字面摇船。",
+    one_en: "A boat is a floating vessel that carries people or goods over water.",
+    one_cn: "boat 是在水上漂浮并承载人或物的船。",
+    hook: "floating carrier"
+  },
+  {
+    word: "quote",
+    core_en: "quote = to repeat someone's exact words; also a stated price",
+    core_cn: "quote 的核心是“把某句话或数值标出来”，所以是引用、报价。",
+    etymology_en: "From Medieval Latin quotare 'to mark with numbers, number chapters', from Latin quot 'how many'. The word first involved numbering or marking passages; from marked passages came quoting exact words, and from marked amounts came price quotations.",
+    etymology_cn: "quote 来自中世纪拉丁语 quotare，意思是给章节编号、标号，来自拉丁语 quot（多少）。它最初不是“名人名言”，而是把文本段落用数字标出来。后来，被标出的原文可以拿来引用；被标出的价格数字就是报价 quotation。",
+    memory_cn: "记 quote 时，想象你在书页旁标出一段话，并把它原样抄到文章里。这段被标记并搬出来的话就是 quote。商业里报价也是把价格数字明确标出来。",
+    extension_cn: "quote a sentence 引用一句话；direct quote 直接引语；quotation 引文、报价；quote a price 报价；quotation marks 引号；misquote 错误引用。",
+    example_en: "The article quotes several experts on climate policy.",
+    example_cn: "这篇文章引用了几位气候政策专家的话。",
+    components: [
+      { part: "quot", en: "how many", cn: "多少" },
+      { part: "quotare", en: "to number, mark with numbers", cn: "编号、用数字标记" }
+    ],
+    core: "mark and repeat exact words/amount",
+    ety: "quote < Medieval Latin quotare = number/mark, from quot = how many. Marked text becomes cited text; marked amount becomes price quote.",
+    mem: "先把原文或价格标出来，再原样拿出来：quote。",
+    cmp: "quote 强调逐字引用或报价；cite 强调引用来源；refer to 是提及；paraphrase 是改述；estimate 是估价/估计。",
+    read: "quote 可作动词和名词；quotation 是引文或报价，quotation marks 是引号。",
+    one_en: "To quote is to mark and repeat exact words or state a marked price.",
+    one_cn: "quote 是把原话或价格明确标出并拿出来使用。",
+    hook: "quot = how many / mark"
+  },
+  {
+    word: "chairman",
+    core_en: "chairman = the person who leads a meeting, committee, board, or organization",
+    core_cn: "chairman 的核心是“坐在主持席/主席位上领导会议或组织的人”。",
+    etymology_en: "A compound of chair + man. Chair comes from Old French chaiere, from Latin cathedra 'seat', from Greek kathedra 'seat, chair'. The leader of a meeting sat in the official chair, so chair became the office and chairman the person occupying it.",
+    etymology_cn: "chairman 是 chair + man。chair 来自古法语 chaiere，深层是拉丁语 cathedra（座位、椅子），再来自希腊语 kathedra。古代和现代会议中，主持者坐在特定的主席位上；于是 chair 从椅子变成“主持职位”，chairman 就是担任这个位置的人。现代更中性可用 chair 或 chairperson。",
+    memory_cn: "记 chairman 时，想象会议室前方有一把特殊的 chair，坐在那里的人负责开会、控场、宣布议程和结果。chairman 不是普通坐椅子的人，而是占据主持权位置的人。",
+    extension_cn: "chairman of the board 董事会主席；committee chairman 委员会主席；chairperson 主席；chair a meeting 主持会议；take the chair 就任主席/主持；cathedral 与 cathedra 的座位线有关。",
+    example_en: "The chairman opened the meeting with a brief report.",
+    example_cn: "主席用一份简短报告宣布会议开始。",
+    components: [
+      { part: "chair/cathedra", en: "official seat, chair", cn: "正式座位、椅子" },
+      { part: "man", en: "person in older compounds", cn: "传统复合词中表示人" }
+    ],
+    core: "person in the leading chair",
+    ety: "chairman = chair + man; chair < Latin cathedra = seat. The official seat becomes the office of presiding.",
+    mem: "谁坐在会议的主位 chair 上，谁就是 chairman。",
+    cmp: "chairman 传统上偏男性/旧式；chair 或 chairperson 更中性；president 可指主席/总统/校长；host 是主持或主人；leader 更泛。",
+    read: "chairman 常用于公司董事会、委员会；现代语境注意性别中性表达 chair/chairperson。",
+    one_en: "A chairman is the person occupying the official chair of leadership.",
+    one_cn: "chairman 是坐在主持席上领导会议或组织的人。",
+    hook: "chair = official seat"
+  },
+  {
+    word: "latter",
+    core_en: "latter = the second of two mentioned things, or nearer to the end",
+    core_cn: "latter 的核心是“两者中后面那个”，也可指较后的、后期的。",
+    etymology_en: "From Old English lætra 'slower, later', comparative of læt 'late'. It belongs to the late/later family. In the fixed contrast former/latter, latter names the second or later-mentioned item.",
+    etymology_cn: "latter 来自古英语 lætra，意思是更迟的、较后的，是 læt（late，迟的、晚的）的比较形式。它和 late / later 同源。阅读里最常见 former... latter...：former 是前者，latter 是后者，也就是后提到的那个。",
+    memory_cn: "记 latter 时，想象一句话列出 A and B。A 先出现，是 former；B 后出现，是 latter。latter 的 lat- 就和 late/later 的“晚、后”连起来记。",
+    extension_cn: "the latter 后者；former and latter 前者和后者；the latter half 后半部分；latter days 后期；later 更晚；latest 最新。",
+    example_en: "The plan offers speed and accuracy, but the latter is more important.",
+    example_cn: "这个方案提供速度和准确性，但后者更重要。",
+    components: [
+      { part: "late/læt", en: "late, slow, after the usual time", cn: "晚的、迟的" },
+      { part: "-er comparative", en: "later, more toward the end", cn: "比较级，较后的" }
+    ],
+    core: "the later-mentioned one",
+    ety: "latter < Old English lætra = later/slower, from læt = late. It points to what comes later in order or mention.",
+    mem: "A and B 里，后出现的 B 就是 the latter。",
+    cmp: "latter 是后者；former 是前者；later 是较晚地/以后；last 是最后；second 是第二。",
+    read: "latter 常要求回看前文两个对象。不要把 latter 和 later 混拼混义。",
+    one_en: "The latter is the later of two, especially the second mentioned.",
+    one_cn: "latter 是两者中后提到或较后的那一个。",
+    hook: "late -> latter"
+  },
+  {
+    word: "trap",
+    core_en: "trap = a device or situation that catches and holds someone or something",
+    core_cn: "trap 的核心是“让东西进去后出不来的装置或局面”，所以是陷阱、困住。",
+    etymology_en: "From Old English træppe or related Germanic forms, probably connected with snares or steps; the deeper origin is uncertain. The stable image is a catching device. From animal traps came psychological, social, financial, and strategic traps.",
+    etymology_cn: "trap 来自古英语 træppe 或相关日耳曼语形式，可能与捕兽装置、绊住动作或台阶类词有关，但更深来源不确定。最稳的核心画面是捕捉装置：诱饵在里面，猎物进去，门关上。现代可指动物陷阱，也可指心理陷阱、贫困陷阱、债务陷阱、战略陷阱。",
+    memory_cn: "记 trap 时，想象老鼠笼：食物在里面，进去容易，出来困难。凡是让人被吸进去、被限制、难以脱身的东西，都可以是 trap。",
+    extension_cn: "set a trap 设陷阱；fall into a trap 落入陷阱；poverty trap 贫困陷阱；debt trap 债务陷阱；trap sb in 困住某人；trapped 被困的。",
+    example_en: "Many families are trapped in a cycle of low income and high debt.",
+    example_cn: "许多家庭被困在低收入和高债务的循环中。",
+    components: [
+      { part: "trap/træppe", en: "old Germanic/English word for a snare or catching device; deeper origin uncertain", cn: "古英语/日耳曼语中捕捉装置，更深来源不确定" }
+    ],
+    core: "catch and hold",
+    ety: "trap < Old English/Germanic forms for a snare or catching device; deeper origin uncertain. The key is being caught and held.",
+    mem: "诱饵在里，门一关，进去容易出来难：trap。",
+    cmp: "trap 强调诱捕和困住；snare 是套索陷阱；cage 是笼子；capture 是捕获；confine 是限制在某处。",
+    read: "trap 常抽象化：poverty trap, debt trap, logic trap，核心都是难以逃脱的结构。",
+    one_en: "A trap catches and holds what enters it.",
+    one_cn: "trap 是让人或物进入后难以脱身的陷阱。",
+    hook: "catch and hold"
+  },
+  {
+    word: "bias",
+    core_en: "bias = a leaning away from neutrality; an unfair preference or tendency",
+    core_cn: "bias 的核心是“斜着偏向一边”，所以是偏见、偏向、偏差。",
+    etymology_en: "From Old French biais 'slant, oblique', probably of uncertain origin. It first described a slanting line or diagonal direction, especially in cloth. From physical slant came mental leaning, statistical distortion, and unfair preference.",
+    etymology_cn: "bias 来自古法语 biais，意思是斜线、斜向、斜裁，更深来源不确定。它的核心画面不是一条直线，而是斜着偏向一边。布料可以 bias cut 斜裁；人的判断也可以偏向一边，形成 bias；数据采样也可能产生偏差。",
+    memory_cn: "记 bias 时，想象天平本该水平，但一边更重，整个判断就斜了。bias 不一定是公开歧视，也可以是无意识偏向、统计误差或系统性倾斜。",
+    extension_cn: "racial bias 种族偏见；confirmation bias 确认偏误；sampling bias 抽样偏差；bias against 对……有偏见；biased 有偏见的；unbiased 无偏的。",
+    example_en: "The study tried to reduce bias by using a larger and more diverse sample.",
+    example_cn: "这项研究通过使用更大且更多样的样本来减少偏差。",
+    components: [
+      { part: "biais", en: "slant, oblique direction", cn: "斜线、斜向、偏斜" }
+    ],
+    core: "slant away from neutral",
+    ety: "bias < Old French biais = slant/oblique. Physical slant becomes mental or statistical leaning.",
+    mem: "判断的天平歪向一边：bias。",
+    cmp: "bias 强调偏向/偏差；prejudice 强调预先偏见；stereotype 是刻板印象；preference 是偏好，不一定不公平；distortion 是扭曲。",
+    read: "bias 在心理学、统计学、社会议题中都高频。confirmation bias 是只看支持自己观点的信息。",
+    one_en: "Bias is a slant in judgment, data, or preference away from neutrality.",
+    one_cn: "bias 是判断、数据或态度偏离中立而斜向一边。",
+    hook: "biais = slant"
+  },
+  {
+    word: "photograph",
+    core_en: "photograph = a picture made by light recorded on a surface or sensor",
+    core_cn: "photograph 的核心是“光写出来的图像”，也就是照片。",
+    etymology_en: "A 19th-century scientific compound from Greek photo- 'light' (from phos, photos) + -graph 'write, draw' (from graphein). A photograph is literally a light-writing: light forms an image on film or a sensor.",
+    etymology_cn: "photograph 是 19 世纪科学构词，来自希腊语 photo-（光，来自 phos / photos）+ -graph（写、画，来自 graphein）。所以 photograph 字面就是“光写下来的东西”。传统胶片上，光在感光材料上留下影像；数码相机里，光被传感器记录成图像。",
+    memory_cn: "记 photograph 时，想象光像一支笔，把人和景物的形状写在胶片或传感器上。photo 是光，graph 是写，照片就是 light-writing。",
+    extension_cn: "take a photograph 拍照；black-and-white photograph 黑白照片；photographer 摄影师；photography 摄影；photogenic 上镜的；graph 写/画，也见 geography, biography。",
+    example_en: "The photograph captured the moment just before sunset.",
+    example_cn: "这张照片捕捉了日落前的那一刻。",
+    components: [
+      { part: "photo-/phos", en: "light", cn: "光" },
+      { part: "graph/graphein", en: "to write, draw", cn: "写、画、记录" }
+    ],
+    core: "light-written image",
+    ety: "photograph = Greek photo- light + graph write/draw. It is an image written by light.",
+    mem: "光拿起笔，把瞬间写在胶片或传感器上：photograph。",
+    cmp: "photograph/photo 是照片；picture 泛指图片；image 是图像；portrait 是肖像；snapshot 是快照。",
+    read: "photograph 可作名词和动词；photography 是摄影艺术/技术；photographer 是拍照的人。",
+    one_en: "A photograph is an image written by light.",
+    one_cn: "photograph 是由光写下并记录的图像。",
+    hook: "photo + graph = light writing"
+  },
+  {
+    word: "rival",
+    core_en: "rival = a person or group competing for the same goal, prize, or position",
+    core_cn: "rival 的核心是“争同一条水源的人”，引申为竞争对手。",
+    etymology_en: "From Latin rivalis 'one using the same stream', from rivus 'brook, stream'. People sharing the same water source could become competitors. From water-sharing tension came competition for the same object or status.",
+    etymology_cn: "rival 来自拉丁语 rivalis，原意是使用同一条小河/水渠的人，来自 rivus（小溪、水流）。在古代农业社会，共用一条水源的人很容易为灌溉、取水发生竞争。于是 rival 从“共享同一水流的人”发展为争夺同一目标、资源、地位的人。",
+    memory_cn: "记 rival 时，想象两个农夫站在同一条水渠旁，都想把水引到自己的田里。水只有一条，目标相同，竞争就产生了。现代 rival 可以是商业竞争者、情敌、球队对手。",
+    extension_cn: "main rival 主要竞争对手；business rival 商业对手；rival company 竞争公司；rival for power 权力竞争者；rivalry 竞争关系；unrivaled 无与伦比的。",
+    example_en: "The two companies are rivals in the electric car market.",
+    example_cn: "这两家公司是电动汽车市场上的竞争对手。",
+    components: [
+      { part: "rivus", en: "brook, stream", cn: "小溪、水流" },
+      { part: "rivalis", en: "one sharing the same stream", cn: "共享同一水源的人" }
+    ],
+    core: "competitor for same resource",
+    ety: "rival < Latin rivalis = one using the same stream, from rivus stream. Shared resource becomes competition.",
+    mem: "两个人争同一条水渠，后来就是争同一目标的 rival。",
+    cmp: "rival 强调竞争同一目标；competitor 更通用；opponent 是对手，常在比赛/辩论中；enemy 是敌人；peer 是同级者。",
+    read: "rival 可作名词、形容词、动词。rivalry 是竞争关系，不一定敌对到 enemy。",
+    one_en: "A rival is someone competing for the same stream, prize, or position.",
+    one_cn: "rival 是和你争同一资源或目标的竞争者。",
+    hook: "rivus = stream"
+  },
+  {
+    word: "disorder",
+    core_en: "disorder = lack of order; confusion, disturbance, or a medical condition",
+    core_cn: "disorder 的核心是“秩序被打乱”，所以是混乱、失调、疾病。",
+    etymology_en: "From dis- 'apart, reversal, lack of' + order. Order comes from Latin ordo 'row, rank, arrangement'. Disorder is therefore the absence or disruption of arrangement, whether in a room, society, mind, or body.",
+    etymology_cn: "disorder 来自 dis-（分离、反向、缺失）+ order（秩序、排列）。order 深层来自拉丁语 ordo，意思是行列、等级、安排。disorder 的词源画面就是原本排好的队伍散了：房间乱了、社会骚乱、身体系统失调、心理出现障碍。",
+    memory_cn: "记 disorder 时，想象书架原本按顺序排列，突然全被打散。秩序不见了，就是 disorder。medical disorder 不是普通“混乱”，而是身体或心理功能失调。",
+    extension_cn: "social disorder 社会混乱；mental disorder 精神障碍；eating disorder 饮食障碍；in disorder 混乱地；disordered 混乱的；orderly 有秩序的。",
+    example_en: "Sleep disorder can seriously affect memory and concentration.",
+    example_cn: "睡眠障碍会严重影响记忆力和注意力。",
+    components: [
+      { part: "dis-", en: "lack of, apart, reversal", cn: "缺失、分散、反向" },
+      { part: "ordo/order", en: "row, rank, arrangement", cn: "行列、等级、安排" }
+    ],
+    core: "order broken apart",
+    ety: "disorder = dis- lack/apart + order < Latin ordo = arrangement. It is order broken or absent.",
+    mem: "排好的队伍散了，身体或社会系统也失序了：disorder。",
+    cmp: "disorder 强调失序或病症；confusion 是困惑/混乱；chaos 是混沌；disease 是疾病；disturbance 是扰动。",
+    read: "disorder 在医学心理语境常译“障碍/失调”，如 anxiety disorder，不要只译“混乱”。",
+    one_en: "Disorder is order broken apart or missing.",
+    one_cn: "disorder 是秩序被打散后的混乱或功能失调。",
+    hook: "dis + order"
+  },
+  {
+    word: "blind",
+    core_en: "blind = unable to see; also unable or unwilling to notice or understand",
+    core_cn: "blind 的核心是“看不见”，引申为看不到事实、盲目的。",
+    etymology_en: "From Old English blind 'blind, dark, obscure', from Proto-Germanic *blindaz. The deeper origin is uncertain. The physical inability to see becomes a metaphor for ignorance, bias, lack of awareness, or uncontrolled action.",
+    etymology_cn: "blind 来自古英语 blind，意思是失明的、黑暗的、模糊的，源自原始日耳曼语 *blindaz，更深来源不确定。它的核心是视觉缺失：眼睛看不见。抽象里，人也可能对事实、风险、不公正 blind，看不到或不愿看。",
+    memory_cn: "记 blind 时，先想眼前一片黑，看不到路。再把“看不到”放到认知里：blind faith 是盲目信任，blind spot 是盲点，blind to injustice 是对不公视而不见。",
+    extension_cn: "blind person 盲人；blind faith 盲目信任；blind spot 盲点；blind to the truth 看不到真相；blindly 盲目地；color-blind 色盲的/不区分种族的。",
+    example_en: "The report argues that the policy is blind to the needs of poor families.",
+    example_cn: "报告认为这项政策无视贫困家庭的需求。",
+    components: [
+      { part: "blind", en: "Old English/Germanic word for unable to see; deeper origin uncertain", cn: "古英语/日耳曼语中看不见的词，更深来源不确定" }
+    ],
+    core: "without sight or awareness",
+    ety: "blind < Old English blind < Proto-Germanic *blindaz; deeper origin uncertain. Physical sightlessness becomes mental unawareness.",
+    mem: "眼睛看不见是 blind，心里看不见事实也是 blind。",
+    cmp: "blind 指失明或盲目；sightless 更文学；unaware 是不知道；ignorant 是无知；biased 是有偏见。",
+    read: "blind to sth = 对某事视而不见；blind spot = 盲点；blind faith = 不加判断的信任。",
+    one_en: "Blind means lacking sight, literally or mentally.",
+    one_cn: "blind 是眼睛或认知上看不见。",
+    hook: "no sight"
+  }
+]);

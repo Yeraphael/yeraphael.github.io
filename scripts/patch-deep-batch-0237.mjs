@@ -1,0 +1,232 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "bomb",
+    core_en: "bomb = an explosive weapon or device that bursts with destructive force",
+    core_cn: "bomb 的核心不是只背“炸弹”，而是“内部压力突然爆开、释放破坏性力量的东西”。",
+    etymology_en: "bomb comes through French bombe and Italian bomba from Latin bombus and Greek bombos, meaning a deep booming or buzzing sound. The word first points to the sound of an explosion, then to the explosive device itself.",
+    etymology_cn: "bomb 经由法语 bombe、意大利语 bomba，来自拉丁语 bombus 和希腊语 bombos，原意是“低沉的轰鸣声、嗡嗡声”。所以 bomb 的词源先抓住声音：轰的一声；后来这个声音对应的爆炸物就叫 bomb。",
+    memory_cn: "记 bomb，先不要想金属外壳，先听声音：bombos 是低沉轰响。炸弹的本质是把能量压在一个装置里，瞬间释放，产生爆声、冲击和破坏。新闻里的 bombing、文化里的 box-office bomb 都从“爆开/失败得很响”引申。",
+    extension_cn: "bomb 可指炸弹，也可作动词“轰炸”；a bomb threat 是炸弹威胁；a box-office bomb 是票房惨败；the bomb 在口语中可指非常棒，但语域很口语。",
+    example_en: "The bomb exploded with a sound that shook the whole building.",
+    example_cn: "炸弹爆炸时的巨响震动了整栋建筑。",
+    components: [
+      { part: "bombos", en: "booming, buzzing sound", cn: "轰鸣声、嗡嗡声" }
+    ],
+    core: "explosive burst / booming force",
+    ety: "French bombe/Italian bomba < Latin bombus < Greek bombos = deep booming or buzzing sound.",
+    mem: "bomb 先是“轰”的声音，再是发出这声巨响的爆炸物。",
+    cmp: "bomb is the explosive device; explosion is the event; missile is a delivered projectile; grenade is a small hand-thrown bomb.",
+    read: "bomb 的比喻很多：bomb a test 是考砸，box-office bomb 是商业惨败。",
+    one_en: "A bomb is compressed destructive force released with a boom.",
+    one_cn: "bomb 是被压住的破坏力突然轰然释放。",
+    hook: "bombos：先听见轰鸣，再看见炸弹。"
+  },
+  {
+    word: "soda",
+    core_en: "soda = a sodium compound or a fizzy drink made with carbonated water",
+    core_cn: "soda 的核心不是只背“苏打”，而是“和钠盐/碱性矿物有关，后来进入汽水”。",
+    etymology_en: "soda comes through Italian and Medieval Latin soda, originally referring to an alkaline substance obtained from certain plants or mineral salts. It is connected with sodium compounds; the deeper origin is uncertain and may involve Arabic or plant names.",
+    etymology_cn: "soda 经由意大利语和中世纪拉丁语 soda 进入英语，早期指从某些植物灰或矿物盐中获得的碱性物质，和 sodium“钠”类化合物有关。更深来源不完全确定，可能和阿拉伯语或植物名有关，不要硬拆。",
+    memory_cn: "记 soda，可以抓住两条线：化学里的 soda 是含钠的碱性物质，如 baking soda；生活里的 soda 是加了碳酸气的汽水。一个来自矿物/碱盐，一个来自气泡饮料，但都围绕“苏打水、苏打盐”的现代感觉。",
+    extension_cn: "baking soda 是小苏打；soda water 是苏打水；soda pop / soda 是汽水；sodium 是钠，和 soda 在历史命名上有关。",
+    example_en: "She mixed baking soda with water before opening a cold soda.",
+    example_cn: "她先把小苏打和水混合，然后打开了一瓶冰汽水。",
+    components: [
+      { part: "soda", en: "alkaline sodium compound; deeper origin uncertain", cn: "碱性钠化合物；更深来源不确定" }
+    ],
+    core: "sodium alkali / fizzy drink",
+    ety: "Italian/Medieval Latin soda = alkaline substance from plants or minerals; deeper source uncertain.",
+    mem: "soda 一边是小苏打的碱盐，一边是带气泡的汽水。",
+    cmp: "soda can mean carbonated drink in American English; pop is regional; baking soda is sodium bicarbonate; soda ash is sodium carbonate.",
+    read: "看上下文判断：厨房里 baking soda 是小苏打，饮料店里 soda 多半是汽水。",
+    one_en: "Soda began with alkaline sodium compounds and now also bubbles in a drink.",
+    one_cn: "soda 从钠盐碱性物质，走到今天的苏打水和汽水。",
+    hook: "钠盐的 soda，冒泡的 soda。"
+  },
+  {
+    word: "random",
+    core_en: "random = without a fixed pattern, plan, or predictable order",
+    core_cn: "random 的核心不是“随便”这么浅，而是“没有固定路径、没有可预测规则”。",
+    etymology_en: "random comes from Old French randon, meaning speed, force, rush, or impetuous movement, related to running. The sense moved from rushing without restraint to happening without fixed direction or order.",
+    etymology_cn: "random 来自古法语 randon，意思包括“急冲、猛烈、冲动的行动”，和奔跑、急速移动有关。它从“猛冲、不受控制地跑”慢慢引申为“没有固定方向、没有秩序、不可预测”。",
+    memory_cn: "记 random，可以想象一个球不是沿轨道滚，而是在房间里乱弹：它有运动，但没有稳定路线。随机不是“完全没有原因”，而是从观察者角度看没有可预测模式。",
+    extension_cn: "random sample 是随机样本；random order 是随机顺序；at random 是随机地；random variable 是随机变量。口语里 random 也可表示奇怪、莫名其妙。",
+    example_en: "The names were selected at random from a list of applicants.",
+    example_cn: "这些名字是从申请者名单中随机选出的。",
+    components: [
+      { part: "randon", en: "rush, force, impetuous movement", cn: "急冲、力量、冲动移动" }
+    ],
+    core: "no fixed pattern",
+    ety: "Old French randon = speed, force, rush; later without fixed direction/order.",
+    mem: "random 像乱冲的运动：有动作，但没有稳定路线和可预测规律。",
+    cmp: "random lacks a fixed pattern; arbitrary is based on personal choice without good reason; casual is informal or unplanned.",
+    read: "科学语境 random 往往是严格的“随机抽取/随机分布”，不要按口语“随便”理解。",
+    one_en: "Random means moving or chosen without a predictable pattern.",
+    one_cn: "random 是没有可预测模式的选择或运动。",
+    hook: "从乱冲 randon 到随机 random。"
+  },
+  {
+    word: "output",
+    core_en: "output = what is put out by a system, machine, person, or economy",
+    core_cn: "output 的核心是“从系统里放出来的结果”。",
+    etymology_en: "output is a transparent compound of out plus put. It means the amount or result that is put out, first in production and later in computing, economics, and information systems.",
+    etymology_cn: "output 是 out + put 的透明合成词：put out 就是“放出去、产出”。所以 output 指系统、机器、工厂、电脑、人最终向外给出的东西，可以是产量、输出、结果。",
+    memory_cn: "记 output，把一个系统想成黑箱：原料、指令、努力进去，最后从另一端出来的产品、数据、文字、信号，就是 output。考研阅读里它常和 productivity、industry、computer system 搭配。",
+    extension_cn: "industrial output 是工业产出；computer output 是计算机输出；output device 是输出设备；increase output 是提高产量。",
+    example_en: "The factory increased its output after installing new machines.",
+    example_cn: "安装新机器后，这家工厂提高了产量。",
+    components: [
+      { part: "out", en: "outside, outward", cn: "向外" },
+      { part: "put", en: "place, set", cn: "放置、给出" }
+    ],
+    core: "put out result",
+    ety: "out + put = what is put out by a process or system.",
+    mem: "input 进去，process 处理，output 出来。",
+    cmp: "output is the result produced; input is what enters; product is a produced item; outcome is a broader result.",
+    read: "output 在经济、工厂、计算机中都高频，核心永远是“系统向外产出的结果”。",
+    one_en: "Output is what a system puts out after work is done inside.",
+    one_cn: "output 是系统内部处理后向外给出的结果。",
+    hook: "out + put：放出来的就是产出。"
+  },
+  {
+    word: "prolong",
+    core_en: "prolong = to make something last longer in time or stretch farther",
+    core_cn: "prolong 的核心是“把时间或过程向前拉长”。",
+    etymology_en: "prolong comes from Old French prolonger and Latin prolongare, from pro- meaning forward and longus meaning long. The literal image is making something longer forward.",
+    etymology_cn: "prolong 经由古法语 prolonger 来自拉丁语 prolongare。pro- 表示 forward“向前”，longus 表示 long“长”。所以 prolong 的字面图像就是：把某事向前延长。",
+    memory_cn: "记 prolong，直接看 pro + long：把 long 往前推。prolong a meeting 是把会议拖长，prolong life 是延长生命，prolong suffering 是让痛苦持续更久。",
+    extension_cn: "prolonged 是长期的、持续很久的；prolongation 是延长；prolonged exposure 是长时间暴露。",
+    example_en: "Unnecessary debate only prolonged the meeting.",
+    example_cn: "不必要的争论只会把会议拖得更长。",
+    components: [
+      { part: "pro-", en: "forward", cn: "向前" },
+      { part: "longus", en: "long", cn: "长的" }
+    ],
+    core: "make longer forward",
+    ety: "Latin prolongare = lengthen; pro- forward + longus long.",
+    mem: "prolong = pro + long：把一件事的尾巴继续往前拉长。",
+    cmp: "prolong stresses duration; extend can be time or space; lengthen is general; delay pushes a start or finish later.",
+    read: "prolong 常带一点“不必要地拖长”的负面感，如 prolong suffering/debate。",
+    one_en: "To prolong is to push the end farther forward in time.",
+    one_cn: "prolong 是把结束点往后推，让它持续更久。",
+    hook: "pro 往前，long 拉长。"
+  },
+  {
+    word: "approval",
+    core_en: "approval = acceptance, agreement, or official permission after judging something good enough",
+    core_cn: "approval 的核心不是简单“喜欢”，而是“经过判断后认可/准许”。",
+    etymology_en: "approval is from approve plus -al. Approve comes through Old French aprover from Latin approbare, from ad- meaning to and probare meaning to test, prove, or find good. Approval is the result of being judged acceptable.",
+    etymology_cn: "approval = approve + -al。approve 经由古法语 aprover 来自拉丁语 approbare，ad- 是“朝向”，probare 是“测试、证明、认为好”。所以 approval 的底层是：检查之后认定它合格、可接受、可通过。",
+    memory_cn: "记 approval，可以想象文件送到主管桌上。主管不是随便点头，而是看过、判断过，最后盖章：approved。这个盖章动作背后的认可和许可，就是 approval。",
+    extension_cn: "official approval 是官方批准；public approval 是公众认可；seek approval 是寻求批准；approval rating 是支持率。",
+    example_en: "The project cannot begin without government approval.",
+    example_cn: "没有政府批准，这个项目不能启动。",
+    components: [
+      { part: "ad-", en: "to, toward", cn: "朝向" },
+      { part: "probare", en: "test, prove, find good", cn: "测试、证明、认为合格" },
+      { part: "-al", en: "noun suffix", cn: "名词后缀" }
+    ],
+    core: "judged acceptable",
+    ety: "approve + -al; approve < Latin approbare = test/prove/find good.",
+    mem: "approval 是看过之后盖章：证明可以、认为合格、允许通过。",
+    cmp: "approval can be permission or favorable opinion; permission stresses allowed action; praise is verbal admiration; consent is agreement.",
+    read: "approval rating 是支持率，不是“批准率”那么机械。",
+    one_en: "Approval is a yes given after something is judged acceptable.",
+    one_cn: "approval 是判断合格之后给出的认可或许可。",
+    hook: "prove 合格，才 approve，结果是 approval。"
+  },
+  {
+    word: "extension",
+    core_en: "extension = the act or result of stretching something outward or making it longer",
+    core_cn: "extension 的核心是“向外伸出去、把范围或时间拉长”。",
+    etymology_en: "extension comes from Latin extensionem, from extendere, to stretch out. Extendere is built from ex- meaning out and tendere meaning to stretch. Extension is the stretching-out itself or the added part.",
+    etymology_cn: "extension 来自拉丁语 extensionem，源自动词 extendere“伸展出去”。ex- 是 out“向外”，tendere 是“拉伸”。所以 extension 的词源核心就是：向外拉、向外伸、变得更长。",
+    memory_cn: "记 extension，想象一根橡皮筋从中心被拉出去。时间上可以是 deadline extension，空间上可以是 building extension，功能上可以是 browser extension，本质都是在原来的东西上向外加长或扩展。",
+    extension_cn: "extension cord 是延长线；deadline extension 是延期；file extension 是文件扩展名；browser extension 是浏览器插件；extension of power 是权力扩张。",
+    example_en: "The students asked for an extension on the deadline.",
+    example_cn: "学生们请求延长截止日期。",
+    components: [
+      { part: "ex-", en: "out", cn: "向外" },
+      { part: "tendere", en: "to stretch", cn: "拉伸" },
+      { part: "-ion", en: "act or result", cn: "行为或结果" }
+    ],
+    core: "stretching outward / added length",
+    ety: "Latin extensionem < extendere = stretch out; ex- out + tendere stretch.",
+    mem: "extension 是把原来的东西向外拉：期限更长、空间更大、功能更多。",
+    cmp: "extension is the added length or act; expansion stresses becoming larger; expansion can be broad, extension keeps the stretching image.",
+    read: "extension 不只“延期”，也可指扩建、扩展名、插件、伸展动作。",
+    one_en: "An extension is something stretched or added outward from an original point.",
+    one_cn: "extension 是从原点向外伸出的延长或扩展。",
+    hook: "ex 向外，tend 拉伸。"
+  },
+  {
+    word: "surgery",
+    core_en: "surgery = medical treatment done by skilled hand operation on the body",
+    core_cn: "surgery 的核心不是只背“外科手术”，而是“医生用手和工具对身体进行精细操作”。",
+    etymology_en: "surgery comes through Old French cirurgie from Latin chirurgia and Greek kheirourgia, meaning work done by hand. It is built from kheir, hand, and ergon, work. The word literally means hand-work.",
+    etymology_cn: "surgery 经由古法语 cirurgie，来自拉丁语 chirurgia 和希腊语 kheirourgia，字面是“手做的工作”。kheir 是 hand“手”，ergon 是 work“工作”。所以 surgery 的词源本质是医生的 hand-work。",
+    memory_cn: "记 surgery，不要只想冰冷的手术室，要想“手的技术”：医生用手控制刀、针、镜、机器人，把身体内部的问题处理掉。它和 physician 的开药治疗不同，surgery 更强调操作和介入身体。",
+    extension_cn: "heart surgery 是心脏手术；plastic surgery 是整形外科；surgical 是外科的、精准的；a doctor's surgery 在英式英语中还可指诊所。",
+    example_en: "The patient needed surgery to repair the damaged knee.",
+    example_cn: "病人需要手术来修复受损的膝盖。",
+    components: [
+      { part: "kheir", en: "hand", cn: "手" },
+      { part: "ergon", en: "work", cn: "工作" }
+    ],
+    core: "skilled medical hand-work",
+    ety: "Greek kheirourgia = hand-work; kheir hand + ergon work.",
+    mem: "surgery = 手的工作：医生用手和器械直接修理身体。",
+    cmp: "surgery is operative treatment; medicine can be drug treatment or the field broadly; therapy is treatment, often non-surgical.",
+    read: "surgical precision 可引申为“手术刀般精准”。",
+    one_en: "Surgery is skilled hand-work performed on the body to treat disease or injury.",
+    one_cn: "surgery 是医生用手和工具对身体进行治疗性操作。",
+    hook: "hand + work = surgery。"
+  },
+  {
+    word: "shut",
+    core_en: "shut = to close something so it is no longer open",
+    core_cn: "shut 的核心是“把开口合上，使通道不再开放”。",
+    etymology_en: "shut comes from Old English scyttan, meaning to put a bolt in place or close. It is related to the idea of fastening or barring something so that opening or access stops.",
+    etymology_cn: "shut 来自古英语 scyttan，意思是“闩上、关上、关闭”。它的底层画面不是轻轻碰一下门，而是把门、窗、嘴、系统的开口合上，甚至用闩挡住通道。",
+    memory_cn: "记 shut，可以想象门闩落下：门不再开，声音不再进，路不再通。shut the door 是关门，shut your eyes 是闭眼，shut down 是系统关闭，shut out 是把某人挡在外面。",
+    extension_cn: "shut down 是关闭、停工；shut out 是把……排除在外；shut off 是切断供应；shut up 可表示闭嘴，语气很不礼貌，也可表示关闭房屋。",
+    example_en: "Please shut the window before the rain comes in.",
+    example_cn: "请在雨飘进来之前把窗户关上。",
+    components: [
+      { part: "scyttan", en: "to close, bolt, fasten", cn: "关闭、闩上、固定" }
+    ],
+    core: "close and block access",
+    ety: "Old English scyttan = close, put a bolt in place.",
+    mem: "shut 是门闩落下：开口合上，通道被挡住。",
+    cmp: "shut and close overlap; shut often feels more complete or abrupt; lock adds a key/security mechanism.",
+    read: "shut down/off/out 的介词决定具体方向：停机、切断、排除。",
+    one_en: "To shut is to close an opening and stop access.",
+    one_cn: "shut 是合上开口，让通道停止开放。",
+    hook: "闩一落，门就 shut。"
+  },
+  {
+    word: "ring",
+    core_en: "ring = to make a clear sound; or a circular band/shape",
+    core_cn: "ring 有两条核心线：一是“响起清脆声”，二是“环形圈”。",
+    etymology_en: "ring meaning sound comes from Old English hringan, to resound or make a bell-like sound. Ring meaning circular band comes from Old English hring, meaning circle or ring. The two senses are historically related in Germanic forms but should be remembered by two clear images: sound and circle.",
+    etymology_cn: "ring 表示“响起”来自古英语 hringan，意思是“发出回响、像铃一样响”。ring 表示“戒指、圆环”来自古英语 hring，意思是“圈、环”。两条意义在日耳曼语中有关联，但学习时最好分成两个画面：声音的 ring 和形状的 ring。",
+    memory_cn: "记 ring，一边听铃声：电话 ring，钟 ring；一边看圆圈：wedding ring，ring road。声音像一圈圈扩散的波，圆环则是首尾相接的形状。",
+    extension_cn: "ring the bell 是按铃/敲钟；give someone a ring 是给某人打电话；wedding ring 是婚戒；a ring of people 是一圈人；ring true 表示听起来真实可信。",
+    example_en: "The phone began to ring just as she put on her wedding ring.",
+    example_cn: "她刚戴上婚戒，电话就响了。",
+    components: [
+      { part: "hringan", en: "to resound", cn: "回响、响起" },
+      { part: "hring", en: "circle, ring", cn: "圆圈、环" }
+    ],
+    core: "resounding sound / circular band",
+    ety: "Old English hringan = resound; Old English hring = circle/ring; related Germanic forms.",
+    mem: "ring 一半是铃声一圈圈扩散，一半是圆环首尾相接。",
+    cmp: "ring as sound is clear and bell-like; sound is general; circle is a shape; ring is often a band or group around something.",
+    read: "ring true 是抽象用法：话听起来“响得真”，也就是可信。",
+    one_en: "Ring can be a clear sound that echoes or a circle that closes on itself.",
+    one_cn: "ring 可以是回响的声音，也可以是闭合的圆环。",
+    hook: "一边响，一边圆。"
+  }
+]);

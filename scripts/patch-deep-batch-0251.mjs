@@ -1,0 +1,233 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "disturb",
+    core_en: "disturb = to break the peace, order, or normal state of something",
+    core_cn: "disturb 的核心不是轻轻“打扰”，而是“把原本平静有序的状态搅乱”。",
+    etymology_en: "disturb comes through Old French desturber from Latin disturbare, to throw into disorder, from dis- meaning apart and turbare meaning to trouble, confuse, or agitate. The core image is a calm order being stirred apart.",
+    etymology_cn: "disturb 经由古法语 desturber 来自拉丁语 disturbare，意思是“扰乱、使混乱”。dis- 表示 apart“分散、打散”，turbare 表示“搅动、扰乱、使混乱”。所以 disturb 的词源画面是：原本平静的东西被搅开、打乱。",
+    memory_cn: "记 disturb，可以想象一池清水被石头打进去，水面立刻起波纹。noise disturbs sleep 是噪音搅乱睡眠；bad news disturbs peace of mind 是坏消息搅乱内心平静。",
+    extension_cn: "disturb sleep 是打扰睡眠；disturb the peace 是扰乱治安/平静；do not disturb 是请勿打扰；disturbing 是令人不安的；disturbance 是扰动、骚乱。",
+    example_en: "Please do not disturb the patients while they are resting.",
+    example_cn: "病人休息时请不要打扰他们。",
+    components: [
+      { part: "dis-", en: "apart, away", cn: "分开、打散" },
+      { part: "turbare", en: "to trouble, agitate, confuse", cn: "搅动、扰乱、使混乱" }
+    ],
+    core: "break calm order",
+    ety: "Latin disturbare = throw into disorder; dis- apart + turbare disturb/agitate.",
+    mem: "disturb 是往平静水面扔石头：睡眠、秩序、心情都被搅乱。",
+    cmp: "disturb disrupts peace/order; interrupt stops an activity briefly; bother annoys; interfere gets in the middle and disrupts.",
+    read: "disturbing 常表示“令人不安的”，不只是“打扰人的”。",
+    one_en: "To disturb is to stir calm order into disorder.",
+    one_cn: "disturb 是把平静有序的状态搅成混乱。",
+    hook: "dis 打散 + turb 搅动。"
+  },
+  {
+    word: "biography",
+    core_en: "biography = the written story of a person's life",
+    core_cn: "biography 的核心是“把一个人的生命写成故事”。",
+    etymology_en: "biography comes from Greek bios, life, and graphia, writing, from graphein, to write. It literally means life-writing: an account of someone's lived path.",
+    etymology_cn: "biography 来自希腊语 bios“生命、生活”和 graphia“书写”，graphia 源自动词 graphein“写、刻画”。所以 biography 字面就是 life-writing：写一个人的一生。",
+    memory_cn: "记 biography，可以想象作者把一个人的出生、成长、选择、失败、成就、时代背景串成一本书。它不是简历 resume，而是生命轨迹的叙述。",
+    extension_cn: "write a biography 是写传记；authorized biography 是授权传记；autobiography 是自传；biographer 是传记作者；biographical 是传记的。",
+    example_en: "The biography describes how the scientist developed her most important ideas.",
+    example_cn: "这本传记描述了这位科学家如何形成她最重要的思想。",
+    components: [
+      { part: "bio-", en: "life", cn: "生命、生活" },
+      { part: "graphy", en: "writing, description", cn: "书写、记录、描写" }
+    ],
+    core: "life-writing",
+    ety: "Greek bios = life + graphia/graphein = writing/write.",
+    mem: "biography 是把 life 写下来：不是职位列表，而是一条生命故事线。",
+    cmp: "biography is written by another person; autobiography is self-written; memoir focuses on remembered parts; resume is job summary.",
+    read: "bio- 生命，-graphy 书写，这个拆法很稳。",
+    one_en: "A biography is a life turned into written narrative.",
+    one_cn: "biography 是被写成文字叙事的一生。",
+    hook: "bio 生命 + graphy 书写。"
+  },
+  {
+    word: "outstanding",
+    core_en: "outstanding = standing out from others; excellent, noticeable, or still unpaid",
+    core_cn: "outstanding 的核心是“站出来、突出在外”，所以可以是杰出，也可以是未解决。 ",
+    etymology_en: "outstanding is formed from out plus standing. The literal image is something standing out beyond its surroundings. From that came the positive sense of excellent and the administrative sense of remaining outside settlement, such as outstanding debt.",
+    etymology_cn: "outstanding = out + standing，字面是“站在外面、突出出来”。人或作品从群体里突出，就是杰出的；账款、问题还留在外面没有处理掉，就是未清偿、未解决的。",
+    memory_cn: "记 outstanding，可以想象一排人里有一个人站得更高、更靠外，一眼被看见。outstanding student 是突出优秀的学生；outstanding issues 是还悬在外面没解决的问题。",
+    extension_cn: "outstanding achievement 是杰出成就；outstanding student 是优秀学生；outstanding debt 是未偿债务；outstanding issue 是未解决问题。",
+    example_en: "Her outstanding performance impressed everyone in the audience.",
+    example_cn: "她出色的表现给所有观众留下了深刻印象。",
+    components: [
+      { part: "out", en: "outside, beyond", cn: "向外、超出" },
+      { part: "standing", en: "standing, remaining in position", cn: "站立、停留在某位置" }
+    ],
+    core: "standing out",
+    ety: "out + standing = standing out beyond the rest.",
+    mem: "outstanding 是站出队列：优秀会突出，未解决的事也还突出在外。",
+    cmp: "outstanding can mean excellent or unresolved; excellent only positive; remarkable noticeable; unpaid/remaining for debts/issues.",
+    read: "看到 outstanding debt/issues 时不要译成“杰出的债务/问题”。",
+    one_en: "Outstanding means standing out, either as excellent or as still unresolved.",
+    one_cn: "outstanding 是突出在外：可以是杰出，也可以是尚未处理。",
+    hook: "站出来，所以突出。"
+  },
+  {
+    word: "tower",
+    core_en: "tower = a tall narrow structure rising above its surroundings",
+    core_cn: "tower 的核心是“高高竖起、超过周围的窄高结构”。",
+    etymology_en: "tower comes through Old English torr and Old French tour from Latin turris, a high structure or tower, likely borrowed from a Mediterranean source. The deeper origin is uncertain, but the core image is height and vertical dominance.",
+    etymology_cn: "tower 经由古英语 torr、古法语 tour 来自拉丁语 turris“塔、高楼、塔楼”，可能更早来自地中海地区语源，但深层来源不完全确定。可靠核心是：向上高耸并俯视周围。",
+    memory_cn: "记 tower，可以想象城堡塔楼、灯塔、信号塔。它不仅是建筑，也可以作动词：tower over others 表示高耸于他人之上，或在能力、地位上压过别人。",
+    extension_cn: "bell tower 是钟楼；watchtower 是瞭望塔；tower block 是高层建筑；tower over 是高耸于、远超；Eiffel Tower 是埃菲尔铁塔。",
+    example_en: "The old stone tower stood above the village for centuries.",
+    example_cn: "这座古老石塔几个世纪以来一直高耸在村庄上方。",
+    components: [
+      { part: "turris", en: "tower, high structure", cn: "塔、高耸结构" }
+    ],
+    core: "tall rising structure",
+    ety: "Latin turris = tower; via Old French tour/Old English torr; deeper origin uncertain.",
+    mem: "tower 是竖起来的高度：塔楼向上，人或能力也可以 tower over others。",
+    cmp: "tower is tall narrow structure; building is broad; skyscraper is very tall building; column is vertical support.",
+    read: "tower over 是重要引申，表示身体高度或优势明显超过。",
+    one_en: "A tower is a structure that rises high above what surrounds it.",
+    one_cn: "tower 是高高竖起并超过周围的结构。",
+    hook: "向上拔高，成塔。"
+  },
+  {
+    word: "wedding",
+    core_en: "wedding = the ceremony or act of joining two people in marriage",
+    core_cn: "wedding 的核心不是只背“婚礼”，而是“通过承诺把两个人结合起来的仪式”。",
+    etymology_en: "wedding comes from wed plus -ing. Wed comes from Old English weddian, to pledge or marry, from wedd, a pledge or promise. A wedding is the pledge-making event of marriage.",
+    etymology_cn: "wedding = wed + -ing。wed 来自古英语 weddian“许诺、结婚”，源于 wedd“誓约、承诺、担保”。所以 wedding 的词源核心是 pledge：婚礼是公开作出婚姻承诺的仪式。",
+    memory_cn: "记 wedding，可以想象婚礼上双方交换誓言和戒指。重点不只是鲜花和宴席，而是 vow / pledge：两个人通过承诺被社会和法律承认为夫妻。",
+    extension_cn: "wedding ceremony 是婚礼仪式；wedding ring 是婚戒；wedding dress 是婚纱；wedlock 是婚姻状态；newlyweds 是新婚夫妇。",
+    example_en: "Their wedding was held in a small church near the sea.",
+    example_cn: "他们的婚礼在海边一座小教堂举行。",
+    components: [
+      { part: "wedd", en: "pledge, promise", cn: "誓约、承诺、担保" },
+      { part: "-ing", en: "act or event", cn: "行为或事件" }
+    ],
+    core: "marriage pledge ceremony",
+    ety: "Old English weddian = pledge/marry < wedd = pledge, promise.",
+    mem: "wedding 是誓言的仪式：花会谢，宴会会散，pledge 才是核心。",
+    cmp: "wedding is ceremony; marriage is the relationship/institution; engagement is promise before marriage; anniversary marks yearly date.",
+    read: "wedding 强调仪式当天，marriage 强调婚姻关系本身。",
+    one_en: "A wedding is the ceremony where marriage promises are made public.",
+    one_cn: "wedding 是婚姻承诺被公开作出的仪式。",
+    hook: "wed 是承诺，wedding 是承诺仪式。"
+  },
+  {
+    word: "painful",
+    core_en: "painful = causing or full of physical or emotional pain",
+    core_cn: "painful 的核心是“带来痛感”，既可以是身体痛，也可以是心里痛。",
+    etymology_en: "painful comes from pain plus -ful. Pain comes through Old French peine from Latin poena, punishment, penalty, or suffering. The word moved from penalty and suffering to bodily and emotional hurt.",
+    etymology_cn: "painful = pain + -ful。pain 经由古法语 peine 来自拉丁语 poena“惩罚、刑罚、痛苦”，和 punish、penalty 有亲缘关系。painful 就是充满 pain 或造成 pain 的。",
+    memory_cn: "记 painful，可以把 pain 看成“代价落到身体或心上”。a painful injury 是伤口痛，a painful memory 是回忆刺痛，a painful decision 是决定让人难受。",
+    extension_cn: "painful experience 是痛苦经历；painful injury 是疼痛伤害；painful truth 是令人痛苦的真相；painfully obvious 是明显到令人难受。",
+    example_en: "It was painful for her to talk about the accident.",
+    example_cn: "谈起那场事故对她来说很痛苦。",
+    components: [
+      { part: "pain", en: "suffering, hurt", cn: "痛苦、疼痛" },
+      { part: "-ful", en: "full of, causing", cn: "充满、造成" }
+    ],
+    core: "full of pain",
+    ety: "pain < Old French peine < Latin poena = punishment/penalty/suffering; painful = pain + -ful.",
+    mem: "painful 是痛感充满某事：伤口痛，回忆痛，真相也痛。",
+    cmp: "painful causes pain; sore is tender/aching; hurtful causes emotional pain; difficult may be hard without pain.",
+    read: "painfully + adjective 可表示“令人难受地、极其”，如 painfully slow。",
+    one_en: "Painful means filled with pain or causing it.",
+    one_cn: "painful 是充满痛感或引发痛感。",
+    hook: "pain 满出来，就是 painful。"
+  },
+  {
+    word: "confine",
+    core_en: "confine = to keep within limits, boundaries, or a restricted space",
+    core_cn: "confine 的核心是“用边界把人或事限制在里面”。",
+    etymology_en: "confine comes from French confiner and Latin confinis, bordering or adjacent, from con- together and finis meaning boundary or end. The verb developed the sense of keeping something within boundaries.",
+    etymology_cn: "confine 来自法语 confiner 和拉丁语 confinis“接壤的、相邻的”，由 con- “一起、相接”和 finis“边界、终点”构成。动词义发展为把某物限制在边界之内。",
+    memory_cn: "记 confine，可以想象一圈围栏：人被关在房间里，话题被限制在某范围内，研究被局限于某样本。confine 不是随便缩小，而是边界感很强。",
+    extension_cn: "confine someone to a room 是把某人限制在房间；confine discussion to 是把讨论限于；confined space 是封闭空间；confinement 是限制、禁闭。",
+    example_en: "The report confines itself to economic effects.",
+    example_cn: "这份报告仅限于讨论经济影响。",
+    components: [
+      { part: "con-", en: "together, with", cn: "一起、相接" },
+      { part: "finis", en: "boundary, end", cn: "边界、终点" }
+    ],
+    core: "keep within boundaries",
+    ety: "Latin confinis = bordering/adjacent; con- + finis boundary/end; confine = keep within limits.",
+    mem: "confine 是画边界并关在里面：空间、话题、行动都可以被限制。",
+    cmp: "confine restricts within limits; limit sets boundary; imprison locks up; restrict controls what is allowed.",
+    read: "confine A to B 是固定结构：把 A 限定在 B 内。",
+    one_en: "To confine is to hold something inside a boundary.",
+    one_cn: "confine 是把某物关在边界以内。",
+    hook: "finis 边界，confine 关进边界。"
+  },
+  {
+    word: "assemble",
+    core_en: "assemble = to bring parts or people together into one place, group, or whole",
+    core_cn: "assemble 的核心是“把分散的人或部件聚到一起，形成整体”。",
+    etymology_en: "assemble comes through Old French assembler from Latin assimulare or ad-simulare in the sense of bringing together, influenced by simul meaning together or at the same time. The useful core is making separate things come together.",
+    etymology_cn: "assemble 经由古法语 assembler 进入英语，和拉丁语中表示“使到一起”的结构有关，并受 simul“同时、一起”的影响。词源细节较复杂，但可靠核心是 separate parts together：把分散部分聚合。",
+    memory_cn: "记 assemble，可以想象工厂把零件装成机器，也可以想象老师说集合，学生从各处聚到操场。assemble a team 是组建团队，assemble furniture 是组装家具。",
+    extension_cn: "assemble parts 是装配零件；assemble a team 是组建团队；assembly 是装配/集会；assembly line 是流水线；assembled crowd 是聚集的人群。",
+    example_en: "Workers assembled the machine from hundreds of small parts.",
+    example_cn: "工人们用数百个小零件组装了这台机器。",
+    components: [
+      { part: "simul", en: "together, at the same time", cn: "一起、同时" },
+      { part: "assembler", en: "to bring together", cn: "聚合、集合" }
+    ],
+    core: "bring together into whole",
+    ety: "Old French assembler = bring together; related to Latin together-forms and simul = together.",
+    mem: "assemble 是把散件变整体：人集合，零件装配，团队组建。",
+    cmp: "assemble brings together; gather collects people/things; build constructs; install puts in place.",
+    read: "assemble 可用于人，也可用于机器部件。",
+    one_en: "To assemble is to bring separate parts together into a working whole.",
+    one_cn: "assemble 是把分散部分聚成一个整体。",
+    hook: "散件集合，整体出现。"
+  },
+  {
+    word: "colony",
+    core_en: "colony = a settlement or group living in a new place under a parent power or common organization",
+    core_cn: "colony 的核心是“迁到新地方耕作/居住形成的群体或据点”，后来指殖民地。 ",
+    etymology_en: "colony comes from Latin colonia, settlement or farm, from colonus, farmer or settler, from colere, to cultivate, inhabit, or tend. The political sense developed from settlers cultivating land under a mother country.",
+    etymology_cn: "colony 来自拉丁语 colonia“定居点、农庄”，源于 colonus“农民、定居者”，再往上是 colere“耕作、居住、照料”。所以 colony 的底层不是先有帝国政治，而是人迁去新地耕作定居；政治上才发展成殖民地。",
+    memory_cn: "记 colony，可以想象一群人离开原来的城邦，到远处建立新定居点，开垦土地、服从母国。蚂蚁 colony、细菌 colony 也沿用“群体共同生活/繁殖的据点”这个画面。",
+    extension_cn: "British colony 是英国殖民地；ant colony 是蚁群；bacterial colony 是细菌菌落；colonial 是殖民的；colonist 是殖民者/定居者。",
+    example_en: "The island was once a colony controlled by a European power.",
+    example_cn: "这座岛曾是一个受欧洲强国控制的殖民地。",
+    components: [
+      { part: "colere", en: "to cultivate, inhabit, tend", cn: "耕作、居住、照料" },
+      { part: "colonus", en: "farmer, settler", cn: "农民、定居者" }
+    ],
+    core: "settled cultivated group",
+    ety: "Latin colonia = settlement/farm < colonus settler/farmer < colere cultivate/inhabit.",
+    mem: "colony 是一群定居者在新地扎根：人类殖民地、蚁群、菌落都是群体据点。",
+    cmp: "colony is settlement under parent power/group; settlement is broader; territory is controlled area; community is social group.",
+    read: "colony 在生物学中常译为“群体/菌落”，不要总译殖民地。",
+    one_en: "A colony is a group that settles and grows in a place.",
+    one_cn: "colony 是迁入某地并共同生长或受控存在的群体据点。",
+    hook: "colere 耕作居住，colony 定居成群。"
+  },
+  {
+    word: "wheel",
+    core_en: "wheel = a circular object that turns around an axle to move or operate something",
+    core_cn: "wheel 的核心是“绕轴旋转的圆形结构，用来移动或驱动”。",
+    etymology_en: "wheel comes from Old English hweol, from a Germanic word for wheel, ultimately related to an Indo-European root meaning to turn or revolve. The essential image is circular rotation.",
+    etymology_cn: "wheel 来自古英语 hweol，日耳曼语族中有相关形式，最终与“转动、旋转”的古老词根有关。它的核心不是圆形本身，而是圆形围绕轴旋转并产生运动。",
+    memory_cn: "记 wheel，可以想象车轮绕轴滚动，把摩擦变成前进。后来 wheel 也可以指方向盘 steering wheel、摩天轮 Ferris wheel，甚至 the wheels of government 表示政府运转机制。",
+    extension_cn: "car wheel 是车轮；steering wheel 是方向盘；Ferris wheel 是摩天轮；wheelchair 是轮椅；wheel of history 是历史车轮。",
+    example_en: "One wheel of the bicycle was bent after the accident.",
+    example_cn: "事故后，自行车的一个轮子弯了。",
+    components: [
+      { part: "hweol", en: "wheel", cn: "轮子" },
+      { part: "turn/revolve root", en: "ancient turning idea", cn: "古老的转动概念" }
+    ],
+    core: "rotating circle",
+    ety: "Old English hweol = wheel; Germanic, related to ancient root for turning/revolving.",
+    mem: "wheel 是会转的圆：一转，车走；一转，机器运；机制也开始运转。",
+    cmp: "wheel rotates around axle; tire is rubber covering; circle is shape only; gear is toothed wheel for transmission.",
+    read: "wheel 可从实物车轮引申为系统运转，如 wheels of industry。",
+    one_en: "A wheel is a circle made useful by rotation.",
+    one_cn: "wheel 是通过旋转发挥作用的圆形结构。",
+    hook: "圆形一转，就成 wheel。"
+  }
+]);

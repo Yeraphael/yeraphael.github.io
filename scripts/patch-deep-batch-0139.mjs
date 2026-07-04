@@ -1,0 +1,230 @@
+import { patchBatch } from "./deep-batch-utils.mjs";
+
+patchBatch([
+  {
+    word: "flow",
+    core_en: "flow = to move smoothly and continuously like liquid",
+    core_cn: "flow 的核心是“连续顺畅地流动”：水流、信息流、现金流、思路流都从这个画面来。",
+    etymology_en: "From Old English flowan, 'to flow, stream, issue', from Germanic roots for moving like water.",
+    etymology_cn: "flow 来自古英语 flowan，意思是流动、像水一样涌出。它的底层画面非常稳定：某物不是一块一块跳动，而是连续、顺滑、有方向地移动。河水会 flow，血液会 flow，交通会 flow，信息、资金、思路也会像水一样从一个地方流向另一个地方。",
+    memory_cn: "记 flow 时想象一条河从山里出来，绕过石头一直往前。water flows 是水流；traffic flow 是车流；cash flow 是现金流；ideas flow 是想法流畅出现；go with the flow 是顺其自然，跟着水流走。",
+    extension_cn: "flow 可作动词和名词。stream 也表示流，但常指小河或数据流；run 强调运动；flow 更强调连续性和顺畅性。overflow 是溢出；inflow 是流入；outflow 是流出。考研阅读中 flow of information/capital/labor 很常见。",
+    example_en: "The free flow of information is important for scientific progress.",
+    example_cn: "信息的自由流动对科学进步很重要。",
+    components: [
+      { part: "flowan", en: "flow; stream; issue", cn: "流动；涌流；流出" }
+    ],
+    core: "flow = smooth continuous movement.",
+    ety: "Old English flowan，像水一样连续流出和移动。",
+    mem: "flow 像河水绕过石头，不断向前。",
+    cmp: "flow 强调连续顺畅；stream 可指溪流/数据流；run 强调跑动或运行；flood 是大量涌入。",
+    read: "cash flow 现金流；information flow 信息流；go with the flow 顺其自然。",
+    one_en: "Flow is smooth, continuous movement like water, extended to money, information, traffic, and thought.",
+    one_cn: "flow 是像水一样连续顺畅地移动，也可指资金、信息、车流和思路的流动。",
+    hook: "flow 是河水式移动：不断、顺滑、有方向。"
+  },
+  {
+    word: "technique",
+    core_en: "technique = a skilled method for doing something",
+    core_cn: "technique 的核心是“做事的专门方法”：技巧、技法、技术手段。",
+    etymology_en: "From French technique, from Greek tekhnikos 'of art or skill', from tekhne 'art, craft, skill'.",
+    etymology_cn: "technique 来自法语 technique，更深是希腊语 tekhne，意思是技艺、手艺、工艺、技能。它的核心不是宏大的 technology 技术体系，而是具体怎么做的那套方法：画画的笔法、实验的方法、写作技巧、治疗技术、运动动作。",
+    memory_cn: "记 technique 时想象师傅教徒弟：同样一把刀，怎么握、怎么切、力度多大，这一套会做的手法就是 technique。teaching technique 是教学方法；research technique 是研究技术；breathing technique 是呼吸技巧。",
+    extension_cn: "technique 与 technology 区别很重要：technology 是技术体系或工具系统，technique 是具体技巧和方法。skill 更偏能力本身；method 更中性，强调办法；technique 带有专业训练和熟练操作感。",
+    example_en: "The coach taught the players a new technique for improving balance.",
+    example_cn: "教练教队员一种改善平衡的新技巧。",
+    components: [
+      { part: "tekhne", en: "art; craft; skill", cn: "技艺；手艺；技能" },
+      { part: "-ique", en: "French noun ending in this borrowed word", cn: "法语借词中的名词形式" }
+    ],
+    core: "technique = skilled way of doing.",
+    ety: "Greek tekhne = craft/skill；technique 是具体做事技法。",
+    mem: "师傅手把手教的那套做法，就是 technique。",
+    cmp: "technique 具体技巧；technology 技术体系；skill 能力；method 方法。",
+    read: "research/teaching/breathing technique 都是具体方法，不一定是高科技。",
+    one_en: "A technique is a trained, skilled way of doing a particular task.",
+    one_cn: "technique 是通过训练掌握的具体技巧、方法或技法。",
+    hook: "technique 来自 tekhne：会做事的手艺。"
+  },
+  {
+    word: "wake",
+    core_en: "wake = to stop sleeping, or the trail left behind something moving",
+    core_cn: "wake 有两条核心线：醒来；也可指船行后留下的尾迹。",
+    etymology_en: "The 'be awake' sense comes from Old English wacan, 'to become awake, arise'. The noun wake meaning trail behind a ship comes from a different Germanic/Scandinavian line related to a track or path left in water.",
+    etymology_cn: "wake 要分两条线记。醒来义来自古英语 wacan，意思是醒来、起来、保持清醒，和 awake 同族。尾迹义则来自另一条日耳曼/斯堪的纳维亚线，指船在水面划过后留下的路径。两者现代拼写一样，但词源不是同一条简单引申。",
+    memory_cn: "记 wake 时画两个画面：早晨闹钟响，人从睡眠中醒来；船经过湖面，身后留下一条水纹。wake up 是醒来；stay awake 是保持清醒；in the wake of the crisis 是危机之后、受其影响之后，像船过去后留下波纹。",
+    extension_cn: "wake up 常用于醒来或叫醒；awake 更书面，可作形容词或动词；wake 还可指守灵，这与保持清醒守夜有关。in the wake of 是高频短语，表示“在……之后并受其影响”。",
+    example_en: "In the wake of the storm, many families needed help.",
+    example_cn: "风暴过后，许多家庭需要帮助。",
+    components: [
+      { part: "wacan", en: "wake; arise; become awake", cn: "醒来；起来；变清醒" },
+      { part: "wake (trail)", en: "track left behind a moving ship", cn: "船行后留下的尾迹" }
+    ],
+    core: "wake = become awake / left-behind trail.",
+    ety: "醒来义来自 wacan；船尾迹义另有路径/水迹来源，需分开记。",
+    mem: "人醒来是 wake；船过去留下水纹也是 wake。",
+    cmp: "wake up 醒来/叫醒；awake 清醒的；in the wake of 在……之后；trail 是踪迹。",
+    read: "in the wake of 不译成“在醒来中”，而是“在……之后/受其影响”。",
+    one_en: "Wake means to become awake; as a noun it can also be the trail left behind movement.",
+    one_cn: "wake 可指醒来，也可指船或事件过去后留下的尾迹和影响。",
+    hook: "wake：人醒后开始一天，船过后留下水纹。"
+  },
+  {
+    word: "hurt",
+    core_en: "hurt = to cause pain, injury, or emotional damage",
+    core_cn: "hurt 的核心是“造成痛”：身体受伤，心里受伤，利益受损。",
+    etymology_en: "From Middle English hurten, probably from Old French hurter 'to strike, collide with', of uncertain deeper origin.",
+    etymology_cn: "hurt 来自中古英语 hurten，通常认为受古法语 hurter 影响，意思是撞击、冲撞、打击，更深来源不确定。可靠核心是外力撞上来造成损害：撞到身体会痛，话语撞到内心会伤心，坏政策撞到利益会造成损失。",
+    memory_cn: "记 hurt 时想象膝盖撞到桌角那一下：pain 出来了。hurt one's arm 是弄伤胳膊；hurt someone's feelings 是伤害感情；hurt business 是损害生意；It hurts 是很痛。",
+    extension_cn: "hurt 可作动词、形容词和名词。injure 更正式，多指身体伤害；harm 更宽，可指伤害利益或健康；wound 可指伤口或情感创伤；hurt 更日常，身体和情绪都能用。",
+    example_en: "Harsh words can hurt a child for a long time.",
+    example_cn: "严厉的话语可能长期伤害一个孩子。",
+    components: [
+      { part: "hurter", en: "strike; collide with", cn: "撞击；冲撞" },
+      { part: "hurt", en: "cause pain or damage", cn: "造成疼痛或损害" }
+    ],
+    core: "hurt = cause pain/damage.",
+    ety: "可能来自表示撞击的古法语 hurter；核心是冲撞造成痛和损害。",
+    mem: "膝盖撞桌角，心被话刺到，都是 hurt。",
+    cmp: "hurt 日常伤害/疼痛；injure 正式身体伤；harm 广义损害；wound 伤口/创伤。",
+    read: "hurt feelings 是伤感情；It hurts 是疼；hurt business/economy 是损害。",
+    one_en: "To hurt is to cause physical pain, emotional pain, or practical damage.",
+    one_cn: "hurt 是让身体、情感或利益受到疼痛和损害。",
+    hook: "hurt 像一次撞击：撞到哪里，哪里痛。"
+  },
+  {
+    word: "consist",
+    core_en: "consist = to stand together as parts, or to have something as one's essential nature",
+    core_cn: "consist 的核心是“共同站成一个整体”：由……组成，也可表示本质在于……。",
+    etymology_en: "From Latin consistere, from con- 'together' + sistere 'to stand, cause to stand', related to stare 'stand'.",
+    etymology_cn: "consist 来自拉丁语 consistere：con- 是一起，sistere 是站立、使站住，和 stare（站）同族。词源画面是多个部分站到一起，形成一个整体。所以 a team consists of members 是团队由成员组成；happiness consists in meaningful work 是幸福的本质立足于有意义的工作。",
+    memory_cn: "记 consist 时想象几根柱子一起站住，支撑一座建筑。consist of 强调整体由哪些部分组成；consist in 强调本质在于什么；consistent 则是前后站得住、不矛盾。",
+    extension_cn: "consist of 后接组成部分，不能用被动；consist in 后接本质或关键。compose 可主动/被动，如 be composed of；include 强调包含但不一定构成全部。consistency 是一致性，来自“站在一起不倒”。",
+    example_en: "The course consists of lectures, discussions, and practical projects.",
+    example_cn: "这门课程由讲座、讨论和实践项目组成。",
+    components: [
+      { part: "con-", en: "together", cn: "一起；共同" },
+      { part: "sistere / sist", en: "stand; cause to stand", cn: "站立；使站住" }
+    ],
+    core: "consist = stand together.",
+    ety: "con + sistere，一起站住；部分共同站成整体，本质站在某处。",
+    mem: "几根柱子一起站住，建筑才成立：consist。",
+    cmp: "consist of 由……组成；consist in 在于；include 包含；compose 构成。",
+    read: "consist of 不用被动；consist in meaning/purpose 表示本质在于。",
+    one_en: "To consist is for parts to stand together as a whole, or for essence to lie in something.",
+    one_cn: "consist 是各部分共同站成整体，或某事本质立足于某点。",
+    hook: "con + sist：一起站住，所以组成。"
+  },
+  {
+    word: "master",
+    core_en: "master = one who has control, authority, or full skill",
+    core_cn: "master 的核心是“站在上位并能掌控的人”：主人、师傅、高手，也可表示掌握。",
+    etymology_en: "From Old English mægister and Old French maistre, from Latin magister, 'chief, teacher, director', from magis, 'more, greater'.",
+    etymology_cn: "master 来自拉丁语 magister，意思是首领、教师、管理者，源头 magis 表示更多、更大。词源核心是“更高一层的人”：在权力上更高，是主人；在知识技能上更高，是大师、师傅；把技能学到能控制的程度，就是 master a language 掌握一门语言。",
+    memory_cn: "记 master 时想象学徒旁边的师傅：师傅比你更懂、更会、更能控制全局。master key 是万能钥匙，能控制许多锁；master plan 是总计划；master a skill 是掌握技能；old master 是古典大师。",
+    extension_cn: "master 可作名词、形容词和动词。owner 偏所有者；teacher 是老师；expert 是专家；master 兼有权威、控制和高超技能。mastery 是精通；masterpiece 是杰作，字面是大师级作品。",
+    example_en: "It takes years of practice to master a musical instrument.",
+    example_cn: "掌握一种乐器需要多年的练习。",
+    components: [
+      { part: "magis", en: "more; greater", cn: "更多；更大；更高" },
+      { part: "magister", en: "chief; teacher; director", cn: "首领；教师；管理者" }
+    ],
+    core: "master = greater controller/knower.",
+    ety: "magis = greater；magister 是更高位的教师或管理者，master 保留掌控和精通。",
+    mem: "master 是站在更高水平上，能教、能管、能掌控的人。",
+    cmp: "master 主人/大师/掌握；owner 所有者；expert 专家；teacher 老师。",
+    read: "master a skill 是掌握；master key 万能钥匙；masterpiece 杰作。",
+    one_en: "A master has authority or high skill, and to master something is to gain control of it.",
+    one_cn: "master 是有权威或高超技能的人，也表示把某事学到能掌控。",
+    hook: "master 来自 magis：比别人更高一层。"
+  },
+  {
+    word: "smile",
+    core_en: "smile = to show pleasure or friendliness by curving the mouth",
+    core_cn: "smile 的核心是“嘴角表达善意或愉悦”：微笑，也可表示某种有利的迹象。",
+    etymology_en: "From Middle English smilen, probably from Scandinavian sources related to smila 'to smile'; deeper origin uncertain.",
+    etymology_cn: "smile 来自中古英语 smilen，通常认为和斯堪的纳维亚语中的 smila 有关，更深来源不确定。它的稳定核心是脸部表情：嘴角上扬，表达愉悦、善意、礼貌、安慰，有时也可能是苦笑或讽刺笑。",
+    memory_cn: "记 smile 时想象不用说话也能传达“我友好、我高兴、我理解”的表情。smile at someone 是对某人微笑；a warm smile 是温暖的微笑；smile politely 是礼貌地笑；fortune smiled on him 是命运向他微笑，即好运降临。",
+    extension_cn: "smile 和 laugh 不同：smile 通常无声、嘴角上扬；laugh 是笑出声。grin 是咧嘴笑，幅度更大；sneer 是冷笑。smiling 可形容带笑的；smiley 是笑脸符号。",
+    example_en: "A simple smile can make a stranger feel welcome.",
+    example_cn: "一个简单的微笑能让陌生人感到受欢迎。",
+    components: [
+      { part: "smila / smile", en: "smile", cn: "微笑" }
+    ],
+    core: "smile = friendly mouth-curve.",
+    ety: "可能来自斯堪的纳维亚语 smila；深层不确定，核心是微笑表情。",
+    mem: "嘴角轻轻上扬，不用说话也传达善意。",
+    cmp: "smile 微笑；laugh 笑出声；grin 咧嘴笑；sneer 冷笑。",
+    read: "smile at sb 是对某人笑；fortune smiles on sb 是好运眷顾某人。",
+    one_en: "A smile is a curved-mouth expression of pleasure, friendliness, politeness, or quiet feeling.",
+    one_cn: "smile 是嘴角上扬所表达的愉悦、友好、礼貌或复杂情绪。",
+    hook: "smile 是嘴角的一点光。"
+  },
+  {
+    word: "convince",
+    core_en: "convince = to make someone mentally overcome doubt and accept something as true",
+    core_cn: "convince 的核心是“把怀疑击败”：使人信服、相信。",
+    etymology_en: "From Latin convincere, from con- 'completely' + vincere 'to conquer'. It originally meant to overcome or prove guilty, then came to mean overcome doubt by proof.",
+    etymology_cn: "convince 来自拉丁语 convincere：con- 有完全、一起的加强感，vincere 是征服、战胜。它最早有用证据击败对方、证明其有罪的含义，后来发展为用理由和证据战胜一个人的怀疑，让对方接受某个观点是真的。",
+    memory_cn: "记 convince 时想象怀疑像一座城堡，你用证据和逻辑一点点攻进去。convince someone of the truth 是使某人相信真相；convince someone to do something 是说服某人做某事；convincing evidence 是令人信服的证据。",
+    extension_cn: "convince 和 persuade 很接近，但 convince 更强调让人相信，persuade 更强调让人行动。convince sb that... 是让某人相信；convince sb to do... 是说服某人去做。conviction 是信念，也可指定罪。",
+    example_en: "The evidence convinced the jury that he was innocent.",
+    example_cn: "证据使陪审团相信他是无辜的。",
+    components: [
+      { part: "con-", en: "completely; strongly", cn: "完全；加强" },
+      { part: "vincere / vince", en: "conquer; defeat", cn: "征服；战胜" }
+    ],
+    core: "convince = conquer doubt.",
+    ety: "con + vincere，完全战胜；用证据战胜怀疑就是使人信服。",
+    mem: "证据攻破怀疑城堡：convince。",
+    cmp: "convince 使相信；persuade 说服行动；prove 证明；assure 保证。",
+    read: "convince sb of sth / that...；convincing evidence 是有说服力证据。",
+    one_en: "To convince is to overcome someone's doubt with reasons or evidence.",
+    one_cn: "convince 是用理由和证据战胜怀疑，使人相信。",
+    hook: "vince = conquer：convince 是征服怀疑。"
+  },
+  {
+    word: "delay",
+    core_en: "delay = to put off, slow down, or make something happen later",
+    core_cn: "delay 的核心是“让它晚一点”：推迟、耽搁、延误。",
+    etymology_en: "From Old French delaier, from de- and laier/laissier 'leave', ultimately Latin laxare 'loosen' or related forms; the historical idea is letting something linger or be left for later.",
+    etymology_cn: "delay 经古法语 delaier 进入英语，来源较复杂，和“留下、放松、拖开”一类动作有关。可靠记忆核心是：本该继续前进的事情被放慢、放到后面或留在那里，所以发生得更晚。traffic delay 是交通延误；delay a decision 是推迟决定。",
+    memory_cn: "记 delay 时想象一列火车本该准点开走，却被红灯挡住，只能晚点。without delay 是立即、不拖延；delayed flight 是延误航班；delay payment 是延期付款；delay in doing sth 是做某事的延迟。",
+    extension_cn: "delay 可作动词和名词。postpone 更强调正式改期；defer 更正式，表示推迟到以后；delay 可由任何阻碍造成。late 是迟到的状态，delay 是导致变晚的过程或时间差。",
+    example_en: "Bad weather caused a long delay at the airport.",
+    example_cn: "恶劣天气导致机场长时间延误。",
+    components: [
+      { part: "delay", en: "leave for later; slow down", cn: "留到以后；放慢；延后" }
+    ],
+    core: "delay = make later.",
+    ety: "经古法语进入英语；核心是让事情停留、拖慢、放到后面。",
+    mem: "火车被红灯挡住，时间被往后推：delay。",
+    cmp: "delay 延误/推迟；postpone 正式改期；defer 延后；late 迟的。",
+    read: "without delay 是立即；flight delay 航班延误；delay doing sth 可表示推迟做。",
+    one_en: "To delay is to slow or put something off so it happens later than expected.",
+    one_cn: "delay 是让原本该发生的事变慢、耽搁或推到更晚。",
+    hook: "delay 就是把时间往后拖。"
+  },
+  {
+    word: "broad",
+    core_en: "broad = wide across, or wide in range and scope",
+    core_cn: "broad 的核心是“横向展开得宽”：空间宽，也可指范围宽、概念宽。",
+    etymology_en: "From Old English brad, 'broad, wide, spacious', from Germanic roots meaning broad or spread out.",
+    etymology_cn: "broad 来自古英语 brad，意思是宽的、宽阔的、广大的。它的底层画面是横向展开：一条 broad road 很宽；broad shoulders 肩膀宽；broad range 范围广；broad sense 广义。它比 wide 更常引申到抽象范围、视野和概括层面。",
+    memory_cn: "记 broad 时想象一片从左到右展开的平原：不是高，不是深，而是横向很宽。broad smile 是咧开的笑；broad support 是广泛支持；broad knowledge 是广博知识；in broad terms 是大体上。",
+    extension_cn: "broad 和 wide 常可互换，但 broad 更常用于抽象范围、身体部位、概括说法。abroad 就是 a + broad，去到外面广阔处。broaden 是拓宽；breadth 是宽度、广度。",
+    example_en: "The course gives students a broad understanding of modern society.",
+    example_cn: "这门课程让学生对现代社会有广泛理解。",
+    components: [
+      { part: "brad", en: "broad; wide; spacious", cn: "宽的；宽阔的；广大的" }
+    ],
+    core: "broad = spread wide across.",
+    ety: "Old English brad，横向展开得宽，后来引申为范围和视野广。",
+    mem: "broad 是从左到右铺开的宽。",
+    cmp: "broad 宽广/范围广；wide 宽；vast 巨大辽阔；general 概括的。",
+    read: "broad sense 广义；broad support 广泛支持；in broad terms 大体上。",
+    one_en: "Broad means wide across in space or wide in range, scope, or understanding.",
+    one_cn: "broad 是横向展开的宽，也可指范围、视野和理解很广。",
+    hook: "broad 像平原横向铺开。"
+  }
+]);
